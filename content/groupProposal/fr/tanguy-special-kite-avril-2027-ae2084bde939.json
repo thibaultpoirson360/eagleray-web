@@ -1,136 +1,201 @@
 {
-  "title": "Proposition pour Tanguy, Kite & Sail",
+  "order": [
+    "brief",
+    "kite",
+    "trips",
+    "regionMap",
+    "itinerary",
+    "crew",
+    "boats",
+    "dive",
+    "season",
+    "aboard",
+    "practical",
+    "whales",
+    "family",
+    "faq",
+    "about",
+    "closing"
+  ],
+  "title": "Tanguy & Friends, The Baja Sailing Escape, 12-18 avril 2027",
   "hero": {
-    "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Kitesurf_prwle6.jpg",
-    "imageAlt": "Un kitesurfeur sur une eau turquoise",
-    "note": "Expédition spéciale kite · Proposition privée pour Tanguy",
-    "title": "Kite & Sail",
-    "subtitle": "7 jours sur la mer de Cortés, de Loreto à La Paz. Du kite quand le vent se lève, avec Lou, votre capitaine.",
+    "image": "/assets/proposals/tanguy/hero-baie-caleta-lobos-la-paz.webp",
+    "imageAlt": "Vue aérienne d'une baie turquoise près de La Paz, avec des voiliers au mouillage au pied de montagnes ocre",
+    "note": "Proposition privée pour Tanguy et ses amis · 12 au 18 avril 2027",
+    "title": "TANGUY & FRIENDS - POST BODA BAJA SAILING ESCAPE",
+    "subtitle": "7 potes. Un bateau. Une vraie aventure à la voile.",
     "button": {
-      "label": "Réserver",
-      "href": "https://v2.app.moguplatform.com/trips/expedition-active-tanguy-reservation/checkout?step=products"
+      "label": "Choisir mon bateau",
+      "href": "#boat"
     }
   },
+  "notice": {
+    "availability": "Prix et configurations provisoires, à confirmer"
+  },
   "brief": {
-    "title": "Une semaine de voile et de kite",
-    "text": "Sept jours à bord, de Loreto à La Paz, entre les îles de la mer de Cortés. Vous êtes deux à bord, avec Lou, votre capitaine, et un chef.\n\nLou est expert en kite : il vous emmène en faire quand le vent se lève. Vous apportez votre propre matériel de kite.",
+    "title": "Deux jours d'exploration du Parc National de la Baie de Loreto, puis une vraie traversée à la voile",
+    "text": "Après La Ventana, on vous emmène naviguer.\n\nSept potes, Tanguy et Fer compris, un bateau rien qu'à vous, et le Mar de Cortés comme terrain de jeu.\n\nLundi et mardi, on explore les îles du parc national de Loreto. Avec un peu de chance, la faune marine sera au rendez-vous, mais aucune rencontre n'est jamais garantie. Puis, à partir de mercredi, chacun choisit : ceux qui doivent rentrer peuvent débarquer à Puerto Escondido et rejoindre La Paz par la route, et les autres repartent avec Lou pour une vraie traversée à la voile, sous les étoiles, vers Espíritu Santo et La Paz.\n\nTout le monde commence ensemble, mais ceux qui veulent faire une longue nav peuvent prolonger l'aventure.\n\nEt le meilleur pour la fin : des amis peuvent aussi vous rejoindre à Isla Espíritu Santo dès le jeudi 15 avril, en panga rapide depuis La Paz (option payante). D'autres transferts pourront être possibles le vendredi, selon le programme convenu.\n\nVotre bateau. Votre équipage. Votre liberté.\n\nVous savez naviguer : vous barrez, vous réglez, vous prenez votre part des quarts, et vous choisissez les escales avec Lou, qui connaît ces eaux. Courses et cuisine à votre façon. Nous, on s'occupe de ce qui serait compliqué à organiser seuls : le bateau, la logistique et la route.",
+    "sideFacts": true,
     "facts": [
       {
         "icon": "calendar",
-        "text": "11 au 17 avril 2027 · 7 jours"
+        "text": "Embarquement lundi 12 avril 2027 à Loreto, arrivée à La Paz vendredi 16 (samedi 17 possible), bateau restitué dimanche 18 avant 9 h"
       },
       {
         "icon": "people",
-        "text": "2 personnes à bord"
+        "text": "7 amis à bord, Tanguy compris, avec Lou, votre capitaine"
       },
       {
         "icon": "pin",
-        "text": "De Loreto à La Paz, Baja California Sur"
+        "text": "De Loreto à La Paz, en passant par Espíritu Santo"
       },
       {
         "icon": "clock",
-        "text": "Kite quand le vent se lève"
+        "text": "4, 5 ou 6 nuits à bord, à vous de choisir"
       },
       {
-        "icon": "clock",
-        "text": "Embarquement : dimanche 11 avril 2027 à 17 h, à Loreto"
+        "icon": "wind",
+        "text": "Traversée de nuit de Puerto Escondido à Espíritu Santo, pour ceux qui restent"
       },
       {
-        "icon": "pin",
-        "text": "Débarquement : samedi 17 avril 2027, à La Paz"
+        "icon": "meals",
+        "text": "Courses, repas et carburant à votre charge"
       }
     ],
+    "note": "Le bateau est loué du samedi 10 au dimanche 18 avril 2027, mais vos jours à bord commencent le lundi 12 à Loreto. Il est pris en charge à La Paz le samedi 10 avril et positionné vers Loreto par Eagle Ray pour votre embarquement du lundi 12. Ce convoyage et le point d'embarquement exact restent à confirmer (les longues navigations, de nuit, sont réglementées en mer de Cortez)."
+  },
+  "about": {
+    "eyebrow": "Un mot de Thibault, fondateur d'Eagle Ray Expeditions",
+    "title": "Le bon bateau. Les bonnes personnes. La bonne aventure.",
+    "text": "« Je suis Français, installé au Mexique depuis 2016, et passionné de voile et d'exploration. J'ai notamment traversé l'Atlantique à la voile, une expérience qui m'a appris qu'une belle aventure en mer dépend autant des personnes à bord que du bateau lui-même.\n\nAprès sept années dans l'univers de la tech à Mexico, j'ai créé Eagle Ray pour mettre cette passion au service d'expéditions sur mesure en mer de Cortez, un territoire dont j'ai fait ma spécialité.\n\nMon métier, c'est de comprendre ce que chacun recherche et d'assembler les bons ingrédients : le bon bateau, le bon capitaine, les bonnes activités et le bon itinéraire. Que vous soyez des navigateurs expérimentés, des passionnés de plongée, de kite ou simplement des amis qui souhaitent vivre quelque chose d'exceptionnel ensemble.\n\nPour votre aventure, j'ai imaginé un itinéraire entre Loreto et La Paz, sélectionné Lou pour vous accompagner et prévu suffisamment de flexibilité pour que chacun puisse profiter du voyage à son rythme.\n\nThibault Poirson de Cardon\n\nFondateur — Eagle Ray Expeditions",
+    "quote": "Parce que les plus beaux voyages commencent par les gens, pas par le bateau. »",
+    "photoBelowTitle": true,
+    "image": "/assets/proposals/tanguy/fondateur-thibault-veste-rouge.webp",
+    "imageAlt": "Thibault, fondateur d'Eagle Ray Expeditions, en veste de quart rouge à bord d'un voilier, au coucher du soleil"
+  },
+  "trips": {
+    "title": "4, 5 ou 6 nuits à bord, vous choisissez",
+    "text": "Le bateau est loué du samedi 10 au dimanche 18 avril dans tous les cas : le prix ne change pas. Vous n'êtes pas obligés de rester jusqu'à la restitution.",
+    "items": [
+      {
+        "tag": "",
+        "name": "4 nuits · du lundi 12 au vendredi 16",
+        "image": "/assets/img/boats/sun-odyssey-44i-jeanneau-01.webp",
+        "imageAlt": "Un voilier au coucher du soleil (photo illustrative)",
+        "text": "Embarquement à Loreto le lundi, traversée de nuit de mercredi à jeudi, arrivée à La Paz le vendredi avant la nuit. Vous débarquez le soir même."
+      },
+      {
+        "tag": "",
+        "name": "5 nuits · du lundi 12 au samedi 17",
+        "image": "/assets/proposals/tanguy/nuits-5-coucher-soleil-kayaks.webp",
+        "imageAlt": "Des kayaks posés sur une plage au coucher du soleil",
+        "text": "Même route, avec une nuit de plus à bord, ou une journée de navigation supplémentaire si les conditions le demandent. Vous quittez le bateau le samedi 17 avril."
+      },
+      {
+        "tag": "",
+        "name": "6 nuits · du lundi 12 au dimanche 18",
+        "image": "/assets/proposals/tanguy/nuits-6-espiritu-santo-aerien.webp",
+        "imageAlt": "Vue aérienne d'Isla Espíritu Santo : lagons turquoise et montagnes ocre",
+        "text": "Même route, avec une dernière nuit à bord le samedi 17. Vous quittez le bateau le dimanche 18 avril avant 9 h, à la restitution."
+      }
+    ],
+    "note": "Pas de formule de 3 nuits : avec la traversée de Loreto à La Paz, vous n'auriez pas le temps de profiter des îles."
+  },
+  "kite": {
+    "eyebrow": "Votre bateau, votre équipage, votre liberté",
+    "title": "Vous naviguez, Lou vous accompagne",
+    "text": "Vous êtes habitués à louer et à barrer des voiliers : ici, personne ne vous demande de rester assis. Vous prenez la barre, vous réglez les voiles, vous faites les manœuvres, et vous décidez ensemble du rythme des journées et des mouillages. Un de vous peut être l'équipier référent de Lou.\n\nLou reste le capitaine : il est responsable du bateau et de la sécurité, conformément aux conditions du charter. Il s'occupe de preparer le bateau, de son convoyage de La Paz a Loreto pendant que tout le monde fait la fête le soir du mariage...\n\nQuand les conditions le permettent, ce fonctionnement à plusieurs lui laisse du temps pour vous emmener explorer, faire du snorkeling, de l'apnée et meme donner des cours de Kite ou Wing a ceux qui le souhaitent!",
+    "items": [
+      "Barre: à tour de rôle, quand les conditions le permettent",
+      "Voiles: réglages et manœuvres avec Lou",
+      "Escales: vous choisissez avec lui selon le vent et l'envie",
+      "Équipier référent: un d'entre vous travaille avec Lou au quotidien",
+      "Responsabilité: Lou reste capitaine, et seul responsable de la sécurité du bateau"
+    ],
+    "sideImage": {
+      "image": "/assets/proposals/tanguy/naviguez-lou-a-la-barre.webp",
+      "alt": "Lou, capitaine d'Eagle Ray, à la barre d'un catamaran, casquette à motifs et lunettes de soleil, devant une mer turquoise"
+    }
+  },
+  "regionMap": {
+    "eyebrow": "La traversée",
+    "title": "De Loreto à Espíritu Santo, puis La Paz",
+    "text": "Deux aventures en une : l'exploration des îles du parc national de Loreto, puis une vraie traversée à la voile vers Espíritu Santo et La Paz. Les escales sont adaptables selon le vent, la mer et vos envies.",
+    "pins": [
+      {
+        "name": "Loreto et Isla Coronado",
+        "tag": "Lundi",
+        "lat": 26.0128,
+        "lon": -111.3453
+      },
+      {
+        "name": "Isla del Carmen et Isla Danzante",
+        "tag": "Mardi",
+        "lat": 25.8,
+        "lon": -111.29
+      },
+      {
+        "name": "Puerto Escondido, départ de la traversée",
+        "tag": "Mercredi",
+        "lat": 25.815,
+        "lon": -111.3
+      },
+      {
+        "name": "Espíritu Santo",
+        "tag": "Jeudi",
+        "lat": 24.47,
+        "lon": -110.38
+      },
+      {
+        "name": "La Paz",
+        "tag": "Vendredi",
+        "lat": 24.19,
+        "lon": -110.33
+      }
+    ],
+    "mapLabel": "Carte de Baja California Sur avec les cinq étapes, de Loreto à La Paz en passant par Espíritu Santo",
+    "credit": "Côte : Natural Earth (domaine public). Positions indicatives."
+  },
+  "family": {
+    "eyebrow": "Liberté et flexibilité",
+    "title": "Votre voyage, à votre rythme",
+    "text": "Vous naviguez, l'itinéraire s'adapte, et vous choisissez entre 4, 5 ou 6 nuits à bord. Eagle Ray coordonne le bateau, la logistique et la route : vous, vous profitez de vos vacances.",
+    "items": [
+      "Navigation: participative, à la barre, aux voiles et aux quarts",
+      "Itinéraire: adaptable selon le vent, la mer et vos envies",
+      "Après mercredi: chacun choisit de rentrer ou de prolonger l'aventure",
+      "Durée: 4, 5 ou 6 nuits à bord, au choix",
+      "Journée de flexibilité: le samedi 17 avril est offert par Eagle Ray, sans supplément de charter ni de forfait. Carburant, courses et autres dépenses non comprises restent à votre charge"
+    ]
+  },
+  "season": {
+    "eyebrow": "Le prix, sans mystère",
+    "title": "Un tarif Friends & Family, spécialement pour vous",
+    "text": "Tanguy, pour cette aventure entre potes, je vous ai directement appliqué notre remise Friends & Family de 20 % sur les deux options de bateau.\n\nLes prix affichés comprennent déjà cette réduction. Je voulais simplement vous faire profiter d'un tarif privilégié pour cette aventure ensemble.\n\nSun Odyssey 449 : 10 990 € pour le bateau complet, soit 1 570 € par personne à 7. Tarif Friends & Family, −20 % déjà inclus.\n\nBali 4.0 : 11 790 €, soit environ 1 684 € par personne à 7. Tarif Friends & Family, −20 % déjà inclus.\n\nC'est une formule volontairement simplifiée. Pas de chef, pas de repas fournis : vous gardez la main sur la navigation, les courses et le rythme.\n\nInternet (Starlink), le carburant et le pack de bienvenue Eagle Ray (confort à bord) ont été retirés du forfait : le Starlink et du matériel nautique restent disponibles en option, plus bas.\n\nOn réserve le bateau du samedi 10 au dimanche 18 avril, mais vous ne montez à bord que le lundi 12, une fois le mariage terminé. Nous louons chez le partenaire le moins cher de La Paz : le bateau est donc un peu moins récent, c'est le compromis à accepter. Et nous avons volontairement ajouté une journée de flexibilité, offerte par Eagle Ray.\n\nLe prix est le même pour 4, 5 ou 6 nuits à bord."
+  },
+  "whales": {
+    "title": "Panga privée — Encore plus de liberté sur l'eau",
+    "text": "Et si certains amis pouvaient rejoindre l'aventure en cours de route ?\n\nPour la dernière partie de votre expédition, autour d'Isla Espíritu Santo, Eagle Ray peut organiser une panga rapide privée, avec capitaine. Depuis La Paz, comptez environ 45 minutes à 1 heure pour rejoindre certains mouillages de l'île, selon les conditions.\n\nTrois usages : transferts d'invités · sea safari et plongée · assistance kite.\n\nC'est une solution idéale pour permettre à des amis de rejoindre le voilier le jeudi, ou à d'autres de rentrer à La Paz le jeudi ou le vendredi, sans interrompre la navigation du reste du groupe. Mais cette panga peut aussi devenir votre bateau d'exploration : sea safari, snorkeling, sortie plongée organisée ou assistance au kite, selon les conditions et les activités choisies.\n\n700 € / jour — Panga privée, capitaine et carburant inclus. Prix pour la panga entière, pas par personne, et non compris dans le prix de l'expédition.\n\nUne option particulièrement intéressante du jeudi au samedi, pour profiter pleinement d'Espíritu Santo et organiser votre aventure à votre rythme.",
     "photos": [
       {
-        "image": "/assets/img/la-paz/la-ventana.webp",
-        "alt": "Un kitesurfeur en plein saut",
-        "caption": ""
+        "image": "/assets/proposals/tanguy/panga-privee-plage.webp",
+        "alt": "Une panga, bateau rapide à fond plat avec bimini bleu, posée sur une plage de sable blanc devant des collines volcaniques",
+        "caption": "Photo illustrative : l'embarcation exacte est confirmée à la réservation."
       }
-    ],
-    "note": "Indiquez-nous votre heure d'arrivée à La Paz : nous organisons le transfert vers Loreto en fonction de votre vol."
+    ]
   },
   "itinerary": {
-    "title": "Jour par jour",
+    "eyebrow": "Jour par jour",
+    "title": "Deux jours à Loreto, puis une vraie traversée",
+    "intro": "Les distances et les durées sont des estimations (route directe, 5 à 6 nœuds, avec une marge pour le vent). Lou ajuste chaque jour selon la météo, et les escales peuvent changer. La navigation de nuit doit être autorisée par la base charter de la marina de La Paz : ce n'est pas encore confirmé.",
     "days": [
       {
-        "label": "Jour 1",
-        "title": "Loreto → Puerto Escondido → Isla Danzante",
+        "label": "Lundi 12 avril",
+        "title": "Loreto et Isla Coronado",
         "moments": [
           {
             "time": "Programme",
-            "text": "Arrivée à Loreto dimanche soir et embarquement pour le début de l’expédition."
-          },
-          {
-            "time": "Distance",
-            "text": "~5 nm"
-          },
-          {
-            "time": "Navigation",
-            "text": "1h + transfert"
-          }
-        ]
-      },
-      {
-        "label": "Jour 2",
-        "title": "Parc national de la Bahía de Loreto (Las Ánimas / Isla Danzante) → Agua Verde",
-        "moments": [
-          {
-            "time": "Programme",
-            "text": "Entrée dans l’archipel : Isla Carmen, Danzante et 4 ou 5 îles. Snorkeling à Las Ánimas."
-          },
-          {
-            "time": "Distance",
-            "text": "~22 nm"
-          },
-          {
-            "time": "Navigation",
-            "text": "4h"
-          }
-        ]
-      },
-      {
-        "label": "Jour 3",
-        "title": "Bahía Agua Verde → Puerto Los Gatos",
-        "moments": [
-          {
-            "time": "Programme",
-            "text": "Visiter le village, déguster des produits frais et du fromage de chèvre local, se détendre dans les criques."
-          },
-          {
-            "time": "Distance",
-            "text": "~20 nm"
-          },
-          {
-            "time": "Navigation",
-            "text": "3–4h"
-          }
-        ]
-      },
-      {
-        "label": "Jour 4",
-        "title": "Puerto Los Gatos → Isla San José (via la côte de San Evaristo)",
-        "moments": [
-          {
-            "time": "Programme",
-            "text": "Nous verrons des formations de grès rose rappelant la planète Mars, nous mangerons des palourdes et nous ferons du kitesurf si le vent se lève."
-          },
-          {
-            "time": "Distance",
-            "text": "~22 nm"
-          },
-          {
-            "time": "Navigation",
-            "text": "3–4h"
-          }
-        ]
-      },
-      {
-        "label": "Jour 5",
-        "title": "Isla San José, de mouillage en mouillage (île et côte)",
-        "moments": [
-          {
-            "time": "Programme",
-            "text": "Deux ou trois mouillages différents dans la journée, plages de la péninsule, pêche."
+            "text": "Embarquement dans la région de Loreto, courses, puis première navigation dans le parc national. Isla Coronado, plages, snorkeling et première soirée au mouillage."
           },
           {
             "time": "Distance",
@@ -138,209 +203,463 @@
           },
           {
             "time": "Navigation",
-            "text": "1–2h"
+            "text": "1h30 à 2h"
+          },
+          {
+            "time": "À savoir",
+            "text": "Embarquement et point de départ à confirmer avec la base charter de la marina de La Paz."
           }
         ]
       },
       {
-        "label": "Jour 6",
-        "title": "Amortajada (sud d’Isla San José) → Isla San Francisco",
+        "label": "Mardi 13 avril",
+        "title": "Isla del Carmen et Isla Danzante",
         "moments": [
           {
             "time": "Programme",
-            "text": "Mangrove d’Amortajada en annexe ou en kayak, et observation des oiseaux."
+            "text": "On explore les îles du parc : Isla del Carmen et Isla Danzante, leurs mouillages et leurs criques, snorkeling et apnée avec Lou. Honeymoon Cove si les conditions le permettent."
           },
           {
             "time": "Distance",
-            "text": "~12 nm"
+            "text": "~25 nm"
           },
           {
             "time": "Navigation",
-            "text": "2h"
+            "text": "4h à 5h"
           }
         ]
       },
       {
-        "label": "Jour 7",
-        "title": "Isla San Francisco (« San Francisquito ») → La Paz",
+        "label": "Mercredi 14 avril",
+        "title": "Puerto Escondido, puis cap sur Espíritu Santo",
         "moments": [
           {
             "time": "Programme",
-            "text": "Dernière navigation vers La Paz et débarquement samedi. Arrivée finale à La Paz pour la fin du voyage."
+            "text": "Matinée à Puerto Escondido. Ceux qui le souhaitent débarquent et rejoignent La Paz par la route. Les autres repartent avec Lou, vers midi, pour une vraie traversée au large : navigation à tour de rôle, quarts partagés sous la supervision de Lou, la nuit sous les étoiles."
           },
           {
             "time": "Distance",
-            "text": "~45 nm"
+            "text": "~100 nm"
           },
           {
             "time": "Navigation",
-            "text": "4–5h"
+            "text": "17h à 20h, jusqu'à jeudi matin"
+          },
+          {
+            "time": "À savoir",
+            "text": "Pour arriver jeudi matin, il faut partir mercredi vers midi, pas le soir. La traversée de nuit dépend des conditions et de l'équipage qui reste à bord."
+          }
+        ]
+      },
+      {
+        "label": "Jeudi 15 avril",
+        "title": "Espíritu Santo",
+        "moments": [
+          {
+            "time": "Programme",
+            "text": "Arrivée à Espíritu Santo au lever du jour, selon les conditions. Repos, baignade, snorkeling et exploration autour des îles. Après-midi et soirée dans un beau mouillage protégé."
+          },
+          {
+            "time": "Distance",
+            "text": "—"
+          },
+          {
+            "time": "Navigation",
+            "text": "—"
+          },
+          {
+            "time": "Option panga",
+            "text": "Possibilité de faire venir des amis depuis La Paz en panga rapide pour rejoindre l'aventure directement à Espíritu Santo. Sea safari, snorkeling ou sortie plongée possibles si vous les organisez. Panga privée en option payante : voir plus bas."
+          }
+        ]
+      },
+      {
+        "label": "Vendredi 16 avril",
+        "title": "D'Espíritu Santo à La Paz",
+        "moments": [
+          {
+            "time": "Programme",
+            "text": "Dernière matinée autour des îles, puis retour à La Paz à la voile, avant le coucher du soleil. Vous pouvez débarquer ce soir-là, ou rester à bord à la marina."
+          },
+          {
+            "time": "Distance",
+            "text": "~20 nm"
+          },
+          {
+            "time": "Navigation",
+            "text": "3h30 à 4h30"
+          },
+          {
+            "time": "Option panga",
+            "text": "Ceux qui doivent rentrer plus tôt pourront, selon les conditions, organiser un transfert privé en panga vers La Paz, sans interrompre la navigation du groupe. Panga privée en option payante."
+          }
+        ]
+      },
+      {
+        "label": "Samedi 17 avril",
+        "title": "Une journée de flexibilité supplémentaire, offerte par Eagle Ray",
+        "moments": [
+          {
+            "time": "Programme",
+            "text": "Pour profiter pleinement de votre traversée entre Loreto et La Paz, nous avons volontairement prolongé la location du bateau d'une journée.\n\nNotre objectif reste de rejoindre La Paz le vendredi 16 avril. Mais si la météo, le rythme de navigation ou vos envies nécessitent davantage de temps, vous pourrez prolonger l'aventure jusqu'au samedi 17, sans supplément sur le prix de votre expédition.\n\nVous pourrez également profiter d'une dernière nuit à bord avant la restitution du bateau le dimanche 18 avril à 9 h.\n\nPlus de liberté, plus de sérénité et aucune obligation de précipiter le retour."
+          },
+          {
+            "time": "À savoir",
+            "text": "Aucun supplément de charter ni de forfait Eagle Ray pour cette journée. Le carburant, les courses, les activités optionnelles, les frais de marina éventuels et les autres dépenses non comprises restent à votre charge, comme pendant le reste du voyage."
+          },
+          {
+            "time": "Option panga",
+            "text": "La panga peut aussi être réservée le samedi si le groupe choisit de prolonger son temps autour d'Espíritu Santo. Option payante, distincte de la journée de flexibilité offerte par Eagle Ray."
+          }
+        ]
+      },
+      {
+        "label": "Dimanche 18 avril",
+        "title": "Restitution du bateau",
+        "moments": [
+          {
+            "time": "Programme",
+            "text": "Le bateau est restitué à la base charter de la marina de La Paz le dimanche 18 avril à 9 h."
+          },
+          {
+            "time": "À savoir",
+            "text": "Heure et date de restitution sous réserve de la confirmation finale de la base charter."
           }
         ]
       }
     ]
   },
+  "dive": {
+    "title": "Ce qu'on fait à bord, sans programme rigide",
+    "text": "C'est une aventure entre amis, pas un programme minute par minute. Voici ce qui est possible, selon les conditions.",
+    "sideBySide": true,
+    "cards": [
+      {
+        "name": "Voile",
+        "text": "Vous participez à la navigation : barre, voiles, manœuvres et quarts de nuit.",
+        "image": "/assets/proposals/tanguy/carte-voile-barre-voilier.webp",
+        "imageAlt": "Un marin à la barre d'un voilier, grand-voile déployée",
+        "priceNote": "",
+        "contactMessage": ""
+      },
+      {
+        "name": "Snorkeling",
+        "text": "Plusieurs zones autour des îles, selon la visibilité et les conditions.",
+        "image": "/assets/proposals/tanguy/carte-snorkeling-baja.webp",
+        "imageAlt": "Une femme en masque et tuba, la tête sortie de l'eau turquoise",
+        "priceNote": "",
+        "contactMessage": ""
+      },
+      {
+        "name": "Apnée",
+        "text": "Initiation ou pratique accompagnée par Lou, selon le niveau et les conditions de sécurité. ",
+        "image": "/assets/proposals/tanguy/carte-apnee-freediving.webp",
+        "imageAlt": "Une apnéiste en palmes plonge dans l'eau bleue, au-dessus d'un banc de poissons",
+        "priceNote": "",
+        "contactMessage": ""
+      },
+      {
+        "name": "Plongée sous-marine",
+        "text": "Envie d'explorer les fonds de la mer de Cortez ? Possibilité d'organiser une ou plusieurs plongées avec notre Expedition Leader de plongée Alexis, notamment autour d'Isla Espíritu Santo. Sites et programme adaptés au niveau des participants et aux conditions.",
+        "image": "/assets/proposals/tanguy/carte-plongee-bouteille-plongeurs.webp",
+        "imageAlt": "Deux plongeurs équipés de bouteilles explorent un récif dans une eau bleue très claire, traversée par la lumière du soleil",
+        "priceNote": "En option · Sur devis",
+        "contactMessage": ""
+      },
+      {
+        "name": "Vie à bord",
+        "text": "Cuisine ensemble, apéros au mouillage, musique, baignades.",
+        "image": "/assets/proposals/tanguy/carte-vie-a-bord-amis-catamaran.webp",
+        "imageAlt": "Des amis se détendent sur le trampoline d'un catamaran sous voiles",
+        "priceNote": "",
+        "contactMessage": ""
+      },
+      {
+        "name": "Kite, en option",
+        "text": "Une session n'est possible que si le parcours, les conditions, et le matériel le permettent. Mais le plus important...Lou est non seulement le capitaine, il est aussi instructeur de kite et spécialiste de la Baja depuis 2013...",
+        "image": "/assets/proposals/tanguy/carte-kite-saut.webp",
+        "imageAlt": "Un kitesurfeur en plein saut, accroché à ses lignes dans un ciel doux",
+        "priceNote": "",
+        "contactMessage": ""
+      }
+    ],
+    "note": "Aucune observation d'animaux marins n'est garantie."
+  },
   "boats": {
+    "title": "Choisissez votre bateau",
+    "choose": "Deux options, un même voyage",
+    "priceButtonLabel": "Je choisis ce bateau",
     "options": [
       {
-        "name": "Jeanneau Sun Odyssey 44i ou équivalent",
-        "intro": "Un monocoque à voile conçu par Philippe Briand pour offrir d'excellentes performances de navigation, et piloté ici par un capitaine qui le connaît sur le bout des doigts.",
+        "tag": "Notre conseil",
+        "name": "Bali 4.0 — Le confort entre amis",
+        "intro": "Plus d'espace, plus de confort et une vie à bord idéale entre amis : cuisiner ensemble, prendre l'apéro au mouillage, profiter des espaces extérieurs. Mais détail important : pas d'AC sur ce catamaran.",
         "gallery": [
           {
-            "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ERE_-_Boat_-_Sun_Odyssey_44i_Jeanneau_-_Sailing_monohull_Velero_-_Sail_in_Mexico_gdxzg7.jpg",
-            "alt": "Sun Odyssey 44i - Jeanneau — Extérieur",
+            "image": "/assets/proposals/tanguy/bali-4-0-trampoline.webp",
+            "alt": "Le filet avant et les coussins du Bali 4.0 envisagé, avec deux petites tables",
             "caption": ""
           },
           {
+            "image": "/assets/proposals/tanguy/bali-4-0-exterieur.webp",
+            "alt": "La poupe du Bali 4.0 envisagé, amarré à la marina de La Paz",
+            "caption": ""
+          },
+          {
+            "image": "/assets/proposals/tanguy/bali-4-0-salon.webp",
+            "alt": "Le carré du Bali 4.0 envisagé : table et banquette en U",
+            "caption": ""
+          },
+          {
+            "image": "/assets/proposals/tanguy/bali-4-0-cuisine.webp",
+            "alt": "La cuisine du Bali 4.0 envisagé : plaque de cuisson, four et évier",
+            "caption": ""
+          },
+          {
+            "image": "/assets/proposals/tanguy/bali-4-0-plan.webp",
+            "alt": "Plan du Bali 4.0 : quatre cabines doubles et deux salles d'eau de chaque côté",
+            "caption": ""
+          }
+        ],
+        "specs": "Catamaran · 40 pieds · 4 cabines + 2 espaces équipage · 4 salles de bain",
+        "features": [
+          "Un catamaran abordable : plus basique que les autres catamarans de la flotte (un Lagoon 45, par exemple), mais spacieux et plus confortable qu'un monocoque",
+          "4 cabines doubles, 4 salles de bain",
+          "Lou dort à l'extérieur",
+          "Départ et retour à La Paz"
+        ],
+        "prices": [
+          {
+            "label": "Tarif Friends & Family · −20 % déjà inclus",
+            "total": "11 790 €",
+            "perPerson": "environ 1 684 € par personne, à 7 · bateau complet",
+            "message": "Salut Eagle Ray ! On aimerait confirmer l'expédition Tanguy & Friends du 12 au 18 avril 2027, avec le Bali 4.0 à 11 790 € pour 7 personnes."
+          }
+        ],
+        "priceNote": "",
+        "note": ""
+      },
+      {
+        "tag": "",
+        "name": "Sun Odyssey 449 — L'esprit voile",
+        "intro": "Pour les amoureux de la voile et des vraies sensations de navigation : un monocoque classique, agréable à barrer, idéal pour des équipiers qui veulent mettre la main aux voiles.",
+        "gallery": [
+          {
+            "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ERE_-_Boat_-_Sun_Odyssey_44i_Jeanneau_-_Sailing_monohull_Velero_-_Sail_in_Mexico_gdxzg7.jpg",
+            "alt": "Sun Odyssey 44i - Jeanneau — Extérieur (photo illustrative)",
+            "caption": "Photos illustratives : Sun Odyssey 44i, de la même famille. Le 449 de la location peut différer."
+          },
+          {
             "image": "/assets/img/boats/sun-odyssey-44i-jeanneau-02.webp",
-            "alt": "Sun Odyssey 44i - Jeanneau — Extérieur / Pont / Barre",
+            "alt": "Sun Odyssey 44i - Jeanneau — Extérieur / Pont / Barre (photo illustrative)",
             "caption": ""
           },
           {
             "image": "/assets/img/boats/sun-odyssey-44i-jeanneau-03.webp",
-            "alt": "Sun Odyssey 44i - Jeanneau — Pont / mesa",
+            "alt": "Sun Odyssey 44i - Jeanneau — Pont / mesa (photo illustrative)",
             "caption": ""
           },
           {
             "image": "/assets/img/boats/sun-odyssey-44i-jeanneau-04.webp",
-            "alt": "Sun Odyssey 44i - Jeanneau — Extérieur",
-            "caption": ""
-          },
-          {
-            "image": "/assets/img/boats/sun-odyssey-44i-jeanneau-01.webp",
-            "alt": "Sun Odyssey 44i - Jeanneau — Extérieur",
-            "caption": ""
-          },
-          {
-            "image": "/assets/img/boats/sun-odyssey-44i-jeanneau-05.webp",
-            "alt": "Sun Odyssey 44i - Jeanneau — Extérieur",
-            "caption": ""
-          },
-          {
-            "image": "/assets/img/boats/sun-odyssey-44i-jeanneau-06.webp",
-            "alt": "Sun Odyssey 44i - Jeanneau — Extérieur",
+            "alt": "Sun Odyssey 44i - Jeanneau — Extérieur (photo illustrative)",
             "caption": ""
           },
           {
             "image": "/assets/img/boats/sun-odyssey-44i-jeanneau-07.webp",
-            "alt": "Sun Odyssey 44i - Jeanneau — Intérieur / Salon",
+            "alt": "Sun Odyssey 44i - Jeanneau — Intérieur / Salon (photo illustrative)",
             "caption": ""
           },
           {
             "image": "/assets/img/boats/sun-odyssey-44i-jeanneau-08.webp",
-            "alt": "Sun Odyssey 44i - Jeanneau — Intérieur / Salon",
+            "alt": "Sun Odyssey 44i - Jeanneau — Intérieur / Salon (photo illustrative)",
             "caption": ""
           },
           {
             "image": "/assets/img/boats/sun-odyssey-44i-jeanneau-10.webp",
-            "alt": "Sun Odyssey 44i - Jeanneau — Intérieur / Cabine",
+            "alt": "Sun Odyssey 44i - Jeanneau — Intérieur / Cabine (photo illustrative)",
+            "caption": ""
+          },
+          {
+            "image": "/assets/proposals/tanguy/sun-odyssey-449-plan.webp",
+            "alt": "Plan du Sun Odyssey 449 : quatre cabines et deux salles d'eau",
             "caption": ""
           }
         ],
-        "specs": "Monocoque à voile · 45,1 pieds · 3 cabines · 3 salles de bains · Jusqu'à 4 personnes",
+        "specs": "Monocoque · 44 pieds · 4 cabines · 2 salles de bain",
         "features": [
-          "Conçu par Philippe Briand, construit pour offrir des performances optimales à la voile",
-          "Un capitaine qui connaît le bateau sur le bout des doigts ; les passagers peuvent s'initier à la barre et au réglage des voiles",
-          "Wi-Fi Starlink à bord",
-          "Climatisation",
-          "Dessalinisateur à bord",
-          "Planche de stand up paddle et kayak biplace"
+          "Un voilier agréable à barrer, pour vraiment naviguer",
+          "4 cabines et 2 salles de bain",
+          "Une configuration plus « aventure »",
+          "Départ et retour à La Paz"
         ],
         "prices": [
           {
-            "label": "Bateau complet",
-            "total": "17 500 USD",
-            "perPerson": "8 750 USD par personne avec 2 personnes"
+            "label": "Tarif Friends & Family · −20 % déjà inclus",
+            "total": "10 990 €",
+            "perPerson": "1 570 € par personne, à 7 · bateau complet",
+            "message": "Salut Eagle Ray ! On aimerait confirmer l'expédition Tanguy & Friends du 12 au 18 avril 2027, avec le Sun Odyssey 449 à 10 990 € pour 7 personnes."
           }
         ],
-        "priceNote": "Prix pour le bateau complet et l'expédition de 7 jours.",
-        "note": "30 % du montant total à verser à la réservation et 70 % au plus tard 30 jours avant le départ"
+        "priceNote": "",
+        "note": ""
       }
     ],
-    "button": {
-      "label": "Réserver",
-      "href": "https://v2.app.moguplatform.com/trips/expedition-active-tanguy-reservation/checkout?step=products"
-    },
+    "note": "Les prix sont provisoires : ils seront confirmés après vérification du convoyage, des dates exactes et du nombre minimum et maximum de personnes à bord.",
     "payment": {
-      "title": "Conditions de paiement et d'annulation",
-      "text": "## CONDITIONS DE PAIEMENT\n\nTous les montants sont en dollars américains (USD).\n\nPrix de l'expédition : 17 500 USD, que vous payiez par carte ou par virement.\n\nAcompte de 30 % à la réservation : 5 250 USD\nL'acompte confirme le bateau et l'équipage.\n\nSolde de 70 % : 12 250 USD, à régler au plus tard le 10 février 2027 (60 jours avant le départ).\n\n## PAIEMENT PAR CARTE\n\nPar le lien de paiement sécurisé de cette page. Nous acceptons les principales cartes bancaires.\n\n## PAIEMENT PAR VIREMENT BANCAIRE\n\nLes frais bancaires d'envoi et d'intermédiaire sont à votre charge : le montant reçu doit correspondre au montant indiqué.\n\n### Comment payer par virement :\n1. Prévenez-nous que vous réglez par virement, pour que nous enregistrions votre réservation.\n2. Faites le virement en dollars américains (USD). Les coordonnées bancaires figurent sur la page de réservation, à l'étape de paiement.\n3. Référence : Nom, Prénom - Voyage\n4. Envoyez le justificatif à hello@eaglerayexpeditions.com ou par WhatsApp au +52 55 2741 9922 pour confirmer votre réservation.\n\n## POLITIQUE D'ANNULATION\n\n### Si vous annulez\n- 61 jours ou plus avant le départ : remboursement intégral.\n- De 31 à 60 jours avant le départ : nous remboursons 20 % des sommes versées.\n- 30 jours ou moins avant le départ : aucun remboursement.\n\nNous vous recommandons une assurance voyage couvrant l'annulation, les frais médicaux et le rapatriement.\n\n### Météo et sécurité\nLe capitaine décide chaque jour où naviguer, selon le vent et la mer. Changer d'itinéraire ou de mouillage à cause de la météo fait partie de la navigation et ne modifie pas le prix. Si le capitaine décide qu'il n'est pas sûr de partir et que l'expédition ne peut pas avoir lieu, vous choisissez : une nouvelle date dans les 12 mois suivants ou un remboursement intégral.\n\n### Si nous annulons\nSi Eagle Ray Expeditions ne peut pas réaliser votre expédition pour toute autre raison, nous vous remboursons 100 % des sommes versées."
+      "title": "Paiement et annulation",
+      "text": "Acompte, solde et annulation : voir « Conditions de réservation » en bas de page.\n\nTous les montants sont en euros (EUR)."
     }
   },
-  "food": {
-    "title": "Ce qui se cuisine à bord",
-    "text": "Votre chef cuisine trois repas par jour à bord : le petit-déjeuner sur le pont, le déjeuner au mouillage, le dîner au coucher du soleil. Signalez-nous vos allergies ou préférences avant le voyage et le menu est construit autour.",
-    "photos": [
-      {
-        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Sashimi_2_xzj8ih.jpg",
-        "alt": "Plat préparé à bord par le chef",
-        "caption": ""
-      },
-      {
-        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Torre_de_atun_s1h0kk.jpg",
-        "alt": "Plat préparé à bord par le chef",
-        "caption": ""
-      },
-      {
-        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Ceviche_y0mwb9.jpg",
-        "alt": "Plat préparé à bord par le chef",
-        "caption": ""
-      },
-      {
-        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Lunch_en_el_cat_rvigvo.jpg",
-        "alt": "Plat préparé à bord par le chef",
-        "caption": ""
-      },
-      {
-        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Pan_frances_qb1pqk.jpg",
-        "alt": "Plat préparé à bord par le chef",
-        "caption": ""
-      },
-      {
-        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Fruta_desayuno_k3nllj.jpg",
-        "alt": "Plat préparé à bord par le chef",
-        "caption": ""
-      }
-    ]
-  },
   "aboard": {
-    "title": "À bord",
-    "onTitle": "Inclus",
+    "title": "Ce qui est compris, et ce qui ne l'est pas",
+    "text": "Les prix sont provisoires, jusqu'à confirmation définitive.",
+    "onTitle": "Compris dans le prix de votre bateau",
     "onBoard": [
-      "Lou, capitaine, expert en kite : il vous emmène faire du kite",
-      "Transfert de La Paz à Loreto le dimanche 11 avril",
-      "Un chef à bord",
-      "Petit-déjeuner, déjeuner et dîner chaque jour, préparés à bord par votre chef, avec des produits locaux frais"
+      "Location privée du Sun Odyssey 449 ou du Bali 4.0, selon le bateau choisi, du samedi 10 au dimanche 18 avril 2027, avec une journée de flexibilité supplémentaire (samedi 17) offerte par Eagle Ray, sans supplément",
+      "Les frais obligatoires de préparation et de nettoyage du bateau, prévus au devis",
+      "Lou, capitaine et Expedition Leader Eagle Ray",
+      "Préparation, organisation et coordination de l'expédition par Eagle Ray",
+      "Navigation participative et engagée, avec Lou",
+      "Programme Loreto → Espíritu Santo → La Paz, adaptable selon les conditions",
+      "Annexe et équipements standards, selon l'inventaire du bateau choisi (à confirmer)"
     ],
-    "offTitle": "Non inclus",
+    "offTitle": "Non compris",
     "notOnBoard": [
-      "Matériel de kite : vous apportez le vôtre",
-      "Vols vers Loreto et depuis La Paz",
-      "Pourboires pour l'équipage (10 à 15 % sont d'usage)",
-      "Assurance voyage personnelle"
+      "Chef ou hôtesse",
+      "Nourriture, courses et boissons",
+      "Carburant consommé pendant l'expédition, à régler selon la consommation réelle",
+      "Pourboire de Lou",
+      "Kayaks, SUP et autres équipements optionnels (voir plus bas)",
+      "Wi-Fi Starlink (en option)",
+      "Panga privée : 700 € / jour (en option)",
+      "Plongée, kitesurf, guides spécialisés et activités supplémentaires",
+      "Transferts terrestres et aéroportuaires non expressément inclus",
+      "Assurances personnelles et assurance voyage",
+      "Caution du bateau, éventuelle franchise ou assurance complémentaire",
+      "Dépenses personnelles et autres frais non expressément inclus"
     ]
   },
   "crew": {
-    "title": "Les personnes qui mènent le bateau",
-    "text": "Lou est votre capitaine : il s'occupe du bateau et de la route, décide chaque jour si l'on sort ou non, et il est expert en kite. Le chef cuisine des produits locaux frais.",
+    "title": "Lou, votre capitaine",
+    "text": "Pas de chef, pas d'hôtesse, pas de deuxième équipier : un seul professionnel, Lou. Il est français, breton pour être précis. Il a traversé le Pacifique à la voile depuis La Paz et il est fan de la Polynésie française. Il vit en Baja California Sur d'octobre à avril, puis aux Bahamas ensuite. Il est capitaine, Expedition Leader, spécialiste du kite et apnéiste.\n\nChez Eagle Ray, il s'occupe des expéditions les plus ambitieuses : les Français expérimentés qui cherchent un véritable partenaire en mer de Cortez, capable de s'adapter à tout, des apéros aux sessions kite, et de gérer tout type de nav.\n\nAvec Lou, vous avez donc un capitaine, un aventurier local et un passionné de sports nautiques dans une seule personne à bord.",
     "leader": {
       "member": "lou",
       "image": "",
-      "imageAlt": "Lou, capitaine",
+      "imageAlt": "Lou, capitaine et Expedition Leader",
       "name": "Lou",
-      "role": "Votre capitaine",
+      "role": "Capitaine et Expedition Leader",
       "facts": [
-        "Capitaine et spécialiste du kite",
+        "Capitaine de yacht à voile 200 GT",
+        "Instructeur de kite",
+        "Apnéiste AIDA 2",
         "Parle français, anglais et espagnol",
         "15 ans d'expérience"
       ],
-      "text": "Lou est capitaine, spécialiste du kite et apnéiste ; il a fait de la Baja sa maison. Il ne prend pas le contrôle de l'atmosphère d'un bateau : il la transforme. Les épaules se détendent, le souffle ralentit et les novices trouvent leur place. Lou lit la mer et les gens avec le même instinct, sachant quand apporter de l'énergie ou laisser de l'espace."
+      "text": "Lou a fait de la Baja sa maison. Il lit la mer et les gens avec le même instinct : il sait quand vous laisser la barre et quand reprendre la main.\n\nC'est Lou qui fait la vraie différence entre une bonne semaine de voile en mer de Cortez et une semaine inoubliable.\n\nIl reste le capitaine : il est responsable du bateau et de la sécurité, et il décide chaque jour de la route avec vous."
     }
   },
+  "practical": {
+    "eyebrow": "À la carte",
+    "title": "Équipements & services en option",
+    "items": [
+      {
+        "title": "Kayak individuel · 27 € / jour",
+        "text": "Pour explorer les criques et longer la côte à votre rythme. Selon disponibilité, sur réservation à l'avance.",
+        "photos": []
+      },
+      {
+        "title": "Kayak double · 27 € / jour",
+        "text": "Pour pagayer à deux jusqu'aux plages désertes. Selon disponibilité, sur réservation à l'avance.",
+        "photos": []
+      },
+      {
+        "title": "Stand-up paddle (SUP) · 27 € / jour",
+        "text": "Pour glisser au calme, au lever ou au coucher du soleil. Selon disponibilité, sur réservation à l'avance.",
+        "photos": []
+      },
+      {
+        "title": "KiteSurf et wingfoil · Sur devis",
+        "text": "Location de matériel ou cours. Nous contacter au moins une semaine avant le voyage.",
+        "photos": []
+      },
+      {
+        "title": "Plongée bouteille et spearfishing · Sur devis",
+        "text": "Avec des guides qualifiés et le matériel adapté. Nous contacter au moins une semaine avant le voyage.",
+        "photos": []
+      },
+      {
+        "title": "Wi-Fi Starlink · 37 € / jour",
+        "text": "Connexion en option, selon la disponibilité du matériel, la compatibilité et la couverture du service. Elle n'est pas comprise dans le forfait de base.",
+        "photos": []
+      },
+      {
+        "title": "Comment les ajouter",
+        "text": "Ces équipements peuvent être ajoutés à votre expédition sur demande, selon disponibilité. Ils ne sont pas compris dans les 10 990 € ou 11 790 €, ils ne sont pas ajoutés automatiquement au prix, et ils se réservent à l'avance avec confirmation. La durée de location facturée est confirmée avec votre réservation.",
+        "photos": []
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "À lire avant de réserver",
+    "title": "Conditions de réservation",
+    "items": [
+      {
+        "question": "Réservation et confirmation",
+        "answer": "La réservation de votre expédition est confirmée après acceptation de la proposition et des conditions applicables, ainsi qu'à réception de l'acompte demandé par Eagle Ray. Avant cette confirmation, la disponibilité du bateau et le tarif proposé restent soumis à validation auprès du loueur. Échéancier : acompte de 30 %, puis solde 60 jours avant le départ, par virement bancaire. Il sera confirmé dans les conditions définitives."
+      },
+      {
+        "question": "Conditions du loueur",
+        "answer": "La réservation est soumise aux conditions contractuelles du loueur du bateau, notamment concernant la disponibilité, les assurances, la caution, les modifications, les annulations, la sécurité et les modalités de restitution. Les conditions définitives applicables au bateau sélectionné seront communiquées avant confirmation de la réservation."
+      },
+      {
+        "question": "Annulation et modification",
+        "answer": "Toute demande d'annulation ou de modification doit être adressée à Eagle Ray par écrit. Les éventuels frais, remboursements ou avoirs dépendent des conditions applicables à la réservation, qui seront précisées avant confirmation. Eagle Ray fera son possible pour rechercher une solution adaptée avec le loueur et les prestataires concernés."
+      },
+      {
+        "question": "Météo, navigation et sécurité",
+        "answer": "La sécurité reste notre priorité. Lou, en tant que capitaine, conserve l'autorité opérationnelle sur toutes les décisions de navigation, de manœuvre, de mouillage et de sécurité, dans le respect des conditions du loueur. Le programme peut être adapté selon la météo, le vent, l'état de la mer, les contraintes techniques, les restrictions locales et les recommandations du capitaine. Si les conditions ne permettent pas de réaliser l'itinéraire initialement envisagé, Eagle Ray fera son possible pour proposer la meilleure alternative disponible, sans garantir la réalisation de chaque étape."
+      },
+      {
+        "question": "Traversée de nuit",
+        "answer": "La grande traversée de nuit entre Loreto et Espíritu Santo est envisagée comme l'un des moments forts de l'expédition. Elle reste conditionnée à une météo favorable, à la capacité de l'équipage, à la décision de Lou et aux autorisations nécessaires du loueur. Si les conditions ne permettent pas de la réaliser en sécurité, l'itinéraire sera adapté."
+      },
+      {
+        "question": "Journée supplémentaire de flexibilité",
+        "answer": "Eagle Ray a prévu une journée supplémentaire de location du bateau pour permettre davantage de liberté dans le programme. L'objectif est de rejoindre La Paz le vendredi 16 avril, mais la navigation pourra se prolonger jusqu'au samedi 17 sans supplément sur le forfait. Une dernière nuit à bord est également possible le samedi, avec restitution du bateau le dimanche 18 avril à 9 h, sous réserve de confirmation du loueur. Les dépenses variables non comprises, notamment le carburant, les courses et les activités optionnelles, restent à la charge du groupe."
+      },
+      {
+        "question": "Caution, assurance et dommages",
+        "answer": "Une caution ou préautorisation bancaire peut être demandée par le loueur lors de la prise en charge du bateau. Son montant, les franchises et les éventuelles options d'assurance complémentaire dépendent du bateau choisi et seront précisés avant confirmation. Tout incident, dommage ou problème technique doit être immédiatement signalé au capitaine et à Eagle Ray afin de permettre une intervention rapide."
+      },
+      {
+        "question": "Participation à la navigation",
+        "answer": "Cette expédition s'adresse à un groupe d'amis qui aiment naviguer. Les participants pourront, selon leurs envies et les conditions, prendre la barre, participer aux réglages des voiles et aux manœuvres sous la supervision de Lou. Cette participation reste volontaire. Lou conserve à tout moment la responsabilité et les décisions du capitaine."
+      },
+      {
+        "question": "Activités nautiques et zones protégées",
+        "answer": "Le snorkeling, l'apnée, la plongée, le kite et les autres activités nautiques dépendent des conditions, du niveau des participants et des équipements disponibles. Certaines activités nécessitent des prestataires spécialisés, des autorisations ou des équipements supplémentaires. Les zones naturelles protégées peuvent également imposer des permis, droits d'accès ou restrictions spécifiques. L'observation d'animaux marins n'est jamais garantie."
+      },
+      {
+        "question": "Force majeure et imprévus",
+        "answer": "En cas de circonstances indépendantes de notre volonté, notamment météo défavorable, restrictions administratives, incident technique ou impossibilité d'opérer le bateau en sécurité, Eagle Ray cherchera une solution alternative adaptée. Toute modification, reprogrammation, demande d'avoir ou remboursement éventuel sera traité conformément aux conditions contractuelles applicables et aux droits des voyageurs."
+      },
+      {
+        "question": "Photos, vidéos et souvenirs",
+        "answer": "Nous serons ravis de recevoir quelques photos, vidéos et impressions de votre aventure si vous souhaitez les partager. Toute utilisation publique de contenus permettant d'identifier les participants fera l'objet d'une autorisation appropriée."
+      },
+      {
+        "question": "Organisateur et acceptation",
+        "answer": "Votre expédition est organisée par Eagle Ray Expeditions Inc. Une demande d'information ou de réservation par WhatsApp ne constitue pas une réservation confirmée. Les conditions définitives seront communiquées pour acceptation avant le paiement et la confirmation."
+      }
+    ]
+  },
   "closing": {
-    "title": "Prêt à réserver ?",
-    "text": "Confirmez votre expédition sur la page de réservation.",
-    "buttonLabel": "Réserver",
-    "href": "https://v2.app.moguplatform.com/trips/expedition-active-tanguy-reservation/checkout?step=products",
+    "title": "On bloque le bateau, Tanguy ?",
+    "text": "Dites-nous quel bateau vous tente, et on vérifie les derniers points avec la base charter de la marina de La Paz (convoyage, couchages, navigation de nuit, prix définitif) avant de confirmer.",
+    "buttonLabel": "On bloque le bateau, Tanguy ?",
+    "href": "",
+    "message": "Salut Eagle Ray ! On aimerait confirmer l'expédition Tanguy & Friends du 12 au 18 avril 2027, pour 7 personnes. On hésite entre le Sun Odyssey 449 à 10 990 € et le Bali 4.0 à 11 790 €.",
+    "note": "Prix et configurations provisoires, à confirmer. Une demande par WhatsApp ne constitue pas une réservation confirmée.",
     "contacts": [
       {
         "label": "WhatsApp",
@@ -353,5 +672,9 @@
         "href": "mailto:hello@eaglerayexpeditions.com"
       }
     ]
+  },
+  "legal": "Les prix de cette proposition sont en euros (EUR) et sont provisoires. Eagle Ray Expeditions Inc. · Delaware corporation · 131 Continental Dr, Suite 305, Newark, DE 19713, United States",
+  "footer": {
+    "line1": "Eagle Ray Expeditions · Aventures en mer guidées par des passionnés de l'océan"
   }
 }
