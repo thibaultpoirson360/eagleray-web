@@ -2,9 +2,9 @@
   "title": "Plongez et naviguez avec Monik Saab",
   "blocks": [
     {
-      "kicker": "Dates limitées · novembre 2026",
+      "kicker": "Dates ouvertes à partir de décembre",
       "title": "Plongez et naviguez avec Monik Saab",
-      "lede": "Une journée, une nuit au mouillage ou le week-end de Thanksgiving au large d'Espíritu Santo. Monik dirige les plongées, avec tout le matériel à bord. L'équipage d'Eagle Ray navigue, cuisine et lit la mer. Pour plongeurs certifiés. Vous n'avez jamais plongé ? Demandez-nous une première séance avec Monik.",
+      "lede": "Une journée ou une nuit au mouillage au large d'Espíritu Santo. Monik dirige les plongées, avec tout le matériel à bord. L'équipage d'Eagle Ray navigue, cuisine et lit la mer. Pour plongeurs certifiés. Vous n'avez jamais plongé ? Demandez-nous une première séance avec Monik.",
       "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ERE_-_People_-_Expedition_Leader_-_Monike_Saab_-_Squba_-_Collage_x_website_enjdxi.png",
       "imageAlt": "Monik Saab, cheffe d'expédition chez Eagle Ray, en plongée à La Paz",
       "cta": {
@@ -14,16 +14,16 @@
       "_template": "hero"
     },
     {
-      "title": "Trois façons de plonger avec Monik en novembre",
-      "intro": "Les trois partent de la Marina Palmira, à La Paz, à bord d'un voilier Beneteau Sense 55, avec Monik, un capitaine Eagle Ray et un chef Eagle Ray. Chacune est un charter privé du bateau entier, pour votre groupe. Les plongées et le matériel de plongée sont inclus. Choisissez-en une, ou enchaînez-en deux.\n\nVous ne savez pas laquelle convient à votre groupe ? Réservez un appel avec Monik ou l'équipe Eagle Ray et nous répondons à vos questions avant que vous réserviez.",
+      "title": "Deux façons de plonger avec Monik",
+      "intro": "Les deux partent de la Marina Palmira, à La Paz, à bord d'un voilier Beneteau Sense 55, avec Monik, un capitaine Eagle Ray et un chef Eagle Ray. Chacune est un charter privé du bateau entier, pour votre groupe. Les plongées et le matériel de plongée sont inclus. Choisissez-en une, ou enchaînez-en deux.\n\nVous ne savez pas laquelle convient à votre groupe ? Réservez un appel avec Monik ou l'équipe Eagle Ray et nous répondons à vos questions avant que vous réserviez.",
       "options": [
         {
           "name": "Journée plongée",
-          "dates": "Lundi 23 novembre · sortie à la journée · 1 plongée",
+          "dates": "Dates ouvertes à partir de décembre · sortie à la journée · 1 plongée",
           "boatLine": "Jusqu'à 6 invités",
           "description": "Une plongée à San Rafaelito, puis déjeuner à bord, snorkeling et le reste de la journée sur le pont. Retour à la marina dans l'après-midi.",
           "priceSummary": "5 500 USD · bateau entier",
-          "deadline": "Réservez avant le 15 novembre",
+          "deadline": "",
           "priceRows": [],
           "images": [],
           "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/WhatsApp_Image_2026-10-15_at_23.36.04_2_1_w0ehos.jpg",
@@ -36,11 +36,11 @@
         },
         {
           "name": "Une nuit au mouillage",
-          "dates": "Mardi 24 novembre → mercredi 25 novembre · 1 nuit · 2 plongées",
+          "dates": "Dates ouvertes à partir de décembre · 1 nuit · 2 plongées",
           "boatLine": "2 cabines invités (une principale, une standard) · jusqu'à 4 invités",
           "description": "Cap au sud d'Espíritu Santo, plongée à Fang Ming, puis le coucher du soleil et le dîner au mouillage. Le lendemain matin, plongée à Isla Ballena, puis déjeuner à bord et retour à La Paz dans l'après-midi.",
           "priceSummary": "8 500 USD · bateau entier",
-          "deadline": "Réservez avant le 15 novembre",
+          "deadline": "",
           "images": [],
           "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/WhatsApp_Image_2026-10-15_at_23.35.41_1_mpim1h.jpg",
           "imageAlt": "Le Beneteau Sense 55 au mouillage au large d'Espíritu Santo",
@@ -49,27 +49,10 @@
           "bookHref": "https://wa.me/525527419922?text=I'd%20like%20to%20book%20a%20call%20about%20the%20diving%20expeditions%20with%20Monik%20Saab.",
           "reserveLabel": "Réservez maintenant",
           "reserveHref": "https://v2.app.moguplatform.com/trips/eagle-ray-expeditions-monik-saab-la-paz-scuba-diving-special/checkout?step=products"
-        },
-        {
-          "name": "Expédition plongée Thanksgiving",
-          "featured": true,
-          "dates": "Jeudi 26 novembre → dimanche 29 novembre · 3 nuits · 4 plongées, plus une 5e si les conditions et le groupe le permettent",
-          "boatLine": "2 cabines invités (une principale, une standard) · jusqu'à 4 invités",
-          "description": "Trois nuits autour d'Espíritu Santo, avec le temps d'atteindre le nord et la colonie d'otaries de Los Islotes. Dîner de Thanksgiving au mouillage le jeudi soir. Pas de plongée le dernier matin : un petit-déjeuner tranquille, une baignade, et retour à la marina vers midi le dimanche.",
-          "priceSummary": "14 500 USD · bateau entier, plongée incluse",
-          "deadline": "Réservez avant le 15 novembre",
-          "images": [],
-          "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/francisco-jesus-navarro-hernandez-dtCTfjTEOgg-unsplash_fjaajg.jpg",
-          "imageAlt": "Plongeurs pour Thanksgiving à La Paz",
-          "imageNote": "",
-          "bookLabel": "Réserver un appel",
-          "bookHref": "https://wa.me/525527419922?text=I'd%20like%20to%20book%20a%20call%20about%20the%20diving%20expeditions%20with%20Monik%20Saab.",
-          "reserveLabel": "Réservez maintenant",
-          "reserveHref": "https://v2.app.moguplatform.com/trips/eagle-ray-expeditions-monik-saab-la-paz-scuba-diving-special/checkout?step=products"
         }
       ],
       "bookingLabel": "Infos sur la réservation",
-      "bookingInfo": "* Réservez avant le 15 novembre.\n* Chaque départ est une privatisation du bateau entier, pour votre groupe.\n* Commencez par un appel : Monik et l'équipe d'Eagle Ray répondent à vos questions avant que vous ne réserviez.\n* Les conditions de paiement et d'annulation vous sont confirmées avant la réservation.\n\nVous voulez plus de jours, ou une autre date pour votre propre groupe ? Écrivez-nous.\n",
+      "bookingInfo": "* Chaque départ est une privatisation du bateau entier, pour votre groupe.\n* Commencez par un appel : Monik et l'équipe d'Eagle Ray répondent à vos questions avant que vous ne réserviez.\n* Les conditions de paiement et d'annulation vous sont confirmées avant la réservation.\n\nVous voulez plus de jours, ou une autre date pour votre propre groupe ? Écrivez-nous.\n",
       "_template": "departures",
       "fillPhotos": true,
       "boatLinkLabel": "Voir le bateau",
@@ -84,14 +67,14 @@
     },
     {
       "title": "Votre maison flottante",
-      "intro": "Les trois départs naviguent sur le même bateau.",
+      "intro": "Les deux départs naviguent sur le même bateau.",
       "detailsLabel": "Voir toutes les photos",
       "boatItems": [
         {
           "boat": "beneteau-sense-55",
           "banner": "/assets/img/boats/beneteau-sense-55-11.webp",
           "bannerAlt": "Le coin salon du cockpit du Beneteau Sense 55",
-          "tag": "Les trois départs",
+          "tag": "Les deux départs",
           "tripNote": "Départs avec nuit : 2 cabines invités (une principale, une standard) · jusqu'à 4 invités. La troisième cabine est réservée à Monik. Journée plongée : jusqu'à 6 invités.",
           "displayName": "Beneteau Sense 55",
           "subtitle": "Voilier",
@@ -129,15 +112,15 @@
     {
       "title": "Ce qui est inclus",
       "includedTitle": "Inclus",
-      "included": "**Bateau**\n\n* Le bateau de votre départ, ou un bateau similaire aux caractéristiques égales ou supérieures\n* Charter privé du bateau entier, pour votre groupe\n\n**Équipage**\n\n* Monik Saab, cheffe d'expédition Eagle Ray\n* Capitaine Eagle Ray\n* Chef Eagle Ray\n\n**Plongée**\n\n* Plongées guidées avec Monik pour plongeurs certifiés : 1 pour la Journée plongée, 2 pour Une nuit au mouillage, 4 pour l'expédition Thanksgiving\n* Matériel de plongée complet : blocs, lest, gilet, détendeur et combinaison\n* Planification des plongées selon le niveau et le carnet de plongée de chacun\n* Logistique de plongée selon l'itinéraire\n\n**Équipement**\n\n* Matériel de snorkeling\n* Kit de pêche\n* 2 paddles\n* 1 kayak\n* 1 annexe\n* Équipement de plage (chaises, auvent, etc.)\n\n**Repas et boissons**\n\n* Petit-déjeuner, déjeuner et dîner chaque jour, préparés à bord par votre chef\n* Collations et fruits frais entre deux baignades\n* Menus conçus pour votre groupe avant votre arrivée : végétarien, végan, sans gluten, allergies\n* Poisson de la pêche du jour, quand la ligne en ramène\n* Eau, café, thé et boissons gazeuses, toute la journée\n\n**Transfert**\n\n* Aéroport de La Paz ↔ marina, à l'arrivée et au départ, sur les trois départs\n* Les transferts depuis n'importe où en Basse-Californie du Sud jusqu'à la marina peuvent aussi être organisés avec Eagle Ray, sur demande\n\n**Aussi à bord**\n\n* Gazole\n* Permis de navigation et entrée dans les parcs nationaux\n* Wifi Starlink à bord\n* Licence de pêche pour chaque adulte à bord\n",
+      "included": "**Bateau**\n\n* Le bateau de votre départ, ou un bateau similaire aux caractéristiques égales ou supérieures\n* Charter privé du bateau entier, pour votre groupe\n\n**Équipage**\n\n* Monik Saab, cheffe d'expédition Eagle Ray\n* Capitaine Eagle Ray\n* Chef Eagle Ray\n\n**Plongée**\n\n* Plongées guidées avec Monik pour plongeurs certifiés : 1 pour la Journée plongée, 2 pour Une nuit au mouillage\n* Matériel de plongée complet : blocs, lest, gilet, détendeur et combinaison\n* Planification des plongées selon le niveau et le carnet de plongée de chacun\n* Logistique de plongée selon l'itinéraire\n\n**Équipement**\n\n* Matériel de snorkeling\n* Kit de pêche\n* 2 paddles\n* 1 kayak\n* 1 annexe\n* Équipement de plage (chaises, auvent, etc.)\n\n**Repas et boissons**\n\n* Petit-déjeuner, déjeuner et dîner chaque jour, préparés à bord par votre chef\n* Collations et fruits frais entre deux baignades\n* Menus conçus pour votre groupe avant votre arrivée : végétarien, végan, sans gluten, allergies\n* Poisson de la pêche du jour, quand la ligne en ramène\n* Eau, café, thé et boissons gazeuses, toute la journée\n\n**Transfert**\n\n* Aéroport de La Paz ↔ marina, à l'arrivée et au départ, sur les deux départs\n* Les transferts depuis n'importe où en Basse-Californie du Sud jusqu'à la marina peuvent aussi être organisés avec Eagle Ray, sur demande\n\n**Aussi à bord**\n\n* Gazole\n* Permis de navigation et entrée dans les parcs nationaux\n* Wifi Starlink à bord\n* Licence de pêche pour chaque adulte à bord\n",
       "notIncludedTitle": "Non inclus",
-      "notIncluded": "* Vols vers La Paz\n* Boissons alcoolisées, choisies sur un menu avant le voyage\n* Une première séance de plongée pour les invités non certifiés (Discover Scuba) : disponible en expérience supplémentaire, prix sur demande\n* La 5e plongée de l'expédition Thanksgiving : prix sur demande\n* Autres activités guidées, facturées séparément\n* Pourboires de l'équipage (10 à 15 % recommandés)\n* Assurance voyage\n",
+      "notIncluded": "* Vols vers La Paz\n* Boissons alcoolisées, choisies sur un menu avant le voyage\n* Une première séance de plongée pour les invités non certifiés (Discover Scuba) : disponible en expérience supplémentaire, prix sur demande\n* Autres activités guidées, facturées séparément\n* Pourboires de l'équipage (10 à 15 % recommandés)\n* Assurance voyage\n",
       "gallery": [],
       "_template": "includes"
     },
     {
       "title": "Le parcours",
-      "intro": "La Journée plongée et Une nuit au mouillage quittent la Marina Palmira à 07h45, quand la mer est plus calme pour naviguer et plonger. Pour l'Expédition plongée Thanksgiving, les invités arrivent vers midi et le parcours commence le lendemain matin.",
+      "intro": "La Journée plongée et Une nuit au mouillage quittent la Marina Palmira à 07h45, quand la mer est plus calme pour naviguer et plonger.",
       "places": [
         {
           "key": "lapaz",
@@ -187,7 +170,7 @@
           "tab": "Journée plongée",
           "beats": [
             {
-              "label": "Journée plongée · 23 novembre",
+              "label": "Journée plongée",
               "title": "La Paz → San Rafaelito",
               "text": "1 plongée, déjeuner à bord, snorkeling et temps sur le pont.",
               "from": "lapaz",
@@ -196,7 +179,7 @@
               "imageAlt": "La Paz → San Rafaelito"
             },
             {
-              "label": "Journée plongée · 23 novembre",
+              "label": "Journée plongée",
               "title": "San Rafaelito → La Paz",
               "text": "Retour à la marina dans l'après-midi.",
               "from": "sanrafaelito",
@@ -210,7 +193,7 @@
           "tab": "Une nuit",
           "beats": [
             {
-              "label": "Une nuit au mouillage · du 24 au 25 novembre · Jour 1",
+              "label": "Une nuit au mouillage · Jour 1",
               "title": "La Paz → sud d'Espíritu Santo",
               "text": "Plongée à Fang Ming, coucher du soleil et dîner au mouillage.",
               "night": "Nuit au mouillage · sud d'Espíritu Santo",
@@ -220,7 +203,7 @@
               "imageAlt": "La Paz → sud d'Espíritu Santo"
             },
             {
-              "label": "Une nuit au mouillage · du 24 au 25 novembre · Jour 2",
+              "label": "Une nuit au mouillage · Jour 2",
               "title": "Isla Ballena → La Paz",
               "text": "Petit-déjeuner, plongée à Isla Ballena, déjeuner à bord, retour à La Paz dans l'après-midi.",
               "from": "fangming",
@@ -231,49 +214,10 @@
               "imageAlt": "Isla Ballena → La Paz"
             }
           ]
-        },
-        {
-          "tab": "Thanksgiving",
-          "beats": [
-            {
-              "label": "Expédition plongée Thanksgiving · du 26 au 29 novembre · Jour 1",
-              "title": "La Paz → sud d'Espíritu Santo",
-              "text": "Les invités arrivent vers midi. Cap au sud pour la première nuit au mouillage, avec le dîner de Thanksgiving à bord.",
-              "night": "Nuit au mouillage · sud d'Espíritu Santo",
-              "from": "lapaz",
-              "to": "fangming",
-              "imageAlt": "La Paz → sud d'Espíritu Santo"
-            },
-            {
-              "label": "Expédition plongée Thanksgiving · Jour 2",
-              "title": "Los Islotes et le nord d'Espíritu Santo",
-              "text": "Plongée à Los Islotes avec la colonie d'otaries, un long déjeuner, puis une plongée à El Bajito.",
-              "from": "fangming",
-              "to": "islotes",
-              "imageAlt": "Los Islotes et le nord d'Espíritu Santo"
-            },
-            {
-              "label": "Expédition plongée Thanksgiving · Jour 3",
-              "title": "Espíritu Santo",
-              "text": "Matinée tranquille avec kayak, plage et snorkeling. Plongée à Roca Tintorera ou Los Muellecitos, selon les conditions et le niveau du groupe. Une 5e plongée à Isla Ballena pour les groupes qui en veulent plus. Puis cap au sud pour la dernière nuit.",
-              "night": "Nuit au mouillage",
-              "from": "islotes",
-              "to": "espwest",
-              "imageAlt": "Espíritu Santo"
-            },
-            {
-              "label": "Expédition plongée Thanksgiving · Jour 4",
-              "title": "Retour à La Paz",
-              "text": "Petit-déjeuner, une baignade, pas de plongée. Retour à la marina vers midi.",
-              "from": "espwest",
-              "to": "lapaz",
-              "imageAlt": "Retour à La Paz"
-            }
-          ]
         }
       ],
       "mapNote": "Itinéraire et mouillages proposés. Le plan final dépend de la météo. Les positions sont approximatives. Données cartographiques © contributeurs d'OpenStreetMap.",
-      "footnote": "Itinéraire indicatif. Il dépend de la mer, du vent, des permis et de la décision du capitaine. En novembre, des vents du nord peuvent se lever, et dans ce cas nous changeons l'ordre des sites ou restons au même mouillage.",
+      "footnote": "Itinéraire indicatif. Il dépend de la mer, du vent, des permis et de la décision du capitaine. En hiver, des vents du nord peuvent se lever, et dans ce cas nous changeons l'ordre des sites ou restons au même mouillage.",
       "_template": "cinematicRoute"
     },
     {
@@ -331,7 +275,7 @@
       ],
       "photoNote": "",
       "moreLabel": "En savoir plus sur la plongée",
-      "more": "Vous vous réveillez au mouillage avec le site de plongée tout proche. Pas de trajet jusqu'à la marina, pas de retour à l'hôtel. Entre les plongées, vous naviguez, vous nagez, vous mangez ce que le chef a cuisiné, et vous parlez de ce que vous avez vu jusqu'à ce qu'il soit temps de retourner à l'eau.\n\n**Niveau**\n\n* Pour plongeurs certifiés. Monik vérifie les certifications et les carnets de plongée avant le voyage et planifie chaque plongée en fonction du groupe.\n* Certains sites exigent l'Advanced Open Water.\n* Vous venez avec quelqu'un qui ne plonge pas encore ? Dites-le-nous avant le voyage et Monik lui prépare une première séance, avec un supplément.\n\n**Matériel**\n\n* Tout le matériel de plongée est à bord et inclus. Apportez le vôtre si vous préférez.\n* Les plongées partent de notre panga de plongée, avec l'équipage d'Eagle Ray.\n\n**Plongées**\n\n* Journée plongée : 1 plongée\n* Une nuit au mouillage : 2 plongées\n* Expédition Thanksgiving : 4 plongées, plus une 5e si les conditions et le groupe le permettent\n\n**Sécurité**\n\n* Toujours en binôme, jamais seul dans l'eau.\n* Monik dans l'eau avec le groupe, le bateau à proximité.\n\n**Où**\n\n* Sur les sites que le capitaine et Monik choisissent chaque jour : San Rafaelito, Fang Ming, Isla Ballena, Los Islotes, El Bajito, Roca Tintorera, Los Muellecitos.\n* Nous ne promettons pas un site précis : la mer décide d'abord.\n\n**Entre les plongées**\n\n* Snorkeling, baignade, kayak, paddle, promenades sur les îles et pêche là où elle est autorisée.\n",
+      "more": "Vous vous réveillez au mouillage avec le site de plongée tout proche. Pas de trajet jusqu'à la marina, pas de retour à l'hôtel. Entre les plongées, vous naviguez, vous nagez, vous mangez ce que le chef a cuisiné, et vous parlez de ce que vous avez vu jusqu'à ce qu'il soit temps de retourner à l'eau.\n\n**Niveau**\n\n* Pour plongeurs certifiés. Monik vérifie les certifications et les carnets de plongée avant le voyage et planifie chaque plongée en fonction du groupe.\n* Certains sites exigent l'Advanced Open Water.\n* Vous venez avec quelqu'un qui ne plonge pas encore ? Dites-le-nous avant le voyage et Monik lui prépare une première séance, avec un supplément.\n\n**Matériel**\n\n* Tout le matériel de plongée est à bord et inclus. Apportez le vôtre si vous préférez.\n* Les plongées partent de notre panga de plongée, avec l'équipage d'Eagle Ray.\n\n**Plongées**\n\n* Journée plongée : 1 plongée\n* Une nuit au mouillage : 2 plongées\n\n**Sécurité**\n\n* Toujours en binôme, jamais seul dans l'eau.\n* Monik dans l'eau avec le groupe, le bateau à proximité.\n\n**Où**\n\n* Sur les sites que le capitaine et Monik choisissent chaque jour : San Rafaelito, Fang Ming, Isla Ballena, Los Islotes, El Bajito, Roca Tintorera, Los Muellecitos.\n* Nous ne promettons pas un site précis : la mer décide d'abord.\n\n**Entre les plongées**\n\n* Snorkeling, baignade, kayak, paddle, promenades sur les îles et pêche là où elle est autorisée.\n",
       "_template": "feature"
     },
     {
@@ -408,7 +352,7 @@
         },
         {
           "question": "Puis-je prendre l'avion après avoir plongé ?",
-          "answer": "Oui, avec une marge. Monik planifie la dernière plongée pour que vous ayez les heures nécessaires avant votre vol. Pendant l'expédition Thanksgiving, il n'y a pas de plongée le dernier matin."
+          "answer": "Oui, avec une marge. Monik planifie la dernière plongée pour que vous ayez les heures nécessaires avant votre vol."
         },
         {
           "question": "Que se passe-t-il si le temps tourne ?",
@@ -420,7 +364,7 @@
         },
         {
           "question": "Combien dois-je payer pour réserver, et que se passe-t-il si je dois annuler ?",
-          "answer": "Réservez avant le 15 novembre, après un appel avec Monik ou l'équipe d'Eagle Ray. Nous vous confirmons les conditions de paiement et d'annulation avant que vous ne réserviez."
+          "answer": "Réservez après un appel avec Monik ou l'équipe d'Eagle Ray. Nous vous confirmons les conditions de paiement et d'annulation avant que vous ne réserviez."
         },
         {
           "question": "Ai-je besoin d'une licence de pêche ?",
@@ -479,8 +423,8 @@
   ],
   "seo": {
     "title": "Plongez et naviguez avec Monik Saab | Eagle Ray Expeditions",
-    "description": "Plongez une journée, une nuit au mouillage ou le week-end de Thanksgiving au large d'Espíritu Santo, La Paz. Monik Saab dirige les plongées, avec tout le matériel à bord. Pour plongeurs certifiés.",
+    "description": "Plongez une journée ou une nuit au mouillage au large d'Espíritu Santo, La Paz. Monik Saab dirige les plongées, avec tout le matériel à bord. Pour plongeurs certifiés.",
     "ogTitle": "Plongez et naviguez avec Monik Saab",
-    "ogDescription": "Une journée, une nuit au mouillage ou le week-end de Thanksgiving au large d'Espíritu Santo. Pour plongeurs certifiés, novembre 2026."
+    "ogDescription": "Une journée ou une nuit au mouillage au large d'Espíritu Santo. Pour plongeurs certifiés. Dates ouvertes à partir de décembre."
   }
 }

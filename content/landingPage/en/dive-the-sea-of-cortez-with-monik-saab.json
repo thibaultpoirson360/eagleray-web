@@ -2,9 +2,9 @@
   "title": "Dive & Sail with Monik Saab",
   "blocks": [
     {
-      "kicker": "Limited dates · November 2026",
+      "kicker": "Open dates from December",
       "title": "Dive & Sail with Monik Saab",
-      "lede": "A day, a night at anchor, or the Thanksgiving weekend off Espíritu Santo. Monik leads the dives, with all the gear on board. The Eagle Ray crew sails the boat, cooks, and reads the sea. For certified divers. Never dived? Ask us about a first session with Monik.",
+      "lede": "A day or a night at anchor off Espíritu Santo. Monik leads the dives, with all the gear on board. The Eagle Ray crew sails the boat, cooks, and reads the sea. For certified divers. Never dived? Ask us about a first session with Monik.",
       "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ERE_-_People_-_Expedition_Leader_-_Monike_Saab_-_Squba_-_Collage_x_website_enjdxi.png",
       "imageAlt": "Monik Saab, Eagle Ray Expedition Leader, scuba diving in La Paz",
       "cta": {
@@ -14,16 +14,16 @@
       "_template": "hero"
     },
     {
-      "title": "Three ways to dive with Monik in November",
-      "intro": "All three sail from Marina Palmira, La Paz, on a Beneteau Sense 55 sailboat, with Monik, an Eagle Ray captain and an Eagle Ray chef. Each one is a private charter of the whole boat, for your group. Dives and dive gear are included. Pick one, or combine two back to back.\n\nNot sure which one fits your group? Book a call with Monik or the Eagle Ray team and we answer your questions before you book.",
+      "title": "Two ways to dive with Monik",
+      "intro": "Both sail from Marina Palmira, La Paz, on a Beneteau Sense 55 sailboat, with Monik, an Eagle Ray captain and an Eagle Ray chef. Each one is a private charter of the whole boat, for your group. Dives and dive gear are included. Pick one, or combine two back to back.\n\nNot sure which one fits your group? Book a call with Monik or the Eagle Ray team and we answer your questions before you book.",
       "options": [
         {
           "name": "Dive Day",
-          "dates": "Monday, November 23 · day trip · 1 dive",
+          "dates": "Open dates from December · day trip · 1 dive",
           "boatLine": "Up to 6 guests",
           "description": "One dive at San Rafaelito, then lunch on board, snorkeling and the rest of the day on deck. Back at the marina in the afternoon.",
           "priceSummary": "5,500 USD · whole boat",
-          "deadline": "Book by November 15",
+          "deadline": "",
           "priceRows": [],
           "images": [],
           "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/WhatsApp_Image_2026-10-15_at_23.36.04_2_1_w0ehos.jpg",
@@ -36,11 +36,11 @@
         },
         {
           "name": "One Night at Anchor",
-          "dates": "Tuesday, November 24 → Wednesday, November 25 · 1 night · 2 dives",
+          "dates": "Open dates from December · 1 night · 2 dives",
           "boatLine": "2 guest cabins (one master, one standard) · up to 4 guests",
           "description": "Sail out to the south of Espíritu Santo, dive Fang Ming, and stay for the sunset and dinner at anchor. Dive Isla Ballena the next morning, then lunch on board and back to La Paz in the afternoon.",
           "priceSummary": "8,500 USD · whole boat",
-          "deadline": "Book by November 15",
+          "deadline": "",
           "images": [],
           "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/WhatsApp_Image_2026-10-15_at_23.35.41_1_mpim1h.jpg",
           "imageAlt": "The Beneteau Sense 55 at anchor off Espíritu Santo",
@@ -49,27 +49,10 @@
           "bookHref": "https://wa.me/525527419922?text=I'd%20like%20to%20book%20a%20call%20about%20the%20diving%20expeditions%20with%20Monik%20Saab.",
           "reserveLabel": "Reserve now",
           "reserveHref": "https://v2.app.moguplatform.com/trips/eagle-ray-expeditions-monik-saab-la-paz-scuba-diving-special/checkout?step=products"
-        },
-        {
-          "name": "Thanksgiving Dive Expedition",
-          "featured": true,
-          "dates": "Thursday, November 26 → Sunday, November 29 · 3 nights · 4 dives, plus a 5th if conditions and the group allow",
-          "boatLine": "2 guest cabins (one master, one standard) · up to 4 guests",
-          "description": "Three nights around Espíritu Santo, with time to reach the north and the sea lion colony at Los Islotes. Thanksgiving dinner at anchor on Thursday night. No dive on the last morning: a slow breakfast, a swim, and back at the marina around midday on Sunday.",
-          "priceSummary": "14,500 USD · whole boat, diving included",
-          "deadline": "Book by November 15",
-          "images": [],
-          "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/francisco-jesus-navarro-hernandez-dtCTfjTEOgg-unsplash_fjaajg.jpg",
-          "imageAlt": "Divers in thanksgiving in La paz",
-          "imageNote": "",
-          "bookLabel": "Book a call",
-          "bookHref": "https://wa.me/525527419922?text=I'd%20like%20to%20book%20a%20call%20about%20the%20diving%20expeditions%20with%20Monik%20Saab.",
-          "reserveLabel": "Reserve now",
-          "reserveHref": "https://v2.app.moguplatform.com/trips/eagle-ray-expeditions-monik-saab-la-paz-scuba-diving-special/checkout?step=products"
         }
       ],
       "bookingLabel": "Info on booking",
-      "bookingInfo": "* Book by November 15.\n* Each departure is a private charter of the whole boat, for your group.\n* Start with a call: Monik and the Eagle Ray team answer your questions before you book.\n* Payment and cancellation terms are confirmed with you before you book.\n\nWant more days, or a different date for your own group? Write to us.\n",
+      "bookingInfo": "* Each departure is a private charter of the whole boat, for your group.\n* Start with a call: Monik and the Eagle Ray team answer your questions before you book.\n* Payment and cancellation terms are confirmed with you before you book.\n\nWant more days, or a different date for your own group? Write to us.\n",
       "_template": "departures",
       "fillPhotos": true,
       "boatLinkLabel": "See the boat",
@@ -84,14 +67,14 @@
     },
     {
       "title": "Your floating home",
-      "intro": "All three departures sail on the same boat.",
+      "intro": "Both departures sail on the same boat.",
       "detailsLabel": "See all photos",
       "boatItems": [
         {
           "boat": "beneteau-sense-55",
           "banner": "/assets/img/boats/beneteau-sense-55-11.webp",
           "bannerAlt": "The cockpit lounge of the Beneteau Sense 55",
-          "tag": "All three departures",
+          "tag": "Both departures",
           "tripNote": "Overnight departures: 2 guest cabins (one master, one standard) · up to 4 guests. The third cabin is kept for Monik. Dive Day: up to 6 guests.",
           "displayName": "Beneteau Sense 55",
           "subtitle": "Sailboat",
@@ -129,15 +112,15 @@
     {
       "title": "What is included",
       "includedTitle": "Included",
-      "included": "**Boat**\n\n* The boat of your departure, or similar with equal or greater characteristics\n* Private charter of the whole boat, for your group\n\n**Crew**\n\n* Monik Saab, Eagle Ray Expedition Leader\n* Eagle Ray captain\n* Eagle Ray chef\n\n**Diving**\n\n* Guided dives with Monik for certified divers: 1 on the Dive Day, 2 on One Night at Anchor, 4 on the Thanksgiving expedition\n* Full dive gear: tanks, weights, BCD, regulator and wetsuit\n* Dive planning around each diver's level and logbook\n* Dive logistics according to the itinerary\n\n**Equipment**\n\n* Snorkeling equipment\n* Fishing kit\n* 2 paddleboards\n* 1 kayak\n* 1 dinghy\n* Beach equipment (chairs, canopy, etc.)\n\n**Meals and drinks**\n\n* Breakfast, lunch and dinner every day, cooked on board by your chef\n* Snacks and fresh fruit between swims\n* Menus planned around your group before you arrive: vegetarian, vegan, gluten-free, allergies\n* Fish from the day’s catch, when the line brings something in\n* Water, coffee, tea and soft drinks, all day\n\n**Transfer**\n\n* La Paz Airport ↔ marina, on arrival and departure, on all three departures\n* Transfers from anywhere in Baja California Sur to the marina can also be arranged with Eagle Ray, on demand\n\n**Also on board**\n\n* Diesel\n* Sailing permits and entrance to national parks\n* Starlink wifi on board\n* Fishing license for every adult on board\n",
+      "included": "**Boat**\n\n* The boat of your departure, or similar with equal or greater characteristics\n* Private charter of the whole boat, for your group\n\n**Crew**\n\n* Monik Saab, Eagle Ray Expedition Leader\n* Eagle Ray captain\n* Eagle Ray chef\n\n**Diving**\n\n* Guided dives with Monik for certified divers: 1 on the Dive Day, 2 on One Night at Anchor\n* Full dive gear: tanks, weights, BCD, regulator and wetsuit\n* Dive planning around each diver's level and logbook\n* Dive logistics according to the itinerary\n\n**Equipment**\n\n* Snorkeling equipment\n* Fishing kit\n* 2 paddleboards\n* 1 kayak\n* 1 dinghy\n* Beach equipment (chairs, canopy, etc.)\n\n**Meals and drinks**\n\n* Breakfast, lunch and dinner every day, cooked on board by your chef\n* Snacks and fresh fruit between swims\n* Menus planned around your group before you arrive: vegetarian, vegan, gluten-free, allergies\n* Fish from the day’s catch, when the line brings something in\n* Water, coffee, tea and soft drinks, all day\n\n**Transfer**\n\n* La Paz Airport ↔ marina, on arrival and departure, on both departures\n* Transfers from anywhere in Baja California Sur to the marina can also be arranged with Eagle Ray, on demand\n\n**Also on board**\n\n* Diesel\n* Sailing permits and entrance to national parks\n* Starlink wifi on board\n* Fishing license for every adult on board\n",
       "notIncludedTitle": "Not included",
-      "notIncluded": "* Flights to La Paz\n* Alcoholic drinks, chosen from a menu before the trip\n* A first dive session for non-certified guests (Discover Scuba): available as an additional experience, price on request\n* The 5th dive on the Thanksgiving expedition: price on request\n* Other guided activities, quoted separately\n* Crew tips (10 to 15% recommended)\n* Travel insurance\n",
+      "notIncluded": "* Flights to La Paz\n* Alcoholic drinks, chosen from a menu before the trip\n* A first dive session for non-certified guests (Discover Scuba): available as an additional experience, price on request\n* Other guided activities, quoted separately\n* Crew tips (10 to 15% recommended)\n* Travel insurance\n",
       "gallery": [],
       "_template": "includes"
     },
     {
       "title": "The route",
-      "intro": "The Dive Day and One Night at Anchor leave Marina Palmira at 07:45, when the sea is calmer for sailing and diving. On the Thanksgiving Dive Expedition, guests arrive around midday and the route starts the next morning.",
+      "intro": "The Dive Day and One Night at Anchor leave Marina Palmira at 07:45, when the sea is calmer for sailing and diving.",
       "places": [
         {
           "key": "lapaz",
@@ -187,7 +170,7 @@
           "tab": "Dive Day",
           "beats": [
             {
-              "label": "Dive Day · November 23",
+              "label": "Dive Day",
               "title": "La Paz → San Rafaelito",
               "text": "1 dive, lunch on board, snorkeling and time on deck.",
               "from": "lapaz",
@@ -196,7 +179,7 @@
               "imageAlt": "La Paz → San Rafaelito"
             },
             {
-              "label": "Dive Day · November 23",
+              "label": "Dive Day",
               "title": "San Rafaelito → La Paz",
               "text": "Back at the marina in the afternoon.",
               "from": "sanrafaelito",
@@ -210,7 +193,7 @@
           "tab": "One Night",
           "beats": [
             {
-              "label": "One Night at Anchor · November 24 to 25 · Day 1",
+              "label": "One Night at Anchor · Day 1",
               "title": "La Paz → south of Espíritu Santo",
               "text": "Dive at Fang Ming, sunset and dinner at anchor.",
               "night": "Night at anchor · south of Espíritu Santo",
@@ -220,7 +203,7 @@
               "imageAlt": "La Paz → south of Espíritu Santo"
             },
             {
-              "label": "One Night at Anchor · November 24 to 25 · Day 2",
+              "label": "One Night at Anchor · Day 2",
               "title": "Isla Ballena → La Paz",
               "text": "Breakfast, dive at Isla Ballena, lunch on board, back in La Paz in the afternoon.",
               "from": "fangming",
@@ -231,49 +214,10 @@
               "imageAlt": "Isla Ballena → La Paz"
             }
           ]
-        },
-        {
-          "tab": "Thanksgiving",
-          "beats": [
-            {
-              "label": "Thanksgiving Dive Expedition · November 26 to 29 · Day 1",
-              "title": "La Paz → south of Espíritu Santo",
-              "text": "Guests arrive around midday. Sail south for the first night at anchor, with Thanksgiving dinner on board.",
-              "night": "Night at anchor · south of Espíritu Santo",
-              "from": "lapaz",
-              "to": "fangming",
-              "imageAlt": "La Paz → south of Espíritu Santo"
-            },
-            {
-              "label": "Thanksgiving Dive Expedition · Day 2",
-              "title": "Los Islotes and the north of Espíritu Santo",
-              "text": "Dive at Los Islotes with the sea lion colony, a long lunch, then a dive at El Bajito.",
-              "from": "fangming",
-              "to": "islotes",
-              "imageAlt": "Los Islotes and the north of Espíritu Santo"
-            },
-            {
-              "label": "Thanksgiving Dive Expedition · Day 3",
-              "title": "Espíritu Santo",
-              "text": "Slow morning with kayak, beach and snorkeling. Dive at Roca Tintorera or Los Muellecitos, depending on conditions and the group's level. A 5th dive at Isla Ballena for groups who want more. Then sail south for the last night.",
-              "night": "Night at anchor",
-              "from": "islotes",
-              "to": "espwest",
-              "imageAlt": "Espíritu Santo"
-            },
-            {
-              "label": "Thanksgiving Dive Expedition · Day 4",
-              "title": "Back to La Paz",
-              "text": "Breakfast, a swim, no dive. Back at the marina around midday.",
-              "from": "espwest",
-              "to": "lapaz",
-              "imageAlt": "Back to La Paz"
-            }
-          ]
         }
       ],
       "mapNote": "Proposed route and anchorages. Final plan depends on weather. Positions are approximate. Map data © OpenStreetMap contributors.",
-      "footnote": "Indicative route. It depends on the sea, the wind, the permits and the captain's call. In November, northerly winds can come in, and if they do we change the order of the sites or stay at the same anchorage.",
+      "footnote": "Indicative route. It depends on the sea, the wind, the permits and the captain's call. In winter, northerly winds can come in, and if they do we change the order of the sites or stay at the same anchorage.",
       "_template": "cinematicRoute"
     },
     {
@@ -331,7 +275,7 @@
       ],
       "photoNote": "",
       "moreLabel": "More about diving",
-      "more": "You wake up at anchor with the site close by. No drive to the marina, no ride back to a hotel. Between dives you sail, swim, eat what the chef has cooked, and talk about what you saw until it's time to go back in.\n\n**Level**\n\n* For certified divers. Monik checks certifications and logbooks before the trip and plans each dive around the group.\n* Some sites ask for Advanced Open Water.\n* Coming with someone who doesn't dive yet? Tell us before the trip and Monik prepares a first session for them, with a supplement.\n\n**Gear**\n\n* All the dive gear is on board and included. Bring your own if you prefer.\n* Dives run from our dive panga, with the Eagle Ray crew.\n\n**Dives**\n\n* Dive Day: 1 dive\n* One Night at Anchor: 2 dives\n* Thanksgiving expedition: 4 dives, plus a 5th if conditions and the group allow\n\n**Safety**\n\n* Always in buddy pairs, never alone in the water.\n* Monik in the water with the group, the boat nearby.\n\n**Where**\n\n* In the sites the captain and Monik choose each day: San Rafaelito, Fang Ming, Isla Ballena, Los Islotes, El Bajito, Roca Tintorera, Los Muellecitos.\n* We don't promise a specific site: the sea decides first.\n\n**Between dives**\n\n* Snorkeling, swimming, kayak, paddleboard, island walks, and fishing where it is allowed.\n",
+      "more": "You wake up at anchor with the site close by. No drive to the marina, no ride back to a hotel. Between dives you sail, swim, eat what the chef has cooked, and talk about what you saw until it's time to go back in.\n\n**Level**\n\n* For certified divers. Monik checks certifications and logbooks before the trip and plans each dive around the group.\n* Some sites ask for Advanced Open Water.\n* Coming with someone who doesn't dive yet? Tell us before the trip and Monik prepares a first session for them, with a supplement.\n\n**Gear**\n\n* All the dive gear is on board and included. Bring your own if you prefer.\n* Dives run from our dive panga, with the Eagle Ray crew.\n\n**Dives**\n\n* Dive Day: 1 dive\n* One Night at Anchor: 2 dives\n\n**Safety**\n\n* Always in buddy pairs, never alone in the water.\n* Monik in the water with the group, the boat nearby.\n\n**Where**\n\n* In the sites the captain and Monik choose each day: San Rafaelito, Fang Ming, Isla Ballena, Los Islotes, El Bajito, Roca Tintorera, Los Muellecitos.\n* We don't promise a specific site: the sea decides first.\n\n**Between dives**\n\n* Snorkeling, swimming, kayak, paddleboard, island walks, and fishing where it is allowed.\n",
       "_template": "feature"
     },
     {
@@ -408,7 +352,7 @@
         },
         {
           "question": "Can I fly after diving?",
-          "answer": "Yes, with margin. Monik plans the last dive so you have the hours you need before your flight. On the Thanksgiving expedition there is no dive on the last morning."
+          "answer": "Yes, with margin. Monik plans the last dive so you have the hours you need before your flight."
         },
         {
           "question": "What happens if the weather turns?",
@@ -420,7 +364,7 @@
         },
         {
           "question": "How much do I pay to book, and what if I need to cancel?",
-          "answer": "Book by November 15, after a call with Monik or the Eagle Ray team. We confirm the payment and cancellation terms with you before you book."
+          "answer": "Book after a call with Monik or the Eagle Ray team. We confirm the payment and cancellation terms with you before you book."
         },
         {
           "question": "Do I need a fishing license?",
@@ -479,8 +423,8 @@
   ],
   "seo": {
     "title": "Dive & Sail with Monik Saab | Eagle Ray Expeditions",
-    "description": "Dive a day, a night at anchor or the Thanksgiving weekend off Espíritu Santo, La Paz. Monik Saab leads the dives, with all the gear on board. For certified divers.",
+    "description": "Dive a day or a night at anchor off Espíritu Santo, La Paz. Monik Saab leads the dives, with all the gear on board. For certified divers.",
     "ogTitle": "Dive & Sail with Monik Saab",
-    "ogDescription": "A day, a night at anchor, or the Thanksgiving weekend off Espíritu Santo. For certified divers, November 2026."
+    "ogDescription": "A day or a night at anchor off Espíritu Santo. For certified divers. Open dates from December."
   }
 }
