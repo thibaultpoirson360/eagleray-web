@@ -10,7 +10,7 @@
     "label": "Planifica tu viaje",
     "href": "/es/customize-your-expedition/"
   },
-  "specialLinkLabel": "Ediciones especiales este noviembre: Sergio Torres y Monik Saab",
+  "specialLinkLabel": "",
   "introTitle": "La tripulación lee al grupo, no el itinerario.",
   "intro": "Construimos viajes privados en velero alrededor de tu grupo, y no al revés. Tú eliges quién viene. Nuestro equipo maneja el barco, cuida que todos estén seguros y lee el día para poder cambiarlo cuando surja algo que valga la pena.",
   "expeditionsLabel": "En tus fechas · elige tu ritmo",
@@ -56,27 +56,13 @@
       "href": "/es/ad-hoc-expedition/"
     },
     {
-      "name": "El Día de Acción de Gracias con Sergio Torres",
-      "group": "special",
-      "builtAround": "Pensada para: pesca submarina y buceo libre",
-      "otherSide": "¿Ese día no vas al agua? Quédate en cubierta.",
-      "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ERE_-_People_-_Expedition_Leader_-_Sergio_Torres_Canei_-_Underwater_con_peces_2_tcxyyq.jpg",
-      "imageAlt": "Sergio Torres, Líder de expedición de Eagle Ray, haciendo buceo libre entre peces",
-      "badge": "Fechas limitadas · 22 al 29 de nov.",
-      "facts": "2 salidas · 3 noches cada una",
-      "priceNote": "Desde 4,000 USD · barco completo",
-      "description": "Pesca submarina, buceo libre y días en el mar con tu propia gente. Dos salidas en velero en noviembre, de 3 noches cada una.",
-      "homeOrder": 2,
-      "href": "/es/landing/sergio-torres-thanksgiving/"
-    },
-    {
       "name": "Bucea y navega con Monik Saab",
       "group": "special",
       "builtAround": "Pensada para: buceo",
       "otherSide": "¿No buceas? Prueba una sesión guiada o quédate en cubierta.",
       "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ERE_-_People_-_Expedition_Leader_-_Monike_Saab_-_Squba_-_Collage_x_website_enjdxi.png",
       "imageAlt": "Monik Saab, líder de expedición de Eagle Ray, buceando en La Paz",
-      "badge": "Fechas limitadas · noviembre de 2026",
+      "badge": "Fechas abiertas en diciembre",
       "facts": "3 salidas · 1 día, 3 noches o 5 noches",
       "priceNote": "Desde 5,500 USD · barco completo",
       "description": "Un día, una noche al ancla o el fin de semana de Acción de Gracias frente a Espíritu Santo. Monik dirige las inmersiones, con todo el equipo a bordo.",
@@ -90,7 +76,7 @@
       "otherSide": "¿No remas? Haz snorkel con la tripulación o quédate en cubierta.",
       "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Andrea_Gutierrez_omh70q.png",
       "imageAlt": "Andrea, líder de expedición de Eagle Ray",
-      "badge": "Fechas abiertas · desde el 10 de noviembre",
+      "badge": "Fechas abiertas en diciembre",
       "facts": "3 noches · hasta 6 invitados",
       "priceNote": "Desde 21,000 USD · barco completo",
       "description": "Tres noches alrededor de Espíritu Santo. El barco es tu casa, el kayak es tu forma de explorar. No se necesita experiencia en kayak.",
@@ -183,9 +169,9 @@
       "contactMessage": "Me gustaría recibir más información sobre cómo incluir Kayak en mi expedición."
     }
   ],
-  "waysSpecialTitle": "Ediciones especiales",
-  "waysSpecialText": "Fechas fijas, construidas en torno a uno de nuestros líderes de expedición y lo que mejor conoce: buceo, buceo libre, kayak, kitesurf. Tú traes a tu gente, ellos traen el mar que conocen.",
-  "waysSpecialButton": "Ver próximas fechas",
+  "waysSpecialTitle": "",
+  "waysSpecialText": "",
+  "waysSpecialButton": "",
   "waysDatesTitle": "En tus fechas",
   "waysDatesText": "Tu grupo, tus fechas, tu ritmo. 3, 5 o 7 noches alrededor de Espíritu Santo, con calma o con actividad, planificadas según lo que tu grupo quiera hacer.",
   "waysDatesNote": "Desde $700 por invitado, por noche.",
@@ -200,74 +186,7 @@
     "label": "Ver todas las expediciones",
     "href": "/es/sail-with-us/"
   },
-  "upcomingEditions": [
-    {
-      "name": "Camarotes abiertos",
-      "leader": "Sergio Torres",
-      "discipline": "Pesca submarina y buceo libre",
-      "dates": "Domingo 22 de noviembre → miércoles 25 de noviembre · 3 noches",
-      "boat": "Catamarán Lagoon 450F",
-      "price": "Desde 4,000 USD, camarote individual",
-      "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ERE_-_People_-_Expedition_Leader_-_Sergio_Torres_Canei_-_Underwater_con_peces_2_tcxyyq.jpg",
-      "imageAlt": "Sergio Torres, Líder de expedición de Eagle Ray, haciendo buceo libre entre peces",
-      "href": "/es/landing/sergio-torres-thanksgiving/"
-    },
-    {
-      "name": "Día de buceo",
-      "leader": "Monik Saab",
-      "discipline": "Buceo",
-      "dates": "Lunes 23 de noviembre · salida de un día · 1 inmersión",
-      "boat": "Velero Beneteau Sense 55",
-      "price": "5,500 USD · barco completo",
-      "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/WhatsApp_Image_2026-10-15_at_23.36.04_2_1_w0ehos.jpg",
-      "imageAlt": "Buzos en San Rafaelito, La Paz",
-      "href": "/es/landing/dive-the-sea-of-cortez-with-monik-saab/"
-    },
-    {
-      "name": "Una noche al ancla",
-      "leader": "Monik Saab",
-      "discipline": "Buceo",
-      "dates": "Martes 24 de noviembre → miércoles 25 de noviembre · 1 noche · 2 inmersiones",
-      "boat": "Velero Beneteau Sense 55",
-      "price": "8,500 USD · barco completo",
-      "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/WhatsApp_Image_2026-10-15_at_23.35.41_1_mpim1h.jpg",
-      "imageAlt": "El Beneteau Sense 55 al ancla frente a Espíritu Santo",
-      "href": "/es/landing/dive-the-sea-of-cortez-with-monik-saab/"
-    },
-    {
-      "name": "Acción de Gracias al ancla",
-      "leader": "Sergio Torres",
-      "discipline": "Pesca submarina y buceo libre",
-      "dates": "Jueves 26 de noviembre → domingo 29 de noviembre · 3 noches",
-      "boat": "Velero Beneteau Sense 55",
-      "price": "14,500 USD, barco completo",
-      "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ERE_-_People_-_Expedition_Leader_-_Sergio_Torres_Canei_-_Underwater_con_peces_2_tcxyyq.jpg",
-      "imageAlt": "Sergio Torres, Líder de expedición de Eagle Ray, haciendo buceo libre entre peces",
-      "href": "/es/landing/sergio-torres-thanksgiving/"
-    },
-    {
-      "name": "Expedición de buceo de Acción de Gracias",
-      "leader": "Monik Saab",
-      "discipline": "Buceo",
-      "dates": "Jueves 26 de noviembre → domingo 29 de noviembre · 3 noches",
-      "boat": "Velero Beneteau Sense 55",
-      "price": "14,500 USD · barco completo, buceo incluido",
-      "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/francisco-jesus-navarro-hernandez-dtCTfjTEOgg-unsplash_fjaajg.jpg",
-      "imageAlt": "Buzos en Acción de Gracias en La Paz",
-      "href": "/es/landing/dive-the-sea-of-cortez-with-monik-saab/"
-    },
-    {
-      "name": "Kayak Baja con Andrea",
-      "leader": "Andrea",
-      "discipline": "Kayak",
-      "dates": "Fechas abiertas desde el 10 de noviembre · 3 noches",
-      "boat": "Catamarán Lagoon 450",
-      "price": "Desde $21,000 por todo el barco",
-      "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ERE_-_People_-_Expedition_Leader_-_Andrea_Gutiérrez_-_on_boat_1_ejshzv.jpg",
-      "imageAlt": "Andrea, líder de expedición de Eagle Ray",
-      "href": "/es/landing/kayak-baja-with-andrea/"
-    }
-  ],
+  "upcomingEditions": [],
   "aboardTitle": "Qué hay a bordo, en cada expedición",
   "aboardOnTitle": "A bordo",
   "aboardOn": [

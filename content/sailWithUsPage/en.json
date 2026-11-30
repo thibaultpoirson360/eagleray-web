@@ -10,7 +10,7 @@
     "label": "Plan your trip",
     "href": "/en/customize-your-expedition/"
   },
-  "specialLinkLabel": "Special editions this November: Sergio Torres and Monik Saab",
+  "specialLinkLabel": "",
   "introTitle": "The crew reads the group, not the schedule.",
   "intro": "We build private sailing trips around your group, not the other way around. You choose who comes. Our team runs the boat, keeps everyone safe, and reads the day so it can change when something worth changing it for shows up.",
   "expeditionsLabel": "On your dates · choose your pace",
@@ -56,27 +56,13 @@
       "href": "/en/ad-hoc-expedition/"
     },
     {
-      "name": "Thanksgiving with Sergio Torres",
-      "group": "special",
-      "builtAround": "Built around: spearfishing and freediving",
-      "otherSide": "Not in the water that day? Stay on deck.",
-      "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ERE_-_People_-_Expedition_Leader_-_Sergio_Torres_Canei_-_Underwater_con_peces_2_tcxyyq.jpg",
-      "imageAlt": "Sergio Torres, Eagle Ray Expedition Leader, freediving with fish",
-      "badge": "Limited dates · Nov 22 to 29",
-      "facts": "2 departures · 3 nights each",
-      "priceNote": "From 4,000 USD · whole boat",
-      "description": "Spearfishing, freediving and days at sea with your own people. Two sailing departures in November, 3 nights each.",
-      "homeOrder": 2,
-      "href": "/en/landing/sergio-torres-thanksgiving/"
-    },
-    {
       "name": "Dive & Sail with Monik Saab",
       "group": "special",
       "builtAround": "Built around: diving",
       "otherSide": "Not a diver? Try a guided session, or stay on deck.",
       "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ERE_-_People_-_Expedition_Leader_-_Monike_Saab_-_Squba_-_Collage_x_website_enjdxi.png",
       "imageAlt": "Monik Saab, Eagle Ray Expedition Leader, scuba diving in La Paz",
-      "badge": "Limited dates · November 2026",
+      "badge": "Open dates in December",
       "facts": "3 departures · 1 day, 3 nights or 5 nights",
       "priceNote": "From 5,500 USD · whole boat",
       "description": "A day, a night at anchor, or the Thanksgiving weekend off Espíritu Santo. Monik leads the dives, with all the gear on board.",
@@ -90,7 +76,7 @@
       "otherSide": "Not paddling? Snorkel with the crew or stay on deck.",
       "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Andrea_Gutierrez_omh70q.png",
       "imageAlt": "Andrea, Eagle Ray Expedition Leader",
-      "badge": "Open dates · from November 10",
+      "badge": "Open dates in December",
       "facts": "3 nights · up to 6 guests",
       "priceNote": "From 21,000 USD · whole boat",
       "description": "Three nights around Espíritu Santo. The boat is home, the kayak is how you explore. No kayak experience needed.",
@@ -183,9 +169,9 @@
       "contactMessage": "I'd like more information about adding Kayak to my expedition."
     }
   ],
-  "waysSpecialTitle": "Special Editions",
-  "waysSpecialText": "Set dates, built around one of our Expedition Leaders and what they know best: diving, freediving, kayaking, kitesurfing. You bring your people, they bring the sea they know.",
-  "waysSpecialButton": "See upcoming dates",
+  "waysSpecialTitle": "",
+  "waysSpecialText": "",
+  "waysSpecialButton": "",
   "waysDatesTitle": "On your dates",
   "waysDatesText": "Your group, your dates, your pace. 3, 5 or 7 nights around Espíritu Santo, slow or active, planned around what your group wants to do.",
   "waysDatesNote": "From $700 per guest, per night.",
@@ -200,74 +186,7 @@
     "label": "See all expeditions",
     "href": "/en/sail-with-us/"
   },
-  "upcomingEditions": [
-    {
-      "name": "Open Cabins",
-      "leader": "Sergio Torres",
-      "discipline": "Spearfishing and freediving",
-      "dates": "Sunday, November 22 → Wednesday, November 25 · 3 nights",
-      "boat": "Lagoon 450F catamaran",
-      "price": "From 4,000 USD, solo cabin",
-      "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ERE_-_People_-_Expedition_Leader_-_Sergio_Torres_Canei_-_Underwater_con_peces_2_tcxyyq.jpg",
-      "imageAlt": "Sergio Torres, Eagle Ray Expedition Leader, freediving with fish",
-      "href": "/en/landing/sergio-torres-thanksgiving/"
-    },
-    {
-      "name": "Dive Day",
-      "leader": "Monik Saab",
-      "discipline": "Diving",
-      "dates": "Monday, November 23 · day trip · 1 dive",
-      "boat": "Beneteau Sense 55 sailboat",
-      "price": "5,500 USD · whole boat",
-      "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/WhatsApp_Image_2026-10-15_at_23.36.04_2_1_w0ehos.jpg",
-      "imageAlt": "Divers at San Rafaelito, La Paz",
-      "href": "/en/landing/dive-the-sea-of-cortez-with-monik-saab/"
-    },
-    {
-      "name": "One Night at Anchor",
-      "leader": "Monik Saab",
-      "discipline": "Diving",
-      "dates": "Tuesday, November 24 → Wednesday, November 25 · 1 night · 2 dives",
-      "boat": "Beneteau Sense 55 sailboat",
-      "price": "8,500 USD · whole boat",
-      "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/WhatsApp_Image_2026-10-15_at_23.35.41_1_mpim1h.jpg",
-      "imageAlt": "The Beneteau Sense 55 at anchor off Espíritu Santo",
-      "href": "/en/landing/dive-the-sea-of-cortez-with-monik-saab/"
-    },
-    {
-      "name": "Thanksgiving at Anchor",
-      "leader": "Sergio Torres",
-      "discipline": "Spearfishing and freediving",
-      "dates": "Thursday, November 26 → Sunday, November 29 · 3 nights",
-      "boat": "Beneteau Sense 55 sailboat",
-      "price": "14,500 USD, whole boat",
-      "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ERE_-_People_-_Expedition_Leader_-_Sergio_Torres_Canei_-_Underwater_con_peces_2_tcxyyq.jpg",
-      "imageAlt": "Sergio Torres, Eagle Ray Expedition Leader, freediving with fish",
-      "href": "/en/landing/sergio-torres-thanksgiving/"
-    },
-    {
-      "name": "Thanksgiving Dive Expedition",
-      "leader": "Monik Saab",
-      "discipline": "Diving",
-      "dates": "Thursday, November 26 → Sunday, November 29 · 3 nights",
-      "boat": "Beneteau Sense 55 sailboat",
-      "price": "14,500 USD · whole boat, diving included",
-      "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/francisco-jesus-navarro-hernandez-dtCTfjTEOgg-unsplash_fjaajg.jpg",
-      "imageAlt": "Divers in thanksgiving in La paz",
-      "href": "/en/landing/dive-the-sea-of-cortez-with-monik-saab/"
-    },
-    {
-      "name": "Kayak Baja with Andrea",
-      "leader": "Andrea",
-      "discipline": "Kayaking",
-      "dates": "Open dates from November 10 · 3 nights",
-      "boat": "Lagoon 450 catamaran",
-      "price": "From $21,000 for the whole boat",
-      "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ERE_-_People_-_Expedition_Leader_-_Andrea_Gutiérrez_-_on_boat_1_ejshzv.jpg",
-      "imageAlt": "Andrea, Eagle Ray Expedition Leader",
-      "href": "/en/landing/kayak-baja-with-andrea/"
-    }
-  ],
+  "upcomingEditions": [],
   "aboardTitle": "What's aboard, on every expedition",
   "aboardOnTitle": "On board",
   "aboardOn": [

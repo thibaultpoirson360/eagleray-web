@@ -10,7 +10,7 @@
     "label": "Planifiez votre voyage",
     "href": "/fr/customize-your-expedition/"
   },
-  "specialLinkLabel": "Éditions spéciales en novembre : Sergio Torres et Monik Saab",
+  "specialLinkLabel": "",
   "introTitle": "L'équipage observe le groupe, pas le programme.",
   "intro": "Nous construisons des voyages privés à la voile autour de votre groupe, et non l'inverse. Vous choisissez qui vient. Notre équipe mène le bateau, veille à la sécurité de chacun et lit la journée pour pouvoir la changer quand quelque chose en vaut la peine.",
   "expeditionsLabel": "À vos dates · choisissez votre rythme",
@@ -56,27 +56,13 @@
       "href": "/fr/ad-hoc-expedition/"
     },
     {
-      "name": "Thanksgiving avec Sergio Torres",
-      "group": "special",
-      "builtAround": "Pensé pour : la pêche sous-marine et l'apnée",
-      "otherSide": "Pas dans l'eau ce jour-là ? Restez sur le pont.",
-      "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ERE_-_People_-_Expedition_Leader_-_Sergio_Torres_Canei_-_Underwater_con_peces_2_tcxyyq.jpg",
-      "imageAlt": "Sergio Torres, chef d'expédition d'Eagle Ray, en apnée parmi les poissons",
-      "badge": "Dates limitées · 22 au 29 nov.",
-      "facts": "2 départs · 3 nuits chacun",
-      "priceNote": "À partir de 4 000 USD · bateau entier",
-      "description": "Pêche sous-marine, apnée et journées en mer avec vos proches. Deux départs à la voile en novembre, de 3 nuits chacun.",
-      "homeOrder": 2,
-      "href": "/fr/landing/sergio-torres-thanksgiving/"
-    },
-    {
       "name": "Plongez et naviguez avec Monik Saab",
       "group": "special",
       "builtAround": "Pensé pour : la plongée",
       "otherSide": "Vous ne plongez pas ? Essayez une session guidée ou restez sur le pont.",
       "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ERE_-_People_-_Expedition_Leader_-_Monike_Saab_-_Squba_-_Collage_x_website_enjdxi.png",
       "imageAlt": "Monik Saab, cheffe d'expédition chez Eagle Ray, en plongée à La Paz",
-      "badge": "Dates limitées · novembre 2026",
+      "badge": "Dates ouvertes en décembre",
       "facts": "3 départs · 1 jour, 3 nuits ou 5 nuits",
       "priceNote": "À partir de 5 500 USD · bateau entier",
       "description": "Une journée, une nuit au mouillage ou le week-end de Thanksgiving au large d'Espíritu Santo. Monik dirige les plongées, avec tout le matériel à bord.",
@@ -90,7 +76,7 @@
       "otherSide": "Vous ne pagayez pas ? Faites du snorkeling avec l'équipage ou restez sur le pont.",
       "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Andrea_Gutierrez_omh70q.png",
       "imageAlt": "Andrea, cheffe d'expédition Eagle Ray",
-      "badge": "Dates ouvertes · à partir du 10 novembre",
+      "badge": "Dates ouvertes en décembre",
       "facts": "3 nuits · jusqu'à 6 invités",
       "priceNote": "À partir de 21 000 USD · bateau entier",
       "description": "Trois nuits autour d'Espíritu Santo. Le bateau est votre maison, le kayak est votre façon d'explorer. Aucune expérience du kayak n'est nécessaire.",
@@ -183,9 +169,9 @@
       "contactMessage": "J'aimerais avoir plus d'informations sur la manière d'intégrer le kayak à mon expédition."
     }
   ],
-  "waysSpecialTitle": "Éditions spéciales",
-  "waysSpecialText": "Des dates fixes, construites autour de l'un de nos chefs d'expédition et de ce qu'il ou elle connaît le mieux : plongée, apnée, kayak, kitesurf. Vous amenez vos proches, ils apportent la mer qu'ils connaissent.",
-  "waysSpecialButton": "Voir les prochaines dates",
+  "waysSpecialTitle": "",
+  "waysSpecialText": "",
+  "waysSpecialButton": "",
   "waysDatesTitle": "À vos dates",
   "waysDatesText": "Votre groupe, vos dates, votre rythme. 3, 5 ou 7 nuits autour d'Espíritu Santo, tranquilles ou actives, organisées selon ce que votre groupe veut faire.",
   "waysDatesNote": "À partir de 700 $ par invité, par nuit.",
@@ -200,74 +186,7 @@
     "label": "Voir toutes les expéditions",
     "href": "/fr/sail-with-us/"
   },
-  "upcomingEditions": [
-    {
-      "name": "Cabines ouvertes",
-      "leader": "Sergio Torres",
-      "discipline": "Pêche sous-marine et apnée",
-      "dates": "Dimanche 22 novembre → mercredi 25 novembre · 3 nuits",
-      "boat": "Catamaran Lagoon 450F",
-      "price": "À partir de 4 000 USD, cabine individuelle",
-      "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ERE_-_People_-_Expedition_Leader_-_Sergio_Torres_Canei_-_Underwater_con_peces_2_tcxyyq.jpg",
-      "imageAlt": "Sergio Torres, chef d'expédition d'Eagle Ray, en apnée parmi les poissons",
-      "href": "/fr/landing/sergio-torres-thanksgiving/"
-    },
-    {
-      "name": "Journée plongée",
-      "leader": "Monik Saab",
-      "discipline": "Plongée",
-      "dates": "Lundi 23 novembre · sortie à la journée · 1 plongée",
-      "boat": "Voilier Beneteau Sense 55",
-      "price": "5 500 USD · bateau entier",
-      "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/WhatsApp_Image_2026-10-15_at_23.36.04_2_1_w0ehos.jpg",
-      "imageAlt": "Plongeurs à San Rafaelito, La Paz",
-      "href": "/fr/landing/dive-the-sea-of-cortez-with-monik-saab/"
-    },
-    {
-      "name": "Une nuit au mouillage",
-      "leader": "Monik Saab",
-      "discipline": "Plongée",
-      "dates": "Mardi 24 novembre → mercredi 25 novembre · 1 nuit · 2 plongées",
-      "boat": "Voilier Beneteau Sense 55",
-      "price": "8 500 USD · bateau entier",
-      "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/WhatsApp_Image_2026-10-15_at_23.35.41_1_mpim1h.jpg",
-      "imageAlt": "Le Beneteau Sense 55 au mouillage au large d'Espíritu Santo",
-      "href": "/fr/landing/dive-the-sea-of-cortez-with-monik-saab/"
-    },
-    {
-      "name": "Thanksgiving au mouillage",
-      "leader": "Sergio Torres",
-      "discipline": "Pêche sous-marine et apnée",
-      "dates": "Jeudi 26 novembre → dimanche 29 novembre · 3 nuits",
-      "boat": "Voilier Beneteau Sense 55",
-      "price": "14 500 USD, bateau entier",
-      "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ERE_-_People_-_Expedition_Leader_-_Sergio_Torres_Canei_-_Underwater_con_peces_2_tcxyyq.jpg",
-      "imageAlt": "Sergio Torres, chef d'expédition d'Eagle Ray, en apnée parmi les poissons",
-      "href": "/fr/landing/sergio-torres-thanksgiving/"
-    },
-    {
-      "name": "Expédition plongée Thanksgiving",
-      "leader": "Monik Saab",
-      "discipline": "Plongée",
-      "dates": "Jeudi 26 novembre → dimanche 29 novembre · 3 nuits",
-      "boat": "Voilier Beneteau Sense 55",
-      "price": "14 500 USD · bateau entier, plongée incluse",
-      "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/francisco-jesus-navarro-hernandez-dtCTfjTEOgg-unsplash_fjaajg.jpg",
-      "imageAlt": "Plongeurs à Thanksgiving à La Paz",
-      "href": "/fr/landing/dive-the-sea-of-cortez-with-monik-saab/"
-    },
-    {
-      "name": "Kayak Baja avec Andrea",
-      "leader": "Andrea",
-      "discipline": "Kayak",
-      "dates": "Dates ouvertes à partir du 10 novembre · 3 nuits",
-      "boat": "Catamaran Lagoon 450",
-      "price": "À partir de 21 000 $ pour tout le bateau",
-      "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ERE_-_People_-_Expedition_Leader_-_Andrea_Gutiérrez_-_on_boat_1_ejshzv.jpg",
-      "imageAlt": "Andrea, cheffe d'expédition Eagle Ray",
-      "href": "/fr/landing/kayak-baja-with-andrea/"
-    }
-  ],
+  "upcomingEditions": [],
   "aboardTitle": "Ce qu'il y a à bord, sur chaque expédition",
   "aboardOnTitle": "À bord",
   "aboardOn": [
