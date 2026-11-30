@@ -186,7 +186,30 @@
     "label": "Voir toutes les expéditions",
     "href": "/fr/sail-with-us/"
   },
-  "upcomingEditions": [],
+  "upcomingEditions": [
+    {
+      "name": "Journée plongée",
+      "leader": "Monik Saab",
+      "discipline": "Plongée",
+      "dates": "Lundi 23 novembre · sortie à la journée · 1 plongée",
+      "boat": "Voilier Beneteau Sense 55",
+      "price": "5 500 USD · bateau entier",
+      "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/WhatsApp_Image_2026-10-15_at_23.36.04_2_1_w0ehos.jpg",
+      "imageAlt": "Plongeurs à San Rafaelito, La Paz",
+      "href": "/fr/landing/dive-the-sea-of-cortez-with-monik-saab/"
+    },
+    {
+      "name": "Une nuit au mouillage",
+      "leader": "Monik Saab",
+      "discipline": "Plongée",
+      "dates": "Mardi 24 novembre → mercredi 25 novembre · 1 nuit · 2 plongées",
+      "boat": "Voilier Beneteau Sense 55",
+      "price": "8 500 USD · bateau entier",
+      "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/WhatsApp_Image_2026-10-15_at_23.35.41_1_mpim1h.jpg",
+      "imageAlt": "Le Beneteau Sense 55 au mouillage au large d'Espíritu Santo",
+      "href": "/fr/landing/dive-the-sea-of-cortez-with-monik-saab/"
+    }
+  ],
   "aboardTitle": "Ce qu'il y a à bord, sur chaque expédition",
   "aboardOnTitle": "À bord",
   "aboardOn": [

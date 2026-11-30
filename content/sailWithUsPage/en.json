@@ -186,7 +186,30 @@
     "label": "See all expeditions",
     "href": "/en/sail-with-us/"
   },
-  "upcomingEditions": [],
+  "upcomingEditions": [
+    {
+      "name": "Dive Day",
+      "leader": "Monik Saab",
+      "discipline": "Diving",
+      "dates": "Monday, November 23 · day trip · 1 dive",
+      "boat": "Beneteau Sense 55 sailboat",
+      "price": "5,500 USD · whole boat",
+      "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/WhatsApp_Image_2026-10-15_at_23.36.04_2_1_w0ehos.jpg",
+      "imageAlt": "Divers at San Rafaelito, La Paz",
+      "href": "/en/landing/dive-the-sea-of-cortez-with-monik-saab/"
+    },
+    {
+      "name": "One Night at Anchor",
+      "leader": "Monik Saab",
+      "discipline": "Diving",
+      "dates": "Tuesday, November 24 → Wednesday, November 25 · 1 night · 2 dives",
+      "boat": "Beneteau Sense 55 sailboat",
+      "price": "8,500 USD · whole boat",
+      "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/WhatsApp_Image_2026-10-15_at_23.35.41_1_mpim1h.jpg",
+      "imageAlt": "The Beneteau Sense 55 at anchor off Espíritu Santo",
+      "href": "/en/landing/dive-the-sea-of-cortez-with-monik-saab/"
+    }
+  ],
   "aboardTitle": "What's aboard, on every expedition",
   "aboardOnTitle": "On board",
   "aboardOn": [

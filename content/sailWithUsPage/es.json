@@ -186,7 +186,30 @@
     "label": "Ver todas las expediciones",
     "href": "/es/sail-with-us/"
   },
-  "upcomingEditions": [],
+  "upcomingEditions": [
+    {
+      "name": "Día de buceo",
+      "leader": "Monik Saab",
+      "discipline": "Buceo",
+      "dates": "Lunes 23 de noviembre · salida de un día · 1 inmersión",
+      "boat": "Velero Beneteau Sense 55",
+      "price": "5,500 USD · barco completo",
+      "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/WhatsApp_Image_2026-10-15_at_23.36.04_2_1_w0ehos.jpg",
+      "imageAlt": "Buzos en San Rafaelito, La Paz",
+      "href": "/es/landing/dive-the-sea-of-cortez-with-monik-saab/"
+    },
+    {
+      "name": "Una noche al ancla",
+      "leader": "Monik Saab",
+      "discipline": "Buceo",
+      "dates": "Martes 24 de noviembre → miércoles 25 de noviembre · 1 noche · 2 inmersiones",
+      "boat": "Velero Beneteau Sense 55",
+      "price": "8,500 USD · barco completo",
+      "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/WhatsApp_Image_2026-10-15_at_23.35.41_1_mpim1h.jpg",
+      "imageAlt": "El Beneteau Sense 55 al ancla frente a Espíritu Santo",
+      "href": "/es/landing/dive-the-sea-of-cortez-with-monik-saab/"
+    }
+  ],
   "aboardTitle": "Qué hay a bordo, en cada expedición",
   "aboardOnTitle": "A bordo",
   "aboardOn": [
