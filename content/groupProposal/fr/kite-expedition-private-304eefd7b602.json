@@ -1,0 +1,559 @@
+{
+  "compact": true,
+  "slim": true,
+  "airy": false,
+  "order": [
+    "brief",
+    "about",
+    "trips",
+    "boats",
+    "kite",
+    "itinerary",
+    "food",
+    "crew",
+    "season",
+    "aboard",
+    "pricing",
+    "video",
+    "closing"
+  ],
+  "title": "Expédition kite, proposition privée (couple, avec Lou)",
+  "hero": {
+    "video": "",
+    "image": "/assets/proposals/kite/hero-kite.webp",
+    "imageAlt": "Un kitesurfeur dans les airs sous un doux ciel de soirée, les lignes du kite montant hors du cadre",
+    "note": "Proposition privée",
+    "title": "Construite autour du vent",
+    "subtitle": "Vous deux, un bateau privé et la saison de kite en Basse-Californie du Sud.",
+    "button": {
+      "label": "Découvrir le bateau",
+      "href": "#boat"
+    }
+  },
+  "notice": {
+    "availability": "Dates ouvertes, de décembre à avril",
+    "expires": "Valable jusqu'au 31 décembre 2026"
+  },
+  "brief": {
+    "title": "Votre voyage en un coup d'œil",
+    "text": "Une expédition privée dans la mer de Cortez, construite autour du vent. Le kite est au centre du voyage : les meilleures fenêtres de vent passent en premier, et la navigation, la baignade, les repas et le repos s'organisent autour.\n\nPendant qu'elle navigue avec Lou, il peut partir sur son wing. Eagle Ray Expeditions apporte le bateau, l'équipage, la cuisine et la logistique : la seule chose que vous planifiez, c'est le moment d'entrer dans l'eau.",
+    "sideFacts": true,
+    "facts": [
+      {
+        "icon": "calendar",
+        "text": "Dates ouvertes pendant la saison de kite, de décembre à avril"
+      },
+      {
+        "icon": "people",
+        "text": "2 invités sur un bateau privé"
+      },
+      {
+        "icon": "people",
+        "text": "Capitaine, chef et Lou comme chef d'expédition"
+      },
+      {
+        "icon": "wind",
+        "text": "Matériel de kite pour elle inclus, son matériel de wing est le bienvenu à bord"
+      },
+      {
+        "icon": "pin",
+        "text": "Accueil à l'aéroport et transfert privé inclus"
+      }
+    ]
+  },
+  "about": {
+    "eyebrow": "Votre chef d'expédition",
+    "title": "La Ventana avec Lou",
+    "text": "Ce sera une autre façon de pratiquer le kite. Au lieu d'une session sur la plage et du reste de la journée ailleurs, nous le vivrons sur l'eau : du kite avec le vent et, entre deux, de la bonne cuisine, des baignades, du paddle, et des couchers et levers de soleil depuis le bateau.\n\nDites adieu à la course du quotidien. À bord, il n'y a rien à organiser et nulle part où être : l'équipage d'Eagle Ray Expeditions s'occupe du bateau, de la cuisine et de la logistique, et vous n'avez qu'à être là, présente, avec la mer et le vent.\n\nJe serai avec vous tout le temps, comme pendant vos cours, avec beaucoup plus d'eau autour de nous.",
+    "quote": "",
+    "photoBelowTitle": true,
+    "image": "/assets/img/crew-lou.jpeg",
+    "imageAlt": "Lou, chef d'expédition et moniteur de kite chez Eagle Ray Expeditions"
+  },
+  "trips": {
+    "title": "Deux façons de le faire",
+    "items": [
+      {
+        "tag": "",
+        "name": "3 nuits / 4 jours",
+        "text": "Une courte escapade privée autour du vent : quatre jours sur l'eau, avec des sessions de kite chaque fois que le vent le permet."
+      },
+      {
+        "tag": "Le choix de Lou",
+        "name": "5 nuits / 6 jours",
+        "text": "Plus de jours pour attendre le meilleur vent et en profiter. Cela laisse aussi la place à une journée plus longue vers l'île Cerralvo, si les conditions et Lou sont d'accord."
+      }
+    ],
+    "note": "Vous voulez plus ou moins de nuits ? Demandez-nous."
+  },
+  "kite": {
+    "eyebrow": "Kite et wing",
+    "title": "Kite et wing",
+    "text": "Le matériel de kite pour elle est inclus.\n\nSelon le jour, on décolle depuis le bateau ou depuis la plage, toujours en fonction du vent.",
+    "items": [
+      "Son matériel : kite, planche, harnais, combinaison, casque ou gilet d'impact",
+      "Départ : depuis le bateau ou la plage, selon le jour",
+      "Sur l'eau : assistance avec l'annexe",
+      "Spots : Espíritu Santo et La Ventana, selon le vent"
+    ],
+    "photos": [
+      {
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Kitesurf_prwle6.jpg",
+        "alt": "Elle navigue avec un kite sur une eau turquoise, le kite très haut",
+        "caption": ""
+      }
+    ]
+  },
+  "season": {
+    "eyebrow": "Saison",
+    "title": "Le vent en saison",
+    "text": "La saison va de novembre à mars. Le vent vient du nord et du nord-ouest et, autour de La Ventana, il a tendance à se lever vers midi et à durer jusqu'en fin d'après-midi.\n\nLes guides de spots situent la plage habituelle entre 10 et 25 nœuds, avec des jours plus forts quand le vent du nord (El Norte) souffle, entre 20 et 30 nœuds.",
+    "sideImage": {
+      "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/IMG_4661_pxxrl9.jpg",
+      "alt": "Lou, chef d'expédition Eagle Ray, en kite à La Ventana"
+    },
+    "chart": {
+      "title": "Vent typique à La Ventana",
+      "unit": "nœuds",
+      "emptyLabel": "[Lou : ajouter la plage]",
+      "months": [
+        {
+          "month": "Saison",
+          "low": 10,
+          "high": 25
+        },
+        {
+          "month": "Jours d'El Norte",
+          "low": 20,
+          "high": 30
+        }
+      ],
+      "note": "Plages telles que publiées dans les guides publics de spots de kite et les prévisions de vent."
+    }
+  },
+  "itinerary": {
+    "eyebrow": "Le vent décide",
+    "title": "Jour par jour",
+    "intro": "Un exemple de la façon dont six jours peuvent se dérouler. Le capitaine et Lou choisissent chaque jour le mouillage et le spot selon le vent et l'état de la mer : lisez ceci comme un rythme, pas comme un itinéraire fixe.\n\nLe voyage de 3 nuits suit le même rythme sur quatre jours.",
+    "days": [
+      {
+        "label": "Jour 1",
+        "title": "La Paz → premier mouillage à Espíritu Santo",
+        "moments": [
+          {
+            "time": "Programme",
+            "text": "Accueil à l'aéroport et transfert privé jusqu'à la marina. Bienvenue à bord, et une courte discussion avec Lou sur les prévisions de vent de la semaine."
+          },
+          {
+            "time": "Sur l'eau",
+            "text": "Une courte navigation jusqu'au premier mouillage. Si le vent se lève l'après-midi, sa première session."
+          }
+        ]
+      },
+      {
+        "label": "Jour 2",
+        "title": "Espíritu Santo, de mouillage en mouillage",
+        "moments": [
+          {
+            "time": "Programme",
+            "text": "Kite dans la meilleure fenêtre de vent de la journée, avec l'annexe sur l'eau. Snorkeling, paddle et kayak depuis le bateau entre deux sessions."
+          },
+          {
+            "time": "Si le vent tombe",
+            "text": "Un long déjeuner au mouillage et une navigation jusqu'à la baie suivante."
+          }
+        ]
+      },
+      {
+        "label": "Jour 3",
+        "title": "Vers La Ventana, si le vent y invite",
+        "moments": [
+          {
+            "time": "Programme",
+            "text": "La Ventana est l'un des spots possibles. Le vent y a tendance à se lever dans l'après-midi, nous calons donc la traversée en conséquence."
+          },
+          {
+            "time": "Si le vent tombe",
+            "text": "Nous restons dans les îles et nous naviguons un autre jour."
+          }
+        ]
+      },
+      {
+        "label": "Jour 4",
+        "title": "Autour de La Ventana ou retour dans les îles",
+        "moments": [
+          {
+            "time": "Programme",
+            "text": "Une deuxième journée de navigation. Lou la coache sur l'eau, et vous naviguez tous les deux."
+          },
+          {
+            "time": "Si le vent tombe",
+            "text": "Une journée de repos : snorkeling, paddle et un déjeuner tranquille."
+          }
+        ]
+      },
+      {
+        "label": "Jour 5",
+        "title": "Une journée plus longue vers l'île Cerralvo",
+        "moments": [
+          {
+            "time": "Programme",
+            "text": "Une possibilité sur le voyage de 5 nuits, seulement si les conditions et Lou sont d'accord. Ce n'est pas une activité fixe."
+          },
+          {
+            "time": "Si les conditions disent non",
+            "text": "Un jour de plus de navigation sur le meilleur spot de la semaine."
+          }
+        ]
+      },
+      {
+        "label": "Jour 6",
+        "title": "Retour à La Paz",
+        "moments": [
+          {
+            "time": "Programme",
+            "text": "Petit-déjeuner au mouillage, une dernière baignade, puis retour en voilier vers La Paz. Débarquement à la marina et transfert privé jusqu'à l'aéroport."
+          }
+        ]
+      }
+    ]
+  },
+  "boats": {
+    "title": "Le bateau",
+    "choose": "Choisissez un bateau",
+    "pricingTitle": "Prix et comment réserver",
+    "pricingText": "Les prix sont pour le bateau entier et pour vous deux, en dollars américains. Ils sont valables pour la saison de kite, de décembre à avril. Dates de Noël, du Nouvel An et de la Semaine sainte sur demande.",
+    "priceButtonLabel": "Réserver cette option sur WhatsApp",
+    "options": [
+      {
+        "tag": "Option principale",
+        "name": "Lagoon 450F",
+        "intro": "Un catamaran de 45 pieds avec quatre cabines doubles et quatre salles de bain, construit en 2018 et remis à neuf en 2024.\n\nPourquoi un catamaran convient au kite : un large pont pour gréer, un bateau stable au mouillage et la possibilité de mouiller près de la côte. Le flybridge, le ponton gonflable et l'annexe facilitent l'entrée et la sortie de l'eau.\n\nCe bateau ou un bateau similaire, sous réserve de disponibilité à vos dates.",
+        "gallery": [
+          {
+            "image": "/assets/img/boats/lagoon-450-2018-01.webp",
+            "alt": "Catamaran Lagoon 450F",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/lagoon-450-2018-02.webp",
+            "alt": "Catamaran Lagoon 450F",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/lagoon-450-2018-03.webp",
+            "alt": "Catamaran Lagoon 450F",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/lagoon-450-2018-video-01.webp",
+            "alt": "Catamaran Lagoon 450F",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/lagoon-450-2018-04.webp",
+            "alt": "Catamaran Lagoon 450F",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/lagoon-450-2018-05.webp",
+            "alt": "Catamaran Lagoon 450F",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/lagoon-450-2018-06.webp",
+            "alt": "Catamaran Lagoon 450F",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/lagoon-450-2018-07.webp",
+            "alt": "Catamaran Lagoon 450F",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/lagoon-450-2018-08.webp",
+            "alt": "Catamaran Lagoon 450F",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/lagoon-450-2018-09.webp",
+            "alt": "Catamaran Lagoon 450F",
+            "caption": ""
+          }
+        ],
+        "specs": "Lagoon 450F · 4 cabines · 4 salles de bain",
+        "features": [
+          "Climatisation dans chaque cabine et dans le carré",
+          "Wifi Starlink à bord",
+          "Groupe électrogène",
+          "Dessalinisateur (eau douce produite à bord)",
+          "Flybridge",
+          "Hamac et ponton gonflable",
+          "Barbecue extérieur et douche extérieure",
+          "Kayak double et 2 paddles",
+          "Matériel de snorkeling et cannes à pêche",
+          "Annexe"
+        ],
+        "prices": [
+          {
+            "label": "3 nuits / 4 jours",
+            "total": "21 000 USD au total",
+            "perPerson": "10 500 USD par personne (2 invités)",
+            "message": "Bonjour, nous aimerions réserver le Lagoon 450F, 3 nuits / 4 jours, pour l'expédition kite."
+          },
+          {
+            "label": "5 nuits / 6 jours · Le choix de Lou",
+            "total": "31 600 USD au total",
+            "perPerson": "15 800 USD par personne (2 invités)",
+            "message": "Bonjour, nous aimerions réserver le Lagoon 450F, 5 nuits / 6 jours, pour l'expédition kite."
+          }
+        ]
+      },
+      {
+        "tag": "Alternative",
+        "name": "Beneteau Sense 55",
+        "intro": "Un monocoque à voile de 55 pieds, pour ceux qui veulent sentir le bateau gîter sous voiles. C'est aussi l'option au prix le plus bas.\n\nLa table du cockpit accueille dix personnes : le déjeuner au mouillage se prend donc dehors, et la plateforme de bain descend jusqu'à la ligne de flottaison. Sous le pont : trois suites et trois salles de bain.\n\nCe bateau ou un bateau similaire, sous réserve de disponibilité à vos dates.",
+        "gallery": [
+          {
+            "image": "/assets/img/boats/beneteau-sense-55-08.webp",
+            "alt": "Monocoque à voile Beneteau Sense 55",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/beneteau-sense-55-12.webp",
+            "alt": "Monocoque à voile Beneteau Sense 55",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/beneteau-sense-55-01.webp",
+            "alt": "Monocoque à voile Beneteau Sense 55",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/beneteau-sense-55-02.webp",
+            "alt": "Monocoque à voile Beneteau Sense 55",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/beneteau-sense-55-03.webp",
+            "alt": "Monocoque à voile Beneteau Sense 55",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/beneteau-sense-55-04.webp",
+            "alt": "Monocoque à voile Beneteau Sense 55",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/beneteau-sense-55-05.webp",
+            "alt": "Monocoque à voile Beneteau Sense 55",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/beneteau-sense-55-06.webp",
+            "alt": "Monocoque à voile Beneteau Sense 55",
+            "caption": ""
+          }
+        ],
+        "specs": "Beneteau Sense 55 · 3 suites · 3 salles de bain",
+        "features": [
+          "Monocoque à voile de 55 pieds",
+          "3 suites, 3 salles de bain",
+          "Table de cockpit pour 10",
+          "Plateforme de bain hydraulique",
+          "Voiles de performance"
+        ],
+        "prices": [
+          {
+            "label": "3 nuits / 4 jours",
+            "total": "13 900 USD au total",
+            "perPerson": "6 950 USD par personne (2 invités)",
+            "message": "Bonjour, nous aimerions réserver le Beneteau Sense 55, 3 nuits / 4 jours, pour l'expédition kite."
+          },
+          {
+            "label": "5 nuits / 6 jours · Le choix de Lou",
+            "total": "20 400 USD au total",
+            "perPerson": "10 200 USD par personne (2 invités)",
+            "message": "Bonjour, nous aimerions réserver le Beneteau Sense 55, 5 nuits / 6 jours, pour l'expédition kite."
+          }
+        ]
+      }
+    ]
+  },
+  "book": {
+    "title": "Comment réserver",
+    "text": "Quelques conditions simples :",
+    "terms": [
+      "Pour confirmer : 30 % du total.",
+      "Solde : 70 % avant les 30 jours précédant le départ.",
+      "Cadeau : si vous réservez avec un acompte avant le 31 décembre 2026, nous ajoutons une sélection de vins d'une valeur de 300 USD."
+    ]
+  },
+  "food": {
+    "title": "Ce qui est cuisiné à bord",
+    "text": "Trois repas par jour, cuisinés à bord par votre chef : petit-déjeuner, déjeuner et dîner. Les repas s'adaptent au vent : le déjeuner peut donc attendre si le meilleur vent est à midi.",
+    "meals": [
+      {
+        "name": "Petit-déjeuner",
+        "time": "Sur le pont",
+        "text": "Des fruits frais et quelque chose de chaud, avant que la journée ne commence.",
+        "photos": [
+          {
+            "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Fruta_desayuno_k3nllj.jpg",
+            "alt": "Fruits du petit-déjeuner",
+            "caption": ""
+          },
+          {
+            "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Pan_frances_qb1pqk.jpg",
+            "alt": "Pain perdu",
+            "caption": ""
+          }
+        ]
+      },
+      {
+        "name": "Déjeuner",
+        "time": "Au mouillage",
+        "text": "Un long déjeuner, de retour à bord après l'eau.",
+        "photos": [
+          {
+            "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Ceviche_y0mwb9.jpg",
+            "alt": "Ceviche",
+            "caption": ""
+          },
+          {
+            "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Lunch_en_el_cat_rvigvo.jpg",
+            "alt": "Sélection de fruits et de fromages",
+            "caption": ""
+          }
+        ]
+      },
+      {
+        "name": "Dîner",
+        "time": "Au coucher du soleil",
+        "text": "Cuisiné à bord, avec des produits locaux et ce que la mer offre cette semaine-là.",
+        "photos": [
+          {
+            "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Sashimi_2_xzj8ih.jpg",
+            "alt": "Sashimi",
+            "caption": ""
+          },
+          {
+            "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Torre_de_atun_s1h0kk.jpg",
+            "alt": "Tour de thon",
+            "caption": ""
+          }
+        ]
+      }
+    ],
+    "buttonTitle": "Personnalisez votre menu",
+    "buttonText": "Avant le départ, nous vous envoyons un menu pour choisir plats et boissons. En cas d'allergies ou de régimes, comme végétarien, végan ou sans gluten, dites-le-nous et nous l'adaptons.",
+    "buttonLabel": "Personnaliser mon menu",
+    "buttonMessage": "Bonjour, nous aimerions personnaliser le menu de notre expédition kite."
+  },
+  "aboard": {
+    "title": "Ce qui est à bord",
+    "text": "Un bateau privé, un capitaine, un chef et Lou, votre chef d'expédition et moniteur de kite certifié IKO.",
+    "onTitle": "À bord",
+    "onBoard": [
+      "Bateau privé, avec capitaine et chef",
+      "Lou comme chef d'expédition et moniteur de kite certifié IKO",
+      "Tous les repas à bord : petit-déjeuner, déjeuner et dîner",
+      "Menus conçus pour vous : végétarien, végan, sans gluten, allergies",
+      "Poisson de la pêche du jour, quand la ligne ramène quelque chose",
+      "Eau, café, thé et boissons non alcoolisées, toute la journée",
+      "Carburant",
+      "Starlink sur le Lagoon 450F",
+      "Matériel de kite pour elle",
+      "Matériel de snorkeling, kayak, paddles et annexe",
+      "Permis des parcs nationaux",
+      "Accueil à l'aéroport et transfert privé"
+    ],
+    "offTitle": "Non inclus",
+    "notOnBoard": [
+      "Vols",
+      "Alcool (apportez le vôtre, ou demandez-nous notre sélection de vins)",
+      "Pourboires de l'équipage (10 % est l'usage)",
+      "Assurance voyage personnelle",
+      "Transferts terrestres jusqu'à La Ventana, si nécessaire [à confirmer]"
+    ]
+  },
+  "crew": {
+    "title": "Votre équipage",
+    "text": "Chaque expédition a un équipage de trois personnes : un capitaine qui connaît bien ces eaux, un chef qui cuisine avec des produits locaux et ce que la mer offre cette semaine-là, et un chef d'expédition qui veille sur le groupe.\n\nNous les choisissons pour leur amour de la mer et pour leur façon de la partager avec les autres. Ils viennent de la voile, de la plongée et de l'hôtellerie (Ritz-Carlton, Four Seasons, Mandarin Oriental).",
+    "sideBySide": true,
+    "explainTitle": "Ce qu'est un chef d'expédition",
+    "explainText": "Un chef d'expédition n'est pas un guide qui suit un script, ni un hôte qui sert à table. C'est la personne d'Eagle Ray Expeditions qui reste avec vous pendant tout le voyage et répond de son déroulement.\n\nIl connaît le groupe, décide avec le capitaine quand nager et quand naviguer, veille sur tout le monde dans l'eau et s'occupe des détails pour que vous n'ayez pas à y penser.\n\nC'est la différence avec la location d'un bateau avec équipage : ici, quelqu'un est responsable de votre expérience, pas seulement de la navigation. Sur ce voyage, cette personne est aussi son coach de kite.",
+    "photos": [
+      {
+        "image": "/assets/img/crew-lou.jpeg",
+        "alt": "Lou, avec Eagle Ray Expeditions",
+        "caption": ""
+      },
+      {
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ERE_-_People_-_Expedition_Leader_-_Sergio_Torres_Canei_-_Pre_inmersión_ctri8p.jpg",
+        "alt": "Sergio, avec Eagle Ray Expeditions",
+        "caption": ""
+      },
+      {
+        "image": "/assets/img/crew/alexis-06.webp",
+        "alt": "Alexis, avec Eagle Ray Expeditions",
+        "caption": ""
+      },
+      {
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Andrea_Gutierrez_omh70q.png",
+        "alt": "Andrea, avec Eagle Ray Expeditions",
+        "caption": ""
+      },
+      {
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ERE_-_Crew_-_Captain_-_Expedition_Leader_-_Juan_Carlos_-_Scuba_whqadz.jpg",
+        "alt": "Juan Carlos, avec Eagle Ray Expeditions",
+        "caption": ""
+      },
+      {
+        "image": "/assets/img/crew-monique.png",
+        "alt": "Monik, avec Eagle Ray Expeditions",
+        "caption": ""
+      },
+      {
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ERE_-_Crew_-_Expedition_Leader_-_Mohamed_Elsdly_Adly_Profile_dosvz1.jpg",
+        "alt": "Adly, avec Eagle Ray Expeditions",
+        "caption": ""
+      },
+      {
+        "image": "/assets/img/founder-thibault.webp",
+        "alt": "Thibault, avec Eagle Ray Expeditions",
+        "caption": ""
+      }
+    ]
+  },
+  "video": {
+    "title": "Voici Eagle Ray Expeditions",
+    "url": "https://www.youtube.com/watch?v=Zk1YfnQ9WE4",
+    "caption": ""
+  },
+  "closing": {
+    "title": "Prêts quand vous l'êtes",
+    "text": "Dites-nous le bateau et l'option, et nous vous envoyons les détails de la réservation le jour même. Les dates sont ouvertes : nous les choisissons avec Lou, en fonction du vent.",
+    "buttonLabel": "Confirmer sur WhatsApp",
+    "message": "Bonjour, nous aimerions parler de l'expédition kite : bateau ___, option ___, dates ___.",
+    "note": "Valable jusqu'au 31 décembre 2026.",
+    "agentLine": "Votre contact : Lou",
+    "contacts": [
+      {
+        "label": "WhatsApp",
+        "value": "+52 55 2741 9922",
+        "href": "https://wa.me/525527419922"
+      },
+      {
+        "label": "E-mail",
+        "value": "hello@eaglerayexpeditions.com",
+        "href": "mailto:hello@eaglerayexpeditions.com"
+      }
+    ]
+  },
+  "legal": "Les prix de cette proposition sont en dollars américains (USD) et valables jusqu'à la date indiquée. Votre bateau et votre équipage sont réservés dès réception de l'acompte. Eagle Ray Expeditions Inc. · Société du Delaware · 131 Continental Dr, Suite 305, Newark, DE 19713, États-Unis · hello@eaglerayexpeditions.com",
+  "footer": {
+    "line1": "Eagle Ray Expeditions · Des aventures océaniques menées par des gens de la mer passionnés",
+    "line2": "hello@eaglerayexpeditions.com · @eaglerayexpeditions"
+  }
+}

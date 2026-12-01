@@ -1,0 +1,247 @@
+{
+  "compact": true,
+  "title": "La saison des baleines bleues en mer",
+  "partner": {
+    "logo": "/assets/proposals/cartografia/cartografia-logo.png",
+    "logoAlt": "Cartografía Travel Boutique"
+  },
+  "hero": {
+    "image": "/assets/proposals/cartografia/dia3-laguna.webp",
+    "imageAlt": "Eaux turquoise peu profondes et sable blanc vus du ciel, dans la mer de Cortez",
+    "note": "Eagle Ray Expeditions × Cartografía Travel Boutique",
+    "title": "La saison des baleines bleues en mer",
+    "subtitle": "Un catamaran privé pour neuf dans la mer de Cortez, février ou mars 2027",
+    "button": {
+      "label": "Découvrir votre bateau",
+      "href": "#boat"
+    }
+  },
+  "brief": {
+    "title": "Votre voyage en un coup d'œil",
+    "facts": [
+      {
+        "icon": "calendar",
+        "text": "[DATES À CONFIRMER, février ou mars 2027]"
+      },
+      {
+        "icon": "clock",
+        "text": "[3 OU 4 NUITS] à bord"
+      },
+      {
+        "icon": "people",
+        "text": "9 invités"
+      },
+      {
+        "icon": "pin",
+        "text": "La Paz, Baja California Sur"
+      }
+    ]
+  },
+  "days": {
+    "title": "Pas d'agenda rigide",
+    "text": "### Jour 1 · Bienvenue à bord\nVotre chef d'expédition vous accueille à l'aéroport de La Paz et vous conduit à la marina, où l'équipage vous attend. Première baignade depuis la poupe et dîner au mouillage.\n\n### Jour 2 · Espíritu Santo\nSnorkeling, kayak et paddle dans les criques d'Espíritu Santo, un parc national protégé. Votre chef d'expédition choisit les endroits qui conviennent au groupe ce jour-là.\n\n### Jour 3 · La baie de La Paz\nEn février et en mars, les requins-baleines se nourrissent près de la côte dans la baie de La Paz. Un long déjeuner sur le pont et un après-midi sans rien de prévu.\n\n### Dernier jour · Retour à La Paz\nPetit-déjeuner au mouillage, une dernière baignade, puis retour en voilier vers La Paz.",
+    "note": "Votre capitaine fixe l'itinéraire chaque jour selon le vent.",
+    "photos": [
+      {
+        "image": "/assets/proposals/cartografia/paz-costa.webp",
+        "alt": "Une crique de roche rouge et de sable sur Espíritu Santo"
+      },
+      {
+        "image": "/assets/proposals/cartografia/paz-lobos.webp",
+        "alt": "Des otaries au repos"
+      }
+    ]
+  },
+  "whales": {
+    "title": "Les baleines bleues de Loreto",
+    "text": "De janvier à mars, des baleines grises, à bosse et bleues arrivent dans les eaux de Basse-Californie du Sud. Les baleines bleues, les plus grands animaux de la Terre, se nourrissent au large de Loreto, au nord de La Paz, le long de la même côte.\n\nNous pouvons ajouter une journée à Loreto avec un guide local pour les chercher, avant ou après votre séjour à bord. Les baleines sont des animaux sauvages : nous les cherchons, mais personne ne peut promettre de les voir.",
+    "photos": [
+      {
+        "image": "",
+        "alt": "",
+        "caption": ""
+      },
+      {
+        "image": "",
+        "alt": "",
+        "caption": ""
+      }
+    ],
+    "internalNote": "À CONFIRMER avec Thibault : format et prix de l'excursion aux baleines bleues à Loreto, et nage avec le requin-baleine (inclus ou en supplément)"
+  },
+  "boats": {
+    "options": [
+      {
+        "name": "Votre bateau · Lagoon 52",
+        "intro": "Un catamaran de 52 pieds avec cinq cabines doubles et une sixième avec lits superposés, six salles de bain et la climatisation dans chaque cabine. Le flybridge est l'endroit où tout le monde se retrouve pour regarder la prochaine île se rapprocher. À l'arrière, un barbecue, une douche extérieure et des kayaks prêts à partir à l'eau.\n\nUne fois que nous saurons qui voyage avec qui, couples, familles ou amis, nous vous enverrons un plan des cabines pour que chacun sache où il dort avant d'arriver.",
+        "gallery": [
+          {
+            "image": "/assets/img/boats/lagoon-52-11.webp",
+            "alt": "Catamaran Lagoon 52",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/lagoon-52-01.webp",
+            "alt": "Catamaran Lagoon 52",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/lagoon-52-02.webp",
+            "alt": "Catamaran Lagoon 52",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/lagoon-52-03.webp",
+            "alt": "Catamaran Lagoon 52",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/lagoon-52-04.webp",
+            "alt": "Catamaran Lagoon 52",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/lagoon-52-05.webp",
+            "alt": "Catamaran Lagoon 52",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/lagoon-52-06.webp",
+            "alt": "Catamaran Lagoon 52",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/lagoon-52-07.webp",
+            "alt": "Catamaran Lagoon 52",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/lagoon-52-08.webp",
+            "alt": "Catamaran Lagoon 52",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/lagoon-52-09.webp",
+            "alt": "Catamaran Lagoon 52",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/lagoon-52-10.webp",
+            "alt": "Catamaran Lagoon 52",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/lagoon-52-12.webp",
+            "alt": "Catamaran Lagoon 52",
+            "caption": ""
+          }
+        ],
+        "specs": "Lagoon 52 · 6 cabines · 6 salles de bain",
+        "prices": [
+          {
+            "label": "Prix du bateau entier",
+            "total": "[PRIX À CONFIRMER]",
+            "perPerson": ""
+          }
+        ],
+        "priceNote": "Prix du bateau entier et du groupe entier."
+      }
+    ]
+  },
+  "food": {
+    "title": "Ce qui mijote à bord",
+    "text": "Votre chef fait les courses à La Paz la veille de l'embarquement et prépare trois repas par jour à bord : petit-déjeuner sur le pont, déjeuner au mouillage, dîner au coucher du soleil. Dites-nous vos allergies ou vos préférences avant le voyage et le menu sera construit autour d'elles.",
+    "photos": [
+      {
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Sashimi_2_xzj8ih.jpg",
+        "alt": "Sashimi",
+        "caption": ""
+      },
+      {
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Torre_de_atun_s1h0kk.jpg",
+        "alt": "Tour de thon",
+        "caption": ""
+      },
+      {
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Ceviche_y0mwb9.jpg",
+        "alt": "Ceviche",
+        "caption": ""
+      },
+      {
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Lunch_en_el_cat_rvigvo.jpg",
+        "alt": "Sélection de fruits et de fromages",
+        "caption": ""
+      },
+      {
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Pan_frances_qb1pqk.jpg",
+        "alt": "Pain perdu",
+        "caption": ""
+      },
+      {
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Fruta_desayuno_k3nllj.jpg",
+        "alt": "Petit-déjeuner",
+        "caption": ""
+      }
+    ]
+  },
+  "aboard": {
+    "title": "Ce qui est à bord",
+    "onTitle": "À bord",
+    "onBoard": [
+      "Capitaine, chef et matelot",
+      "Votre chef d'expédition, avec vous tous les jours",
+      "Tous les repas à bord et les boissons sans alcool",
+      "Carburant, navigation et permis des parcs nationaux",
+      "Wi-Fi, climatisation et dessalinisateur",
+      "Annexe, 2 paddles, kayak double, plateforme gonflable, matériel de snorkeling pour tous",
+      "Barbecue, ombrage pour la plage, chaises et serviettes"
+    ],
+    "offTitle": "Non inclus",
+    "notOnBoard": [
+      "Alcool (apportez le vôtre, ou demandez-nous notre sélection de vins)",
+      "Pourboires de l'équipage (10 % de la valeur du voyage est l'usage)",
+      "Matériel de plongée bouteille ou de kitesurf, et blocs (sur demande, à réserver avant le voyage)"
+    ]
+  },
+  "crew": {
+    "title": "Les personnes qui mènent le bateau",
+    "text": "Le capitaine lit la mer. Le chef cuisine avec ce que la Baja offre cette semaine-là. Le matelot s'occupe de l'annexe et de l'ancre. Et votre chef d'expédition lit le groupe : quand nager, quand naviguer, quand laisser chacun seul avec un café à l'avant.\n\nVous apportez les personnes. Nous nous occupons du reste.",
+    "photos": [
+      {
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ERE_-_People_-_Expedition_Leader_-_Andrea_Gutie%CC%81rrez_-_underwater_2_phmnnn.jpg",
+        "alt": ""
+      },
+      {
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/crew-lou_mnja7l.jpg",
+        "alt": ""
+      }
+    ]
+  },
+  "video": {
+    "title": "Voyez-le par vous-même",
+    "url": "https://youtube.com/playlist?list=PLAFWpllwLfpg&si=751QvS900SbI0wFg"
+  },
+  "book": {
+    "title": "Comment réserver",
+    "text": "Le bateau n'est réservé qu'à réception de l'acompte. Voici les conditions :",
+    "terms": [
+      "Prix par virement bancaire : paiement en USD sur le compte d'Eagle Ray Expeditions US. 50 % à la confirmation et 50 % avant le [DATE À CONFIRMER], ou 100 % à la confirmation.",
+      "Prix par carte : paiement via un lien de paiement sécurisé. 50 % à la confirmation et 50 % avant le [DATE À CONFIRMER], ou 100 % à la confirmation. Les frais de traitement de la carte ne sont pas remboursables.",
+      "Cette proposition est valable [VALIDITÉ À CONFIRMER].",
+      "Annulation : 50 % du montant payé est remboursé pour les annulations avant le [DATE À CONFIRMER]. Après cette date, les paiements ne sont pas remboursables.",
+      "Météo : si les conditions empêchent de quitter le port, nous prolongeons la journée perdue lorsque le planning du bateau le permet. Sinon, nous remboursons 1 600 USD par jour complet perdu.",
+      "Les départs entre le 21 mars et le 4 avril 2027 (Semaine sainte) comportent un supplément.",
+      "Les vols et les nuits d'hôtel avant ou après l'expédition ne sont pas inclus."
+    ]
+  },
+  "closing": {
+    "title": "Prêts quand vous l'êtes",
+    "text": "Dites-nous comment vous souhaitez payer et nous vous envoyons les détails de la réservation le jour même.",
+    "buttonLabel": "Confirmer sur WhatsApp",
+    "message": "Bonjour, nous aimerions confirmer l'expédition de la saison des baleines sur le Lagoon 52, avec un paiement par ___."
+  },
+  "footer": {
+    "line1": "Eagle Ray Expeditions · Des aventures océaniques menées par des gens de la mer passionnés",
+    "line2": "hello@eaglerayexpeditions.com · @eaglerayexpeditions"
+  }
+}

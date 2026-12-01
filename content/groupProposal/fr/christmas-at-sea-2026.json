@@ -1,0 +1,288 @@
+{
+  "title": "Noël en mer 2026",
+  "hero": {
+    "image": "/assets/proposals/christmas-at-sea-2026/dia3-laguna.webp",
+    "imageAlt": "Eaux turquoise peu profondes et sable blanc vus du ciel, dans la mer de Cortez",
+    "note": "Proposition privée préparée pour Jaunt",
+    "title": "Noël en mer",
+    "subtitle": "4 jours et 3 nuits dans la mer de Cortez, du 25 au 28 décembre. Un bateau, deux familles et un équipage qui s'occupe de tout le reste.",
+    "button": {
+      "label": "Découvrir votre bateau",
+      "href": "#boat"
+    }
+  },
+  "brief": {
+    "title": "Ce que vous avez demandé",
+    "text": "Tout le monde sur le même bateau. Quatre chambres aménagées selon la façon dont dorment vos familles : grands-parents, mère et fille, parents et les trois sœurs. Et une arrivée à La Paz avec l'après-midi libre pour la route vers Los Cabos.\n\nVoilà la demande. Voici comment nous la réaliserions.",
+    "facts": [
+      {
+        "icon": "calendar",
+        "text": "25 au 28 déc. · 4 jours, 3 nuits"
+      },
+      {
+        "icon": "people",
+        "text": "9 invités · 2 familles"
+      },
+      {
+        "icon": "pin",
+        "text": "Jour 1, 25 déc. : enregistrement à la marina, 9 h 00"
+      },
+      {
+        "icon": "clock",
+        "text": "Jour 4, 28 déc. : départ, 13 h 00"
+      }
+    ]
+  },
+  "days": {
+    "title": "Quatre jours, pas d'agenda rigide",
+    "text": "Nous quittons La Paz le matin de Noël en direction d'Espíritu Santo, l'île située en face de la ville. L'itinéraire est décidé chaque matin avec le capitaine, selon le vent et la mer.\n\nÀ Los Islotes, à l'extrémité nord de l'île, une colonie d'otaries vit sur les rochers. Les jeunes viennent jouer avec les personnes qui font du snorkeling dans l'eau.\n\nLes baies d'Ensenada Grande et de Caleta Partida sont l'endroit où nous mouillons d'habitude pour la nuit : sable blanc, eau turquoise et personne d'autre alentour après le coucher du soleil.\n\nAu retour, Balandra : une eau peu profonde que l'on traverse à pied, et le rocher en forme de champignon que tout le monde photographie.\n\nEntre les deux : paddles, kayak, snorkeling directement depuis le bateau et longs déjeuners au mouillage.",
+    "note": "Itinéraire final fixé par le capitaine selon la météo et l'état de la mer.",
+    "photos": [
+      {
+        "image": "/assets/proposals/christmas-at-sea-2026/paz-costa.webp",
+        "alt": "Une crique de roche rouge et de sable sur Espíritu Santo"
+      },
+      {
+        "image": "/assets/proposals/christmas-at-sea-2026/paz-lobos.webp",
+        "alt": "Des otaries au repos"
+      }
+    ],
+    "gallery": [
+      {
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Lobos_Marinos_-_baja_california_not_public_bj0qhk.jpg",
+        "alt": "Les otaries de Los Islotes",
+        "caption": "Les otaries de Los Islotes"
+      },
+      {
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ensenada_grande_-_not_public_dkzcnm.jpg",
+        "alt": "Ensenada Grande",
+        "caption": "Ensenada Grande"
+      },
+      {
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/caleta_partida_-_not_public_r7jvgc.jpg",
+        "alt": "Caleta Partida",
+        "caption": "Caleta Partida"
+      },
+      {
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Balandra_nvpwct.avif",
+        "alt": "Balandra",
+        "caption": "Balandra"
+      },
+      {
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/incluye-snorkel_jry4pr.webp",
+        "alt": "Snorkeling",
+        "caption": "Snorkeling"
+      },
+      {
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ERE_-_People_-_Expediton_Leader_-_Monik_Saab_-_Scuba_oawyzg.avif",
+        "alt": "Plongée bouteille",
+        "caption": "Plongée bouteille (en supplément, sur demande)"
+      }
+    ]
+  },
+  "dive": {
+    "title": "Pour ceux qui veulent aller plus profond",
+    "text": "Alexis, votre chef d'expédition, est moniteur de plongée. Toute personne du groupe qui souhaite essayer la plongée bouteille pour la première fois peut faire un baptême avec lui, sans aucune expérience. Les plongeurs certifiés peuvent aussi plonger avec lui. Prévenez-nous avant le voyage pour que nous apportions le matériel.",
+    "activities": [
+      "Plongée bouteille",
+      "Kitesurf",
+      "Sélection de vins"
+    ]
+  },
+  "food": {
+    "title": "Ce qui mijote à bord",
+    "text": "Votre chef fait les courses à La Paz la veille de l'embarquement et prépare trois repas par jour à bord : petit-déjeuner sur le pont, déjeuner au mouillage, dîner au coucher du soleil. Dites-nous vos allergies ou vos préférences avant le voyage et le menu sera construit autour d'elles.",
+    "photos": [
+      {
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Sashimi_2_xzj8ih.jpg",
+        "alt": "Sashimi",
+        "caption": ""
+      },
+      {
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Torre_de_atun_s1h0kk.jpg",
+        "alt": "Tour de thon",
+        "caption": ""
+      },
+      {
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Ceviche_y0mwb9.jpg",
+        "alt": "Ceviche",
+        "caption": ""
+      },
+      {
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Lunch_en_el_cat_rvigvo.jpg",
+        "alt": "Sélection de fruits et de fromages",
+        "caption": ""
+      },
+      {
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Pan_frances_qb1pqk.jpg",
+        "alt": "Pain perdu",
+        "caption": ""
+      },
+      {
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Fruta_desayuno_k3nllj.jpg",
+        "alt": "Petit-déjeuner",
+        "caption": ""
+      }
+    ]
+  },
+  "aboard": {
+    "title": "Ce qui est à bord",
+    "onTitle": "À bord",
+    "onBoard": [
+      "Capitaine, chef et matelot",
+      "Alexis, votre chef d'expédition et moniteur de plongée, avec vous pendant les quatre jours",
+      "Tous les repas à bord et les boissons sans alcool",
+      "Carburant, navigation et permis des parcs nationaux",
+      "Wi-Fi, climatisation et dessalinisateur",
+      "Annexe, 2 paddles, kayak double, plateforme gonflable, matériel de snorkeling pour tous",
+      "Barbecue, ombrage pour la plage, chaises et serviettes"
+    ],
+    "offTitle": "Non inclus",
+    "notOnBoard": [
+      "Alcool (apportez le vôtre, ou demandez-nous notre sélection de vins)",
+      "Pourboires de l'équipage (10 % de la valeur du voyage est l'usage)",
+      "Matériel de plongée bouteille ou de kitesurf, et blocs (sur demande, à réserver avant le voyage)"
+    ]
+  },
+  "crew": {
+    "title": "Les personnes qui mènent le bateau",
+    "text": "Le capitaine lit la mer. Le chef cuisine avec ce que la Baja offre cette semaine-là. Le matelot s'occupe de l'annexe et de l'ancre. Et votre chef d'expédition lit le groupe : quand nager, quand naviguer, quand laisser chacun seul avec un café à l'avant.\n\nVous apportez les personnes. Nous nous occupons du reste.",
+    "leader": {
+      "member": "alexis",
+      "image": "",
+      "imageAlt": "",
+      "name": "Alexis",
+      "role": "Votre chef d'expédition",
+      "facts": [
+        "Moniteur de plongée",
+        "Parle français, anglais et espagnol",
+        "Expérience dans l'hôtellerie"
+      ],
+      "text": "Alexis a grandi au Chili et a passé des années dans l'hôtellerie de luxe (Ritz-Carlton et Mandarin Oriental) avant que la mer ne devienne son métier. À bord, il lit le groupe : qui veut nager à sept heures, qui veut un café tranquille, qui est prêt à tenter un premier baptême."
+    },
+    "photos": [
+      {
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ERE_-_AUG2026_-_Najida_-_Velero_-_People___Sea_life_-_Foto_-_088_t76wxw.jpg",
+        "alt": ""
+      },
+      {
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ERE_-_People_-_Expedition_Leader_-_Andrea_Gutie%CC%81rrez_-_underwater_2_phmnnn.jpg",
+        "alt": ""
+      },
+      {
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/crew-lou_mnja7l.jpg",
+        "alt": ""
+      }
+    ]
+  },
+  "boats": {
+    "options": [
+      {
+        "name": "Fountaine Pajot Saona 47",
+        "intro": "Un catamaran privé avec cinq cabines, chacune avec sa propre salle de bain. Capitaine, chef, matelot et notre chef d'expédition à bord.",
+        "gallery": [
+          {
+            "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ERE_-_Boat_-_Fountaine_Pajot_Saona_47_-_Catamaran_-_Kaia_-_Kaia_vista_aerea_de_atras_zs2tiq.jpg",
+            "alt": ""
+          },
+          {
+            "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ERE_-_Boat_-_Fountaine_Pajot_Saona_47_-_Catamaran_-_Kaia_-_kaia_layout_hu8bml.png",
+            "alt": ""
+          },
+          {
+            "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Boats/ERE_-_Boat_-_Fountaine_Pajot_Saona_47_-_Catamaran_-_Kaia_-_kaia_RECAMARA_PROA_ESTRIBOR_2_ppmsoo.jpg",
+            "alt": ""
+          },
+          {
+            "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Boats/ERE_-_Boat_-_Fountaine_Pajot_Saona_47_-_Catamaran_-_Kaia_-_Kaia_portada_i887nz.jpg",
+            "alt": ""
+          },
+          {
+            "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Boats/ERE_-_Boat_-_Fountaine_Pajot_Saona_47_-_Catamaran_-_Kaia_-_kaia_sala_ext_h0b5tm.jpg",
+            "alt": ""
+          },
+          {
+            "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Boats/ERE_-_Boat_-_Fountaine_Pajot_Saona_47_-_Catamaran_-_Kaia_-_kaia_camarote_literas_vx2mdj.jpg",
+            "alt": ""
+          },
+          {
+            "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Boats/ERE_-_Boat_-_Fountaine_Pajot_Saona_47_-_Catamaran_-_Kaia_-_Kaia_vista_aerea_de_atras_listn5.jpg",
+            "alt": ""
+          },
+          {
+            "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ERE_-_Boat_-_Fountaine_Pajot_Saona_47_-_Catamaran_-_Kaia_-_Kaia_Baño_ql0oqt.jpg",
+            "alt": "Salle de bain",
+            "caption": ""
+          },
+          {
+            "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ERE_-_Boat_-_Fountaine_Pajot_Saona_47_-_Catamaran_-_Kaia_-_kaia_echadero_proa2_sl00ap.jpg",
+            "alt": "Extérieur",
+            "caption": ""
+          },
+          {
+            "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ERE_-_Boat_-_Fountaine_Pajot_Saona_47_-_Catamaran_-_Kaia_-_Kaia_Comedor_ptynax.jpg",
+            "alt": "Salon extérieur 2",
+            "caption": ""
+          }
+        ],
+        "specs": "2019, remis à neuf en 2026 · 5 cabines · 5 salles de bain",
+        "cabins": [
+          {
+            "who": "Grands-parents",
+            "cabin": "cabine lit queen"
+          },
+          {
+            "who": "Mère et fille",
+            "cabin": "cabine lit queen"
+          },
+          {
+            "who": "Parents",
+            "cabin": "cabine lit queen"
+          },
+          {
+            "who": "Deux sœurs",
+            "cabin": "cabine lit queen"
+          },
+          {
+            "who": "Troisième sœur",
+            "cabin": "cabine avec lits superposés"
+          }
+        ],
+        "prices": [
+          {
+            "label": "Virement bancaire",
+            "total": "22 500 USD au total",
+            "perPerson": "2 500 USD par personne"
+          },
+          {
+            "label": "Paiement par carte",
+            "total": "23 250 USD au total",
+            "perPerson": "2 583 USD par personne"
+          }
+        ],
+        "priceNote": "Prix du bateau entier et du groupe entier, valable 48 heures à compter de la date de cette proposition. Choisissez l'une des deux options de paiement et communiquez-la à notre agent pour recevoir les détails."
+      }
+    ]
+  },
+  "book": {
+    "title": "Comment réserver",
+    "text": "Les dates de Noël partent vite et le bateau n'est réservé qu'à réception de l'acompte. Voici les conditions :",
+    "terms": [
+      "Prix par virement bancaire : paiement en USD sur le compte d'Eagle Ray Expeditions US. 50 % à la confirmation et 50 % avant le 23 novembre, ou 100 % à la confirmation.",
+      "Prix par carte : paiement via un lien de paiement sécurisé. 50 % à la confirmation et 50 % avant le 23 novembre, ou 100 % à la confirmation. Les frais de traitement de la carte ne sont pas remboursables.",
+      "Cette proposition est valable 48 heures.",
+      "Annulation : 50 % du montant payé est remboursé pour les annulations avant le 24 novembre. À partir du 24 novembre, les paiements ne sont pas remboursables.",
+      "Météo : si les conditions empêchent de quitter le port, nous prolongeons la journée perdue lorsque le planning du bateau le permet. Sinon, nous remboursons 1 600 USD par jour complet perdu."
+    ]
+  },
+  "closing": {
+    "title": "Prêts quand vous l'êtes",
+    "text": "Dites-nous comment vous souhaitez payer et nous vous envoyons les détails de la réservation le jour même.",
+    "buttonLabel": "Confirmer sur WhatsApp",
+    "message": "Bonjour, nous aimerions confirmer l'expédition de Noël sur le Fountaine Pajot Saona 47, avec un paiement par ___."
+  },
+  "footer": {
+    "line1": "Eagle Ray Expeditions · Des aventures océaniques menées par des gens de la mer passionnés",
+    "line2": "hello@eaglerayexpeditions.com · @eaglerayexpeditions"
+  }
+}
