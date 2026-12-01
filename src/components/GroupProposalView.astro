@@ -63,7 +63,22 @@ const activityItems = [...sailItems, ...ownItems];
 
 // Crew: the leader's portrait opens the profile pop-up; the crew cards are a slider.
 const crewLabels = crewSection.data.crewSection;
-const leaderMember = crewResult.members.find((m: any) => m._sys.filename === String(crew?.leader?.member ?? "").trim());
+const leaderBase = crewResult.members.find((m: any) => m._sys.filename === String(crew?.leader?.member ?? "").trim());
+// A proposal can word the leader's pop-up its own way (name, introduction, tags, photos); the shared profile in Crew stays as it is.
+const lp = crew?.leader ?? {};
+const keep = (items?: (string | null)[] | null) => (items ?? []).filter((x): x is string => !!x);
+const leaderMember = leaderBase
+  ? {
+      ...leaderBase,
+      ...(lp.profileName ? { name: lp.profileName } : {}),
+      ...(lp.profileAbout ? { about: lp.profileAbout } : {}),
+      ...(keep(lp.profileSkills).length ? { skills: keep(lp.profileSkills) } : {}),
+      ...(lp.profileHistory ? { history: lp.profileHistory } : {}),
+      ...(lp.profileWhy ? { why: lp.profileWhy } : {}),
+      ...(keep(lp.profileImages).length ? { images: keep(lp.profileImages) } : {}),
+      ...(lp.hideYears ? { yearsOfExperience: null } : {}),
+    }
+  : undefined;
 const leaderPhoto = crew?.leader?.image || (leaderMember ? memberPhotos(leaderMember as any)[0]?.src : "");
 const crewMembers = ((crew?.members ?? []) as (string | null)[]).flatMap((name) => crewResult.members.filter((m: any) => m._sys.filename === String(name ?? "").trim()));
 
@@ -412,8 +427,8 @@ const icons: Record<string, string> = {
                 <div>
                   <ul class="space-y-6">
                     {((d.moments ?? []) as any[]).map((m) => (
-                      <li class="grid gap-1 sm:grid-cols-[7.5rem_1fr] sm:gap-6" data-tina-field={tinaField(m)}>
-                        <span class={`${small} pt-1 text-ink/64`}>{m.time}</span>
+                      <li class:list={["grid gap-1 sm:gap-6", m.time && "sm:grid-cols-[7.5rem_1fr]"]} data-tina-field={tinaField(m)}>
+                        {m.time && <span class={`${small} pt-1 text-ink/64`}>{m.time}</span>}
                         <span class="text-[.95rem] leading-[1.7] text-ink/86">{m.text}</span>
                       </li>
                     ))}
@@ -851,7 +866,35 @@ const icons: Record<string, string> = {
       <section class="border-t border-white/15 bg-ink text-white">
         <div class={box}>
           <h2 class={`${h2} text-white`} data-tina-field={tinaField(aboard, "title")}>{aboard.title}</h2>
-          {aboard.text && <p class={`mt-8 max-w-[52ch] ${body} text-white/84`} data-tina-field={tinaField(aboard, "text")}>{aboard.text}</p>}
+          {aboard.text && <div class={`mt-8 max-w-[52ch] space-y-5 ${body} text-white/84`} data-tina-field={tinaField(aboard, "text")}>{paragraphs(aboard.text).map((p) => <p>{p}</p>)}</div>}
+          {((aboard.groups ?? []) as any[]).filter(Boolean).length > 0 ? (
+            <>
+              <div class="mt-16 grid gap-x-24 gap-y-16 md:grid-cols-2" data-tina-field={tinaField(aboard, "groups")}>
+                {((aboard.groups ?? []) as any[]).filter(Boolean).map((g) => (
+                  <div data-tina-field={tinaField(g)}>
+                    <h3 class={`${small} border-t border-white/20 pt-6 pb-7 text-white/70`} data-tina-field={tinaField(g, "title")}>{g.title}</h3>
+                    <ul class="space-y-3 text-[.95rem] leading-[1.7] text-white/90" data-tina-field={tinaField(g, "items")}>
+                      {list(g.items).map((item) => <li>{item}</li>)}
+                    </ul>
+                  </div>
+                ))}
+              </div>
+              {(aboard.extraTitle || aboard.extraText) && (
+                <div class="mt-20 max-w-[56ch] border-t border-white/20 pt-12">
+                  {aboard.extraTitle && <h3 class="text-[clamp(1.3rem,4vw,1.8rem)] leading-tight font-semibold" data-tina-field={tinaField(aboard, "extraTitle")}>{aboard.extraTitle}</h3>}
+                  {aboard.extraText && <div class="mt-6 space-y-4 text-[.95rem] leading-[1.8] text-white/84" data-tina-field={tinaField(aboard, "extraText")}>{paragraphs(aboard.extraText).map((p) => <p>{p}</p>)}</div>}
+                </div>
+              )}
+              {list(aboard.notOnBoard).length > 0 && (
+                <div class="mt-20 max-w-[64ch]">
+                  {aboard.offTitle && <h3 class={`${small} text-white/56`} data-tina-field={tinaField(aboard, "offTitle")}>{aboard.offTitle}</h3>}
+                  <ul class="mt-5 space-y-2 text-[.85rem] leading-[1.7] text-white/60" data-tina-field={tinaField(aboard, "notOnBoard")}>
+                    {list(aboard.notOnBoard).map((item) => <li>{item}</li>)}
+                  </ul>
+                </div>
+              )}
+            </>
+          ) : (
           <div class="mt-16 grid gap-16 md:grid-cols-2 md:gap-24">
             <div>
               {aboard.onTitle && <h3 class={`${small} border-t border-white/20 pt-6 pb-7 text-white/70`} data-tina-field={tinaField(aboard, "onTitle")}>{aboard.onTitle}</h3>}
@@ -866,6 +909,7 @@ const icons: Record<string, string> = {
               </ul>
             </div>
           </div>
+          )}
           <ProposalPhotos photos={aboard.photos} class="mt-20" />
         </div>
       </section>
@@ -910,7 +954,7 @@ const icons: Record<string, string> = {
                     {leaderPhoto && <img src={leaderPhoto} alt={crew.leader.imageAlt ?? ""} loading="lazy" decoding="async" class="absolute inset-0 h-full w-full object-cover object-[50%_20%] transition duration-700 ease-soft group-hover:scale-[1.03]" data-tina-field={tinaField(crew.leader, "image")} />}
                     <span class="absolute bottom-4 left-4 rounded bg-white/92 px-4 py-2 text-[.8rem] font-semibold text-ink">{`${crewLabels.meetLabel ?? "Meet"} ${shortName(leaderMember.name)} →`}</span>
                   </Fragment>
-                  <CrewFullCard member={leaderMember as any} labels={crewLabels as any} compact class="max-h-[92vh]" />
+                  <CrewFullCard member={leaderMember as any} labels={crewLabels as any} compact gallery class="max-h-[92vh]" />
                 </CrewModal>
               ) : crew.leader.image ? (
                 <img src={crew.leader.image} alt={crew.leader.imageAlt ?? ""} loading="lazy" decoding="async" class="aspect-[4/5] w-full rounded-lg object-cover" data-tina-field={tinaField(crew.leader, "image")} />

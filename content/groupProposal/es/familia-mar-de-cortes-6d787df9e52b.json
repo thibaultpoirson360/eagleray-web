@@ -27,7 +27,7 @@
   "hero": {
     "image": "/assets/proposals/familia/hero-ballena.jpg",
     "imageAlt": "La cola de una ballena sale del agua en el Mar de Cortés",
-    "note": "Propuesta privada para su familia",
+    "note": "Una expedición privada, diseñada para su familia",
     "title": "En busca de la ballena azul",
     "subtitle": "Una expedición privada en familia por las islas de Loreto. Cuatro o cinco noches navegando en busca del animal más grande del planeta, entre playas remotas, aguas cristalinas y paisajes extraordinarios del Mar de Cortés.",
     "button": {
@@ -42,7 +42,7 @@
   "brief": {
     "title": "Su viaje, de un vistazo",
     "sideFacts": true,
-    "text": "Una expedición privada en familia por el Parque Nacional Bahía de Loreto, pensada alrededor de un sueño: encontrarse con la ballena azul, el animal más grande del planeta. Son cuatro o cinco noches a bordo de un catamarán privado, con capitán, chef y un Expedition Leader de Eagle Ray, entre islas, playas remotas y vida marina.\n\nLoreto es uno de los lugares del Mar de Cortés donde, en esta época, se observan ballenas azules. Elegimos con cuidado el lugar y la temporada, y el equipo lee el mar cada día. Nadie puede garantizar un encuentro, por eso cada jornada tiene su propio plan, y el viaje vale la pena aunque el gigante azul no aparezca.",
+    "text": "Una familia. Un catamarán privado. Las islas de Loreto y la emoción de descubrir uno de los animales más extraordinarios del planeta.\n\nDurante cuatro o cinco noches, el Mar de Cortés será su hogar. Con un capitán experimentado, un chef privado y un Expedition Leader de Eagle Ray, cada jornada combinará naturaleza, aventura y el placer de disfrutar juntos.\n\nTodo está pensado para que ustedes puedan dedicarse a lo más importante: vivir el viaje.",
     "facts": [
       {
         "icon": "people",
@@ -72,7 +72,7 @@
   },
   "whales": {
     "title": "Fauna del Mar de Cortés",
-    "text": "El Mar de Cortés reúne en invierno a muchas de las especies grandes que lo han hecho conocido. Son animales salvajes y nadie puede garantizar lo que aparece.",
+    "text": "El Mar de Cortés reúne en invierno a muchas de las especies grandes que lo han hecho conocido.",
     "photos": [
       {
         "image": "/assets/img/la-paz/humpback-whale.webp",
@@ -167,48 +167,33 @@
             "caption": ""
           },
           {
-            "image": "/assets/img/boats/lagoon-450-2018-02.webp",
-            "alt": "Catamarán Lagoon 450F",
+            "image": "/assets/proposals/familia/lagoon-450-vista-aerea-fondeado.webp",
+            "alt": "Catamarán Lagoon 450 visto desde arriba, fondeado en aguas turquesa",
             "caption": ""
           },
           {
-            "image": "/assets/img/boats/lagoon-450-2018-03.webp",
-            "alt": "Catamarán Lagoon 450F",
+            "image": "/assets/proposals/familia/lagoon-450-cubierta-popa-mesa.webp",
+            "alt": "Cubierta de popa del Lagoon 450, con mesa de teca y vistas al mar",
             "caption": ""
           },
           {
-            "image": "/assets/img/boats/lagoon-450-2018-video-01.webp",
-            "alt": "Catamarán Lagoon 450F",
+            "image": "/assets/proposals/familia/lagoon-450-cockpit-comedor.webp",
+            "alt": "Zona de comedor exterior y salón del Lagoon 450",
             "caption": ""
           },
           {
-            "image": "/assets/img/boats/lagoon-450-2018-04.webp",
-            "alt": "Catamarán Lagoon 450F",
+            "image": "/assets/proposals/familia/lagoon-450-cabina-doble.webp",
+            "alt": "Cabina doble del Lagoon 450",
             "caption": ""
           },
           {
-            "image": "/assets/img/boats/lagoon-450-2018-05.webp",
-            "alt": "Catamarán Lagoon 450F",
+            "image": "/assets/proposals/familia/lagoon-450-cocina.webp",
+            "alt": "Cocina del Lagoon 450",
             "caption": ""
           },
           {
-            "image": "/assets/img/boats/lagoon-450-2018-06.webp",
-            "alt": "Catamarán Lagoon 450F",
-            "caption": ""
-          },
-          {
-            "image": "/assets/img/boats/lagoon-450-2018-07.webp",
-            "alt": "Catamarán Lagoon 450F",
-            "caption": ""
-          },
-          {
-            "image": "/assets/img/boats/lagoon-450-2018-08.webp",
-            "alt": "Catamarán Lagoon 450F",
-            "caption": ""
-          },
-          {
-            "image": "/assets/img/boats/lagoon-450-2018-09.webp",
-            "alt": "Catamarán Lagoon 450F",
+            "image": "/assets/proposals/familia/lagoon-450-plano-cabinas.webp",
+            "alt": "Plano del Lagoon 450 con sus cuatro cabinas",
             "caption": ""
           }
         ],
@@ -405,41 +390,106 @@
   "crew": {
     "title": "Su equipo",
     "sideBySide": true,
-    "text": "En cada expedición ofrecemos un equipo de tres personas: un capitán que conoce bien estas aguas, un chef que cocina con producto local y lo que da el mar, y un Expedition Leader que se ocupa del grupo.\n\nLos elegimos por su pasión por el mar y por cómo lo comparten con otras personas.",
-    "explainTitle": "Qué es un Expedition Leader",
-    "explainText": "Un Expedition Leader no es un guía que sigue un guion ni un anfitrión que sirve la mesa. Es la persona de Eagle Ray Expeditions que va con ustedes todo el viaje y que responde de cómo sale.\n\nEl capitán es responsable de la navegación y de la seguridad. Alexis, el Expedition Leader previsto para su expedición, se ocupa de la hospitalidad, de las actividades y de coordinar una experiencia excepcional para la familia: decide con el capitán cuándo nadar y cuándo navegar, cuida de cada persona en el agua y resuelve los detalles.\n\nEsa es la diferencia con alquilar un barco con tripulación: aquí alguien está a cargo de su experiencia, no solo de la navegación.",
+    "text": "Una expedición extraordinaria empieza por las personas que la hacen posible.\n\nDurante su aventura por las islas de Loreto, estarán acompañados por un equipo dedicado a que cada momento sea especial: un capitán experimentado que se ocupa de la navegación y la seguridad, un chef que convierte cada comida en una ocasión para reunirse y disfrutar, y un Expedition Leader Eagle Ray que da vida a toda la experiencia.\n\nJuntos combinan la atención de la mejor hospitalidad con la autenticidad de una verdadera aventura en el océano.\n\nDesde una mañana explorando la vida marina hasta una cena bajo las estrellas, cada detalle está pensado para que ustedes solo tengan que disfrutar.",
+    "explainTitle": "Mucho más que un guía. Su Expedition Leader.",
+    "explainText": "Imagine tener a bordo a alguien que conoce el océano como un explorador y entiende la hospitalidad como un anfitrión de cinco estrellas.\n\nEsa es la esencia de un Expedition Leader Eagle Ray.\n\nEs quien transforma un itinerario en una aventura personal: descubre qué emociona a cada miembro de la familia, propone experiencias que no estaban previstas, comparte su pasión por la naturaleza y se anticipa a los pequeños detalles que marcan una gran diferencia.\n\nMientras el capitán se ocupa de la navegación y el chef de la gastronomía, su Expedition Leader conecta todas las piezas para que cada jornada tenga su propio ritmo, sus descubrimientos y sus momentos especiales.\n\nNo se trata de hacer más actividades. Se trata de vivir cada una de ellas de una manera extraordinaria.",
     "members": [],
     "note": "",
     "leader": {
       "member": "alexis",
-      "imageAlt": "Alexis, Expedition Leader de Eagle Ray Expeditions"
+      "image": "/assets/proposals/familia/alexis-velero-timon.webp",
+      "imageAlt": "Alexis, Expedition Leader de Eagle Ray, al timón de un velero en el mar",
+      "text": "El espíritu de un explorador. La atención de un anfitrión de cinco estrellas.",
+      "profileName": "Alexis «El Pirata»",
+      "profileAbout": "Hay personas que conocen el océano. Otras saben crear experiencias extraordinarias. Alexis pertenece a ese pequeño grupo que domina ambos mundos.\n\nInstructor internacional de buceo, navegante y explorador por naturaleza, ha dedicado su vida a descubrir el mar y compartir su pasión por él. A esa experiencia suma una sensibilidad excepcional por la hospitalidad, desarrollada en establecimientos como Ritz-Carlton y Mandarin Oriental, donde aprendió que el verdadero lujo está en anticiparse a los deseos de cada huésped y cuidar los detalles sin que nadie tenga que pedirlo.\n\nConocido como «El Pirata», Alexis aporta a cada expedición mucho más que conocimientos náuticos o actividades acuáticas. Tiene ese talento especial para conectar con personas de distintas edades, despertar su curiosidad y convertir los pequeños momentos en grandes recuerdos: una primera exploración bajo el agua, una conversación fascinante sobre la vida marina, una cala inesperada o una cena que se prolonga bajo las estrellas.\n\nEn Loreto, acompañará a la familia durante toda la aventura, compartiendo su pasión por el océano y ayudando a descubrir la riqueza del Mar de Cortés, desde sus islas y aguas cristalinas hasta la emoción de contemplar, con un poco de suerte, una ballena azul en libertad.\n\nFrancófono, hispanohablante y angloparlante, Alexis combina el espíritu libre de un auténtico aventurero con la atención de un anfitrión de cinco estrellas.\n\nSu misión es sencilla: que cada miembro de la familia viva el océano a su manera y regrese a casa con historias que recordará durante años.",
+      "profileSkills": [
+        "Aventuras en familia",
+        "Exploración marina",
+        "Vida marina y ballenas",
+        "Snorkel",
+        "Navegación a vela",
+        "Islas y calas secretas",
+        "Hospitalidad de lujo"
+      ],
+      "profileImages": [
+        "/assets/proposals/familia/alexis-velero-timon.webp",
+        "/assets/img/crew/alexis-06.webp",
+        "/assets/img/crew/alexis-01.webp",
+        "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Alexis_expedition_leader_with_Eagle_Ray_Expeditions_i2yj28.jpg",
+        "/assets/img/crew/alexis-02.webp",
+        "/assets/img/crew/alexis-04.webp",
+        "/assets/img/crew/alexis-05.webp",
+        "/assets/img/crew/alexis-08.webp",
+        "/assets/img/crew/alexis-09.webp",
+        "/assets/img/crew/alexis-10.webp"
+      ],
+      "hideYears": true
     }
   },
   "aboard": {
-    "title": "Qué incluye",
-    "text": "Todo lo que necesitan a bordo, sin organizar nada.",
+    "title": "Cada detalle, pensado para ustedes",
+    "text": "Desde la primera conversación hasta el regreso a casa, nuestro equipo se encarga de cada detalle.\n\nDiseñamos su expedición según sus intereses, coordinamos a los profesionales adecuados y cuidamos la experiencia a bordo para que ustedes puedan dedicarse a lo verdaderamente importante: disfrutar juntos.",
     "onTitle": "Incluido",
-    "onBoard": [
-      "Catamarán privado durante 4 o 5 noches",
-      "Capitán, chef y tripulación",
-      "Expedition Leader de Eagle Ray Expeditions",
-      "Todas las comidas preparadas a bordo y bebidas sin alcohol",
-      "Traslados aeropuerto de Loreto ↔ marina",
-      "Equipo de snorkel, kayak y paddleboards, según equipamiento confirmado",
-      "Navegación y exploración por las islas del Parque Nacional Bahía de Loreto",
-      "Permisos y autorizaciones aplicables al servicio, sujetos a confirmación operativa",
-      "Kit Eagle Ray",
-      "Actividades acuáticas de iniciación, apropiadas para el grupo y permitidas en la zona"
-    ],
+    "onBoard": [],
     "offTitle": "No incluido",
     "notOnBoard": [
       "Vuelos",
-      "Alcohol (salvo los vinos de regalo y las cortesías ofrecidas)",
-      "Buceo con tanque y otras actividades especializadas",
-      "Excursiones opcionales en embarcaciones especializadas",
+      "Bebidas alcohólicas (salvo los vinos de regalo y las cortesías ofrecidas)",
+      "Buceo con tanque y otras actividades especializadas opcionales",
       "Propinas de la tripulación (el 10% es lo habitual)",
       "Seguro de viaje personal"
-    ]
+    ],
+    "groups": [
+      {
+        "title": "Diseño y atención Eagle Ray",
+        "items": [
+          "Diseño personalizado de la expedición",
+          "Asesoramiento y coordinación antes del viaje",
+          "Expedition Leader dedicado durante toda la experiencia",
+          "Adaptación de actividades al ritmo e intereses de la familia",
+          "Coordinación de preferencias, necesidades especiales y detalles de la estancia",
+          "Atención del equipo Eagle Ray antes, durante y después de la expedición"
+        ]
+      },
+      {
+        "title": "Su catamarán privado",
+        "items": [
+          "Catamarán privado durante cuatro o cinco noches",
+          "Capitán profesional",
+          "Chef y tripulación",
+          "Alojamiento a bordo",
+          "Desayunos, comidas y cenas preparadas a bordo",
+          "Bebidas sin alcohol",
+          "Menús personalizados según preferencias alimentarias",
+          "Servicios y comodidades del catamarán seleccionado, según ficha confirmada"
+        ]
+      },
+      {
+        "title": "Exploración y actividades",
+        "items": [
+          "Navegación y exploración por las islas de Loreto",
+          "Equipo de snorkel",
+          "Kayak y paddleboard, según equipamiento confirmado",
+          "Uso del dinghy con la tripulación",
+          "Actividades acuáticas adaptadas a la familia",
+          "Acompañamiento del Expedition Leader",
+          "Accesos y permisos aplicables a las actividades incluidas, sujetos a confirmación del operador"
+        ]
+      },
+      {
+        "title": "Los pequeños grandes detalles",
+        "items": [
+          "Recogida y traslado entre el aeropuerto de Loreto y la marina",
+          "Coordinación previa de horarios y llegada",
+          "Atención a las necesidades de la niña",
+          "Kit de bienvenida Eagle Ray",
+          "Preparación de detalles y preferencias especiales",
+          "Cortesía de vinos, según la promoción vigente"
+        ]
+      }
+    ],
+    "extraTitle": "Su viaje, a su manera",
+    "extraText": "¿Hay algo especial que les gustaría vivir durante la expedición?\n\nUna celebración familiar, una experiencia gastronómica, una actividad acuática o un detalle para sorprender a alguien.\n\nCuéntennoslo. Nuestro equipo estará encantado de explorar las posibilidades y organizar una experiencia a la medida de sus deseos. Las experiencias opcionales adicionales pueden requerir cotización y disponibilidad."
   },
   "video": {
     "title": "Así es Eagle Ray Expeditions",
@@ -457,90 +507,115 @@
     "line1": "Eagle Ray Expeditions · Aventuras en el océano guiadas por gente apasionada del mar"
   },
   "regionMap": {
-    "title": "Loreto y su Parque Nacional",
-    "text": "El Parque Nacional Bahía de Loreto es una de las zonas más importantes del Mar de Cortés para la observación estacional de ballenas azules. En febrero y marzo, las condiciones del mar y el alimento favorecen su presencia en estas aguas.\n\nSalimos y regresamos a Loreto, y navegamos entre islas como Danzante y del Carmen, con fondeaderos protegidos, playas y aguas claras.",
+    "title": "Loreto y las islas de su Parque Nacional",
+    "text": "El Parque Nacional Bahía de Loreto reúne islas, calas y aguas cristalinas a pocas horas de navegación de la marina. Salimos y regresamos a Loreto, y desde ahí el capitán elige cada día el mejor rumbo.\n\nLas posiciones son orientativas: el recorrido real depende del mar y de lo que ofrezca cada jornada.",
     "pins": [
       {
         "name": "Loreto",
         "tag": "Salida y regreso",
         "lat": 26.0128,
         "lon": -111.3453
+      },
+      {
+        "name": "Isla Coronado",
+        "tag": "",
+        "lat": 26.1,
+        "lon": -111.28
+      },
+      {
+        "name": "Isla del Carmen",
+        "tag": "",
+        "lat": 25.93,
+        "lon": -111.2
+      },
+      {
+        "name": "Isla Danzante",
+        "tag": "",
+        "lat": 25.81,
+        "lon": -111.25
+      },
+      {
+        "name": "Isla Montserrat",
+        "tag": "",
+        "lat": 25.69,
+        "lon": -111.04
       }
     ],
-    "mapLabel": "Mapa de Baja California Sur con Loreto, en la costa del Mar de Cortés",
-    "credit": "Costa: Natural Earth (dominio público)."
+    "mapLabel": "Mapa de la costa de Loreto con las islas Coronado, del Carmen, Danzante y Montserrat",
+    "credit": "Costa: Natural Earth (dominio público). Posiciones aproximadas.",
+    "zoom": 4
   },
   "kite": {
-    "eyebrow": "Su catamarán, su puerta al mar",
-    "title": "Una expedición, no un tour de avistamiento",
-    "text": "Nuestro catamarán no es solamente el lugar donde descansaremos: es nuestra puerta de entrada a uno de los ecosistemas marinos más extraordinarios del planeta.\n\nCada jornada navegaremos entre las islas del Parque Nacional Bahía de Loreto, atentos al horizonte, a los movimientos del océano y a la presencia de vida marina.\n\nLa experiencia combina la emoción de buscar al gigante azul con el placer de navegar sin prisas, descubrir playas remotas, nadar en aguas cristalinas y disfrutar de la vida a bordo.\n\nNuestro capitán y Expedition Leader adaptarán cada día a las condiciones del mar y a las oportunidades que ofrezca la naturaleza. No seguimos un itinerario rígido ni prometemos encuentros: diseñamos una expedición con tiempo para explorar, observar y dejarnos sorprender.",
+    "eyebrow": "Su catamarán, su hogar en el mar",
+    "title": "El privilegio de explorar el mar a su propio ritmo",
+    "text": "Imaginen despertar cada mañana frente a una isla diferente, desayunar con el horizonte como escenario y dejar que el océano marque el ritmo del día.\n\nDurante cuatro o cinco noches, su catamarán privado será mucho más que un lugar donde dormir. Será su hogar en el Mar de Cortés: un espacio para descubrir, compartir y disfrutar, con una tripulación dedicada exclusivamente a su familia.\n\nEntre una navegación y otra, podrán explorar calas de aguas cristalinas, descubrir la vida marina, disfrutar de la gastronomía preparada a bordo y vivir la emoción de buscar ballenas azules en uno de sus grandes refugios estacionales.\n\nCada jornada será diferente. Su capitán y Expedition Leader combinarán las mejores oportunidades de exploración con las preferencias de la familia, siempre con tiempo para disfrutar de lo inesperado.",
     "items": [
-      "Catamarán: duermen, comen y exploran desde su propia casa en el mar",
-      "Ritmo: varios días navegando, con tiempo para observar y para descansar",
-      "Flexibilidad: el capitán y el Expedition Leader adaptan cada día al mar y a la fauna",
-      "Fauna: ningún encuentro puede garantizarse",
-      "Salida especializada: bajo petición, con un guía local y sujeta a permisos y condiciones operativas"
+      "Su catamarán: una residencia privada en el mar, con espacios para disfrutar y compartir en familia",
+      "Vida marina: ballenas azules, ballenas de aleta, delfines, lobos marinos y la extraordinaria biodiversidad del Mar de Cortés",
+      "A su ritmo: días para descubrir islas, nadar en aguas cristalinas y disfrutar de cada momento sin prisas",
+      "Atención personalizada: capitán, chef y Expedition Leader dedicados a cuidar cada detalle de la experiencia familiar"
     ],
     "sideImage": {
-      "image": "/assets/img/boats/lagoon-450-2018-03.webp",
-      "alt": "Catamarán Lagoon 450F visto desde arriba, fondeado en aguas turquesa"
-    }
+      "image": "/assets/img/boats/lagoon-450-2018-04.webp",
+      "alt": "Un catamarán navega junto a una isla del Mar de Cortés al atardecer"
+    },
+    "note": ""
   },
   "itinerary": {
     "eyebrow": "Día por día",
-    "title": "Cuatro o cinco noches, sin horarios rígidos",
-    "intro": "Elijan la duración. Los itinerarios son orientativos: el capitán decide las rutas, las zonas de navegación y los fondeaderos según el mar, el tiempo y lo que se haya visto en la zona.",
+    "title": "Cinco días para descubrir. O seis para dejarse sorprender.",
+    "intro": "Cada itinerario es una guía, no un horario. El capitán lo adapta al mar, al tiempo y a lo que prefiera la familia, y el Expedition Leader se ocupa de que cada día tenga su momento memorable.",
     "tabs": [
       {
         "label": "Loreto · 4 noches / 5 días",
         "days": [
           {
             "label": "Día 1",
-            "title": "Bienvenidos al Mar de Cortés",
+            "title": "Bienvenidos a su hogar en el mar",
             "moments": [
               {
-                "time": "Plan",
-                "text": "Llegada al aeropuerto de Loreto y traslado privado al catamarán. Bienvenida del capitán, el chef y el Expedition Leader de Eagle Ray. Primera navegación por el Parque Nacional Bahía de Loreto, según horarios y condiciones. Cena a bordo en un fondeadero protegido."
+                "time": "",
+                "text": "Los recibimos en el aeropuerto de Loreto y los llevamos a su catamarán. El capitán, el chef y su Expedition Leader les dan la bienvenida a bordo. Primera navegación por el Parque Nacional Bahía de Loreto, según horarios y condiciones, y cena a bordo en un fondeadero protegido."
               }
             ]
           },
           {
             "label": "Día 2",
-            "title": "En busca de la ballena azul",
+            "title": "En busca del gigante azul",
             "moments": [
               {
-                "time": "Plan",
-                "text": "Jornada de exploración marina en las zonas apropiadas para buscar ballenas azules. Observación responsable de fauna durante la navegación, cuando las condiciones y las autorizaciones lo permitan. Tiempo para disfrutar de la gastronomía y de la vida a bordo."
+                "time": "",
+                "text": "Un día entero de mar, dedicado a explorar las zonas donde las ballenas azules visitan Loreto en esta época. Con los ojos en el horizonte, observamos la fauna con respeto cuando las condiciones y las autorizaciones lo permiten. Entre una navegación y otra, la mesa del chef."
               }
             ]
           },
           {
             "label": "Día 3",
-            "title": "Las islas secretas de Loreto",
+            "title": "Un paraíso entre islas",
             "moments": [
               {
-                "time": "Plan",
-                "text": "Exploración de Isla Danzante, Isla del Carmen u otros lugares que recomiende el capitán. Snorkel, kayak, paddleboard, playas y momentos de tranquilidad en familia."
+                "time": "",
+                "text": "Isla Danzante, Isla del Carmen u otro rincón que recomiende el capitán. Snorkel en aguas cristalinas, kayak, paddleboard, playas casi vacías y tiempo sin prisas para estar en familia."
               }
             ]
           },
           {
             "label": "Día 4",
-            "title": "Un último día de descubrimientos",
+            "title": "El mar todavía guarda sorpresas",
             "moments": [
               {
-                "time": "Plan",
-                "text": "Jornada flexible para buscar nuevas oportunidades de observación marina o explorar otros fondeaderos. Actividades acuáticas y cena especial de despedida."
+                "time": "",
+                "text": "Una jornada abierta: volver a buscar fauna marina o descubrir otro fondeadero, según lo que haya dado el mar y lo que más les haya gustado. Cerramos con una cena especial de despedida."
               }
             ]
           },
           {
             "label": "Día 5",
-            "title": "Regreso a Loreto",
+            "title": "Hasta pronto, Loreto",
             "moments": [
               {
-                "time": "Plan",
-                "text": "Desayuno, regreso a la marina, desembarque y traslado al aeropuerto."
+                "time": "",
+                "text": "Desayuno a bordo, regreso a la marina, desembarque y traslado al aeropuerto."
               }
             ]
           }
@@ -548,64 +623,64 @@
       },
       {
         "label": "Loreto · 5 noches / 6 días · Nuestra recomendación",
-        "intro": "Recomendamos cinco noches: más tiempo para explorar, más margen ante el clima, más oportunidades de observar fauna y un ritmo más relajado para toda la familia.",
+        "intro": "Con cinco noches, el viaje respira. Un día más para explorar otras islas, esperar al mejor momento del mar y disfrutar del catamarán sin mirar el reloj. Más margen ante el clima, más oportunidades de encontrar fauna y un ritmo más tranquilo para toda la familia.",
         "days": [
           {
             "label": "Día 1",
-            "title": "Bienvenidos al Mar de Cortés",
+            "title": "Bienvenidos a su hogar en el mar",
             "moments": [
               {
-                "time": "Plan",
-                "text": "Llegada al aeropuerto de Loreto y traslado privado al catamarán. Bienvenida del equipo y primera navegación por el parque, según horarios y condiciones. Cena a bordo."
+                "time": "",
+                "text": "Recogida en el aeropuerto de Loreto y traslado privado al catamarán. Bienvenida del equipo, primera navegación por el parque, según horarios y condiciones, y cena a bordo."
               }
             ]
           },
           {
             "label": "Día 2",
-            "title": "En busca de la ballena azul",
+            "title": "En busca del gigante azul",
             "moments": [
               {
-                "time": "Plan",
-                "text": "Jornada de exploración marina y búsqueda responsable de ballenas, cuando las condiciones y las autorizaciones lo permitan."
+                "time": "",
+                "text": "Una jornada de mar dedicada a buscar ballenas azules, cuando las condiciones y las autorizaciones lo permiten, con la mesa del chef a bordo."
               }
             ]
           },
           {
             "label": "Día 3",
-            "title": "Isla Danzante, playas y mar",
+            "title": "Un paraíso entre islas",
             "moments": [
               {
-                "time": "Plan",
-                "text": "Isla Danzante, playas y actividades acuáticas: snorkel, kayak y paddleboard."
+                "time": "",
+                "text": "Isla Danzante, playas y actividades acuáticas: snorkel, kayak y paddleboard en aguas cristalinas."
               }
             ]
           },
           {
             "label": "Día 4",
-            "title": "Una segunda jornada de exploración",
+            "title": "Una segunda oportunidad con el océano",
             "moments": [
               {
-                "time": "Plan",
-                "text": "Segunda jornada flexible de exploración y búsqueda de fauna marina."
+                "time": "",
+                "text": "Con el mar ya conocido, una segunda jornada flexible para volver a buscar fauna marina o dejarse llevar por lo que haya ofrecido el día."
               }
             ]
           },
           {
             "label": "Día 5",
-            "title": "Nuevos fondeaderos",
+            "title": "Fondeaderos que pocos conocen",
             "moments": [
               {
-                "time": "Plan",
-                "text": "Nuevos fondeaderos, islas y actividades según las condiciones y las preferencias de la familia. Cena especial de despedida."
+                "time": "",
+                "text": "El día extra: nuevos fondeaderos e islas según el mar y las preferencias de la familia, con tiempo para actividades, descanso y una cena especial de despedida."
               }
             ]
           },
           {
             "label": "Día 6",
-            "title": "Regreso a Loreto",
+            "title": "Hasta pronto, Loreto",
             "moments": [
               {
-                "time": "Plan",
+                "time": "",
                 "text": "Desayuno a bordo, regreso a la marina, desembarque y traslado al aeropuerto."
               }
             ]
@@ -616,6 +691,10 @@
   },
   "season": {
     "title": "La naturaleza tiene su propio ritmo",
-    "text": "Observar ballenas azules depende de factores naturales: el movimiento de los animales, la disponibilidad de alimento y las condiciones del mar.\n\nUna expedición de varios días a bordo permite adaptar cada jornada y repartir las oportunidades de exploración.\n\nNo garantizamos encuentros. Diseñamos con cuidado las condiciones para buscarlos de manera responsable, y cualquier actividad dirigida de observación de ballenas se hace con los permisos y condiciones operativas que correspondan."
+    "text": "Las ballenas azules visitan las aguas de Loreto durante una época muy especial del año. Su presencia depende del movimiento de los animales, la disponibilidad de alimento y las condiciones del mar.\n\nPor eso creemos que la mejor forma de descubrir este lugar es dedicarle tiempo.\n\nUna expedición de varios días nos permite adaptar cada jornada, explorar nuevas zonas y aprovechar las oportunidades que ofrece la naturaleza, sin renunciar al placer de navegar y disfrutar de las islas.\n\nLos encuentros con animales salvajes nunca pueden garantizarse. Nuestro compromiso es diseñar una experiencia excepcional alrededor de su búsqueda, respetando siempre al océano y a sus habitantes.",
+    "sideImage": {
+      "image": "/assets/proposals/familia/bano-aguas-cristalinas-isla.webp",
+      "alt": "Una persona se baña en aguas cristalinas junto a una isla del Mar de Cortés"
+    }
   }
 }
