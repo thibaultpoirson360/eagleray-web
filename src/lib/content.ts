@@ -222,6 +222,23 @@ export async function loadCookieConsent(locale: Locale, options?: RequestOptions
   return load(defaultLocale);
 }
 
+/**
+ * The promo banner's text for `locale`, or the English one until that
+ * language has been translated: the banner is on every page, so a missing
+ * translation must never break a page's build.
+ */
+export async function loadPromoBanner(locale: Locale, options?: RequestOptions) {
+  const load = (l: Locale) =>
+    requestWithMetadata(databaseClient.queries.promoBanner({ relativePath: `${l}.json` }), options);
+  try {
+    const result = await load(locale);
+    if (result.data?.promoBanner) return result;
+  } catch {
+    /* fall through to English */
+  }
+  return load(defaultLocale);
+}
+
 export function loadPartnershipsPage(locale: Locale, options?: RequestOptions) {
   return requestWithMetadata(
     databaseClient.queries.partnershipsPage({ relativePath: `${locale}.json` }),

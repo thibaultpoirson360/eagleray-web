@@ -1,0 +1,51 @@
+---
+/**
+ * The thin announcement strip above the header, on every page (BaseLayout).
+ * Edited under *Promo banner* (content/promoBanner/<locale>.json).
+ *
+ * Fixed to the top and pushes the header down by its own height while it is
+ * showing: BaseLayout's head script puts `promo` on <html> (unless the visitor
+ * closed it this session or `hideFrom` has passed), and the header and the
+ * page's top clearance read that class. Closing it (initPromo in
+ * src/scripts/chrome.ts) just removes the class. Without JavaScript the strip
+ * stays hidden: it is an offer, not content a visitor needs to read.
+ *
+ * One line on every screen: the short text on phones, the full text from `sm`.
+ */
+import { tinaField } from "@tinacms/astro/tina-field";
+import type { PromoBannerQuery } from "../../tina/__generated__/types";
+import type { Locale } from "../i18n/config";
+
+interface Props {
+  promo: PromoBannerQuery["promoBanner"];
+  locale: Locale;
+}
+
+const { promo, locale } = Astro.props;
+// A link written as /en/... follows the visitor's language, as everywhere else.
+// (Done here, not in the loader: the English document is shared between pages.)
+const href = promo.href.startsWith("/en/") ? `/${locale}/${promo.href.slice(4)}` : promo.href;
+---
+
+<div
+  data-promo-banner
+  class="fixed inset-x-0 top-0 z-[101] hidden h-9 items-center bg-ink text-surface [html.promo_&]:flex"
+>
+  <a
+    href={href}
+    class="flex h-full min-w-0 flex-1 items-center justify-center truncate pr-10 pl-10 text-center text-xs underline-offset-4 hover:underline focus-visible:underline sm:text-sm"
+  >
+    <span class="truncate sm:hidden" data-tina-field={tinaField(promo, "shortText")}>{promo.shortText || promo.text}</span>
+    <span class="hidden truncate sm:inline" data-tina-field={tinaField(promo, "text")}>{promo.text}</span>
+  </a>
+  <button
+    type="button"
+    data-promo-close
+    aria-label={promo.closeLabel ?? "Close announcement"}
+    class="absolute inset-y-0 right-0 flex w-10 items-center justify-center text-surface/74 hover:text-surface focus-visible:text-surface"
+  >
+    <svg aria-hidden="true" viewBox="0 0 12 12" class="size-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+      <path d="M2 2l8 8M10 2l-8 8"></path>
+    </svg>
+  </button>
+</div>

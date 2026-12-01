@@ -338,6 +338,19 @@ function initSounder() {
   });
 }
 
+/* ---------- Promo banner (PromoBanner.astro; BaseLayout's head script sets html.promo) ---------- */
+function initPromo() {
+  document.addEventListener("click", (e) => {
+    if (!(e.target instanceof Element) || !e.target.closest("[data-promo-close]")) return;
+    document.documentElement.classList.remove("promo");
+    try {
+      sessionStorage.setItem("promoClosed", "1");
+    } catch {
+      /* private window: it just comes back on the next page */
+    }
+  });
+}
+
 /* ---------- Footer copyright year ---------- */
 function initYear() {
   const year = $("[data-year]");
@@ -481,6 +494,7 @@ function boot() {
   safe(initTilt, "initTilt");
   safe(initMagnetic, "initMagnetic");
   safe(initSounder, "initSounder");
+  safe(initPromo, "initPromo");
   safe(initYear, "initYear");
   safe(initConsent, "initConsent");
   safe(initTinaReinit, "initTinaReinit");

@@ -81,7 +81,7 @@ const langOptions = locales.map((l) => ({
 
 <nav
   id="site-nav"
-  class={`nav fixed inset-x-0 top-0 z-[100] flex h-nav items-center justify-between gap-6 pr-pad pl-[calc(var(--spacing-pad)+var(--rail))] transition-[background-color,backdrop-filter,box-shadow,height] duration-[450ms] ease-out ${transparentNav ? "" : "is-solid"}`}
+  class={`nav fixed inset-x-0 top-0 [html.promo_&]:top-9 z-[100] flex h-nav items-center justify-between gap-6 pr-pad pl-[calc(var(--spacing-pad)+var(--rail))] transition-[background-color,backdrop-filter,box-shadow,height] duration-[450ms] ease-out ${transparentNav ? "" : "is-solid"}`}
   data-nav
   data-nav-transparent={transparentNav ? "true" : "false"}
   aria-label={navigation.ariaLabel ?? "Main"}

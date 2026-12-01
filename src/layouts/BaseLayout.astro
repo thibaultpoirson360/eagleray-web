@@ -9,7 +9,8 @@ import Sounder from '../components/Sounder.astro';
 import WhatsAppButton from '../components/WhatsAppButton.astro';
 import CookieBanner from '../components/CookieBanner.astro';
 import Button from '../components/ui/Button.astro';
-import { loadNavigation, loadFooter, loadSiteSettings, loadCookieConsent } from '../lib/content';
+import PromoBanner from '../components/PromoBanner.astro';
+import { loadNavigation, loadFooter, loadSiteSettings, loadCookieConsent, loadPromoBanner } from '../lib/content';
 
 interface Props {
   title: string;
@@ -67,11 +68,17 @@ const absolute = (u: string) => new URL(u, site).href;
 // Page chrome, not page content — fetched here (not per-page) so every
 // page that uses this layout gets Nav/Footer for free.
 const navigationResult = await loadNavigation(locale);
-const [footerResult, siteSettingsResult, cookieConsentResult] = await Promise.all([
+const [footerResult, siteSettingsResult, cookieConsentResult, promoResult] = await Promise.all([
   loadFooter(locale),
   loadSiteSettings(),
   loadCookieConsent(locale),
+  loadPromoBanner(locale),
 ]);
+// The promo banner stops being built once its "hide from" moment has passed
+// (the head script below also checks, for pages built before that moment).
+const promo = promoResult.data.promoBanner;
+const hideFromMs = promo.hideFrom ? Date.parse(promo.hideFrom) : NaN;
+const promoActive = !!promo.text && !(hideFromMs <= Date.now());
 ---
 
 <!doctype html>
@@ -118,8 +125,15 @@ const [footerResult, siteSettingsResult, cookieConsentResult] = await Promise.al
       existing before CSS paints, not after.
     -->
     <script is:inline>document.documentElement.className += ' js';</script>
+    {promoActive && (
+      <script is:inline define:vars={{ hideFromMs: Number.isNaN(hideFromMs) ? null : hideFromMs }}>
+        var promoClosed = false;
+        try { promoClosed = sessionStorage.getItem('promoClosed') === '1'; } catch (e) {}
+        if (!promoClosed && !(hideFromMs !== null && Date.now() >= hideFromMs)) document.documentElement.classList.add('promo');
+      </script>
+    )}
   </head>
-  <body class={`bg-white font-sans text-ink ${transparentNav ? '' : 'pt-nav-solid'}`}>
+  <body class={`bg-white font-sans text-ink ${transparentNav ? '' : 'pt-nav-solid [.promo_&]:pt-[calc(var(--spacing-nav-solid)+2.25rem)]'}`}>
     <!--
       Not wrapped in a <TinaIsland>: unlike Nav/Footer this isn't really
       content (no copy of its own, no data-tina-field markers) — it's a
@@ -142,8 +156,11 @@ const [footerResult, siteSettingsResult, cookieConsentResult] = await Promise.al
       {navigationResult.data.navigation.skipLabel ?? 'Skip to main content'}
     </a>
     <Sounder siteSettings={siteSettingsResult.data.siteSettings} surfaceLabel={navigationResult.data.navigation.surfaceLabel} />
+    <TinaIsland name="promoBanner" wrapper={{ tag: 'div' }} params={{ locale }}>
+      {promoActive && <PromoBanner promo={promo} locale={locale} />}
+    </TinaIsland>
     {topBar ? (
-      <header class="absolute inset-x-0 top-0 z-40 flex items-center justify-between px-5 py-5 lg:pr-pad lg:pl-[calc(var(--spacing-pad)+var(--rail))]">
+      <header class="absolute inset-x-0 top-0 [html.promo_&]:top-9 z-40 flex items-center justify-between px-5 py-5 lg:pr-pad lg:pl-[calc(var(--spacing-pad)+var(--rail))]">
         <img src="/assets/img/logo-wordmark-cream.png" alt="Eagle Ray Expeditions" class="h-8 w-auto md:h-10" />
         <Button href={topBar.href} variant="ghost" context="hero" size="sm">{topBar.label}</Button>
       </header>

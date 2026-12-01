@@ -32,6 +32,7 @@ import UpcomingEditions from "../../components/UpcomingEditions.astro";
 import Nav from "../../components/Nav.astro";
 import Footer from "../../components/Footer.astro";
 import CookieBanner from "../../components/CookieBanner.astro";
+import PromoBanner from "../../components/PromoBanner.astro";
 import Funnel from "../../components/Funnel.astro";
 import ContactPage from "../../components/ContactPage.astro";
 import GuestStoriesPage from "../../components/GuestStoriesPage.astro";
@@ -55,6 +56,7 @@ import {
   loadNavigation,
   loadFooter,
   loadCookieConsent,
+  loadPromoBanner,
   loadSiteSettings,
   loadFunnel,
   loadContactPage,
@@ -218,6 +220,16 @@ const route = createIslandRoute({
     wrapper: { tag: "div" },
     propsFromData: (result: unknown) => ({
       consent: (result as Awaited<ReturnType<typeof loadCookieConsent>>).data.cookieConsent,
+    }),
+  },
+  promoBanner: {
+    fetch: async (_request: Request, params: URLSearchParams) =>
+      loadPromoBanner(localeFromParams(params), { priority: "primary" }),
+    component: PromoBanner,
+    wrapper: { tag: "div" },
+    propsFromData: (result: unknown, params: URLSearchParams) => ({
+      promo: (result as Awaited<ReturnType<typeof loadPromoBanner>>).data.promoBanner,
+      locale: localeFromParams(params),
     }),
   },
   funnel: {
