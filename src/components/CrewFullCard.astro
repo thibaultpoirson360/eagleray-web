@@ -37,10 +37,12 @@ interface Props {
   horizontal?: boolean;
   /** Small landscape card: wide photo, name, tags and languages on one line; no certificates list. */
   mini?: boolean;
+  /** Photos shown whole (never cropped) in a frame of fixed height, with the quote under the photo instead of on it. */
+  gallery?: boolean;
   class?: string;
 }
 
-const { member, labels, compact = false, hideAbout = false, horizontal = false, mini = false, class: className = "" } = Astro.props;
+const { member, labels, compact = false, hideAbout = false, horizontal = false, mini = false, gallery = false, class: className = "" } = Astro.props;
 
 const roles = clean(member.roles);
 const skills = clean(member.skills);
@@ -55,7 +57,7 @@ const showFooter = skills.length + languages.length + certificates.length > 0 ||
 ---
 
 <article class:list={["crew-full flex h-full flex-col overflow-hidden rounded-lg border border-ink/14 bg-white", horizontal && "lg:flex-row", className]}>
-  <div class:list={["relative flex-none", mini ? "aspect-[4/3]" : compact ? "aspect-square max-h-[32vh]" : "aspect-[4/5]", horizontal && "lg:aspect-auto lg:min-h-[24rem] lg:w-[42%]"]}>
+  <div class:list={["relative flex-none", gallery ? "h-[34vh] min-h-[13rem] md:h-[clamp(18.75rem,44vh,27.5rem)]" : mini ? "aspect-[4/3]" : compact ? "aspect-square max-h-[32vh]" : "aspect-[4/5]", horizontal && "lg:aspect-auto lg:min-h-[24rem] lg:w-[42%]"]}>
     <ImageSlider
       client:visible
       photos={memberPhotos(member)}
@@ -64,6 +66,7 @@ const showFooter = skills.length + languages.length + certificates.length > 0 ||
       dotLabel="Photo"
       dotsAt="top"
       className="h-full w-full"
+      fit={gallery ? "contain" : "cover"}
     />
     {
       member.joiningTag && (
@@ -76,7 +79,7 @@ const showFooter = skills.length + languages.length + certificates.length > 0 ||
       )
     }
     {
-      member.quote && (
+      member.quote && !gallery && (
         <>
           <div class="absolute inset-0 bg-linear-to-b from-transparent via-ink/10 via-45% to-ink/85" aria-hidden="true" />
           <blockquote
@@ -93,6 +96,11 @@ const showFooter = skills.length + languages.length + certificates.length > 0 ||
   <div class:list={["flex min-w-0 flex-1 flex-col", horizontal && "lg:justify-center"]}>
   <div class:list={["flex-none", mini ? "px-5 pt-4 pb-3" : "px-6 pt-6 pb-4"]}>
     <h3 class:list={["font-display", mini ? "text-[1.25rem]" : "text-[1.6rem]"]} data-tina-field={tinaField(member, "name")}>{member.name}</h3>
+    {
+      member.quote && gallery && (
+        <p class="mt-2 font-serif text-[1.05rem] text-ink/64 italic" data-tina-field={tinaField(member, "quote")}>“{member.quote}”</p>
+      )
+    }
     {
       roles.length > 0 && (
         <ul class:list={["flex flex-wrap gap-2", mini ? "mt-2" : "mt-3"]} data-tina-field={tinaField(member, "roles")}>
