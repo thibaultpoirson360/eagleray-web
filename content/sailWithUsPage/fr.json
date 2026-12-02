@@ -43,7 +43,8 @@
       "priceNote": "À partir de 700$ USD · pppd",
       "description": "Plus d'heures dans l'eau : apnée, plongée bouteille et longues sessions de snorkeling, avec un spécialiste certifié et le matériel à bord. Vous choisissez les dates et le groupe.",
       "hideOnHome": true,
-      "href": ""
+      "href": "",
+      "seeActivities": true
     },
     {
       "name": "Votre propre expédition",
@@ -274,5 +275,6 @@
     "description": "Expéditions privées à la voile à La Paz, sur mesure pour votre groupe. Choisissez une expédition et organisez votre voyage.",
     "ogTitle": "Expéditions privées à la voile à La Paz, sur mesure pour votre groupe. Choisissez une expédition, nous nous occupons du reste.",
     "ogDescription": "Eagle Ray Expeditions organise des expéditions à la voile privées, conçues pour garantir votre confort et votre sécurité. Choisissez les dates et la composition de votre groupe, et nous nous occupons du reste."
-  }
+  },
+  "seeActivitiesLabel": "Voir les activités"
 }

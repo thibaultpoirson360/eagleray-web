@@ -1,0 +1,38 @@
+{
+  "hideFromSearch": true,
+  "title": "Activités",
+  "intro": "Les activités s'ajoutent à une expédition active, pour que votre groupe passe plus de temps sur l'eau ou dans le vent. Le chef d'expédition de chaque activité embarque avec votre groupe.",
+  "cards": [
+    {
+      "name": "Vent · Kitesurf et Wing Foil",
+      "description": "Kitesurf et wing foil depuis le bateau, avec le chef d'expédition à bord.",
+      "imageAlt": "",
+      "imageNote": "[FOTO PENDIENTE]",
+      "href": "/fr/activities/wind/"
+    },
+    {
+      "name": "Eau · Plongée bouteille",
+      "description": "Plongée bouteille avec un chef d'expédition certifié, avec le matériel à bord.",
+      "imageAlt": "",
+      "imageNote": "[FOTO PENDIENTE]",
+      "href": "/fr/activities/water/"
+    },
+    {
+      "name": "Plongée en apnée",
+      "description": "Plongée en apnée avec un chef d'expédition à bord.",
+      "imageAlt": "",
+      "imageNote": "[FOTO PENDIENTE]",
+      "comingSoon": true
+    }
+  ],
+  "linkLabel": "En savoir plus",
+  "comingSoonLabel": "Bientôt disponible",
+  "ctaTitle": "Envie d'ajouter une activité à votre expédition ?",
+  "ctaText": "Dites-nous qui vient et ce qu'ils aiment. Nous le planifions avec vous.",
+  "ctaButton": "Écrivez-nous sur WhatsApp",
+  "ctaMessage": "Bonjour ! J'aimerais ajouter une activité à une expédition active.",
+  "seo": {
+    "title": "Activités | Eagle Ray Expeditions",
+    "description": "Des activités de vent, d'eau et d'apnée à ajouter à une expédition active à La Paz, Baja California Sur, avec un chef d'expédition à bord."
+  }
+}

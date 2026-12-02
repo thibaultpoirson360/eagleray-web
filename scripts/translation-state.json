@@ -24,8 +24,8 @@
     "content/landingPage/en/meet-eagle-ray-at-niv.json": "5c522658776728d53fb7ac658d9d6f868fd9a428",
     "content/landingPage/en/sergio-torres-thanksgiving.json": "b0f34aea36540d0429de83149012a77bb7e481ed",
     "content/navPages/en/ad-hoc-expedition.json": "5c522658776728d53fb7ac658d9d6f868fd9a428",
-    "content/navigation/en.json": "cabee236129828afbe87dc54c3284107522c6596",
-    "content/sailWithUsPage/en.json": "61666f053628c18eb1cb89a54784bc7dc6103e59",
+    "content/navigation/en.json": "f4dabcd9b7514149911dab1f7defcec9a0b1d360",
+    "content/sailWithUsPage/en.json": "f4dabcd9b7514149911dab1f7defcec9a0b1d360",
     "content/boats/en/beneteau-sense-55.json": "5c522658776728d53fb7ac658d9d6f868fd9a428",
     "content/boats/en/sun-odyssey-44i-jeanneau.json": "5c522658776728d53fb7ac658d9d6f868fd9a428",
     "content/aboutPage/en.json": "f989a1770820130a7f8d02371cf99b2afe0710f6",
@@ -39,6 +39,7 @@
     "content/groupProposal/en/cartografia-whale-season-2027.json": "61666f053628c18eb1cb89a54784bc7dc6103e59",
     "content/groupProposal/en/christmas-at-sea-2026.json": "61666f053628c18eb1cb89a54784bc7dc6103e59",
     "content/groupProposal/en/kite-expedition-private-304eefd7b602.json": "61666f053628c18eb1cb89a54784bc7dc6103e59",
-    "content/promoBanner/en.json": "796490d6560412fde5c348f54348c11922a73f15"
+    "content/activitiesPage/en.json": "f4dabcd9b7514149911dab1f7defcec9a0b1d360",
+    "content/promoBanner/en.json": "f4dabcd9b7514149911dab1f7defcec9a0b1d360"
   }
 }
