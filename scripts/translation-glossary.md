@@ -46,6 +46,10 @@ Warm, direct, calm. No exclamation marks unless the English has one. Keep headin
 | About us | Quiénes somos | À propos de nous | Menu label |
 | Sail with us | Navega con nosotros | Venez naviguer avec nous | Menu label |
 | Freediving | Buceo libre | Plongée en apnée | Never "buceo en apnea" in Spanish. Confirmed by a reviewer |
+| Coming soon | Próximamente | Bientôt disponible | **guess** |
+| Wind · Kite & Wing Foil | Viento · Kitesurf y Wing Foil | Vent · Kitesurf et Wing Foil | **guess**: "Wing Foil" stays in English in both |
+| Water · Scuba | Agua · Buceo con tanque | Eau · Plongée bouteille | **guess** |
+| See activities | Ver actividades | Voir les activités | **guess** |
 | Kite / kitesurfing | Kitesurf | Kitesurf | Never "Cometa" (a literal translation of "kite"). Confirmed by a reviewer |
 | Spearfishing | Pesca submarina | Pêche sous-marine | |
 | Scuba diving | Buceo con tanque | Plongée bouteille | **guess** |

@@ -43,7 +43,8 @@
       "priceNote": "Desde 700$ USD · pppd",
       "description": "Más horas en el agua: buceo libre, buceo con tanque y largas sesiones de snorkel, con un especialista certificado y el equipo a bordo. Tú eliges las fechas y el grupo.",
       "hideOnHome": true,
-      "href": ""
+      "href": "",
+      "seeActivities": true
     },
     {
       "name": "Tu propia expedición",
@@ -274,5 +275,6 @@
     "description": "Expediciones privadas en velero en La Paz, adaptadas a tu grupo. Elige una expedición y planifica tu viaje.",
     "ogTitle": "Expediciones privadas en velero en La Paz, adaptadas a tu grupo. Elige una expedición y nosotros nos encargaremos del resto.",
     "ogDescription": "Eagle Ray Expeditions organiza expediciones privadas en velero pensadas para garantizar tu comodidad y seguridad. Elige las fechas y el grupo, y nosotros nos encargaremos del resto."
-  }
+  },
+  "seeActivitiesLabel": "Ver actividades"
 }
