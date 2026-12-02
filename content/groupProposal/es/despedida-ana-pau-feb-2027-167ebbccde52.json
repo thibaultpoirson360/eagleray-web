@@ -12,7 +12,6 @@
     "aboard",
     "break2",
     "pricing",
-    "faq",
     "closing"
   ],
   "title": "Despedida de Ana Pau, 12 a 14 de febrero de 2027 (Maria Correa, 4 cabinas para 8 · hasta 12 invitadas)",
@@ -473,24 +472,6 @@
       }
     ]
   },
-  "faq": {
-    "eyebrow": "Antes de ir",
-    "title": "Preguntas frecuentes",
-    "items": [
-      {
-        "question": "¿Hace frío el agua en febrero?",
-        "answer": "Sí, el agua está fría en febrero. Recomendamos traer un traje de neopreno largo si quieren nadar o hacer snorkel."
-      },
-      {
-        "question": "¿Y si hay viento del norte?",
-        "answer": "En esta época puede haber viento del norte. El capitán decide la ruta según el viento y el clima, y hay un plan B por la costa para que el viaje se haga igual."
-      },
-      {
-        "question": "¿Qué llevar?",
-        "answer": "Traje de baño, traje de neopreno largo, una capa abrigadora para la noche y el viento, protector solar, gorra y lentes de sol."
-      }
-    ]
-  },
   "closing": {
     "title": "Confirmar nuestro lugar",
     "text": "Para confirmar, escríbannos por WhatsApp.",
@@ -519,8 +500,7 @@
   },
   "night": true,
   "lightSections": [
-    "pricing",
-    "faq"
+    "pricing"
   ],
   "topBar": {
     "label": "Confirmar nuestro lugar",
