@@ -23,6 +23,7 @@ import contactPage from "./collections/contactPage";
 import cookieConsent from "./collections/cookieConsent";
 import promoBanner from "./collections/promoBanner";
 import activitiesPage from "./collections/activitiesPage";
+import windPage from "./collections/windPage";
 import groupProposal from "./collections/groupProposal";
 import partnershipsPage from "./collections/partnershipsPage";
 import guestStoriesPage from "./collections/guestStoriesPage";
@@ -103,6 +104,7 @@ export default defineConfig({
       // pages + globals
       experiencePage,
       activitiesPage,
+      windPage,
       navPages,
       navigation,
       footer,

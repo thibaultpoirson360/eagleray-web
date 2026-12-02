@@ -1,0 +1,38 @@
+---
+/**
+ * `/<locale>/activities/wind/` — Wind · Kite & Wing Foil. Content is
+ * content/windPage/<locale>.json (English until that language is translated).
+ * The page stays `noindex` and out of the sitemap while the English document's
+ * draft switch (hideFromSearch) is on.
+ */
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import TinaIsland from "@tinacms/astro/TinaIsland.astro";
+import WindPageView from "../../../components/WindPageView.astro";
+import { loadSiteSettings, loadWindPage, windPageIsLive } from "../../../lib/content";
+import { liveLocales, type Locale } from "../../../i18n/config";
+
+export function getStaticPaths() {
+  return liveLocales.map((locale) => ({ params: { locale } }));
+}
+
+const locale = Astro.params.locale as Locale;
+const [pageResult, siteSettingsResult, live] = await Promise.all([loadWindPage(locale), loadSiteSettings(), windPageIsLive()]);
+const page = pageResult.data.windPage;
+---
+
+<BaseLayout
+  title={page.seo?.title ?? `${page.title} | Eagle Ray Expeditions`}
+  description={page.seo?.description ?? page.subtitle ?? undefined}
+  ogTitle={page.seo?.ogTitle ?? undefined}
+  ogDescription={page.seo?.ogDescription ?? undefined}
+  ogImage={page.heroImage ?? undefined}
+  locale={locale}
+  path="activities/wind/"
+  noindex={!live}
+>
+  <main id="main">
+    <TinaIsland name="windPage" wrapper={{ tag: "div" }} params={{ locale }}>
+      <WindPageView page={page} siteSettings={siteSettingsResult.data.siteSettings} locale={locale} />
+    </TinaIsland>
+  </main>
+</BaseLayout>
