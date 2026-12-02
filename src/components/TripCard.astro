@@ -17,6 +17,8 @@ interface Props {
     imageNote?: string;
     /** A card that is not available yet: dimmed, and never a link. */
     muted?: boolean;
+    /** Activities listed under the text (e.g. Kite, Wing Foil); one can be "coming soon". */
+    items?: { name: string; note?: string; muted?: boolean }[];
     /** A small extra link under the button (e.g. "See activities"). */
     extraLink?: { label: string; href: string };
   };
@@ -55,6 +57,18 @@ const pageHref = card.pageHref ?? card.href;
       {pageHref ? <a href={pageHref} class="underline-offset-4 transition-colors hover:underline">{card.name}</a> : card.name}
     </h3>
     {card.description && <p class:list={["mt-4 text-[.88rem] leading-[1.75]", dark ? "text-white/80" : "text-ink/74"]}>{card.description}</p>}
+    {
+      card.items && card.items.length > 0 && (
+        <ul class="mt-5 flex flex-col gap-2">
+          {card.items.map((item) => (
+            <li class:list={["flex items-center gap-3 border-t border-ink/14 pt-2 text-[.92rem]", item.muted ? "text-ink/50" : "text-ink"]}>
+              <span>{item.name}</span>
+              {item.note && <span class="rounded-sm bg-ink/60 px-[.5rem] py-[.2rem] font-mono text-[.58rem] tracking-[.06em] text-white">{item.note}</span>}
+            </li>
+          ))}
+        </ul>
+      )
+    }
     {card.otherSide && <p class:list={["mt-4 text-[.88rem] leading-[1.75] italic", dark ? "text-white/80" : "text-ink/74"]}>{card.otherSide}</p>}
     {card.facts && <p class:list={["mt-6 text-[.8rem]", dark ? "text-white/74" : "text-ink/64"]}>{card.facts}</p>}
     {card.priceNote && <p class="mt-2 font-display text-[.95rem]">{card.priceNote}</p>}

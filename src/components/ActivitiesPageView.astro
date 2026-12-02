@@ -34,6 +34,9 @@ const cards = (page.cards ?? []).flatMap((card, i) =>
           image: card.image ?? undefined,
           imageAlt: card.imageAlt ?? undefined,
           imageNote: card.imageNote ?? undefined,
+          items: (card.items ?? []).flatMap((item) =>
+            item?.name ? [{ name: item.name, muted: !!item.comingSoon, note: item.comingSoon ? (page.comingSoonLabel ?? "Coming soon") : undefined }] : []
+          ),
           muted: !!card.comingSoon,
           badge: card.comingSoon ? (page.comingSoonLabel ?? "Coming soon") : undefined,
           href: card.comingSoon ? undefined : localize(card.href),
