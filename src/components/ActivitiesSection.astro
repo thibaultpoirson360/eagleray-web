@@ -14,9 +14,11 @@ import type { SailWithUsPageQuery } from "../../tina/__generated__/types";
 interface Props {
   page: SailWithUsPageQuery["sailWithUsPage"];
   locale: Locale;
+  /** Button to the Activities page, under the cards. Not passed while that page is a draft. */
+  seeActivities?: { label: string; href: string } | null;
 }
 
-const { page, locale } = Astro.props;
+const { page, locale, seeActivities = null } = Astro.props;
 // Only activities that already have a photo are shown, so the page never has empty dark squares. Add a photo in the editor and the card appears.
 const activities = (page.activities ?? []).flatMap((activity, i) => (activity?.name && activity.image ? [{ activity, i }] : []));
 // Main activities ("Large card") come first, two per row; the rest follow three per row.
@@ -112,6 +114,15 @@ const contactHref = (message?: string | null) =>
           </ul>
           </>
         )
+    )
+  }
+  {
+    seeActivities && (
+      <div class="mt-[calc(var(--spacing-section-head)*1.2)] text-center">
+        <Button href={seeActivities.href} variant="primary" context="default" data-tina-field={tinaField(page, "seeActivitiesLabel")}>
+          {seeActivities.label}
+        </Button>
+      </div>
     )
   }
 </section>

@@ -1,0 +1,38 @@
+{
+  "hideFromSearch": true,
+  "title": "Activities",
+  "intro": "Activities are added to an Active Expedition, so your group spends more time on the water or in the wind. The Expedition Leader of each activity comes aboard with your group.",
+  "cards": [
+    {
+      "name": "Wind · Kite & Wing Foil",
+      "description": "Kite and wing foil from the boat, with the Expedition Leader on board.",
+      "imageAlt": "",
+      "imageNote": "[FOTO PENDIENTE]",
+      "href": "/en/activities/wind/"
+    },
+    {
+      "name": "Water · Scuba",
+      "description": "Scuba diving with a certified Expedition Leader, with the gear on board.",
+      "imageAlt": "",
+      "imageNote": "[FOTO PENDIENTE]",
+      "href": "/en/activities/water/"
+    },
+    {
+      "name": "Freedive",
+      "description": "Freediving with an Expedition Leader on board.",
+      "imageAlt": "",
+      "imageNote": "[FOTO PENDIENTE]",
+      "comingSoon": true
+    }
+  ],
+  "linkLabel": "Learn more",
+  "comingSoonLabel": "Coming soon",
+  "ctaTitle": "Want to add an activity to your expedition?",
+  "ctaText": "Tell us who is coming and what they like. We'll plan it with you.",
+  "ctaButton": "Write to us on WhatsApp",
+  "ctaMessage": "Hi! I'd like to add an activity to an Active Expedition.",
+  "seo": {
+    "title": "Activities | Eagle Ray Expeditions",
+    "description": "Wind, water and freedive activities you can add to an Active Expedition in La Paz, Baja California Sur, with an Expedition Leader on board."
+  }
+}

@@ -35,6 +35,14 @@ import { doNotTranslate, localeRouter } from "../shared/fields";
  * es/fr documents point at that locale's own pages (the Action rewrites the
  * `/en/` prefix), so a link never bounces a Spanish reader to English.
  */
+const hiddenField = {
+  type: "boolean" as const,
+  name: "hidden",
+  label: "Hide this link",
+  description: "Turn on to keep it out of the menu without deleting it. The hidden one stays here, ready to switch on.",
+  ui: doNotTranslate,
+};
+
 const navigation: Collection = {
   name: "navigation",
   label: "Site Navigation",
@@ -94,6 +102,7 @@ const navigation: Collection = {
               required: true,
               description: 'e.g. "#customize", or "/en/about-us" once that page exists. Empty ("") for not-yet-built pages, matching the current site.',
             },
+            hiddenField,
           ],
         },
         {
@@ -102,6 +111,7 @@ const navigation: Collection = {
           ui: { defaultItem: { label: "New dropdown", items: [] } },
           fields: [
             { type: "string", name: "label", label: "Label shown in the nav bar", required: true },
+            hiddenField,
             {
               type: "object",
               name: "items",
@@ -114,6 +124,7 @@ const navigation: Collection = {
               fields: [
                 { type: "string", name: "label", label: "Label", required: true },
                 { type: "string", name: "href", label: "Link", required: true },
+                hiddenField,
               ],
             },
           ],

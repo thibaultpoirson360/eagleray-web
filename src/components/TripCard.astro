@@ -9,7 +9,17 @@ import Button from "./ui/Button.astro";
 import type { ExpeditionCard } from "./ExpeditionCards.astro";
 
 interface Props {
-  card: ExpeditionCard & { builtAround?: string; otherSide?: string; pageHref?: string };
+  card: ExpeditionCard & {
+    builtAround?: string;
+    otherSide?: string;
+    pageHref?: string;
+    /** Shown in the photo space while there is no photo. */
+    imageNote?: string;
+    /** A card that is not available yet: dimmed, and never a link. */
+    muted?: boolean;
+    /** A small extra link under the button (e.g. "See activities"). */
+    extraLink?: { label: string; href: string };
+  };
   linkLabel: string;
   dark?: boolean;
 }
@@ -19,9 +29,17 @@ const { card, linkLabel, dark = false } = Astro.props;
 const pageHref = card.pageHref ?? card.href;
 ---
 
-<article class="flex h-full flex-col">
+<article class:list={["flex h-full flex-col", card.muted && "opacity-60"]}>
   <div class:list={["relative aspect-[4/5] overflow-hidden rounded", dark ? "bg-white/10" : "bg-ink/10"]}>
-    {card.image && <img src={card.image} alt={card.imageAlt ?? ""} loading="lazy" decoding="async" class="h-full w-full object-cover" data-tina-field={card.field} />}
+    {card.image ? (
+      <img src={card.image} alt={card.imageAlt ?? ""} loading="lazy" decoding="async" class="h-full w-full object-cover" data-tina-field={card.field} />
+    ) : (
+      card.imageNote && (
+        <p class="absolute inset-0 flex items-center justify-center font-mono text-[.76rem] tracking-[.14em] text-ink/60" data-tina-field={card.field}>
+          {card.imageNote}
+        </p>
+      )
+    )}
     {pageHref && <a href={pageHref} class="absolute inset-0" tabindex="-1" aria-hidden="true"></a>}
     {
       card.badge && (
@@ -48,6 +66,13 @@ const pageHref = card.pageHref ?? card.href;
             <span class="sr-only">: {card.name}</span>
           </Button>
         </div>
+      )
+    }
+    {
+      card.extraLink && (
+        <a href={card.extraLink.href} class="mt-5 w-fit text-[.82rem] tracking-[.04em] text-ink underline underline-offset-4 transition-colors hover:text-ink-hover">
+          {card.extraLink.label}
+        </a>
       )
     }
   </div>

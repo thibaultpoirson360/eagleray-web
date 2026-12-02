@@ -15,8 +15,8 @@ import type { ExpeditionCard } from "../../../components/ExpeditionCards.astro";
 import SailHero from "../../../components/SailHero.astro";
 import TripCard from "../../../components/TripCard.astro";
 import UpcomingEditions from "../../../components/UpcomingEditions.astro";
-import { loadSailWithUsPage } from "../../../lib/content";
-import { liveLocales, type Locale } from "../../../i18n/config";
+import { activitiesPageIsLive, loadSailWithUsPage } from "../../../lib/content";
+import { liveLocales, localePath, type Locale } from "../../../i18n/config";
 
 export function getStaticPaths() {
   return liveLocales.map((locale) => ({ params: { locale } }));
@@ -24,8 +24,10 @@ export function getStaticPaths() {
 
 const locale = Astro.params.locale as Locale;
 const page = await loadSailWithUsPage(locale).then((r) => r.data.sailWithUsPage).catch(() => null);
+// "See activities" links point at the Activities page, so they only show once it is published.
+const seeActivities = page?.seeActivitiesLabel && (await activitiesPageIsLive()) ? { label: page.seeActivitiesLabel, href: localePath(locale, "activities/") } : null;
 
-type TripCardData = ExpeditionCard & { builtAround?: string; otherSide?: string; group: string };
+type TripCardData = ExpeditionCard & { builtAround?: string; otherSide?: string; group: string; extraLink?: { label: string; href: string } };
 const expeditions: TripCardData[] = (page?.expeditions ?? [])
   .map((e, i) => ({ e, i }))
   .filter((x): x is { e: NonNullable<typeof x.e>; i: number } => !!x.e?.name)
@@ -44,6 +46,7 @@ const expeditions: TripCardData[] = (page?.expeditions ?? [])
     badge: e.badge ?? undefined,
     facts: e.facts ?? undefined,
     priceNote: e.priceNote ?? undefined,
+    extraLink: e.seeActivities && seeActivities ? seeActivities : undefined,
   }));
 const tripCards = expeditions.filter((c) => c.group === "trip");
 const specialCards = expeditions.filter((c) => c.group === "special");
@@ -128,7 +131,7 @@ const gridCols = (n: number, max: string) => (n === 1 ? "" : n === 2 ? "md:grid-
 
           {page.activitiesTitle && (
             <div class="pt-[calc(var(--spacing-section)*.4)]">
-              <ActivitiesSection page={page} locale={locale} />
+              <ActivitiesSection page={page} locale={locale} seeActivities={seeActivities} />
             </div>
           )}
 

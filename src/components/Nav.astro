@@ -57,7 +57,10 @@ interface Props {
 }
 
 const { navigation, locale, path, transparentNav } = Astro.props;
-const { brand, links, cta } = navigation;
+const { brand, cta } = navigation;
+// Links an editor has switched off are left out. `i` stays the link's real
+// position in the document, so click-to-edit still opens the right one.
+const links = (navigation.links ?? []).flatMap((link, i) => (link && !link.hidden ? [{ link, i }] : []));
 
 // Not Tina content — which locales exist and which have real pages is a
 // routing fact (src/i18n/config.ts), same category as the scroll-solidify
@@ -153,15 +156,14 @@ const langOptions = locales.map((l) => ({
 
   <div class="nav-links ml-auto hidden items-center gap-8 lg:flex">
     {
-      links?.map((link, i) =>
+      links.map(({ link, i }) =>
         link?.__typename === "NavigationLinksDropdown" ? (
           <NavDesktopDropdown
             client:visible
             label={link.label}
             tinaField={tinaField(navigation, "links", i)}
             items={(link.items ?? [])
-              .filter((it): it is NonNullable<typeof it> => !!it)
-              .map((it, j) => ({ label: it.label, href: it.href, tinaField: tinaField(link, "items", j) }))}
+              .flatMap((it, j) => (it && !it.hidden ? [{ label: it.label, href: it.href, tinaField: tinaField(link, "items", j) }] : []))}
           />
         ) : (
           link && (
@@ -199,22 +201,21 @@ const langOptions = locales.map((l) => ({
   inert
 >
   {
-    links?.map((link, i) =>
+    links.map(({ link, i }, n) =>
       link?.__typename === "NavigationLinksDropdown" ? (
         <NavMobileDropdown
           client:visible
-          index={i}
+          index={n}
           label={link.label}
           tinaField={tinaField(navigation, "links", i)}
           items={(link.items ?? [])
-            .filter((it): it is NonNullable<typeof it> => !!it)
-            .map((it, j) => ({ label: it.label, href: it.href, tinaField: tinaField(link, "items", j) }))}
+            .flatMap((it, j) => (it && !it.hidden ? [{ label: it.label, href: it.href, tinaField: tinaField(link, "items", j) }] : []))}
         />
       ) : (
         link && (
           <a class="flex items-baseline gap-4 font-display text-nav-mobile italic" href={link.href}>
             <i class="font-mono text-[.62rem] tracking-widest text-white/60 not-italic">
-              {String(i + 1).padStart(2, "0")}
+              {String(n + 1).padStart(2, "0")}
             </i>
             <span>{link.label}</span>
           </a>

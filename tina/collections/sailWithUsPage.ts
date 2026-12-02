@@ -83,6 +83,12 @@ const sailWithUsPage: Collection = {
           label: "Link to the expedition page (the whole card links here)",
           description: 'e.g. "/en/recalibration-expedition/"',
         },
+        {
+          type: "boolean",
+          name: "seeActivities",
+          label: 'Show a "See activities" link under this card',
+          description: 'Only shows once the Activities page is published (its "Draft" switch is off).',
+        },
       ],
     },
     {
@@ -94,6 +100,12 @@ const sailWithUsPage: Collection = {
     { type: "string", name: "activitiesSubtitle", label: "Activities section: text under the heading", ui: textarea },
     { type: "string", name: "activitiesExtraLabel", label: "Activities: small label above the large (paid extra) cards", description: 'e.g. "Extra activities, paid separately"' },
     { type: "string", name: "activitiesIncludedLabel", label: "Activities: small label above the other (included) cards", description: 'e.g. "Included activities"' },
+    {
+      type: "string",
+      name: "seeActivitiesLabel",
+      label: '"See activities" text (link under the Active Expedition card and button below the activities)',
+      description: 'e.g. "See activities". Both link to the Activities page and only show once it is published.',
+    },
     { type: "string", name: "activitiesButtonLabel", label: "Activities section: button on each card", description: 'e.g. "More info". It opens the contact form with the message below already written.' },
     {
       type: "object",

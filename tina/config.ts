@@ -22,6 +22,7 @@ import footer from "./collections/footer";
 import contactPage from "./collections/contactPage";
 import cookieConsent from "./collections/cookieConsent";
 import promoBanner from "./collections/promoBanner";
+import activitiesPage from "./collections/activitiesPage";
 import groupProposal from "./collections/groupProposal";
 import partnershipsPage from "./collections/partnershipsPage";
 import guestStoriesPage from "./collections/guestStoriesPage";
@@ -101,6 +102,7 @@ export default defineConfig({
       funnel,
       // pages + globals
       experiencePage,
+      activitiesPage,
       navPages,
       navigation,
       footer,
