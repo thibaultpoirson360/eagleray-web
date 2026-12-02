@@ -34,7 +34,7 @@ const activitiesPage: Collection = {
     {
       type: "object",
       name: "cards",
-      label: "Activity cards",
+      label: "Activity cards (Wind, Water…)",
       list: true,
       ui: {
         itemProps: (item: Record<string, any>) => ({ label: item?.name || "Activity" }),
@@ -50,6 +50,25 @@ const activitiesPage: Collection = {
           label: "Placeholder text while there is no photo",
           description: 'Shown in the photo space until a photo is added, e.g. "[FOTO PENDIENTE]".',
           ui: doNotTranslate,
+        },
+        {
+          type: "object",
+          name: "items",
+          label: "Activities inside this card",
+          description: 'The activities listed on the card, e.g. "Kite" and "Wing Foil" under Wind.',
+          list: true,
+          ui: {
+            itemProps: (item: Record<string, any>) => ({ label: item?.name || "Activity" }),
+          },
+          fields: [
+            { type: "string", name: "name", label: "Name", required: true },
+            {
+              type: "boolean",
+              name: "comingSoon",
+              label: "Coming soon",
+              description: 'Shows the "Coming soon" label next to it and dims it.',
+            },
+          ],
         },
         {
           type: "string",
