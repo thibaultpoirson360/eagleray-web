@@ -4,25 +4,35 @@
   "intro": "Les activités s'ajoutent à une expédition active, pour que votre groupe passe plus de temps sur l'eau ou dans le vent. Le chef d'expédition de chaque activité embarque avec votre groupe.",
   "cards": [
     {
-      "name": "Vent · Kitesurf et Wing Foil",
+      "name": "Vent",
       "description": "Kitesurf et wing foil depuis le bateau, avec le chef d'expédition à bord.",
+      "items": [
+        {
+          "name": "Kitesurf"
+        },
+        {
+          "name": "Wing Foil"
+        }
+      ],
       "imageAlt": "",
       "imageNote": "[FOTO PENDIENTE]",
       "href": "/fr/activities/wind/"
     },
     {
-      "name": "Eau · Plongée bouteille",
-      "description": "Plongée bouteille avec un chef d'expédition certifié, avec le matériel à bord.",
+      "name": "Eau",
+      "description": "Plongée bouteille et plongée en apnée, avec un chef d'expédition à bord.",
+      "items": [
+        {
+          "name": "Plongée bouteille"
+        },
+        {
+          "name": "Plongée en apnée",
+          "comingSoon": true
+        }
+      ],
       "imageAlt": "",
       "imageNote": "[FOTO PENDIENTE]",
       "href": "/fr/activities/water/"
-    },
-    {
-      "name": "Plongée en apnée",
-      "description": "Plongée en apnée avec un chef d'expédition à bord.",
-      "imageAlt": "",
-      "imageNote": "[FOTO PENDIENTE]",
-      "comingSoon": true
     }
   ],
   "linkLabel": "En savoir plus",

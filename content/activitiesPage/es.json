@@ -4,25 +4,35 @@
   "intro": "Las actividades se suman a una expedición activa, para que tu grupo pase más tiempo en el agua o con el viento. El líder de expedición de cada actividad viene a bordo con tu grupo.",
   "cards": [
     {
-      "name": "Viento · Kitesurf y Wing Foil",
+      "name": "Viento",
       "description": "Kitesurf y wing foil desde el barco, con el líder de expedición a bordo.",
+      "items": [
+        {
+          "name": "Kitesurf"
+        },
+        {
+          "name": "Wing Foil"
+        }
+      ],
       "imageAlt": "",
       "imageNote": "[FOTO PENDIENTE]",
       "href": "/es/activities/wind/"
     },
     {
-      "name": "Agua · Buceo con tanque",
-      "description": "Buceo con tanque con un líder de expedición certificado, con el equipo a bordo.",
+      "name": "Agua",
+      "description": "Buceo con tanque y buceo libre, con un líder de expedición a bordo.",
+      "items": [
+        {
+          "name": "Buceo con tanque"
+        },
+        {
+          "name": "Buceo libre",
+          "comingSoon": true
+        }
+      ],
       "imageAlt": "",
       "imageNote": "[FOTO PENDIENTE]",
       "href": "/es/activities/water/"
-    },
-    {
-      "name": "Buceo libre",
-      "description": "Buceo libre con un líder de expedición a bordo.",
-      "imageAlt": "",
-      "imageNote": "[FOTO PENDIENTE]",
-      "comingSoon": true
     }
   ],
   "linkLabel": "Más información",
