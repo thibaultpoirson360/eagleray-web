@@ -1,0 +1,81 @@
+{
+  "hideFromSearch": true,
+  "title": "Wind · Kite & Wing Foil",
+  "subtitle": "Some days you launch off the back of the boat. Some days we sail to the beach where the wind is.",
+  "heroImage": "/assets/proposals/kite/hero-kite.webp",
+  "heroImageAlt": "A kiter in the air against a soft evening sky, the lines of the kite running up out of the frame",
+  "intro": "Your kite Expedition Leader sails with you. Each morning they look at the wind with the captain and choose where you ride that day. If it's your first time, they teach you. That's part of the trip.\n\nNot everyone in the group has to ride. While some of you are out on the water, the rest stay on board, swim or do nothing at all.",
+  "startTitle": "Where you start",
+  "startColumns": {
+    "level": "Level",
+    "kite": "Kite",
+    "wing": "Wing foil"
+  },
+  "startRows": [
+    {
+      "level": "Beginner",
+      "kite": "From the beach. We take the boat to La Ventana, where the gear and the schools are.",
+      "wing": "From the boat, at anchor or off Espíritu Santo."
+    },
+    {
+      "level": "Intermediate",
+      "kite": "From the beach, in La Ventana.",
+      "wing": "From the boat."
+    },
+    {
+      "level": "Advanced",
+      "kite": "From the boat. You ride on your own.",
+      "wing": "From the boat."
+    }
+  ],
+  "startNote": "Wing foil is quicker to pick up than kite, and beginners can start straight from the boat. Tell us how many hours you've ridden. We'll tell you where you'd start.",
+  "ventanaTitle": "La Ventana",
+  "ventanaText": "The kite area is on the beach in La Ventana. Isla Jacques Cousteau sits across the water. After a day of riding you walk up the sand for dinner, with music on the beach and good food. If you wish to enjoy on land we recommend going to La Tuna, good food and ambient with live music. There are no beach restaurants on Espíritu Santo.",
+  "ventanaPhotoA": {
+    "image": "/assets/img/la-paz/la-ventana.webp",
+    "imageAlt": "A kiter jumping over the blue water off La Ventana",
+    "imageNote": "[FOTO PENDIENTE: La Ventana]"
+  },
+  "ventanaPhotoB": {
+    "imageAlt": "",
+    "imageNote": "[FOTO PENDIENTE: La Tuna o Chilo Chill]"
+  },
+  "weekendTitle": "La Paz to La Ventana, over a weekend",
+  "weekendIntro": "La Ventana is a long sail from La Paz, so beginners and intermediate riders need at least Friday to Sunday.",
+  "weekendDays": [
+    {
+      "day": "Friday.",
+      "text": "We leave La Paz in the morning, probably by way of Balandra. Where we anchor for the night depends on the wind. The captain decides."
+    },
+    {
+      "day": "Saturday.",
+      "text": "The boat is moving before you wake up. You have breakfast with La Ventana in front of you, then ride until the wind drops. Dinner is on the beach, at La Tuna or Chilo Chill."
+    },
+    {
+      "day": "Sunday.",
+      "text": "We head back early. You're in La Paz by early afternoon."
+    }
+  ],
+  "weekendOutro": "Three, five or seven nights give you more days in the wind.",
+  "weekendDraftNote": "[PENDIENTE: validación del capitán]",
+  "ownTitle": "If you ride on your own",
+  "ownText": "If you kite without supervision, we handle everything else. Bring your own kit, or tell us what you ride: we rent it in La Ventana and it's in La Paz the day before we sail. You launch from the boat, so the trip can head to Espíritu Santo instead.",
+  "gearTitle": "Gear",
+  "gearText": "Bring your own, or tell us what you ride and we'll bring it before you sail.",
+  "beforeTitle": "Before you sail",
+  "beforeText": "After you book, we send you a short form about your level and the gear you need. We need it back 7 days before departure to have everything ready.",
+  "wineHidden": true,
+  "wineTitle": "Kite & Wine",
+  "wineText": "[PENDIENTE: llega con la landing de Kite & Wine]",
+  "wineButtonLabel": "Kite & Wine",
+  "wineButtonHref": "",
+  "ctaTitle": "Tell us who's coming",
+  "ctaText": "Your dates, how many of you, and how each of you rides. We'll take it from there.",
+  "whatsappLabel": "WhatsApp",
+  "contactLabel": "Contact",
+  "contactHref": "/en/contact/",
+  "seo": {
+    "title": "Wind · Kite & Wing Foil | Eagle Ray Expeditions",
+    "description": "Kite and wing foil on an Active Expedition from La Paz, with an Expedition Leader on board: from the boat, or from the beach in La Ventana."
+  }
+}

@@ -34,6 +34,7 @@ import Footer from "../../components/Footer.astro";
 import CookieBanner from "../../components/CookieBanner.astro";
 import PromoBanner from "../../components/PromoBanner.astro";
 import ActivitiesPageView from "../../components/ActivitiesPageView.astro";
+import WindPageView from "../../components/WindPageView.astro";
 import Funnel from "../../components/Funnel.astro";
 import ContactPage from "../../components/ContactPage.astro";
 import GuestStoriesPage from "../../components/GuestStoriesPage.astro";
@@ -59,6 +60,7 @@ import {
   loadCookieConsent,
   loadPromoBanner,
   loadActivitiesPage,
+  loadWindPage,
   loadSiteSettings,
   loadFunnel,
   loadContactPage,
@@ -239,6 +241,26 @@ const route = createIslandRoute({
       };
       return {
         page: activitiesPage.data.activitiesPage,
+        siteSettings: siteSettings.data.siteSettings,
+        locale: localeFromParams(params),
+      };
+    },
+  },
+  windPage: {
+    fetch: async (_request: Request, params: URLSearchParams) => {
+      const locale = localeFromParams(params);
+      const [windPage, siteSettings] = await Promise.all([loadWindPage(locale), loadSiteSettings()]);
+      return { windPage, siteSettings };
+    },
+    component: WindPageView,
+    wrapper: { tag: "div" },
+    propsFromData: (result: unknown, params: URLSearchParams) => {
+      const { windPage, siteSettings } = result as {
+        windPage: Awaited<ReturnType<typeof loadWindPage>>;
+        siteSettings: Awaited<ReturnType<typeof loadSiteSettings>>;
+      };
+      return {
+        page: windPage.data.windPage,
         siteSettings: siteSettings.data.siteSettings,
         locale: localeFromParams(params),
       };

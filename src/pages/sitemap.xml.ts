@@ -13,7 +13,7 @@
  */
 import type { APIRoute } from "astro";
 import { defaultLocale, liveLocales, localeHref, type Locale } from "../i18n/config";
-import { activitiesPageIsLive, loadBlogPosts, loadExperiencePage, loadLandingPages, loadNavPages } from "../lib/content";
+import { activitiesPageIsLive, windPageIsLive, loadBlogPosts, loadExperiencePage, loadLandingPages, loadNavPages } from "../lib/content";
 
 interface Entry {
   /** Path after the language prefix, e.g. "blog/" ("" = home). */
@@ -62,6 +62,8 @@ export const GET: APIRoute = async ({ site }) => {
   }
   // The Activities page stays out until its draft switch is turned off. It shows in every live language (English until translated).
   if (await activitiesPageIsLive()) entries.push({ path: "activities/", locales: [...liveLocales] });
+  // The Wind page stays out until its draft switch is turned off.
+  if (await windPageIsLive()) entries.push({ path: "activities/wind/", locales: [...liveLocales] });
   entries.push(...bySlug.values());
 
   const urls = entries.flatMap((entry) =>

@@ -385,6 +385,31 @@ export async function activitiesPageIsLive() {
   }
 }
 
+/**
+ * The Wind activity page for `locale`, or the English one until that language
+ * has been translated. Never breaks the build for a missing translation.
+ */
+export async function loadWindPage(locale: Locale, options?: RequestOptions) {
+  const load = (l: Locale) =>
+    requestWithMetadata(databaseClient.queries.windPage({ relativePath: `${l}.json` }), options);
+  try {
+    const result = await load(locale);
+    if (result.data?.windPage) return result;
+  } catch {
+    /* fall through to English */
+  }
+  return load(defaultLocale);
+}
+
+/** True once the Wind page is published (the English document's draft switch is off). */
+export async function windPageIsLive() {
+  try {
+    return !(await loadWindPage(defaultLocale)).data.windPage.hideFromSearch;
+  } catch {
+    return false;
+  }
+}
+
 /** The Recalibration Expedition page (content/recalibrationPage/<locale>.json). */
 export function loadRecalibrationPage(locale: Locale, options?: RequestOptions) {
   return requestWithMetadata(databaseClient.queries.recalibrationPage({ relativePath: `${locale}.json` }), options);
