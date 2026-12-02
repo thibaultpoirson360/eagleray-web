@@ -33,6 +33,7 @@ import Nav from "../../components/Nav.astro";
 import Footer from "../../components/Footer.astro";
 import CookieBanner from "../../components/CookieBanner.astro";
 import PromoBanner from "../../components/PromoBanner.astro";
+import ActivitiesPageView from "../../components/ActivitiesPageView.astro";
 import Funnel from "../../components/Funnel.astro";
 import ContactPage from "../../components/ContactPage.astro";
 import GuestStoriesPage from "../../components/GuestStoriesPage.astro";
@@ -57,6 +58,7 @@ import {
   loadFooter,
   loadCookieConsent,
   loadPromoBanner,
+  loadActivitiesPage,
   loadSiteSettings,
   loadFunnel,
   loadContactPage,
@@ -221,6 +223,26 @@ const route = createIslandRoute({
     propsFromData: (result: unknown) => ({
       consent: (result as Awaited<ReturnType<typeof loadCookieConsent>>).data.cookieConsent,
     }),
+  },
+  activitiesPage: {
+    fetch: async (_request: Request, params: URLSearchParams) => {
+      const locale = localeFromParams(params);
+      const [activitiesPage, siteSettings] = await Promise.all([loadActivitiesPage(locale), loadSiteSettings()]);
+      return { activitiesPage, siteSettings };
+    },
+    component: ActivitiesPageView,
+    wrapper: { tag: "div" },
+    propsFromData: (result: unknown, params: URLSearchParams) => {
+      const { activitiesPage, siteSettings } = result as {
+        activitiesPage: Awaited<ReturnType<typeof loadActivitiesPage>>;
+        siteSettings: Awaited<ReturnType<typeof loadSiteSettings>>;
+      };
+      return {
+        page: activitiesPage.data.activitiesPage,
+        siteSettings: siteSettings.data.siteSettings,
+        locale: localeFromParams(params),
+      };
+    },
   },
   promoBanner: {
     fetch: async (_request: Request, params: URLSearchParams) =>

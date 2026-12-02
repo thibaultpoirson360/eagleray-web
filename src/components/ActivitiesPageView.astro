@@ -1,0 +1,77 @@
+---
+/**
+ * The Activities page: title and intro, one card per activity (the same
+ * TripCard the expedition cards use on Sail with Us) and a closing WhatsApp
+ * button. All text comes from content/activitiesPage/<locale>.json (shown in
+ * English until that language is translated).
+ *
+ * A card marked "Coming soon" is dimmed, carries the label on its photo and is
+ * never a link. A card with no photo shows its placeholder text instead.
+ */
+import { tinaField } from "@tinacms/astro/tina-field";
+import Button from "./ui/Button.astro";
+import TripCard from "./TripCard.astro";
+import type { Locale } from "../i18n/config";
+import type { ActivitiesPageQuery, SiteSettingsQuery } from "../../tina/__generated__/types";
+
+interface Props {
+  page: ActivitiesPageQuery["activitiesPage"];
+  siteSettings: SiteSettingsQuery["siteSettings"];
+  locale: Locale;
+}
+
+const { page, siteSettings, locale } = Astro.props;
+// A link written as /en/... follows the visitor's language, as everywhere else.
+const localize = (href?: string | null) => (href?.startsWith("/en/") ? `/${locale}/${href.slice(4)}` : href || undefined);
+
+const cards = (page.cards ?? []).flatMap((card, i) =>
+  card?.name
+    ? [
+        {
+          id: card.name,
+          name: card.name,
+          description: card.description ?? undefined,
+          image: card.image ?? undefined,
+          imageAlt: card.imageAlt ?? undefined,
+          imageNote: card.imageNote ?? undefined,
+          muted: !!card.comingSoon,
+          badge: card.comingSoon ? (page.comingSoonLabel ?? "Coming soon") : undefined,
+          href: card.comingSoon ? undefined : localize(card.href),
+          field: tinaField(page, "cards", i),
+          descriptionField: tinaField(page, "cards", i),
+        },
+      ]
+    : []
+);
+const whatsapp = siteSettings.contact?.whatsapp;
+const whatsappHref = whatsapp ? `https://wa.me/${whatsapp}${page.ctaMessage ? `?text=${encodeURIComponent(page.ctaMessage)}` : ""}` : undefined;
+const gridCols = cards.length === 1 ? "" : cards.length === 2 ? "md:grid-cols-2" : "md:grid-cols-2 lg:grid-cols-3";
+---
+
+<section class="mx-auto max-w-site px-5 pt-section pb-[calc(var(--spacing-section)*1.2)] lg:px-[calc(var(--spacing-pad)+var(--rail))]">
+  <div class="mb-[calc(var(--spacing-section-head)*1.2)] text-center">
+    <h1 class="text-h2" data-tina-field={tinaField(page, "title")}>{page.title}</h1>
+    {page.intro && <p class="mx-auto mt-5 max-w-[56ch] text-lede leading-[1.7] text-ink/74" data-tina-field={tinaField(page, "intro")}>{page.intro}</p>}
+  </div>
+  <div class={`grid gap-x-10 gap-y-20 ${gridCols}`}>
+    {cards.map((card) => <TripCard card={card} linkLabel={page.linkLabel ?? "Learn more"} />)}
+  </div>
+</section>
+
+{
+  page.ctaTitle && (
+    <section class="border-t border-ink/8 px-5 py-[calc(var(--spacing-section)*1.4)] text-center">
+      <h2 class="mx-auto max-w-[24ch] text-quote-lead leading-[1.35] font-normal" data-tina-field={tinaField(page, "ctaTitle")}>{page.ctaTitle}</h2>
+      {page.ctaText && <p class="mx-auto mt-4 max-w-[46ch] text-ink/74" data-tina-field={tinaField(page, "ctaText")}>{page.ctaText}</p>}
+      {
+        page.ctaButton && whatsappHref && (
+          <div class="mt-8">
+            <Button href={whatsappHref} variant="primary" context="default" data-tina-field={tinaField(page, "ctaButton")}>
+              {page.ctaButton}
+            </Button>
+          </div>
+        )
+      }
+    </section>
+  )
+}

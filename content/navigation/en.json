@@ -40,6 +40,21 @@
       "_template": "link"
     },
     {
+      "_template": "dropdown",
+      "label": "Sail with Us",
+      "hidden": true,
+      "items": [
+        {
+          "label": "Expeditions",
+          "href": "/en/sail-with-us/"
+        },
+        {
+          "label": "Activities",
+          "href": "/en/activities/"
+        }
+      ]
+    },
+    {
       "label": "Blog",
       "href": "/en/blog/",
       "_template": "link"

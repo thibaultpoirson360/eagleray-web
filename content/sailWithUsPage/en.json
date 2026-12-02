@@ -43,7 +43,8 @@
       "priceNote": "From 700$ USD · pppd",
       "description": "More hours in the water: freediving, scuba and long snorkel sessions, with a certified specialist and the gear on board. You choose the dates and the group.",
       "hideOnHome": true,
-      "href": ""
+      "href": "",
+      "seeActivities": true
     },
     {
       "name": "Your Own Expedition",
@@ -274,5 +275,6 @@
     "description": "Private sailing expeditions in La Paz, built around your group. Choose an expedition and plan your trip.",
     "ogTitle": "Private sailing expeditions in La Paz, built around your group. Choose an expedition we will take care of the rest",
     "ogDescription": "Eagle Ray Expeditions creates private sailing expeditions built around your comfort and safety. Choose the dates, the group and we will take care of the rest."
-  }
+  },
+  "seeActivitiesLabel": "See activities"
 }

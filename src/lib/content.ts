@@ -355,6 +355,36 @@ export function loadExperiencePage(locale: Locale, options?: RequestOptions) {
   return requestWithMetadata(databaseClient.queries.experiencePage({ relativePath: `${locale}.json` }), options);
 }
 
+/**
+ * The Activities page for `locale`, or the English one until that language has
+ * been translated. The page is a menu entry, so a missing translation must
+ * never break the build.
+ */
+export async function loadActivitiesPage(locale: Locale, options?: RequestOptions) {
+  const load = (l: Locale) =>
+    requestWithMetadata(databaseClient.queries.activitiesPage({ relativePath: `${l}.json` }), options);
+  try {
+    const result = await load(locale);
+    if (result.data?.activitiesPage) return result;
+  } catch {
+    /* fall through to English */
+  }
+  return load(defaultLocale);
+}
+
+/**
+ * True once the Activities page is published (its draft switch, on the English
+ * document, is off). The "See activities" links on Sail with Us follow it.
+ */
+export async function activitiesPageIsLive() {
+  try {
+    const page = (await loadActivitiesPage(defaultLocale)).data.activitiesPage;
+    return !page.hideFromSearch;
+  } catch {
+    return false;
+  }
+}
+
 /** The Recalibration Expedition page (content/recalibrationPage/<locale>.json). */
 export function loadRecalibrationPage(locale: Locale, options?: RequestOptions) {
   return requestWithMetadata(databaseClient.queries.recalibrationPage({ relativePath: `${locale}.json` }), options);
