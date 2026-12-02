@@ -25,7 +25,7 @@
   "brief": {
     "title": "El viaje, de un vistazo",
     "sideFacts": true,
-    "text": "Dos noches a bordo del Bay Dreamer, un Lagoon 450F de cuatro cabinas, solo para su grupo. Capitán y chef a bordo, y todas las comidas incluidas.",
+    "text": "Dos noches a bordo del Bay Dreamer, un Lagoon 450F de cuatro cabinas, solo para su grupo. Capitán, chef y marinero a bordo, y todas las comidas incluidas.",
     "facts": [
       {
         "icon": "calendar",
@@ -426,7 +426,7 @@
   },
   "crew": {
     "title": "La tripulación",
-    "text": "A bordo van el capitán y el chef Abelino, del equipo de Eagle Ray. Después de reservar, pueden sumar un Expedition Leader de Passionate Sea People: estos son algunos.",
+    "text": "A bordo van el capitán, el chef Abelino y el marinero, del equipo de Eagle Ray. Después de reservar, pueden sumar un Expedition Leader de Passionate Sea People: estos son algunos.",
     "sideBySide": true,
     "photos": [
       {
@@ -451,7 +451,7 @@
     "onTitle": "Incluido",
     "onBoard": [
       "Bay Dreamer, un Lagoon 450F de 4 cabinas, solo para su grupo",
-      "Capitán y chef a bordo",
+      "Capitán, chef y marinero a bordo",
       "Desayunos, comidas y cenas",
       "Traslados aeropuerto de La Paz ↔ marina (ida y vuelta)",
       "Combustible",
