@@ -41,7 +41,7 @@ interface Props {
 }
 
 const { proposal, locale } = Astro.props;
-const { partner, whales, video, hero, notice, brief, about, scenes, days, itinerary, route, dive, boats, book, food, aboard, crew, practical, faq, closing, legal, footer, weather, trips, kite, season, family, regionMap } = proposal;
+const { breaks, partner, whales, video, hero, notice, brief, about, scenes, days, itinerary, route, dive, boats, book, food, aboard, crew, practical, faq, closing, legal, footer, weather, trips, kite, season, family, regionMap } = proposal;
 
 const [settings, sailResult, crewResult, crewSection] = await Promise.all([loadSiteSettings(), loadSailWithUsOrEnglish(locale as any), loadCrew(locale as any), loadCrewSection(locale as any)]);
 // A proposal booked through a partner shows no WhatsApp button at all: every button that needs the number is hidden.
@@ -193,6 +193,12 @@ const small = "font-mono text-[.66rem] tracking-[.18em] uppercase";
 const heroH1 = compact ? "text-[clamp(1.9rem,6.4vw,3.4rem)]" : "text-[clamp(2.2rem,9vw,4.8rem)]";
 const boatH = compact ? "text-[clamp(1.6rem,5vw,2.4rem)]" : "text-[clamp(2.4rem,9vw,4.4rem)]";
 const light = "border-t border-ink/10 bg-surface";
+// Night theme: the light sections swap their colours (cream text on navy). The root keeps copies of the three colours, and a section wrapper
+// swaps them back through the same tokens, so nothing inside the section needs to change.
+const night = !!proposal.night;
+const stayLight = ((proposal.lightSections ?? []) as (string | null)[]).map((k) => String(k ?? "").trim());
+const flipKeys = ["brief", "trips", "regionMap", "itinerary", "season", "family", "route", "dive", "boats", "pricing", "crew", "practical", "faq", "weather", "about", "closing", "legal"];
+const nightWrap = "bg-surface text-ink [--color-ink:var(--night-cream)] [--color-surface:var(--night-navy)] [--color-white:var(--night-navy)] [--color-ink-hover:var(--night-white)]";
 
 const icons: Record<string, string> = {
   calendar: "M7 3v3M17 3v3M4 9h16M5 5h14a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Z",
@@ -204,7 +210,7 @@ const icons: Record<string, string> = {
 };
 ---
 
-<div class:list={["bg-surface font-['Open_Sans',sans-serif] text-ink [&_*]:font-['Open_Sans',sans-serif]", airy && "[&_.mt-10]:mt-14 [&_.mt-12]:mt-16 [&_.mt-16]:mt-24 [&_.mt-20]:mt-32 [&_.mt-24]:mt-36"]}>
+<div class:list={["bg-surface font-['Open_Sans',sans-serif] text-ink [&_*]:font-['Open_Sans',sans-serif]", night && "[--night-cream:var(--color-surface)] [--night-navy:var(--color-ink)] [--night-white:var(--color-white)]", airy && "[&_.mt-10]:mt-14 [&_.mt-12]:mt-16 [&_.mt-16]:mt-24 [&_.mt-20]:mt-32 [&_.mt-24]:mt-36"]}>
   <section class:list={["relative isolate flex items-end overflow-hidden bg-ink text-white", compact ? "min-h-[78svh]" : "min-h-svh"]}>
     {hero.image && <img src={hero.image} alt={hero.imageAlt ?? ""} loading="eager" decoding="async" fetchpriority="high" class="absolute inset-0 z-[-1] h-full w-full object-cover" data-tina-field={tinaField(hero, "image")} />}
     {hero.video && <video autoplay muted loop playsinline preload="metadata" poster={hero.image ?? undefined} aria-hidden="true" class="absolute inset-0 z-[-1] h-full w-full object-cover motion-reduce:hidden" data-tina-field={tinaField(hero, "video")}><source src={hero.video} type="video/mp4" /></video>}
@@ -228,7 +234,7 @@ const icons: Record<string, string> = {
     </div>
   </section>
 
-  {order.map((key) => (<Fragment>
+  {order.map((key) => (<div class:list={[night && flipKeys.includes(key) && !stayLight.includes(key) && nightWrap]}>
   {
     key === "notice" && (notice?.availability || notice?.expires) && (
       <div class="bg-ink text-white">
@@ -315,6 +321,21 @@ const icons: Record<string, string> = {
     )
   }
 
+  {
+    /^break[123]$/.test(key) && (() => {
+      const b = ((breaks?.items ?? []) as any[])[Number(key.slice(5)) - 1];
+      if (!b) return null;
+      return (
+        <section class="relative isolate flex min-h-[70svh] items-end overflow-hidden bg-ink text-white" data-tina-field={tinaField(b)}>
+          {b.image ? <img src={b.image} alt={b.alt ?? ""} loading="lazy" decoding="async" class="absolute inset-0 z-[-1] h-full w-full object-cover" data-tina-field={tinaField(b, "image")} /> : <div class="absolute inset-0 z-[-1] bg-ink/60" data-tina-field={tinaField(b, "image")}></div>}
+          <div class="absolute inset-0 z-[-1] bg-linear-to-b from-ink/10 via-ink/10 to-ink/70"></div>
+          <div class={`mx-auto w-full ${wrap} ${gutter} pb-14 md:pb-20`}>
+            {b.text && <p class="max-w-[28ch] text-[clamp(1.4rem,4.5vw,2.4rem)] leading-[1.25] font-medium tracking-[-.01em] text-white" data-tina-field={tinaField(b, "text")}>{b.text}</p>}
+          </div>
+        </section>
+      );
+    })()
+  }
   {key === "kite" && kite && <ProposalInfoSection data={kite} box={box} h2={h2} body={body} small={small} tone="bg-ink text-white" />}
   {key === "regionMap" && regionMap && <ProposalRegionMap data={regionMap} box={box} h2={h2} body={body} small={small} tone={light} />}
   {key === "family" && family && <ProposalInfoSection data={family} box={box} h2={h2} body={body} small={small} tone={light} />}
@@ -555,6 +576,12 @@ const icons: Record<string, string> = {
                 {o.tag && <p class="mb-5 w-fit rounded-sm bg-ink px-3 py-1.5 font-mono text-[.6rem] tracking-[.14em] text-white uppercase" data-tina-field={tinaField(o, "tag")}>{o.tag}</p>}
                 <BoatName class={options.length > 1 ? `${compact ? "text-[clamp(1.3rem,4vw,1.8rem)]" : "text-[clamp(1.8rem,6vw,3rem)]"} leading-none font-semibold tracking-[-.02em]` : `${boatH} leading-none font-semibold tracking-[-.02em]`} data-tina-field={tinaField(o, "name")}>{o.name}</BoatName>
                 {o.intro && <div class={`mt-8 max-w-[52ch] space-y-5 ${body} text-ink/80`} data-tina-field={tinaField(o, "intro")}>{paragraphs(o.intro).map((p) => <p>{p}</p>)}</div>}
+                {(o.moreTitle || o.moreText) && (
+                  <div class="mt-10 max-w-[56ch] border-l-2 border-ink/30 pl-6">
+                    {o.moreTitle && <h4 class="text-[1.05rem] leading-snug font-semibold" data-tina-field={tinaField(o, "moreTitle")}>{o.moreTitle}</h4>}
+                    {o.moreText && <div class={`mt-3 space-y-3 text-[.95rem] leading-[1.8] text-ink/80`} data-tina-field={tinaField(o, "moreText")}>{paragraphs(o.moreText).map((p) => <p>{p}</p>)}</div>}
+                  </div>
+                )}
                 <div class="mt-16">
                   {mainPhoto && (
                     <>
@@ -568,7 +595,18 @@ const icons: Record<string, string> = {
                   <ProposalPhotos photos={restPhotos} slots class="mt-3 md:mt-6" />
                 </div>
                 {o.specs && <p class={`${small} mt-12 text-ink/64`} data-tina-field={tinaField(o, "specs")}>{o.specs}</p>}
-                {features.length > 0 && (
+                {((o.featureGroups ?? []) as any[]).filter(Boolean).length > 0 ? (
+                  <div class="mt-10 grid gap-x-12 gap-y-10 sm:grid-cols-2" data-tina-field={tinaField(o, "featureGroups")}>
+                    {((o.featureGroups ?? []) as any[]).filter(Boolean).map((g) => (
+                      <div data-tina-field={tinaField(g)}>
+                        <h4 class={`${small} border-t border-ink/20 pt-5 pb-5 text-ink/64`} data-tina-field={tinaField(g, "title")}>{g.title}</h4>
+                        <ul class="space-y-2 text-[.9rem] leading-[1.6] text-ink/80" data-tina-field={tinaField(g, "items")}>
+                          {list(g.items).map((f) => <li class="flex gap-2"><span class="text-ink/35" aria-hidden="true">·</span>{f}</li>)}
+                        </ul>
+                      </div>
+                    ))}
+                  </div>
+                ) : features.length > 0 && (
                   <ul class="mt-8 grid gap-x-10 gap-y-2.5 text-[.9rem] text-ink/78 sm:grid-cols-2" data-tina-field={tinaField(o, "features")}>
                     {features.map((f) => <li class="flex gap-2"><span class="text-ink/35" aria-hidden="true">·</span>{f}</li>)}
                   </ul>
@@ -687,6 +725,7 @@ const icons: Record<string, string> = {
                     {((r.cells ?? []) as any[]).filter(Boolean).map((c, ci) => (
                       <div data-tina-field={tinaField(c)}>
                         <p class={`${small} mb-3 text-ink/64 md:hidden`}>{list(boats.priceTable.columns)[ci]}</p>
+                        {c.was && <p class="text-[.95rem] text-ink/50 line-through" data-tina-field={tinaField(c, "was")}>{c.was}</p>}
                         {c.total && <p class="text-[clamp(1.3rem,4vw,1.7rem)] leading-tight font-semibold" data-tina-field={tinaField(c, "total")}>{c.total}</p>}
                         {c.perPerson && <p class="mt-1 text-[.9rem] text-ink/76" data-tina-field={tinaField(c, "perPerson")}>{c.perPerson}</p>}
                         {c.note && <p class="text-[.82rem] text-ink/64" data-tina-field={tinaField(c, "note")}>{c.note}</p>}
@@ -708,6 +747,39 @@ const icons: Record<string, string> = {
               {boats.priceTable.gift && <p class="mt-8 max-w-[56ch] border-l-2 border-ink pl-5 text-[.95rem] leading-[1.7] font-semibold" data-tina-field={tinaField(boats.priceTable, "gift")}>{boats.priceTable.gift}</p>}
             </div>
           )}
+          {((boats.groupTable?.rows ?? []) as any[]).filter(Boolean).length > 0 && (() => {
+            const gtCols = Math.max(0, ...((boats.groupTable.rows ?? []) as any[]).filter(Boolean).map((r) => list(r.amounts).length)) > 2 ? "md:grid-cols-[minmax(0,.7fr)_repeat(4,minmax(0,1fr))]" : "md:grid-cols-[minmax(0,1.3fr)_1fr_1fr]";
+            return (
+            <div class="mt-24" data-tina-field={tinaField(boats, "groupTable")}>
+              {boats.groupTable.title && <h3 class="text-[clamp(1.3rem,4vw,1.8rem)] leading-tight font-semibold" data-tina-field={tinaField(boats.groupTable, "title")}>{boats.groupTable.title}</h3>}
+              {boats.groupTable.text && <div class={`mt-6 max-w-[56ch] space-y-4 ${body} text-ink/80`} data-tina-field={tinaField(boats.groupTable, "text")}>{paragraphs(boats.groupTable.text).map((p) => <p>{p}</p>)}</div>}
+              <div class="mt-12">
+                <div class:list={["hidden gap-6 border-b border-ink/14 px-4 pb-5 md:grid", gtCols]} aria-hidden="true">
+                  <span class={`${small} text-ink/64`} data-tina-field={tinaField(boats.groupTable, "firstColumn")}>{boats.groupTable.firstColumn}</span>
+                  {list(boats.groupTable.columns).map((c) => <span class={`${small} text-ink/64`}>{c}</span>)}
+                </div>
+                <ul>
+                  {((boats.groupTable.rows ?? []) as any[]).filter(Boolean).map((r) => (
+                    <li class:list={["grid gap-3 border-b border-ink/14 py-6 md:items-baseline md:gap-6 md:px-4", gtCols, r.highlight && "rounded-lg border border-ink/30 bg-ink/5 px-5 md:px-4"]} data-tina-field={tinaField(r)}>
+                      <h4 class:list={["text-[1.05rem] leading-snug", r.highlight ? "font-bold" : "font-semibold"]} data-tina-field={tinaField(r, "label")}>{r.label}</h4>
+                      {list(r.amounts).map((a, ai) => (
+                        <p class="flex items-baseline justify-between gap-4 md:block" data-tina-field={tinaField(r, "amounts")}>
+                          <span class={`${small} text-ink/64 md:hidden`}>{list(boats.groupTable.columns)[ai]}</span>
+                          <span class:list={["text-[1.15rem]", r.highlight ? "font-bold" : "font-semibold"]}>{a}</span>
+                        </p>
+                      ))}
+                    </li>
+                  ))}
+                </ul>
+                {list(boats.groupTable.notes).length > 0 && (
+                  <ul class="mt-8 max-w-[64ch] space-y-2 text-[.82rem] leading-relaxed text-ink/64" data-tina-field={tinaField(boats.groupTable, "notes")}>
+                    {list(boats.groupTable.notes).map((n) => <li>{n}</li>)}
+                  </ul>
+                )}
+              </div>
+            </div>
+            );
+          })()}
           <div class:list={[boats.pricingTitle || boats.pricingText ? "mt-20" : "", "grid items-start gap-20 md:gap-24", aboardInPricing && "md:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)]"]}>
           {aboardInPricing && (
             <div>
@@ -910,7 +982,7 @@ const icons: Record<string, string> = {
             </div>
           </div>
           )}
-          <ProposalPhotos photos={aboard.photos} class="mt-20" />
+          <ProposalPhotos photos={aboard.photos} natural class:list={["mt-20", ((aboard.photos ?? []) as any[]).filter((x) => x?.image).length === 1 && "max-w-sm"]} />
         </div>
       </section>
     )
@@ -1105,5 +1177,5 @@ const icons: Record<string, string> = {
       </div>
     )
   }
-  </Fragment>))}
+  </div>))}
 </div>

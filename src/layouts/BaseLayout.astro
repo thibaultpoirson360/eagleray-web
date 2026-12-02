@@ -8,6 +8,7 @@ import Footer from '../components/Footer.astro';
 import Sounder from '../components/Sounder.astro';
 import WhatsAppButton from '../components/WhatsAppButton.astro';
 import CookieBanner from '../components/CookieBanner.astro';
+import Button from '../components/ui/Button.astro';
 import { loadNavigation, loadFooter, loadSiteSettings, loadCookieConsent } from '../lib/content';
 
 interface Props {
@@ -35,6 +36,8 @@ interface Props {
   transparentNav?: boolean;
   /** A private proposal that is booked through a partner: no floating WhatsApp button, so visitors cannot message us directly from the page. */
   hideWhatsApp?: boolean;
+  /** A page that shows only the logo and one button at the top, instead of the full site menu (a private proposal's simple top bar). */
+  topBar?: { label: string; href: string };
   /**
    * For pages that must stay out of search results and off the language graph
    * (the 404): emits `noindex` and drops the canonical/hreflang/og:locale
@@ -54,6 +57,7 @@ const {
   path = '',
   transparentNav = true,
   hideWhatsApp = false,
+  topBar,
   noindex = false,
 } = Astro.props;
 const site = Astro.site ?? new URL(Astro.url.origin);
@@ -138,6 +142,12 @@ const [footerResult, siteSettingsResult, cookieConsentResult] = await Promise.al
       {navigationResult.data.navigation.skipLabel ?? 'Skip to main content'}
     </a>
     <Sounder siteSettings={siteSettingsResult.data.siteSettings} surfaceLabel={navigationResult.data.navigation.surfaceLabel} />
+    {topBar ? (
+      <header class="absolute inset-x-0 top-0 z-40 flex items-center justify-between px-5 py-5 lg:pr-pad lg:pl-[calc(var(--spacing-pad)+var(--rail))]">
+        <img src="/assets/img/logo-wordmark-cream.png" alt="Eagle Ray Expeditions" class="h-8 w-auto md:h-10" />
+        <Button href={topBar.href} variant="ghost" context="hero" size="sm">{topBar.label}</Button>
+      </header>
+    ) : (
     <TinaIsland
       name="navigation"
       wrapper={{ tag: 'div' }}
@@ -145,6 +155,7 @@ const [footerResult, siteSettingsResult, cookieConsentResult] = await Promise.al
     >
       <Nav navigation={navigationResult.data.navigation} locale={locale} path={path} transparentNav={transparentNav} />
     </TinaIsland>
+    )}
     <slot />
     <TinaIsland name="footer" wrapper={{ tag: 'div' }} params={{ locale }}>
       <Footer footer={footerResult.data.footer} siteSettings={siteSettingsResult.data.siteSettings} locale={locale} />

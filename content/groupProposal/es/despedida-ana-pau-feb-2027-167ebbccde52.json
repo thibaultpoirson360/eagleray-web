@@ -1,0 +1,623 @@
+{
+  "airy": true,
+  "order": [
+    "brief",
+    "break1",
+    "boats",
+    "food",
+    "route",
+    "days",
+    "crew",
+    "dive",
+    "aboard",
+    "break2",
+    "pricing",
+    "faq",
+    "closing"
+  ],
+  "title": "Despedida de Ana Pau, 12 a 14 de febrero de 2027 (Maria Correa, 4 cabinas para 8 · hasta 12 invitadas)",
+  "hero": {
+    "image": "/assets/img/boats/bay-dreamer-10.webp",
+    "imageAlt": "El catamarán Bay Dreamer fondeado en aguas turquesa del Mar de Cortés",
+    "note": "Preparado para Maria y su grupo",
+    "title": "Despedida de Ana Pau",
+    "subtitle": "Mar de Cortés · 12–14 febrero 2027 · 3 días, 2 noches a bordo"
+  },
+  "brief": {
+    "title": "El viaje, de un vistazo",
+    "sideFacts": true,
+    "text": "Dos noches a bordo del Bay Dreamer, un Lagoon 450F de cuatro cabinas, solo para su grupo. Capitán y chef a bordo, y todas las comidas incluidas.",
+    "facts": [
+      {
+        "icon": "calendar",
+        "text": "Viernes 12 a domingo 14 de febrero de 2027"
+      },
+      {
+        "icon": "people",
+        "text": "4 cabinas para 8 · hasta 12 invitadas, grupo privado"
+      },
+      {
+        "icon": "pin",
+        "text": "La Paz, Baja California Sur"
+      },
+      {
+        "icon": "clock",
+        "text": "Embarque viernes 12:00 aprox. · Desembarque domingo 15:00 aprox."
+      },
+      {
+        "icon": "people",
+        "text": "4 cabinas, 2 personas por cabina"
+      },
+      {
+        "icon": "meals",
+        "text": "Desayunos, comidas y cenas a bordo"
+      }
+    ]
+  },
+  "boats": {
+    "title": "El barco",
+    "pricingTitle": "Precio",
+    "pricingText": "",
+    "priceTable": {
+      "columns": [
+        "",
+        ""
+      ],
+      "rows": [
+        {
+          "label": "Por persona · grupo de 8",
+          "cells": [
+            {
+              "was": "$25,875 MXN",
+              "total": "$20,700 MXN",
+              "note": "−20 % Amigos y Familia"
+            }
+          ]
+        },
+        {
+          "label": "Plan de pago",
+          "cells": [
+            {
+              "total": "$8,280",
+              "perPerson": "Anticipo al confirmar"
+            },
+            {
+              "total": "$12,420",
+              "perPerson": "Saldo antes del 13 de enero de 2027"
+            }
+          ]
+        }
+      ],
+      "notes": []
+    },
+    "options": [
+      {
+        "name": "Bay Dreamer · Lagoon 450F",
+        "intro": "Un catamarán de 45 pies, reacondicionado en 2022, con cuatro camarotes y cuatro baños. 4 cabinas para 8 · hasta 12 invitadas, solo para su grupo.",
+        "gallery": [
+          {
+            "image": "/assets/img/boats/bay-dreamer-10.webp",
+            "alt": "El catamarán Bay Dreamer fondeado en aguas turquesa",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/bay-dreamer-07.webp",
+            "alt": "Vista aérea del Bay Dreamer",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/bay-dreamer-08.webp",
+            "alt": "Cubierta y salón exterior del Bay Dreamer",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/bay-dreamer-01.webp",
+            "alt": "Mesa de teca y salón exterior del Bay Dreamer",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/bay-dreamer-05.webp",
+            "alt": "Cabina doble del Bay Dreamer",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/bay-dreamer-04.webp",
+            "alt": "Cocina del Bay Dreamer",
+            "caption": ""
+          },
+          {
+            "image": "/assets/proposals/despedida-anapau/plano-4-cabinas.webp",
+            "alt": "Plano del Lagoon 450 con sus cuatro cabinas",
+            "caption": ""
+          }
+        ],
+        "specs": "Lagoon 450F · 46 pies · 4 baños · 4 cabinas para 8 · hasta 12 invitadas",
+        "features": [],
+        "cabins": [
+          {
+            "who": "Cabina 1",
+            "cabin": "2 personas"
+          },
+          {
+            "who": "Cabina 2",
+            "cabin": "2 personas"
+          },
+          {
+            "who": "Cabina 3",
+            "cabin": "2 personas"
+          },
+          {
+            "who": "Cabina 4",
+            "cabin": "2 personas"
+          }
+        ],
+        "featureGroups": [
+          {
+            "title": "Las cabinas",
+            "items": [
+              "Camas queen",
+              "Aire acondicionado regulable en cada cabina",
+              "Luz natural y vista al mar",
+              "Baño privado en cada cabina, con regadera, amenidades y tocador",
+              "Sábanas, toallas de baño y toallas de playa incluidas",
+              "Enchufes de 110 V y USB",
+              "Espacio para guardar todo lo que traigan"
+            ]
+          },
+          {
+            "title": "Para el día en el mar",
+            "items": [
+              "Máquina de hielo",
+              "Audio Bluetooth y bocina portátil",
+              "Wifi Starlink",
+              "Flybridge",
+              "Hamaca",
+              "Plataforma inflable",
+              "Kayak doble y equipo de snorkel",
+              "Regadera exterior",
+              "Desalinizador y generador a bordo",
+              "Juegos de mesa"
+            ]
+          },
+          {
+            "title": "Para bajar a la playa",
+            "items": [
+              "Toldo, sillas, mesas y toallas de playa"
+            ]
+          }
+        ],
+        "moreTitle": "¿Y si se suman más?",
+        "moreText": "El Bay Dreamer tiene 4 cabinas con cama queen: 8 personas cómodas, 2 por cabina. Si se suman más amigas, caben hasta 12: algunas comparten cama o duermen en las zonas comunes, y el capitán confirma el acomodo. También podemos cambiar a un catamarán de 5 o 6 cabinas, pero cuesta bastante más. Con este barco el precio por persona baja con cada amiga que se suma."
+      }
+    ],
+    "groupTable": {
+      "title": "Precio según cuántas confirmen",
+      "text": "Hasta 8 invitadas, el barco tiene un precio fijo de $165,600 MXN para el grupo, dividido entre las que confirmen. A partir de la novena, cada invitada suma $2,500 MXN al total (comidas a bordo). Cerramos la lista el [FECHA POR CONFIRMAR]; el saldo de enero se ajusta al número final.",
+      "firstColumn": "Invitadas",
+      "columns": [
+        "Total del grupo",
+        "Por persona",
+        "Anticipo 40 %",
+        "Saldo 60 % antes del 13 ene"
+      ],
+      "rows": [
+        {
+          "label": "5 invitadas",
+          "highlight": false,
+          "amounts": [
+            "$165,600",
+            "$33,120",
+            "$13,248",
+            "$19,872"
+          ]
+        },
+        {
+          "label": "6 invitadas",
+          "highlight": false,
+          "amounts": [
+            "$165,600",
+            "$27,600",
+            "$11,040",
+            "$16,560"
+          ]
+        },
+        {
+          "label": "7 invitadas",
+          "highlight": false,
+          "amounts": [
+            "$165,600",
+            "$23,657",
+            "$9,463",
+            "$14,194"
+          ]
+        },
+        {
+          "label": "8 invitadas",
+          "highlight": true,
+          "amounts": [
+            "$165,600",
+            "$20,700",
+            "$8,280",
+            "$12,420"
+          ]
+        },
+        {
+          "label": "9 invitadas",
+          "highlight": false,
+          "amounts": [
+            "$168,100",
+            "$18,678",
+            "$7,471",
+            "$11,207"
+          ]
+        },
+        {
+          "label": "10 invitadas",
+          "highlight": false,
+          "amounts": [
+            "$170,600",
+            "$17,060",
+            "$6,824",
+            "$10,236"
+          ]
+        },
+        {
+          "label": "11 invitadas",
+          "highlight": false,
+          "amounts": [
+            "$173,100",
+            "$15,736",
+            "$6,294",
+            "$9,442"
+          ]
+        },
+        {
+          "label": "12 invitadas",
+          "highlight": false,
+          "amounts": [
+            "$175,600",
+            "$14,633",
+            "$5,853",
+            "$8,780"
+          ]
+        }
+      ],
+      "notes": [
+        "MXN, sin IVA. Pago solo por transferencia bancaria."
+      ]
+    }
+  },
+  "food": {
+    "title": "Qué se cocina a bordo",
+    "text": "Desayunos, comidas y cenas, preparados a bordo por el chef Abelino.",
+    "meals": [
+      {
+        "name": "Desayuno",
+        "time": "Al empezar el día",
+        "text": "Fruta fresca y algo caliente, a bordo.",
+        "photos": [
+          {
+            "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Fruta_desayuno_k3nllj.jpg",
+            "alt": "Fruta de desayuno",
+            "caption": ""
+          },
+          {
+            "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Pan_frances_qb1pqk.jpg",
+            "alt": "Desayuno de pan francés",
+            "caption": ""
+          },
+          {
+            "image": "/assets/proposals/despedida-anapau/comida-desayuno-mesa.webp",
+            "alt": "Mesa de desayuno en cubierta, con fruta, croissants, macarons y jugo",
+            "caption": ""
+          },
+          {
+            "image": "/assets/proposals/despedida-anapau/comida-tostada-aguacate.webp",
+            "alt": "Tostadas de aguacate con huevo poché",
+            "caption": ""
+          }
+        ]
+      },
+      {
+        "name": "Comida",
+        "time": "Al ancla",
+        "text": "Una comida cocinada a bordo, con el mar enfrente.",
+        "photos": [
+          {
+            "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Ceviche_y0mwb9.jpg",
+            "alt": "Ceviche",
+            "caption": ""
+          },
+          {
+            "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Lunch_en_el_cat_rvigvo.jpg",
+            "alt": "Selección de fruta y quesos",
+            "caption": ""
+          },
+          {
+            "image": "/assets/proposals/despedida-anapau/comida-bruschetta.webp",
+            "alt": "Bruschettas de tomate sobre una tabla de pizarra",
+            "caption": ""
+          }
+        ]
+      },
+      {
+        "name": "Cena",
+        "time": "Al atardecer",
+        "text": "Cocinada a bordo, con producto local.",
+        "photos": [
+          {
+            "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Sashimi_2_xzj8ih.jpg",
+            "alt": "Sashimi",
+            "caption": ""
+          },
+          {
+            "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Torre_de_atun_s1h0kk.jpg",
+            "alt": "Torre de atún",
+            "caption": ""
+          }
+        ]
+      }
+    ]
+  },
+  "route": {
+    "eyebrow": "La ruta",
+    "title": "Tres días en el mar",
+    "dates": "Viernes 12 a domingo 14 de febrero de 2027",
+    "stops": [
+      {
+        "name": "La Paz",
+        "sub": "Día 1 · embarque y salida",
+        "lat": 24.158,
+        "lon": -110.3245
+      },
+      {
+        "name": "Isla Espíritu Santo (Ensenada Grande)",
+        "sub": "Día 1 · noche 1 al ancla",
+        "lat": 24.51,
+        "lon": -110.39
+      },
+      {
+        "name": "Balandra",
+        "sub": "Día 2 · noche 2 al ancla",
+        "lat": 24.322,
+        "lon": -110.324
+      },
+      {
+        "name": "La Paz",
+        "sub": "Día 3 · regreso y desembarque",
+        "lat": 24.172,
+        "lon": -110.315
+      }
+    ],
+    "facts": [
+      "Día 1: de La Paz a Isla Espíritu Santo (Ensenada Grande)",
+      "Día 2: de Isla Espíritu Santo (Ensenada Grande) a Balandra",
+      "Día 3: de Balandra a La Paz"
+    ],
+    "note": "Ruta propuesta; el capitán la ajusta según el viento.",
+    "mapLabel": "Ruta propuesta: de La Paz a la isla Espíritu Santo (Ensenada Grande), luego a Balandra y de vuelta a La Paz",
+    "credit": "Datos del mapa © colaboradores de OpenStreetMap.",
+    "photos": [
+      {
+        "image": "/assets/proposals/despedida-anapau/ruta-balandra-aerea.webp",
+        "alt": "Vista aérea de Balandra, con aguas turquesa y bancos de arena entre cerros rojos",
+        "caption": "Balandra"
+      },
+      {
+        "image": "/assets/proposals/despedida-anapau/ruta-espiritu-santo-aerea.webp",
+        "alt": "Vista aérea de bahías y cerros rojos de la isla Espíritu Santo",
+        "caption": "Isla Espíritu Santo"
+      },
+      {
+        "image": "/assets/proposals/despedida-anapau/ruta-agua-cristalina.webp",
+        "alt": "Una persona con sombrero camina en agua cristalina junto a unas rocas",
+        "caption": ""
+      },
+      {
+        "image": "/assets/proposals/despedida-anapau/ruta-playa-aerea.webp",
+        "alt": "Vista aérea de una playa con aguas turquesa y un toldo blanco",
+        "caption": ""
+      },
+      {
+        "image": "/assets/proposals/despedida-anapau/ruta-sendero.webp",
+        "alt": "Dos personas suben por un sendero sobre el mar",
+        "caption": ""
+      }
+    ]
+  },
+  "crew": {
+    "title": "La tripulación",
+    "text": "A bordo van el capitán y el chef Abelino, del equipo de Eagle Ray. Después de reservar, pueden sumar un Expedition Leader de Passionate Sea People: estos son algunos.",
+    "sideBySide": true,
+    "photos": [
+      {
+        "image": "/assets/proposals/despedida-anapau/abelino-chef.webp",
+        "alt": "Abelino, chef, sonríe a bordo con una caña de pescar y el pulgar arriba",
+        "caption": "Abelino · Chef"
+      }
+    ],
+    "members": [
+      "alexis",
+      "sergio-torres-canei",
+      "monique",
+      "adly",
+      "juan-carlos",
+      "andrea-gutierrez"
+    ],
+    "note": "Expedition Leaders de Eagle Ray. Los eligen, junto con las actividades, después de reservar el barco, según disponibilidad."
+  },
+  "aboard": {
+    "title": "Qué incluye",
+    "text": "Actividades guiadas opcionales (apnea, kite, buceo…): les mandamos opciones una vez reservado el barco.",
+    "onTitle": "Incluido",
+    "onBoard": [
+      "Bay Dreamer, un Lagoon 450F de 4 cabinas, solo para su grupo",
+      "Capitán y chef a bordo",
+      "Desayunos, comidas y cenas",
+      "Traslados aeropuerto de La Paz ↔ marina (ida y vuelta)",
+      "Combustible",
+      "Permisos y brazaletes del parque [Por confirmar]"
+    ],
+    "offTitle": "No incluido",
+    "notOnBoard": [
+      "Bebidas alcohólicas",
+      "Propinas",
+      "Vuelos",
+      "Actividades con Expedition Leader"
+    ],
+    "photos": [
+      {
+        "image": "/assets/proposals/despedida-anapau/ana-pesca-dorado.webp",
+        "alt": "Una buceadora sonríe en la proa de un barco sosteniendo un dorado",
+        "caption": "Pesca y apnea, opcionales con Expedition Leader"
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "Antes de ir",
+    "title": "Preguntas frecuentes",
+    "items": [
+      {
+        "question": "¿Hace frío el agua en febrero?",
+        "answer": "Sí, el agua está fría en febrero. Recomendamos traer un traje de neopreno largo si quieren nadar o hacer snorkel."
+      },
+      {
+        "question": "¿Y si hay viento del norte?",
+        "answer": "En esta época puede haber viento del norte. El capitán decide la ruta según el viento y el clima, y hay un plan B por la costa para que el viaje se haga igual."
+      },
+      {
+        "question": "¿Qué llevar?",
+        "answer": "Traje de baño, traje de neopreno largo, una capa abrigadora para la noche y el viento, protector solar, gorra y lentes de sol."
+      }
+    ]
+  },
+  "closing": {
+    "title": "Confirmar nuestro lugar",
+    "text": "Para confirmar, escríbannos por WhatsApp.",
+    "buttonLabel": "Confirmar nuestro lugar",
+    "href": "",
+    "message": "Hola, somos el grupo de la despedida de Ana Pau (12 al 14 de febrero de 2027). Queremos confirmar nuestro lugar en el Bay Dreamer.",
+    "note": "Precios en MXN, sin IVA. Una solicitud por WhatsApp no es una reserva confirmada hasta recibir el anticipo.",
+    "agentLine": "Eagle Ray Expeditions",
+    "contacts": [
+      {
+        "label": "WhatsApp",
+        "value": "+52 55 2741 9922",
+        "href": "https://wa.me/525527419922"
+      },
+      {
+        "label": "Email",
+        "value": "hello@eaglerayexpeditions.com",
+        "href": "mailto:hello@eaglerayexpeditions.com"
+      }
+    ]
+  },
+  "legal": "Los precios de esta propuesta están en pesos mexicanos (MXN), sin IVA. Eagle Ray Expeditions Inc. · Delaware corporation · 131 Continental Dr, Suite 305, Newark, DE 19713, United States",
+  "footer": {
+    "line1": "Eagle Ray Expeditions · Aventuras en el océano guiadas por gente apasionada del mar",
+    "line2": "hello@eaglerayexpeditions.com · @eaglerayexpeditions"
+  },
+  "night": true,
+  "lightSections": [
+    "pricing",
+    "faq"
+  ],
+  "topBar": {
+    "label": "Confirmar nuestro lugar",
+    "message": "Hola, somos el grupo de la despedida de Ana Pau (12 al 14 de febrero de 2027). Queremos confirmar nuestro lugar en el Bay Dreamer."
+  },
+  "breaks": {
+    "items": [
+      {
+        "image": "/assets/proposals/despedida-anapau/espiritu-santo-agua-turquesa.webp",
+        "alt": "Agua turquesa entre cerros rojos, con veleros al fondo",
+        "text": "Espíritu Santo, a bordo y sin prisa."
+      },
+      {
+        "image": "/assets/proposals/despedida-anapau/atardecer-panga.webp",
+        "alt": "Una panga flota en calma frente a la orilla, con el cielo naranja y rosa del atardecer",
+        "text": "Y el día termina en cubierta."
+      }
+    ]
+  },
+  "days": {
+    "title": "A bordo",
+    "gallery": [
+      {
+        "image": "/assets/proposals/despedida-anapau/a-bordo-sol-en-cubierta.webp",
+        "alt": "Dos amigas descansan y leen en la cubierta de un velero, con el mar en calma detrás",
+        "caption": "Sol en cubierta"
+      },
+      {
+        "image": "/assets/proposals/despedida-anapau/a-bordo-mar-en-calma.webp",
+        "alt": "Dos amigas toman el sol en la popa de un barco, con montañas al fondo",
+        "caption": "Mar en calma"
+      },
+      {
+        "image": "/assets/proposals/despedida-anapau/a-bordo-al-atardecer.webp",
+        "alt": "Tres amigas sonríen sentadas en cubierta, con la luz dorada de la tarde",
+        "caption": "Al atardecer"
+      },
+      {
+        "image": "/assets/proposals/despedida-anapau/a-bordo-sombrero-1.webp",
+        "alt": "Una mujer con sombrero de paja y gafas de sol sonríe a bordo",
+        "caption": "Buen humor a bordo"
+      }
+    ]
+  },
+  "dive": {
+    "title": "Después de reservar, ustedes eligen",
+    "text": "Con el barco reservado, les presentamos a los Expedition Leaders y las actividades de Eagle Ray, y ustedes escogen lo que quieran sumar. No están incluidas en el precio del barco y dependen de la disponibilidad.",
+    "sideBySide": true,
+    "cards": [
+      {
+        "name": "Buceo",
+        "text": "Bucea con un especialista cualificado que guíe al grupo y adapte las inmersiones a las condiciones y al nivel de certificación.",
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ERE_-_People_-_Expedition_Leader_-_Monik_Saab_-_diving_dupn3e.jpg",
+        "imageAlt": "Buceo",
+        "priceNote": "Precio a consultar",
+        "contactMessage": "Hola, somos el grupo de la despedida de Ana Pau (12 al 14 de febrero de 2027). Queremos saber más sobre el buceo."
+      },
+      {
+        "name": "Buceo libre",
+        "text": "Sesiones guiadas en aguas abiertas, dirigidas por un instructor cualificado.",
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/freediving_lvjlai.jpg",
+        "imageAlt": "Buceo libre",
+        "priceNote": "Precio a consultar",
+        "contactMessage": "Hola, somos el grupo de la despedida de Ana Pau (12 al 14 de febrero de 2027). Queremos saber más sobre el buceo libre."
+      },
+      {
+        "name": "Pesca",
+        "text": "Pesca desde la embarcación con conocimientos locales de la zona.",
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/fishing_kr1c8z.jpg",
+        "imageAlt": "Pesca",
+        "priceNote": "Precio a consultar",
+        "contactMessage": "Hola, somos el grupo de la despedida de Ana Pau (12 al 14 de febrero de 2027). Queremos saber más sobre la pesca."
+      },
+      {
+        "name": "Kitesurf",
+        "text": "Sesiones de kitesurf en las condiciones adecuadas, con un guía experimentado.",
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Kitesurf_prwle6.jpg",
+        "imageAlt": "Kitesurf",
+        "priceNote": "Precio a consultar",
+        "contactMessage": "Hola, somos el grupo de la despedida de Ana Pau (12 al 14 de febrero de 2027). Queremos saber más sobre el kitesurf."
+      },
+      {
+        "name": "Rutas de senderismo",
+        "text": "Tiempo en tierra para pasear y explorar, organizado en función del itinerario.",
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Hiking_sgdu07.png",
+        "imageAlt": "Rutas de senderismo",
+        "priceNote": "Precio a consultar",
+        "contactMessage": "Hola, somos el grupo de la despedida de Ana Pau (12 al 14 de febrero de 2027). Queremos saber más sobre las rutas de senderismo."
+      },
+      {
+        "name": "Selección de vinos",
+        "text": "Una selección de vinos internacionales para acompañar el viaje.",
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Wine_Selection_Eagle_Ray_Expeditions_p8721d.jpg",
+        "imageAlt": "Una selección de vinos internacionales",
+        "priceNote": "Precio a consultar",
+        "contactMessage": "Hola, somos el grupo de la despedida de Ana Pau (12 al 14 de febrero de 2027). Queremos saber más sobre la selección de vinos."
+      }
+    ]
+  }
+}

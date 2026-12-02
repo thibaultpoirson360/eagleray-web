@@ -12,7 +12,7 @@
 import BaseLayout from "../../../layouts/BaseLayout.astro";
 import TinaIsland from "@tinacms/astro/TinaIsland.astro";
 import GroupProposalView from "../../../components/GroupProposalView.astro";
-import { loadGroupProposal, loadGroupProposals } from "../../../lib/content";
+import { loadGroupProposal, loadGroupProposals, loadSiteSettings } from "../../../lib/content";
 import type { Locale } from "../../../i18n/config";
 
 export async function getStaticPaths() {
@@ -26,9 +26,16 @@ const result = await loadGroupProposal(locale, slug);
 const proposal = result.data.groupProposal;
 // The link preview (WhatsApp) uses the opening photo; Cloudinary photos go as a light 1200x630 JPEG.
 const preview = proposal.hero?.image?.replace("/upload/f_auto,q_auto/", "/upload/f_jpg,q_auto:eco,w_1200,h_630,c_fill/");
+// A proposal can swap the site menu for a simple top bar: the logo and one WhatsApp button.
+let topBar: { label: string; href: string } | undefined;
+if (proposal.topBar?.label && !proposal.partner?.noDirectContact) {
+  const settings = await loadSiteSettings();
+  const number = String(settings.data.siteSettings.contact?.whatsapp ?? "").replace(/\D/g, "");
+  if (number) topBar = { label: proposal.topBar.label, href: `https://wa.me/${number}${proposal.topBar.message ? `?text=${encodeURIComponent(proposal.topBar.message)}` : ""}` };
+}
 ---
 
-<BaseLayout title={`${proposal.title} | Eagle Ray Expeditions`} ogImage={preview ?? undefined} locale={locale} path={`proposals/${slug}/`} transparentNav={true} noindex={true} hideWhatsApp={!!proposal.partner?.noDirectContact}>
+<BaseLayout title={`${proposal.title} | Eagle Ray Expeditions`} ogImage={preview ?? undefined} locale={locale} path={`proposals/${slug}/`} transparentNav={true} noindex={true} hideWhatsApp={!!proposal.partner?.noDirectContact} topBar={topBar}>
   <main id="main">
     <TinaIsland name="groupProposal" wrapper={{ tag: "div" }} params={{ locale, slug }}>
       <GroupProposalView proposal={proposal} locale={locale} />
