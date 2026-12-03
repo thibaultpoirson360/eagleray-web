@@ -1,0 +1,159 @@
+{
+  "hideFromSearch": true,
+  "title": "Vent · Kitesurf et Wing Foil",
+  "subtitle": "Certains jours, vous vous lancez depuis l'arrière du bateau. D'autres jours, nous naviguons jusqu'à la plage où se trouve le vent.",
+  "heroImage": "/assets/proposals/kite/hero-kite.webp",
+  "heroImageAlt": "Un kiteur dans les airs sous un doux ciel de fin de journée, les lignes du kite montant hors du cadre",
+  "intro": "Votre chef d'expédition kitesurf navigue avec vous. Chaque matin, il regarde le vent avec le capitaine et choisit où vous pratiquez ce jour-là. Si c'est votre première fois, il vous apprend. Cela fait partie du voyage.\n\nTout le groupe n'a pas à pratiquer. Pendant que certains sont sur l'eau, les autres restent à bord, se baignent ou ne font rien du tout.",
+  "startTitle": "Par où commencer",
+  "startColumns": {
+    "level": "Niveau",
+    "kite": "Kitesurf",
+    "wing": "Wing foil"
+  },
+  "startRows": [
+    {
+      "level": "Débutant",
+      "kite": "Depuis la plage. Nous emmenons le bateau à La Ventana, où se trouvent le matériel et les écoles.",
+      "wing": "Depuis le bateau, au mouillage ou au large d'Espíritu Santo.",
+      "kiteStart": "beach",
+      "wingStart": "boat"
+    },
+    {
+      "level": "Intermédiaire",
+      "kite": "Depuis la plage, à La Ventana.",
+      "wing": "Depuis le bateau.",
+      "kiteStart": "beach",
+      "wingStart": "boat"
+    },
+    {
+      "level": "Avancé",
+      "kite": "Depuis le bateau. Vous pratiquez en autonomie.",
+      "wing": "Depuis le bateau.",
+      "kiteStart": "boat",
+      "wingStart": "boat"
+    }
+  ],
+  "startNote": "Le wing foil s'apprend plus vite que le kitesurf, et les débutants peuvent commencer directement depuis le bateau. Dites-nous combien d'heures vous avez pratiqué. Nous vous dirons par où vous commenceriez.",
+  "ventanaTitle": "La Ventana",
+  "ventanaText": "La zone de kitesurf se trouve sur la plage de La Ventana. L'île Jacques Cousteau se dresse de l'autre côté de l'eau. Après une journée de pratique, vous montez sur le sable pour dîner, avec de la musique sur la plage et de bonne cuisine. Si vous préférez profiter de la terre ferme, nous vous recommandons La Tuna : bonne cuisine et ambiance avec musique live. Il n'y a pas de restaurants de plage à Espíritu Santo.",
+  "ventanaPhotoA": {
+    "image": "/assets/img/la-paz/la-ventana.webp",
+    "imageAlt": "Un kiteur qui saute au-dessus de l'eau bleue au large de La Ventana",
+    "imageNote": "[FOTO PENDIENTE: La Ventana]"
+  },
+  "ventanaPhotoB": {
+    "imageAlt": "",
+    "imageNote": "[FOTO PENDIENTE: restaurante en La Ventana]"
+  },
+  "weekendTitle": "De La Paz à La Ventana, le temps d'un week-end",
+  "weekendIntro": "La Ventana est loin de La Paz en bateau : les débutants et les intermédiaires ont besoin d'au moins du vendredi au dimanche.",
+  "weekendDays": [
+    {
+      "day": "Vendredi.",
+      "text": "Nous quittons La Paz le matin, probablement en passant par Balandra. L'endroit où nous mouillons pour la nuit dépend du vent. C'est le capitaine qui décide.",
+      "photo": {
+        "imageAlt": "",
+        "imageNote": "[FOTO PENDIENTE: viernes: salida de La Paz]"
+      }
+    },
+    {
+      "day": "Samedi.",
+      "text": "Le bateau est déjà en mouvement avant votre réveil. Vous prenez le petit-déjeuner avec La Ventana devant vous, puis vous pratiquez jusqu'à ce que le vent tombe. Le dîner a lieu sur la plage, à La Tuna ou à Chilo Chill.",
+      "photo": {
+        "imageAlt": "",
+        "imageNote": "[FOTO PENDIENTE: sábado: navegando o en La Ventana]"
+      }
+    },
+    {
+      "day": "Dimanche.",
+      "text": "Nous rentrons tôt. Vous êtes à La Paz en début d'après-midi.",
+      "photo": {
+        "imageAlt": "",
+        "imageNote": "[FOTO PENDIENTE: domingo: de vuelta]"
+      }
+    }
+  ],
+  "weekendOutro": "Trois, cinq ou sept nuits vous offrent plus de jours de vent.",
+  "weekendDraftNote": "[PENDIENTE: validación del capitán]",
+  "ownTitle": "Si vous pratiquez en autonomie",
+  "ownText": "Si vous faites du kitesurf sans encadrement, nous nous occupons de tout le reste. Apportez votre propre matériel, ou dites-nous ce que vous pratiquez : nous le louons à La Ventana et il est à La Paz la veille de notre départ. Vous vous lancez depuis le bateau : le voyage peut donc se diriger vers Espíritu Santo à la place.",
+  "gearTitle": "Matériel",
+  "gearText": "Apportez le vôtre, ou dites-nous ce que vous pratiquez et nous l'apporterons avant le départ.",
+  "beforeTitle": "Avant de prendre la mer",
+  "beforeText": "Après votre réservation, nous vous envoyons un court formulaire sur votre niveau et le matériel dont vous avez besoin. Nous en avons besoin 7 jours avant le départ pour que tout soit prêt.",
+  "wineHidden": true,
+  "wineTitle": "Kite & Wine",
+  "wineText": "[PENDIENTE: llega con la landing de Kite & Wine]",
+  "wineButtonLabel": "Kite & Wine",
+  "wineButtonHref": "",
+  "ctaTitle": "Dites-nous qui vient",
+  "ctaText": "Vos dates, combien vous êtes et comment chacun pratique. Nous nous occupons du reste.",
+  "whatsappLabel": "WhatsApp",
+  "contactLabel": "Contact",
+  "contactHref": "/en/contact/",
+  "seo": {
+    "title": "Vent · Kitesurf et Wing Foil | Eagle Ray Expeditions",
+    "description": "Kitesurf et wing foil lors d'une expédition active depuis La Paz, avec un chef d'expédition à bord : depuis le bateau ou depuis la plage de La Ventana."
+  },
+  "facts": [
+    {
+      "label": "Cours à bord",
+      "icon": "lessons"
+    },
+    {
+      "label": "Wing foil depuis le bateau",
+      "icon": "wing"
+    },
+    {
+      "label": "Base kitesurf : La Ventana",
+      "icon": "kite"
+    },
+    {
+      "label": "D'un week-end à 7 nuits",
+      "icon": "calendar"
+    }
+  ],
+  "introPhoto": {
+    "imageAlt": "",
+    "imageNote": "[FOTO PENDIENTE: Expedition Leader con el grupo o en el agua, vertical]"
+  },
+  "anchors": {
+    "start": "Par où commencer",
+    "ventana": "La Ventana",
+    "weekend": "Le week-end",
+    "gear": "Matériel"
+  },
+  "startTagBeach": "Départ depuis la plage",
+  "startTagBoat": "Départ depuis le bateau",
+  "startKitePhoto": {
+    "imageAlt": "",
+    "imageNote": "[FOTO PENDIENTE: kite]"
+  },
+  "startWingPhoto": {
+    "imageAlt": "",
+    "imageNote": "[FOTO PENDIENTE: wing foil]"
+  },
+  "ventanaPhotoC": {
+    "imageAlt": "",
+    "imageNote": "[FOTO PENDIENTE: kite en la playa]"
+  },
+  "ventanaPlaces": [
+    "La Tuna",
+    "Chilo Chill"
+  ],
+  "weekendMap": [
+    "La Paz",
+    "Balandra",
+    "La Ventana"
+  ],
+  "beforeSteps": [
+    "1 · Réservez",
+    "2 · Envoyez-nous le formulaire",
+    "3 · Matériel prêt à votre embarquement"
+  ],
+  "ctaPhoto": {
+    "imageAlt": "",
+    "imageNote": "[FOTO PENDIENTE: atardecer o barco fondeado, ancha]"
+  }
+}
