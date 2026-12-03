@@ -1,5 +1,5 @@
 {
-  "hideFromSearch": true,
+  "hideFromSearch": false,
   "title": "Activities",
   "intro": "Activities are added to an Active Expedition, so your group spends more time on the water or in the wind. The Expedition Leader of each activity comes aboard with your group.",
   "cards": [
@@ -32,7 +32,8 @@
       ],
       "imageAlt": "",
       "imageNote": "[FOTO PENDIENTE]",
-      "href": "/en/activities/water/"
+      "href": "/en/activities/water/",
+      "comingSoon": true
     }
   ],
   "linkLabel": "Learn more",
