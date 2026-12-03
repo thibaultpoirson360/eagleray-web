@@ -83,8 +83,9 @@
     "imageNote": ""
   },
   "ventanaPhotoB": {
-    "imageAlt": "",
-    "imageNote": "[FOTO PENDIENTE: restaurante en La Ventana]"
+    "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/la_tuna_aqkpnb.jpg",
+    "imageAlt": "la tuna beach club la ventana",
+    "imageNote": ""
   },
   "ventanaPhotoC": {
     "imageAlt": "",
