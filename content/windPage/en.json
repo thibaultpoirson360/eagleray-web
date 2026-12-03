@@ -108,7 +108,8 @@
       "day": "Friday.",
       "text": "We leave La Paz in the morning, probably by way of Balandra. Where we anchor for the night depends on the wind. The captain decides.",
       "photo": {
-        "imageAlt": "",
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/IMG_4639_lquu29.jpg",
+        "imageAlt": "viernes: salida de La Paz",
         "imageNote": "[FOTO PENDIENTE: viernes: salida de La Paz]"
       }
     },
