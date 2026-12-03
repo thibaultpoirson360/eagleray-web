@@ -32,7 +32,8 @@
       ],
       "imageAlt": "",
       "imageNote": "[FOTO PENDIENTE]",
-      "href": "/fr/activities/water/"
+      "href": "/fr/activities/water/",
+      "comingSoon": true
     }
   ],
   "linkLabel": "En savoir plus",
