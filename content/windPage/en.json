@@ -88,8 +88,9 @@
     "imageNote": ""
   },
   "ventanaPhotoC": {
-    "imageAlt": "",
-    "imageNote": "[FOTO PENDIENTE: kite en la playa]"
+    "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/IMG_4682_fbdb4r.jpg",
+    "imageAlt": "Kite en la playa",
+    "imageNote": ""
   },
   "ventanaPlaces": [
     "La Tuna",
