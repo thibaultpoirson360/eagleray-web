@@ -29,14 +29,16 @@ interface Props {
   cta?: { label: string; href: string } | null;
   /** "quiet": a smaller headline (the h2 size) and more room, for a calmer page. */
   tone?: "default" | "quiet";
+  /** Fills the whole screen (the Wind page), instead of 60% of it. */
+  full?: boolean;
   fields?: { title?: string; kicker?: string; lede?: string; supporting?: string; image?: string; cta?: string };
 }
 
-const { title, kicker, lede, image, imageAlt, supporting, cta, tone = "default", fields = {} } = Astro.props;
+const { title, kicker, lede, image, imageAlt, supporting, cta, tone = "default", full = false, fields = {} } = Astro.props;
 const quiet = tone === "quiet";
 ---
 
-<section class:list={["relative isolate flex items-end overflow-hidden", quiet ? "min-h-[68vh]" : "min-h-[60vh]"]}>
+<section class:list={["relative isolate flex items-end overflow-hidden", full ? "min-h-svh" : quiet ? "min-h-[68vh]" : "min-h-[60vh]"]}>
   <div class="absolute inset-0 z-[-1] bg-ink">
     {
       image && (

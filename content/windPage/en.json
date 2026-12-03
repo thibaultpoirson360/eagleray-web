@@ -15,17 +15,23 @@
     {
       "level": "Beginner",
       "kite": "From the beach. We take the boat to La Ventana, where the gear and the schools are.",
-      "wing": "From the boat, at anchor or off Espíritu Santo."
+      "wing": "From the boat, at anchor or off Espíritu Santo.",
+      "kiteStart": "beach",
+      "wingStart": "boat"
     },
     {
       "level": "Intermediate",
       "kite": "From the beach, in La Ventana.",
-      "wing": "From the boat."
+      "wing": "From the boat.",
+      "kiteStart": "beach",
+      "wingStart": "boat"
     },
     {
       "level": "Advanced",
       "kite": "From the boat. You ride on your own.",
-      "wing": "From the boat."
+      "wing": "From the boat.",
+      "kiteStart": "boat",
+      "wingStart": "boat"
     }
   ],
   "startNote": "Wing foil is quicker to pick up than kite, and beginners can start straight from the boat. Tell us how many hours you've ridden. We'll tell you where you'd start.",
@@ -38,22 +44,34 @@
   },
   "ventanaPhotoB": {
     "imageAlt": "",
-    "imageNote": "[FOTO PENDIENTE: La Tuna o Chilo Chill]"
+    "imageNote": "[FOTO PENDIENTE: restaurante en La Ventana]"
   },
   "weekendTitle": "La Paz to La Ventana, over a weekend",
   "weekendIntro": "La Ventana is a long sail from La Paz, so beginners and intermediate riders need at least Friday to Sunday.",
   "weekendDays": [
     {
       "day": "Friday.",
-      "text": "We leave La Paz in the morning, probably by way of Balandra. Where we anchor for the night depends on the wind. The captain decides."
+      "text": "We leave La Paz in the morning, probably by way of Balandra. Where we anchor for the night depends on the wind. The captain decides.",
+      "photo": {
+        "imageAlt": "",
+        "imageNote": "[FOTO PENDIENTE: viernes: salida de La Paz]"
+      }
     },
     {
       "day": "Saturday.",
-      "text": "The boat is moving before you wake up. You have breakfast with La Ventana in front of you, then ride until the wind drops. Dinner is on the beach, at La Tuna or Chilo Chill."
+      "text": "The boat is moving before you wake up. You have breakfast with La Ventana in front of you, then ride until the wind drops. Dinner is on the beach, at La Tuna or Chilo Chill.",
+      "photo": {
+        "imageAlt": "",
+        "imageNote": "[FOTO PENDIENTE: sábado: navegando o en La Ventana]"
+      }
     },
     {
       "day": "Sunday.",
-      "text": "We head back early. You're in La Paz by early afternoon."
+      "text": "We head back early. You're in La Paz by early afternoon.",
+      "photo": {
+        "imageAlt": "",
+        "imageNote": "[FOTO PENDIENTE: domingo: de vuelta]"
+      }
     }
   ],
   "weekendOutro": "Three, five or seven nights give you more days in the wind.",
@@ -77,5 +95,65 @@
   "seo": {
     "title": "Wind · Kite & Wing Foil | Eagle Ray Expeditions",
     "description": "Kite and wing foil on an Active Expedition from La Paz, with an Expedition Leader on board: from the boat, or from the beach in La Ventana."
+  },
+  "facts": [
+    {
+      "label": "Lessons on board",
+      "icon": "lessons"
+    },
+    {
+      "label": "Wing foil from the boat",
+      "icon": "wing"
+    },
+    {
+      "label": "Kite base: La Ventana",
+      "icon": "kite"
+    },
+    {
+      "label": "From a weekend to 7 nights",
+      "icon": "calendar"
+    }
+  ],
+  "introPhoto": {
+    "imageAlt": "",
+    "imageNote": "[FOTO PENDIENTE: Expedition Leader con el grupo o en el agua, vertical]"
+  },
+  "anchors": {
+    "start": "Where you start",
+    "ventana": "La Ventana",
+    "weekend": "The weekend",
+    "gear": "Gear"
+  },
+  "startTagBeach": "Starts from the beach",
+  "startTagBoat": "Starts from the boat",
+  "startKitePhoto": {
+    "imageAlt": "",
+    "imageNote": "[FOTO PENDIENTE: kite]"
+  },
+  "startWingPhoto": {
+    "imageAlt": "",
+    "imageNote": "[FOTO PENDIENTE: wing foil]"
+  },
+  "ventanaPhotoC": {
+    "imageAlt": "",
+    "imageNote": "[FOTO PENDIENTE: kite en la playa]"
+  },
+  "ventanaPlaces": [
+    "La Tuna",
+    "Chilo Chill"
+  ],
+  "weekendMap": [
+    "La Paz",
+    "Balandra",
+    "La Ventana"
+  ],
+  "beforeSteps": [
+    "1 · Book",
+    "2 · Send us the form",
+    "3 · Gear ready when you board"
+  ],
+  "ctaPhoto": {
+    "imageAlt": "",
+    "imageNote": "[FOTO PENDIENTE: atardecer o barco fondeado, ancha]"
   }
 }
