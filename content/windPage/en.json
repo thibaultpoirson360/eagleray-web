@@ -151,7 +151,8 @@
   "wineButtonLabel": "Kite & Wine",
   "wineButtonHref": "",
   "ctaPhoto": {
-    "imageAlt": "",
+    "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ERE_-_Atardecer_desde_barco_n9i4on.jpg",
+    "imageAlt": "atardecer o barco fondeado",
     "imageNote": "[FOTO PENDIENTE: atardecer o barco fondeado, ancha]"
   },
   "ctaTitle": "Tell us who's coming",
