@@ -43,8 +43,9 @@
     "imageNote": ""
   },
   "startWingPhoto": {
-    "imageAlt": "",
-    "imageNote": "[FOTO PENDIENTE: wing foil]"
+    "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/IMG_4651_ctsogf.jpg",
+    "imageAlt": "wing foil",
+    "imageNote": ""
   },
   "startColumns": {
     "level": "Level",
