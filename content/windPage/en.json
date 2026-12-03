@@ -4,8 +4,47 @@
   "subtitle": "Some days you launch off the back of the boat. Some days we sail to the beach where the wind is.",
   "heroImage": "/assets/proposals/kite/hero-kite.webp",
   "heroImageAlt": "A kiter in the air against a soft evening sky, the lines of the kite running up out of the frame",
+  "facts": [
+    {
+      "label": "Lessons on board",
+      "icon": "lessons"
+    },
+    {
+      "label": "Wing foil from the boat",
+      "icon": "wing"
+    },
+    {
+      "label": "Kite base: La Ventana",
+      "icon": "kite"
+    },
+    {
+      "label": "From a weekend to 7 nights",
+      "icon": "calendar"
+    }
+  ],
+  "introPhoto": {
+    "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Activities/40276FC7-EB4C-411A-8F8E-718D7BB22D26_4_5005_c_gqt6qu.jpg",
+    "imageAlt": "Lou Kite surf instructor",
+    "imageNote": ""
+  },
   "intro": "Your kite Expedition Leader sails with you. Each morning they look at the wind with the captain and choose where you ride that day. If it's your first time, they teach you. That's part of the trip.\n\nNot everyone in the group has to ride. While some of you are out on the water, the rest stay on board, swim or do nothing at all.",
+  "anchors": {
+    "start": "Where you start",
+    "ventana": "La Ventana",
+    "weekend": "The weekend",
+    "gear": "Gear"
+  },
   "startTitle": "Where you start",
+  "startTagBeach": "Starts from the beach",
+  "startTagBoat": "Starts from the boat",
+  "startKitePhoto": {
+    "imageAlt": "",
+    "imageNote": "[FOTO PENDIENTE: kite]"
+  },
+  "startWingPhoto": {
+    "imageAlt": "",
+    "imageNote": "[FOTO PENDIENTE: wing foil]"
+  },
   "startColumns": {
     "level": "Level",
     "kite": "Kite",
@@ -46,8 +85,21 @@
     "imageAlt": "",
     "imageNote": "[FOTO PENDIENTE: restaurante en La Ventana]"
   },
+  "ventanaPhotoC": {
+    "imageAlt": "",
+    "imageNote": "[FOTO PENDIENTE: kite en la playa]"
+  },
+  "ventanaPlaces": [
+    "La Tuna",
+    "Chilo Chill"
+  ],
   "weekendTitle": "La Paz to La Ventana, over a weekend",
   "weekendIntro": "La Ventana is a long sail from La Paz, so beginners and intermediate riders need at least Friday to Sunday.",
+  "weekendMap": [
+    "La Paz",
+    "Balandra",
+    "La Ventana"
+  ],
   "weekendDays": [
     {
       "day": "Friday.",
@@ -82,11 +134,20 @@
   "gearText": "Bring your own, or tell us what you ride and we'll bring it before you sail.",
   "beforeTitle": "Before you sail",
   "beforeText": "After you book, we send you a short form about your level and the gear you need. We need it back 7 days before departure to have everything ready.",
+  "beforeSteps": [
+    "1 · Book",
+    "2 · Send us the form",
+    "3 · Gear ready when you board"
+  ],
   "wineHidden": true,
   "wineTitle": "Kite & Wine",
   "wineText": "[PENDIENTE: llega con la landing de Kite & Wine]",
   "wineButtonLabel": "Kite & Wine",
   "wineButtonHref": "",
+  "ctaPhoto": {
+    "imageAlt": "",
+    "imageNote": "[FOTO PENDIENTE: atardecer o barco fondeado, ancha]"
+  },
   "ctaTitle": "Tell us who's coming",
   "ctaText": "Your dates, how many of you, and how each of you rides. We'll take it from there.",
   "whatsappLabel": "WhatsApp",
@@ -95,65 +156,5 @@
   "seo": {
     "title": "Wind · Kite & Wing Foil | Eagle Ray Expeditions",
     "description": "Kite and wing foil on an Active Expedition from La Paz, with an Expedition Leader on board: from the boat, or from the beach in La Ventana."
-  },
-  "facts": [
-    {
-      "label": "Lessons on board",
-      "icon": "lessons"
-    },
-    {
-      "label": "Wing foil from the boat",
-      "icon": "wing"
-    },
-    {
-      "label": "Kite base: La Ventana",
-      "icon": "kite"
-    },
-    {
-      "label": "From a weekend to 7 nights",
-      "icon": "calendar"
-    }
-  ],
-  "introPhoto": {
-    "imageAlt": "",
-    "imageNote": "[FOTO PENDIENTE: Expedition Leader con el grupo o en el agua, vertical]"
-  },
-  "anchors": {
-    "start": "Where you start",
-    "ventana": "La Ventana",
-    "weekend": "The weekend",
-    "gear": "Gear"
-  },
-  "startTagBeach": "Starts from the beach",
-  "startTagBoat": "Starts from the boat",
-  "startKitePhoto": {
-    "imageAlt": "",
-    "imageNote": "[FOTO PENDIENTE: kite]"
-  },
-  "startWingPhoto": {
-    "imageAlt": "",
-    "imageNote": "[FOTO PENDIENTE: wing foil]"
-  },
-  "ventanaPhotoC": {
-    "imageAlt": "",
-    "imageNote": "[FOTO PENDIENTE: kite en la playa]"
-  },
-  "ventanaPlaces": [
-    "La Tuna",
-    "Chilo Chill"
-  ],
-  "weekendMap": [
-    "La Paz",
-    "Balandra",
-    "La Ventana"
-  ],
-  "beforeSteps": [
-    "1 · Book",
-    "2 · Send us the form",
-    "3 · Gear ready when you board"
-  ],
-  "ctaPhoto": {
-    "imageAlt": "",
-    "imageNote": "[FOTO PENDIENTE: atardecer o barco fondeado, ancha]"
   }
 }
