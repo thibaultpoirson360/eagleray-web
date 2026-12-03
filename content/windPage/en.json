@@ -126,7 +126,8 @@
       "day": "Sunday.",
       "text": "We head back early. You're in La Paz by early afternoon.",
       "photo": {
-        "imageAlt": "",
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ERE_-_life_on_board_pdjnd9.jpg",
+        "imageAlt": "domingo: de vuelta",
         "imageNote": "[FOTO PENDIENTE: domingo: de vuelta]"
       }
     }
