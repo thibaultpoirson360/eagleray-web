@@ -117,7 +117,8 @@
       "day": "Saturday.",
       "text": "The boat is moving before you wake up. You have breakfast with La Ventana in front of you, then ride until the wind drops. Dinner is on the beach, at La Tuna or Chilo Chill.",
       "photo": {
-        "imageAlt": "",
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/IMG_4668_ddgiwg.jpg",
+        "imageAlt": "navegando en La Ventana",
         "imageNote": "[FOTO PENDIENTE: sábado: navegando o en La Ventana]"
       }
     },
