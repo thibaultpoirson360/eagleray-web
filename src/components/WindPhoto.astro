@@ -1,0 +1,32 @@
+---
+/**
+ * A photo space on the Wind page. With a photo it fills the space; without one
+ * it shows the placeholder text an editor wrote ("[FOTO PENDIENTE: …]"), so
+ * the layout is complete before the photos are. `tone="dark"` is for navy sections.
+ */
+interface Props {
+  photo?: { image?: string | null; imageAlt?: string | null; imageNote?: string | null } | null;
+  class?: string;
+  /** `data-tina-field` value, so the photo can be clicked to edit. */
+  field?: string;
+  tone?: "light" | "dark";
+  eager?: boolean;
+}
+
+const { photo, class: className = "", field, tone = "light", eager = false } = Astro.props;
+---
+
+<div class:list={["relative overflow-hidden", tone === "dark" ? "bg-surface/10" : "bg-ink/10", className]} data-tina-field={field}>
+  {
+    photo?.image ? (
+      <img src={photo.image} alt={photo.imageAlt ?? ""} loading={eager ? "eager" : "lazy"} decoding="async" class="absolute inset-0 h-full w-full object-cover" />
+    ) : (
+      photo?.imageNote && (
+        <p class:list={["absolute inset-0 flex items-center justify-center px-4 text-center font-mono text-[.72rem] tracking-[.12em]", tone === "dark" ? "text-surface/60" : "text-ink/60"]}>
+          {photo.imageNote}
+        </p>
+      )
+    )
+  }
+  <slot />
+</div>

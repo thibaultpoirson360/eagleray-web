@@ -37,12 +37,13 @@
     {
       "label": "Sail with Us",
       "href": "/en/sail-with-us/",
-      "_template": "link"
+      "_template": "link",
+      "hidden": true
     },
     {
       "_template": "dropdown",
       "label": "Sail with Us",
-      "hidden": true,
+      "hidden": false,
       "items": [
         {
           "label": "Expeditions",
