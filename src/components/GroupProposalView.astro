@@ -42,7 +42,7 @@ interface Props {
 }
 
 const { proposal, locale } = Astro.props;
-const { breaks, partner, whales, video, hero, notice, brief, about, scenes, days, itinerary, route, dive, boats, book, food, aboard, crew, practical, faq, closing, legal, footer, weather, trips, kite, season, family, regionMap, smallGroup } = proposal;
+const { breaks, partner, whales, video, hero, notice, brief, about, scenes, days, itinerary, route, dive, boats, book, food, aboard, crew, practical, faq, closing, legal, footer, weather, trips, kite, season, family, regionMap, smallGroup, economy } = proposal;
 
 const [settings, sailResult, crewResult, crewSection] = await Promise.all([loadSiteSettings(), loadSailWithUsOrEnglish(locale as any), loadCrew(locale as any), loadCrewSection(locale as any)]);
 // A proposal booked through a partner shows no WhatsApp button at all: every button that needs the number is hidden.
@@ -201,7 +201,7 @@ const light = "border-t border-ink/10 bg-surface";
 // swaps them back through the same tokens, so nothing inside the section needs to change.
 const night = !!proposal.night;
 const stayLight = ((proposal.lightSections ?? []) as (string | null)[]).map((k) => String(k ?? "").trim());
-const flipKeys = ["brief", "trips", "regionMap", "itinerary", "season", "family", "route", "dive", "boats", "pricing", "smallGroup", "crew", "practical", "faq", "weather", "about", "closing", "legal"];
+const flipKeys = ["brief", "trips", "regionMap", "itinerary", "season", "family", "route", "dive", "boats", "pricing", "smallGroup", "economy", "crew", "practical", "faq", "weather", "about", "closing", "legal"];
 const nightWrap = "bg-surface text-ink [--color-ink:var(--night-cream)] [--color-surface:var(--night-navy)] [--color-white:var(--night-navy)] [--color-ink-hover:var(--night-white)]";
 
 const icons: Record<string, string> = {
@@ -1195,6 +1195,59 @@ const icons: Record<string, string> = {
               <Button href={smallGroupHref} variant="primary" context="default" data-tina-field={tinaField(smallGroup, "buttonLabel")}>{smallGroup.buttonLabel}</Button>
             </div>
           )}
+        </div>
+      </section>
+    )
+  }
+
+  {
+    key === "economy" && economy && (
+      <section class={light} data-tina-field={tinaField(proposal, "economy")}>
+        <div class={box}>
+          {economy.title && <h2 class={h2} data-tina-field={tinaField(economy, "title")}>{economy.title}</h2>}
+          {economy.text && <div class={`mt-10 max-w-[56ch] space-y-6 ${body} text-ink/80`} data-tina-field={tinaField(economy, "text")}>{paragraphs(economy.text).map((p) => <p>{p}</p>)}</div>}
+          {((economy.days ?? []) as any[]).filter(Boolean).length > 0 && (
+            <div class="mt-20">
+              {economy.daysTitle && <h3 class="text-[clamp(1.3rem,4vw,1.8rem)] leading-tight font-semibold" data-tina-field={tinaField(economy, "daysTitle")}>{economy.daysTitle}</h3>}
+              <div class="mt-10 border-t border-ink/14" data-tina-field={tinaField(economy, "days")}>
+                {((economy.days ?? []) as any[]).filter(Boolean).map((d) => (
+                  <div class="grid gap-3 border-b border-ink/14 py-8 md:grid-cols-[14rem_1fr] md:gap-24" data-tina-field={tinaField(d)}>
+                    <div>
+                      <p class={`${small} text-ink/64`} data-tina-field={tinaField(d, "label")}>{d.label}</p>
+                      <h4 class="mt-3 text-[1.1rem] leading-tight font-semibold" data-tina-field={tinaField(d, "title")}>{d.title}</h4>
+                    </div>
+                    {d.text && <p class="max-w-[58ch] text-[.95rem] leading-[1.7] text-ink/86" data-tina-field={tinaField(d, "text")}>{d.text}</p>}
+                  </div>
+                ))}
+              </div>
+            </div>
+          )}
+          {((economy.boats ?? []) as any[]).filter(Boolean).length > 0 && (
+            <div class="mt-24">
+              {economy.pricesTitle && <h3 class="text-[clamp(1.3rem,4vw,1.8rem)] leading-tight font-semibold" data-tina-field={tinaField(economy, "pricesTitle")}>{economy.pricesTitle}</h3>}
+              <div class="mt-10 grid gap-x-16 gap-y-14 md:grid-cols-3" data-tina-field={tinaField(economy, "boats")}>
+                {((economy.boats ?? []) as any[]).filter(Boolean).map((b) => (
+                  <article class="border-t border-ink/14 pt-8" data-tina-field={tinaField(b)}>
+                    <h4 class="text-[1.15rem] leading-tight font-semibold" data-tina-field={tinaField(b, "name")}>{b.name}</h4>
+                    {b.total && <p class="mt-5 text-[clamp(1.6rem,5vw,2.2rem)] leading-none font-semibold tracking-[-.02em]" data-tina-field={tinaField(b, "total")}>{b.total}</p>}
+                    <ul class="mt-8 space-y-6">
+                      {((b.lines ?? []) as any[]).filter(Boolean).map((l) => (
+                        <li data-tina-field={tinaField(l)}>
+                          <p class={`${small} text-ink/64`} data-tina-field={tinaField(l, "label")}>{l.label}</p>
+                          <p class="mt-2 text-[.95rem] leading-snug" data-tina-field={tinaField(l, "perPerson")}>{l.perPerson}</p>
+                          {l.message && number && economy.buttonLabel && (
+                            <div class="mt-4"><Button href={`https://wa.me/${number}?text=${encodeURIComponent(l.message)}`} variant="primary" context="default" size="sm">{economy.buttonLabel}</Button></div>
+                          )}
+                        </li>
+                      ))}
+                    </ul>
+                    {b.savings && <p class="mt-8 text-[.85rem] leading-relaxed text-ink/70" data-tina-field={tinaField(b, "savings")}>{b.savings}</p>}
+                  </article>
+                ))}
+              </div>
+            </div>
+          )}
+          {economy.note && <div class="mt-14 max-w-[60ch] space-y-3 text-[.85rem] leading-relaxed text-ink/70" data-tina-field={tinaField(economy, "note")}>{paragraphs(economy.note).map((p) => <p>{p}</p>)}</div>}
         </div>
       </section>
     )

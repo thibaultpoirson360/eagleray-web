@@ -1,0 +1,503 @@
+{
+  "order": [
+    "notice",
+    "brief",
+    "itinerary",
+    "boats",
+    "crew",
+    "pricing",
+    "practical",
+    "faq",
+    "closing",
+    "economy"
+  ],
+  "title": "Tanguy & Friends : de Loreto à La Paz en catamaran",
+  "hero": {
+    "image": "/assets/proposals/tanguy/hero-baie-caleta-lobos-la-paz.webp",
+    "imageAlt": "Vue aérienne d'une baie turquoise près de La Paz, avec des voiliers au mouillage au pied de montagnes ocre",
+    "note": "Proposition privée pour Tanguy et ses amis · croisière du 12 au 17 avril 2027",
+    "title": "TANGUY & FRIENDS : DE LORETO À LA PAZ EN CATAMARAN",
+    "subtitle": "Un catamaran rien qu'à vous, du parc national de Loreto jusqu'à La Paz.",
+    "button": {
+      "label": "Choisir mon bateau",
+      "href": "#boat"
+    }
+  },
+  "notice": {
+    "availability": "Réservez avant le 18 décembre : 300 $ de vin offerts à bord"
+  },
+  "brief": {
+    "title": "Le bateau voyage pendant le mariage, vous embarquez au cœur du parc national de Loreto",
+    "text": "Pendant le mariage de Tanguy, le samedi 10 avril à La Ventana, le bateau voyage sans vous : Eagle Ray l'amène de La Paz à Loreto avec son skipper. Ainsi, Tanguy et ses invités embarquent directement dans le parc national de Loreto, sans perdre une journée de croisière.\n\nLe week-end est indispensable pour avoir le temps de ce convoyage, sans navigation de nuit. Le bateau est pris en charge à La Paz le vendredi 9 avril au soir par le skipper. Samedi 10 et dimanche 11 : convoyage de La Paz à Loreto, environ 170 milles en deux journées de navigation de jour, avec un seul skipper, sous réserve de confirmation du loueur.\n\nVous embarquez à Loreto le dimanche 11 au soir si vous le souhaitez, ou le lundi 12 au matin. Le lieu exact (marina de Loreto ou Puerto Escondido) est confirmé par Eagle Ray selon la météo et le tirant d'eau.\n\nC'est alors une navigation d'exception qui commence dans le parc national de Loreto et se termine, après plusieurs îles, à La Paz. La croisière des invités va du lundi 12 au samedi 17 avril, avec un débarquement possible le dimanche 18."
+  },
+  "itinerary": {
+    "eyebrow": "Jour par jour",
+    "title": "De Loreto à La Paz, une trame flexible",
+    "intro": "Cet itinéraire est une trame : Lou l'adapte selon la météo et vos envies. Pas de navigation de nuit.",
+    "days": [
+      {
+        "label": "Ven. 9 avril",
+        "title": "Prise en charge du bateau à La Paz",
+        "moments": [
+          {
+            "time": "Programme",
+            "text": "Le skipper prend en charge le bateau le vendredi soir. Les invités ne sont pas à bord."
+          }
+        ]
+      },
+      {
+        "label": "Sam. 10 – dim. 11 avril",
+        "title": "Convoyage de La Paz à Loreto",
+        "moments": [
+          {
+            "time": "Programme",
+            "text": "Le bateau remonte vers Loreto sans les invités : environ 170 milles en deux journées de navigation de jour, avec un seul skipper, sous réserve de confirmation du loueur."
+          },
+          {
+            "time": "Embarquement",
+            "text": "Dimanche 11 au soir si vous le souhaitez, ou lundi 12 au matin. Lieu exact (marina de Loreto ou Puerto Escondido) confirmé par Eagle Ray selon la météo et le tirant d'eau."
+          }
+        ]
+      },
+      {
+        "label": "Lun. 12 – mer. 14 avril",
+        "title": "Parc national de Loreto et îles voisines",
+        "moments": [
+          {
+            "time": "Programme",
+            "text": "Coronado, Danzante, Carmen, Puerto Escondido, Agua Verde, selon la météo. Beaucoup à voir : baignade, snorkeling, plages."
+          },
+          {
+            "time": "À savoir",
+            "text": "Débarquement possible à Puerto Escondido si une partie du groupe doit partir plus tôt."
+          }
+        ]
+      },
+      {
+        "label": "Jeu. 15 avril",
+        "title": "Grande navigation vers l'Isla San José",
+        "moments": [
+          {
+            "time": "Programme",
+            "text": "Une belle journée de navigation pour changer de décor."
+          }
+        ]
+      },
+      {
+        "label": "Ven. 16 avril",
+        "title": "De San José vers Espíritu Santo ou Balandra",
+        "moments": [
+          {
+            "time": "Programme",
+            "text": "Selon la météo et vos envies : Isla Espíritu Santo ou Balandra."
+          }
+        ]
+      },
+      {
+        "label": "Sam. 17 avril",
+        "title": "Arrivée et débarquement à La Paz",
+        "moments": [
+          {
+            "time": "Programme",
+            "text": "Arrivée à La Paz et débarquement, ou dimanche 18 avril."
+          }
+        ]
+      }
+    ]
+  },
+  "boats": {
+    "title": "Choisissez votre bateau",
+    "choose": "Trois catamarans, un même voyage",
+    "pricingTitle": "Les prix, et ce qui est compris",
+    "pricingText": "Prix en euros pour le bateau entier, mis à disposition du 9 au 19 avril 2027, pour une croisière du lundi 12 au samedi 17 avril.",
+    "priceButtonLabel": "Je choisis cette formule",
+    "options": [
+      {
+        "name": "Catamaran compact",
+        "intro": "Le plus compact des trois : un bateau rien qu'à vous pour huit adultes, au prix le plus ajusté de l'option principale.",
+        "gallery": [
+          {
+            "image": "/assets/proposals/tanguy-v2/compact-01.webp",
+            "alt": "Catamaran compact amarré à la marina, vu de l'arrière avec son annexe",
+            "caption": ""
+          },
+          {
+            "image": "/assets/proposals/tanguy-v2/compact-02.webp",
+            "alt": "Cockpit du catamaran compact avec table et banquettes",
+            "caption": ""
+          },
+          {
+            "image": "/assets/proposals/tanguy-v2/compact-03.webp",
+            "alt": "Plage avant du catamaran compact avec coussins et tables",
+            "caption": ""
+          },
+          {
+            "image": "/assets/proposals/tanguy-v2/compact-04.webp",
+            "alt": "Salon du catamaran compact avec grande table et banquette",
+            "caption": ""
+          },
+          {
+            "image": "/assets/proposals/tanguy-v2/compact-05.webp",
+            "alt": "Cuisine du catamaran compact avec four et plaque de cuisson",
+            "caption": ""
+          },
+          {
+            "image": "/assets/proposals/tanguy-v2/compact-06.webp",
+            "alt": "Cabine double du catamaran compact",
+            "caption": ""
+          },
+          {
+            "image": "/assets/proposals/tanguy-v2/compact-07.webp",
+            "alt": "Salle de bain du catamaran compact avec lavabo",
+            "caption": ""
+          }
+        ],
+        "specs": "Catamaran compact · 4 cabines doubles + 2 couchages individuels à l'avant · jusqu'à 9 invités, plus le skipper",
+        "features": [],
+        "prices": [
+          {
+            "label": "8 adultes",
+            "total": "12 600 €",
+            "perPerson": "1 575 € par personne",
+            "message": "Salut Eagle Ray ! On aimerait réserver l'option principale (départ de Loreto) de Tanguy & Friends (croisière du 12 au 17 avril 2027), avec le catamaran compact à 12 600 €, pour 8 adultes."
+          }
+        ],
+        "priceNote": "Prix par personne arrondis ; le prix du bateau fait foi.",
+        "note": ""
+      },
+      {
+        "name": "Catamaran 5 cabines",
+        "intro": "Le format intermédiaire, pour dix adultes, ou pour huit adultes et trois enfants.",
+        "gallery": [
+          {
+            "image": "/assets/proposals/tanguy-v2/cinq-01.webp",
+            "alt": "Catamaran 5 cabines naviguant à la voile, au soleil couchant",
+            "caption": ""
+          },
+          {
+            "image": "/assets/proposals/tanguy-v2/cinq-02.webp",
+            "alt": "Amis réunis sur le pont du catamaran 5 cabines",
+            "caption": ""
+          },
+          {
+            "image": "/assets/proposals/tanguy-v2/cinq-03.webp",
+            "alt": "Repas dressé dans le carré du catamaran 5 cabines, avec vue sur la côte",
+            "caption": ""
+          },
+          {
+            "image": "/assets/proposals/tanguy-v2/cinq-04.webp",
+            "alt": "Table dressée à bord du catamaran 5 cabines",
+            "caption": ""
+          },
+          {
+            "image": "/assets/proposals/tanguy-v2/cinq-05.webp",
+            "alt": "Cuisine ouverte du catamaran 5 cabines",
+            "caption": ""
+          }
+        ],
+        "specs": "Catamaran 5 cabines · 5 cabines doubles + 2 couchages individuels à l'avant · jusqu'à 11 invités, plus le skipper",
+        "features": [],
+        "prices": [
+          {
+            "label": "10 adultes",
+            "total": "16 720 €",
+            "perPerson": "1 672 € par personne",
+            "message": "Salut Eagle Ray ! On aimerait réserver l'option principale (départ de Loreto) de Tanguy & Friends (croisière du 12 au 17 avril 2027), avec le catamaran 5 cabines à 16 720 €, pour 10 adultes."
+          },
+          {
+            "label": "8 adultes + 3 enfants",
+            "total": "16 720 €",
+            "perPerson": "1 760 € par adulte · 880 € par enfant",
+            "message": "Salut Eagle Ray ! On aimerait réserver l'option principale (départ de Loreto) de Tanguy & Friends (croisière du 12 au 17 avril 2027), avec le catamaran 5 cabines à 16 720 €, pour 8 adultes et 3 enfants."
+          }
+        ],
+        "priceNote": "Prix par personne arrondis ; le prix du bateau fait foi.",
+        "note": ""
+      },
+      {
+        "name": "Catamaran 6 cabines",
+        "intro": "Le plus spacieux, pour douze adultes, ou pour huit adultes et cinq enfants.",
+        "gallery": [
+          {
+            "image": "/assets/proposals/tanguy-v2/six-01.webp",
+            "alt": "Catamaran 6 cabines amarré à la marina, vu de l'arrière avec son annexe",
+            "caption": ""
+          },
+          {
+            "image": "/assets/proposals/tanguy-v2/six-02.webp",
+            "alt": "Filet et plage avant du catamaran 6 cabines",
+            "caption": ""
+          },
+          {
+            "image": "/assets/proposals/tanguy-v2/six-03.webp",
+            "alt": "Carré extérieur du catamaran 6 cabines avec table en bois",
+            "caption": ""
+          },
+          {
+            "image": "/assets/proposals/tanguy-v2/six-04.webp",
+            "alt": "Poste de barre du catamaran 6 cabines",
+            "caption": ""
+          },
+          {
+            "image": "/assets/proposals/tanguy-v2/six-05.webp",
+            "alt": "Cuisine du catamaran 6 cabines",
+            "caption": ""
+          },
+          {
+            "image": "/assets/proposals/tanguy-v2/six-06.webp",
+            "alt": "Salon intérieur du catamaran 6 cabines avec grande banquette",
+            "caption": ""
+          },
+          {
+            "image": "/assets/proposals/tanguy-v2/six-07.webp",
+            "alt": "Cabine double du catamaran 6 cabines",
+            "caption": ""
+          }
+        ],
+        "specs": "Catamaran 6 cabines · 6 cabines doubles + 2 couchages individuels à l'avant · jusqu'à 13 invités, plus le skipper",
+        "features": [],
+        "prices": [
+          {
+            "label": "12 adultes",
+            "total": "24 900 €",
+            "perPerson": "2 075 € par personne",
+            "message": "Salut Eagle Ray ! On aimerait réserver l'option principale (départ de Loreto) de Tanguy & Friends (croisière du 12 au 17 avril 2027), avec le catamaran 6 cabines à 24 900 €, pour 12 adultes."
+          },
+          {
+            "label": "8 adultes + 5 enfants",
+            "total": "24 900 €",
+            "perPerson": "2 371 € par adulte · 1 186 € par enfant",
+            "message": "Salut Eagle Ray ! On aimerait réserver l'option principale (départ de Loreto) de Tanguy & Friends (croisière du 12 au 17 avril 2027), avec le catamaran 6 cabines à 24 900 €, pour 8 adultes et 5 enfants."
+          }
+        ],
+        "priceNote": "Prix par personne arrondis ; le prix du bateau fait foi.",
+        "note": ""
+      }
+    ],
+    "note": "Photos : Dream Yacht Charter"
+  },
+  "crew": {
+    "title": "Lou, votre skipper",
+    "text": "Lou est un skipper très flexible et francophone, habitué à des clients français exigeants qui veulent aussi participer activement à la navigation.\n\nLou est déclaré skipper du bateau auprès du loueur et garde l'autorité sur la navigation et la sécurité. Eagle Ray peut remplacer le capitaine par un capitaine de qualification équivalente.",
+    "leader": {
+      "member": "lou",
+      "image": "",
+      "imageAlt": "Lou, skipper et Expedition Leader",
+      "name": "Lou",
+      "role": "Skipper et Expedition Leader",
+      "facts": [
+        "Capitaine de yacht à voile 200 GT",
+        "Parle français, anglais et espagnol",
+        "15 ans d'expérience"
+      ],
+      "text": "Lou a fait de la Baja sa maison. Il lit la mer et les gens avec le même instinct : il sait quand vous laisser la barre et quand reprendre la main."
+    }
+  },
+  "aboard": {
+    "title": "Ce qui est compris, et ce qui ne l'est pas",
+    "text": "",
+    "onTitle": "Compris dans le prix du bateau",
+    "onBoard": [
+      "Location du bateau du 9 au 19 avril 2027",
+      "Lou, skipper",
+      "Convoyage du bateau à Loreto par Eagle Ray",
+      "Organisation et suivi du voyage",
+      "Internet à bord",
+      "Caution du loueur avancée par Eagle Ray"
+    ],
+    "offTitle": "Non compris",
+    "notOnBoard": [
+      "Carburant de la croisière",
+      "Nourriture et boissons",
+      "Pourboire du skipper",
+      "Frais de parc (bracelets CONANP)",
+      "Transferts",
+      "Options"
+    ]
+  },
+  "practical": {
+    "eyebrow": "",
+    "title": "Comment fonctionne votre réservation",
+    "items": [
+      {
+        "title": "1. Une expédition conçue par Eagle Ray",
+        "text": "Eagle Ray conçoit et organise l'expédition.",
+        "photos": []
+      },
+      {
+        "title": "2. Le contrat de location",
+        "text": "Le contrat de location avec le loueur (Dream Yacht Charter) est au nom du groupe, signé par Tanguy. Eagle Ray réserve et gère la location en tant qu'agent partenaire du loueur.",
+        "photos": []
+      },
+      {
+        "title": "3. Ce que comprend le prix",
+        "text": "Le prix = location + expédition Eagle Ray.",
+        "photos": []
+      },
+      {
+        "title": "4. Lou, skipper déclaré",
+        "text": "Lou est déclaré skipper auprès du loueur.",
+        "photos": []
+      },
+      {
+        "title": "5. La caution",
+        "text": "Eagle Ray avance la caution ; les dommages causés par les invités sont refacturés.",
+        "photos": []
+      },
+      {
+        "title": "6. Assurance et fiche participant",
+        "text": "Assurance voyage obligatoire et fiche participant à remplir.",
+        "photos": []
+      },
+      {
+        "title": "7. Paiement",
+        "text": "30 % d'acompte. Le prix n'est garanti qu'une fois l'acompte payé : à réception, Eagle Ray vérifie que le tarif avec remise est toujours disponible. Les prix peuvent varier, mais ils sont disponibles à ce jour.\n\nSolde de 70 % au plus tard le 8 février 2027. Paiements à Eagle Ray Expeditions Inc.",
+        "photos": []
+      },
+      {
+        "title": "8. Annulation",
+        "text": "La part location suit les conditions du loueur (avoirs possibles), la part Eagle Ray suit les conditions d'Eagle Ray.",
+        "photos": []
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "À lire avant de réserver",
+    "title": "Questions fréquentes",
+    "items": [
+      {
+        "question": "Navigue-t-on de nuit ?",
+        "answer": "Non. Il n'y a pas de navigation de nuit, ni pendant le convoyage ni pendant la croisière."
+      },
+      {
+        "question": "L'itinéraire est-il fixe ?",
+        "answer": "Non. C'est une trame flexible : Lou l'adapte selon la météo et vos envies."
+      },
+      {
+        "question": "Quand le prix est-il garanti ?",
+        "answer": "Une fois l'acompte payé. À réception, Eagle Ray vérifie que le tarif avec remise est toujours disponible. Les prix peuvent varier, mais ils sont disponibles à ce jour."
+      },
+      {
+        "question": "Comment payer ?",
+        "answer": "30 % d'acompte, puis 70 % de solde au plus tard le 8 février 2027. Les paiements se font à Eagle Ray Expeditions Inc."
+      }
+    ]
+  },
+  "closing": {
+    "title": "On bloque le bateau, Tanguy ?",
+    "text": "Dites-nous quelle option et quel bateau vous tentent, et le nombre d'adultes et d'enfants : on vérifie la disponibilité avant de confirmer.",
+    "buttonLabel": "On bloque le bateau, Tanguy ?",
+    "href": "",
+    "message": "Salut Eagle Ray ! On aimerait réserver la croisière Tanguy & Friends du 12 au 17 avril 2027. Option : principale (départ de Loreto) ou économique (départ de La Paz) ? Bateau : ... Nombre d'adultes : ... Nombre d'enfants : ...",
+    "note": "Une demande par WhatsApp ne constitue pas une réservation confirmée.",
+    "contacts": [
+      {
+        "label": "WhatsApp",
+        "value": "+52 55 2741 9922",
+        "href": "https://wa.me/525527419922"
+      },
+      {
+        "label": "Email",
+        "value": "hello@eaglerayexpeditions.com",
+        "href": "mailto:hello@eaglerayexpeditions.com"
+      }
+    ]
+  },
+  "economy": {
+    "title": "Option économique : départ de La Paz",
+    "text": "Pour réduire le budget, vous pouvez renoncer au convoyage du bateau vers Loreto. La croisière commence alors à La Paz, le lundi 12 avril au matin. Le bateau est loué du 11 au 19 avril, avec moins de jours de location et de skipper : c'est ce qui fait baisser le prix.",
+    "daysTitle": "Une trame flexible, sans navigation de nuit",
+    "days": [
+      {
+        "label": "Dim. 11 au soir ou lun. 12 au matin",
+        "title": "Embarquement à La Paz",
+        "text": ""
+      },
+      {
+        "label": "Lun. 12 avril",
+        "title": "La Paz → Isla San Francisco",
+        "text": ""
+      },
+      {
+        "label": "Mar. 13 avril",
+        "title": "Isla San José",
+        "text": ""
+      },
+      {
+        "label": "Mer. 14 avril",
+        "title": "Isla San José et alentours, ou San Evaristo",
+        "text": "Selon la météo."
+      },
+      {
+        "label": "Jeu. 15 avril",
+        "title": "Mouillage au nord, sans monter trop haut",
+        "text": ""
+      },
+      {
+        "label": "Ven. 16 avril",
+        "title": "Retour par Isla San Francisco ou une autre île de la zone",
+        "text": ""
+      },
+      {
+        "label": "Sam. 17 avril",
+        "title": "Arrivée et débarquement à La Paz",
+        "text": "Ou dimanche 18 avril."
+      }
+    ],
+    "pricesTitle": "Les prix",
+    "boats": [
+      {
+        "name": "Catamaran compact",
+        "total": "10 650 €",
+        "savings": "Économie par rapport à l'option principale : 1 950 €",
+        "lines": [
+          {
+            "label": "8 adultes",
+            "perPerson": "1 331 € par personne",
+            "message": "Salut Eagle Ray ! On aimerait réserver l'option économique (départ de La Paz) de Tanguy & Friends (croisière du 12 au 17 avril 2027), avec le catamaran compact à 10 650 €, pour 8 adultes."
+          }
+        ]
+      },
+      {
+        "name": "Catamaran 5 cabines",
+        "total": "13 910 €",
+        "savings": "Économie par rapport à l'option principale : 2 810 €",
+        "lines": [
+          {
+            "label": "10 adultes",
+            "perPerson": "1 391 € par personne",
+            "message": "Salut Eagle Ray ! On aimerait réserver l'option économique (départ de La Paz) de Tanguy & Friends (croisière du 12 au 17 avril 2027), avec le catamaran 5 cabines à 13 910 €, pour 10 adultes."
+          },
+          {
+            "label": "8 adultes + 3 enfants",
+            "perPerson": "1 464 € par adulte · 732 € par enfant",
+            "message": "Salut Eagle Ray ! On aimerait réserver l'option économique (départ de La Paz) de Tanguy & Friends (croisière du 12 au 17 avril 2027), avec le catamaran 5 cabines à 13 910 €, pour 8 adultes et 3 enfants."
+          }
+        ]
+      },
+      {
+        "name": "Catamaran 6 cabines",
+        "total": "20 420 €",
+        "savings": "Économie par rapport à l'option principale : 4 480 €",
+        "lines": [
+          {
+            "label": "12 adultes",
+            "perPerson": "1 702 € par personne",
+            "message": "Salut Eagle Ray ! On aimerait réserver l'option économique (départ de La Paz) de Tanguy & Friends (croisière du 12 au 17 avril 2027), avec le catamaran 6 cabines à 20 420 €, pour 12 adultes."
+          },
+          {
+            "label": "8 adultes + 5 enfants",
+            "perPerson": "1 945 € par adulte · 973 € par enfant",
+            "message": "Salut Eagle Ray ! On aimerait réserver l'option économique (départ de La Paz) de Tanguy & Friends (croisière du 12 au 17 avril 2027), avec le catamaran 6 cabines à 20 420 €, pour 8 adultes et 5 enfants."
+          }
+        ]
+      }
+    ],
+    "note": "Prix par personne arrondis ; le prix du bateau fait foi.\n\nMêmes conditions que l'option principale : acompte de 30 % qui garantit le prix, solde de 70 % au plus tard le 8 février 2027.",
+    "buttonLabel": "Choisir cette formule"
+  },
+  "legal": "Les prix de cette proposition sont en euros (EUR). Eagle Ray Expeditions Inc. · Delaware corporation · 131 Continental Dr, Suite 305, Newark, DE 19713, United States",
+  "footer": {
+    "line1": "Eagle Ray Expeditions · Aventures en mer guidées par des passionnés de l'océan"
+  }
+}
