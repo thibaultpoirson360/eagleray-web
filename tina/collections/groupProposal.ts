@@ -682,6 +682,7 @@ const groupProposal: Collection = {
         { type: "string", name: "onTitle", label: "First column: heading" },
         { type: "string", name: "onBoard", label: "First column: list", list: true },
         { type: "string", name: "offTitle", label: "Second column: heading" },
+        { type: "string", name: "offText", label: "Second column: small line under the heading (optional)", ui: textarea },
         { type: "string", name: "notOnBoard", label: "Second column: list", list: true },
         {
           type: "object",
@@ -871,6 +872,7 @@ const groupProposal: Collection = {
         { type: "string", name: "title", label: "Title" },
         { type: "string", name: "text", label: "Text", ui: textarea },
         { type: "string", name: "daysTitle", label: "Day by day: title" },
+        { type: "string", name: "daysNote", label: "Day by day: line under the list (optional)", ui: textarea },
         {
           type: "object",
           name: "days",

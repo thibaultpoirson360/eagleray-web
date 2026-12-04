@@ -778,10 +778,22 @@ const icons: Record<string, string> = {
               {aboard.title && <h3 class="text-[1.3rem] leading-tight font-semibold" data-tina-field={tinaField(aboard, "title")}>{aboard.title}</h3>}
               {aboard.text && <p class="mt-5 max-w-[48ch] text-[.95rem] leading-[1.85] text-ink/76" data-tina-field={tinaField(aboard, "text")}>{aboard.text}</p>}
               {aboard.onTitle && <h4 class={`${small} mt-12 border-t border-ink/14 pt-6 pb-7 text-ink/64`} data-tina-field={tinaField(aboard, "onTitle")}>{aboard.onTitle}</h4>}
+              {((aboard.groups ?? []) as any[]).filter(Boolean).length > 0 ? (
+                ((aboard.groups ?? []) as any[]).filter(Boolean).map((g) => (
+                  <div data-tina-field={tinaField(g)}>
+                    <h4 class="mt-12 border-t border-ink/14 pt-6 pb-5 text-[1.05rem] leading-snug font-semibold" data-tina-field={tinaField(g, "title")}>{g.title}</h4>
+                    <ul class="space-y-3 text-[.95rem] leading-[1.7] text-ink/86" data-tina-field={tinaField(g, "items")}>
+                      {list(g.items).map((item) => <li>{item}</li>)}
+                    </ul>
+                  </div>
+                ))
+              ) : (
               <ul class="space-y-4 text-[.95rem] leading-[1.7] text-ink/86" data-tina-field={tinaField(aboard, "onBoard")}>
                 {list(aboard.onBoard).map((item) => <li>{item}</li>)}
               </ul>
-              {aboard.offTitle && <h4 class={`${small} mt-14 border-t border-ink/14 pt-6 pb-7 text-ink/64`} data-tina-field={tinaField(aboard, "offTitle")}>{aboard.offTitle}</h4>}
+              )}
+              {aboard.offTitle && <h4 class={`${small} mt-14 border-t border-ink/14 pt-6 ${aboard.offText ? "pb-3" : "pb-7"} text-ink/64`} data-tina-field={tinaField(aboard, "offTitle")}>{aboard.offTitle}</h4>}
+              {aboard.offText && <p class="mb-7 text-[.85rem] leading-[1.6] text-ink/64" data-tina-field={tinaField(aboard, "offText")}>{aboard.offText}</p>}
               <ul class="space-y-4 text-[.95rem] leading-[1.7] text-ink/64" data-tina-field={tinaField(aboard, "notOnBoard")}>
                 {list(aboard.notOnBoard).map((item) => <li>{item}</li>)}
               </ul>
@@ -1220,6 +1232,7 @@ const icons: Record<string, string> = {
                   </div>
                 ))}
               </div>
+              {economy.daysNote && <p class="mt-8 max-w-[58ch] text-[.95rem] leading-[1.7] text-ink/80" data-tina-field={tinaField(economy, "daysNote")}>{economy.daysNote}</p>}
             </div>
           )}
           {((economy.boats ?? []) as any[]).filter(Boolean).length > 0 && (

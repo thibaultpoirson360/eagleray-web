@@ -273,8 +273,7 @@
         "priceNote": "Prix par personne arrondis ; le prix du bateau fait foi.",
         "note": ""
       }
-    ],
-    "note": "Photos : Dream Yacht Charter"
+    ]
   },
   "crew": {
     "title": "Lou, votre skipper",
@@ -296,15 +295,8 @@
   "aboard": {
     "title": "Ce qui est compris, et ce qui ne l'est pas",
     "text": "",
-    "onTitle": "Compris dans le prix du bateau",
-    "onBoard": [
-      "Location du bateau du 9 au 19 avril 2027",
-      "Lou, skipper",
-      "Convoyage du bateau à Loreto par Eagle Ray",
-      "Organisation et suivi du voyage",
-      "Internet à bord",
-      "Caution du loueur avancée par Eagle Ray"
-    ],
+    "onTitle": "Compris dans votre expédition",
+    "onBoard": [],
     "offTitle": "Non compris",
     "notOnBoard": [
       "Carburant de la croisière",
@@ -312,8 +304,37 @@
       "Pourboire du skipper",
       "Frais de parc (bracelets CONANP)",
       "Transferts",
-      "Options"
-    ]
+      "Options à la carte : activités sportives (plongée, apnée, kitesurf, sea safari, etc.)"
+    ],
+    "groups": [
+      {
+        "title": "Votre skipper et Expedition Leader : Lou",
+        "items": [
+          "Lou, skipper et Expedition Leader : français, anglais, espagnol, spécialiste kite et apnée.",
+          "Il navigue avec vous, adapte la route chaque jour selon la météo, la mer et vos envies, et vous laisse participer à la navigation si vous le souhaitez.",
+          "Skipper déclaré auprès du loueur, avec l'autorité sur la navigation et la sécurité."
+        ]
+      },
+      {
+        "title": "Le bateau",
+        "items": [
+          "Location du catamaran du 9 au 19 avril 2027.",
+          "Convoyage du bateau de La Paz à Loreto par Eagle Ray, pendant le week-end du mariage, pour que vous embarquiez à Loreto.",
+          "Internet à bord.",
+          "Caution du loueur avancée par Eagle Ray."
+        ]
+      },
+      {
+        "title": "Conçu et organisé par Eagle Ray",
+        "items": [
+          "Conception de l'itinéraire sur mesure, avec un plan B selon la météo.",
+          "Organisation et suivi du voyage avant le départ et tout au long du séjour.",
+          "Gestion de la réservation et des démarches avec le loueur.",
+          "Un interlocuteur unique, joignable sur WhatsApp."
+        ]
+      }
+    ],
+    "offText": "(peut être inclus et payé à part : Eagle Ray peut l'organiser et le chiffrer séparément, si vous le souhaitez)"
   },
   "practical": {
     "eyebrow": "",
@@ -321,42 +342,42 @@
     "items": [
       {
         "title": "1. Une expédition conçue par Eagle Ray",
-        "text": "Eagle Ray conçoit et organise l'expédition.",
+        "text": "Eagle Ray conçoit l'itinéraire, organise chaque étape et vous accompagne avant et pendant le voyage.",
         "photos": []
       },
       {
         "title": "2. Le contrat de location",
-        "text": "Le contrat de location avec le loueur (Dream Yacht Charter) est au nom du groupe, signé par Tanguy. Eagle Ray réserve et gère la location en tant qu'agent partenaire du loueur.",
+        "text": "Le contrat de location avec le loueur est établi au nom du groupe et signé par Tanguy. Eagle Ray réserve et gère la location pour vous, en tant qu'agent partenaire du loueur.",
         "photos": []
       },
       {
         "title": "3. Ce que comprend le prix",
-        "text": "Le prix = location + expédition Eagle Ray.",
+        "text": "Le prix = la location du bateau + l'expédition Eagle Ray (skipper, convoyage, organisation, internet).",
         "photos": []
       },
       {
         "title": "4. Lou, skipper déclaré",
-        "text": "Lou est déclaré skipper auprès du loueur.",
+        "text": "Lou est déclaré skipper du bateau auprès du loueur et garde l'autorité sur la navigation et la sécurité. Eagle Ray peut le remplacer par un capitaine de qualification équivalente.",
         "photos": []
       },
       {
         "title": "5. La caution",
-        "text": "Eagle Ray avance la caution ; les dommages causés par les invités sont refacturés.",
+        "text": "Eagle Ray avance la caution du loueur. Les dommages causés par les invités sont refacturés.",
         "photos": []
       },
       {
         "title": "6. Assurance et fiche participant",
-        "text": "Assurance voyage obligatoire et fiche participant à remplir.",
+        "text": "Une assurance voyage est obligatoire pour chaque participant. Chacun remplit une fiche participant avant le départ.",
         "photos": []
       },
       {
         "title": "7. Paiement",
-        "text": "30 % d'acompte. Le prix n'est garanti qu'une fois l'acompte payé : à réception, Eagle Ray vérifie que le tarif avec remise est toujours disponible. Les prix peuvent varier, mais ils sont disponibles à ce jour.\n\nSolde de 70 % au plus tard le 8 février 2027. Paiements à Eagle Ray Expeditions Inc.",
+        "text": "30 % d'acompte. Le prix n'est garanti qu'une fois l'acompte payé : à réception, Eagle Ray vérifie que le tarif avec remise est toujours disponible. Les prix peuvent varier, mais ils sont disponibles à ce jour. Le solde de 70 % est à régler 60 jours avant le départ (au plus tard le 8 février 2027). Les paiements se font à l'ordre d'Eagle Ray Expeditions Inc.",
         "photos": []
       },
       {
-        "title": "8. Annulation",
-        "text": "La part location suit les conditions du loueur (avoirs possibles), la part Eagle Ray suit les conditions d'Eagle Ray.",
+        "title": "8. Annulation et modifications",
+        "text": "La réservation est soumise aux conditions du loueur (disponibilité, dépôt de garantie, modification, annulation, météo, sécurité, inventaire et retour du bateau). Selon ces conditions, les sommes versées peuvent ne pas être remboursables ou être converties en avoir. Toute modification est traitée au cas par cas, selon la disponibilité et les règles de la base.",
         "photos": []
       }
     ]
@@ -494,7 +515,8 @@
       }
     ],
     "note": "Prix par personne arrondis ; le prix du bateau fait foi.\n\nMêmes conditions que l'option principale : acompte de 30 % qui garantit le prix, solde de 70 % au plus tard le 8 février 2027.",
-    "buttonLabel": "Choisir cette formule"
+    "buttonLabel": "Choisir cette formule",
+    "daysNote": "Même prestation, sans le convoyage vers Loreto. La location va du 11 au 19 avril."
   },
   "legal": "Les prix de cette proposition sont en euros (EUR). Eagle Ray Expeditions Inc. · Delaware corporation · 131 Continental Dr, Suite 305, Newark, DE 19713, United States",
   "footer": {
