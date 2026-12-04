@@ -1,6 +1,5 @@
 {
   "order": [
-    "notice",
     "brief",
     "itinerary",
     "boats",
@@ -24,7 +23,7 @@
     }
   },
   "notice": {
-    "availability": "Réservez avant le 18 décembre : 300 $ de vin offerts à bord"
+    "availability": ""
   },
   "brief": {
     "title": "Le bateau voyage pendant le mariage, vous embarquez au cœur du parc national de Loreto",
