@@ -13,11 +13,13 @@ interface Props {
   zoom?: boolean;
   /** Where the big photo is anchored when it is cropped to a wide strip, e.g. "object-[50%_85%]" keeps the water line. */
   focus?: string;
+  /** Shape of the big photo from tablet width up. Default is a wide strip; pass e.g. "md:aspect-[3/2]" to show more of the boat. */
+  ratio?: string;
 }
 
-const { photos, zoom = false, focus = "" } = Astro.props;
+const { photos, zoom = false, focus = "", ratio = "md:aspect-[21/9]" } = Astro.props;
 const [mainPhoto, ...restPhotos] = (photos ?? []).filter(Boolean) as { image?: string | null; alt?: string | null; caption?: string | null }[];
-const mainClass = `aspect-[4/3] w-full rounded-lg object-cover md:aspect-[21/9] ${focus}`;
+const mainClass = `aspect-[4/3] w-full rounded-lg object-cover ${ratio} ${focus}`;
 ---
 
 <div class="mt-16">

@@ -117,37 +117,37 @@
         "intro": "Le plus compact des trois : un bateau rien qu'à vous pour huit adultes, au prix le plus ajusté de l'option principale.",
         "gallery": [
           {
-            "image": "/assets/proposals/tanguy-v2/compact-01.webp",
+            "image": "/assets/proposals/tanguy/compact/compact-01.webp",
             "alt": "Catamaran compact amarré à la marina, vu de l'arrière avec son annexe",
             "caption": ""
           },
           {
-            "image": "/assets/proposals/tanguy-v2/compact-02.webp",
+            "image": "/assets/proposals/tanguy/compact/compact-02.webp",
             "alt": "Cockpit du catamaran compact avec table et banquettes",
             "caption": ""
           },
           {
-            "image": "/assets/proposals/tanguy-v2/compact-03.webp",
+            "image": "/assets/proposals/tanguy/compact/compact-03.webp",
             "alt": "Plage avant du catamaran compact avec coussins et tables",
             "caption": ""
           },
           {
-            "image": "/assets/proposals/tanguy-v2/compact-04.webp",
+            "image": "/assets/proposals/tanguy/compact/compact-04.webp",
             "alt": "Salon du catamaran compact avec grande table et banquette",
             "caption": ""
           },
           {
-            "image": "/assets/proposals/tanguy-v2/compact-05.webp",
+            "image": "/assets/proposals/tanguy/compact/compact-05.webp",
             "alt": "Cuisine du catamaran compact avec four et plaque de cuisson",
             "caption": ""
           },
           {
-            "image": "/assets/proposals/tanguy-v2/compact-06.webp",
+            "image": "/assets/proposals/tanguy/compact/compact-06.webp",
             "alt": "Cabine double du catamaran compact",
             "caption": ""
           },
           {
-            "image": "/assets/proposals/tanguy-v2/compact-07.webp",
+            "image": "/assets/proposals/tanguy/compact/compact-07.webp",
             "alt": "Salle de bain du catamaran compact avec lavabo",
             "caption": ""
           }
@@ -163,35 +163,49 @@
           }
         ],
         "priceNote": "Prix par personne arrondis ; le prix du bateau fait foi.",
-        "note": ""
+        "note": "",
+        "plan": "/assets/proposals/tanguy/compact/compact-plan.webp",
+        "planAlt": "Plan des cabines et du pont du catamaran compact",
+        "planTitle": "Plan du bateau",
+        "planCaption": "Plan des cabines et du pont"
       },
       {
         "name": "Catamaran 5 cabines",
         "intro": "Le format intermédiaire, pour dix adultes, ou pour huit adultes et trois enfants.",
         "gallery": [
           {
-            "image": "/assets/proposals/tanguy-v2/cinq-01.webp",
-            "alt": "Catamaran 5 cabines naviguant à la voile, au soleil couchant",
+            "image": "/assets/proposals/tanguy/5-cabines/5cab-01.webp",
+            "alt": "Catamaran 5 cabines amarré au ponton, vu de l'arrière avec sa plage de bain",
             "caption": ""
           },
           {
-            "image": "/assets/proposals/tanguy-v2/cinq-02.webp",
-            "alt": "Amis réunis sur le pont du catamaran 5 cabines",
+            "image": "/assets/proposals/tanguy/5-cabines/5cab-02.webp",
+            "alt": "Carré intérieur du catamaran 5 cabines avec table et banquettes",
             "caption": ""
           },
           {
-            "image": "/assets/proposals/tanguy-v2/cinq-03.webp",
-            "alt": "Repas dressé dans le carré du catamaran 5 cabines, avec vue sur la côte",
+            "image": "/assets/proposals/tanguy/5-cabines/5cab-03.webp",
+            "alt": "Cuisine du catamaran 5 cabines avec four et plan de travail",
             "caption": ""
           },
           {
-            "image": "/assets/proposals/tanguy-v2/cinq-04.webp",
-            "alt": "Table dressée à bord du catamaran 5 cabines",
+            "image": "/assets/proposals/tanguy/5-cabines/5cab-04.webp",
+            "alt": "Poste de barre et cockpit du catamaran 5 cabines",
             "caption": ""
           },
           {
-            "image": "/assets/proposals/tanguy-v2/cinq-05.webp",
-            "alt": "Cuisine ouverte du catamaran 5 cabines",
+            "image": "/assets/proposals/tanguy/5-cabines/5cab-05.webp",
+            "alt": "Plage avant du catamaran 5 cabines avec table et trappes de pont",
+            "caption": ""
+          },
+          {
+            "image": "/assets/proposals/tanguy/5-cabines/5cab-06.webp",
+            "alt": "Cabine double du catamaran 5 cabines",
+            "caption": ""
+          },
+          {
+            "image": "/assets/proposals/tanguy/5-cabines/5cab-07.webp",
+            "alt": "Cabine à lits superposés du catamaran 5 cabines",
             "caption": ""
           }
         ],
@@ -212,44 +226,48 @@
           }
         ],
         "priceNote": "Prix par personne arrondis ; le prix du bateau fait foi.",
-        "note": ""
+        "note": "",
+        "plan": "/assets/proposals/tanguy/5-cabines/5cab-plan.webp",
+        "planAlt": "Plan des cabines et du pont du catamaran 5 cabines",
+        "planTitle": "Plan du bateau",
+        "planCaption": "Plan des cabines et du pont"
       },
       {
         "name": "Catamaran 6 cabines",
         "intro": "Le plus spacieux, pour douze adultes, ou pour huit adultes et cinq enfants.",
         "gallery": [
           {
-            "image": "/assets/proposals/tanguy-v2/six-01.webp",
+            "image": "/assets/proposals/tanguy/6-cabines/6cab-01.webp",
             "alt": "Catamaran 6 cabines amarré à la marina, vu de l'arrière avec son annexe",
             "caption": ""
           },
           {
-            "image": "/assets/proposals/tanguy-v2/six-02.webp",
+            "image": "/assets/proposals/tanguy/6-cabines/6cab-02.webp",
             "alt": "Filet et plage avant du catamaran 6 cabines",
             "caption": ""
           },
           {
-            "image": "/assets/proposals/tanguy-v2/six-03.webp",
+            "image": "/assets/proposals/tanguy/6-cabines/6cab-03.webp",
             "alt": "Carré extérieur du catamaran 6 cabines avec table en bois",
             "caption": ""
           },
           {
-            "image": "/assets/proposals/tanguy-v2/six-04.webp",
+            "image": "/assets/proposals/tanguy/6-cabines/6cab-04.webp",
             "alt": "Poste de barre du catamaran 6 cabines",
             "caption": ""
           },
           {
-            "image": "/assets/proposals/tanguy-v2/six-05.webp",
+            "image": "/assets/proposals/tanguy/6-cabines/6cab-05.webp",
             "alt": "Cuisine du catamaran 6 cabines",
             "caption": ""
           },
           {
-            "image": "/assets/proposals/tanguy-v2/six-06.webp",
+            "image": "/assets/proposals/tanguy/6-cabines/6cab-06.webp",
             "alt": "Salon intérieur du catamaran 6 cabines avec grande banquette",
             "caption": ""
           },
           {
-            "image": "/assets/proposals/tanguy-v2/six-07.webp",
+            "image": "/assets/proposals/tanguy/6-cabines/6cab-07.webp",
             "alt": "Cabine double du catamaran 6 cabines",
             "caption": ""
           }
@@ -271,7 +289,11 @@
           }
         ],
         "priceNote": "Prix par personne arrondis ; le prix du bateau fait foi.",
-        "note": ""
+        "note": "",
+        "plan": "/assets/proposals/tanguy/6-cabines/6cab-plan.webp",
+        "planAlt": "Plan des cabines et du pont du catamaran 6 cabines",
+        "planTitle": "Plan du bateau",
+        "planCaption": "Plan des cabines et du pont"
       }
     ]
   },

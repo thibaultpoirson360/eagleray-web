@@ -585,7 +585,14 @@ const icons: Record<string, string> = {
                     {o.moreText && <div class={`mt-3 space-y-3 text-[.95rem] leading-[1.8] text-ink/80`} data-tina-field={tinaField(o, "moreText")}>{paragraphs(o.moreText).map((p) => <p>{p}</p>)}</div>}
                   </div>
                 )}
-                <ProposalBoatGallery photos={gallery} zoom={zoom} />
+                <ProposalBoatGallery photos={gallery} zoom={zoom} ratio={zoom ? undefined : "md:aspect-[3/2]"} />
+                {o.plan && (
+                  <figure class="mt-12 border-t border-ink/14 pt-8" data-tina-field={tinaField(o, "plan")}>
+                    {o.planTitle && <h4 class="text-[1.05rem] leading-snug font-semibold" data-tina-field={tinaField(o, "planTitle")}>{o.planTitle}</h4>}
+                    <img src={o.plan} alt={o.planAlt ?? ""} loading="lazy" decoding="async" class="mt-6 max-h-[34rem] w-auto max-w-full rounded bg-white p-4" />
+                    {o.planCaption && <figcaption class={`${small} mt-4 text-ink/64`} data-tina-field={tinaField(o, "planCaption")}>{o.planCaption}</figcaption>}
+                  </figure>
+                )}
                 {o.specs && <p class={`${small} mt-12 text-ink/64`} data-tina-field={tinaField(o, "specs")}>{o.specs}</p>}
                 {((o.featureGroups ?? []) as any[]).filter(Boolean).length > 0 ? (
                   <div class="mt-10 grid gap-x-12 gap-y-10 sm:grid-cols-2" data-tina-field={tinaField(o, "featureGroups")}>
