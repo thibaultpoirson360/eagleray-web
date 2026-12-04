@@ -276,20 +276,22 @@
     ]
   },
   "crew": {
-    "title": "Lou, votre skipper",
-    "text": "Lou est un skipper très flexible et francophone, habitué à des clients français exigeants qui veulent aussi participer activement à la navigation.\n\nLou est déclaré skipper du bateau auprès du loueur et garde l'autorité sur la navigation et la sécurité. Eagle Ray peut remplacer le capitaine par un capitaine de qualification équivalente.",
+    "title": "Lou, votre capitaine",
+    "text": "Pas de chef, pas d'hôtesse, pas de deuxième équipier : un seul professionnel, Lou. Il est français, breton pour être précis. Il a traversé le Pacifique à la voile depuis La Paz et il est fan de la Polynésie française. Il vit en Baja California Sur d'octobre à avril, puis aux Bahamas ensuite. Il est capitaine, Expedition Leader, spécialiste du kite et apnéiste.\n\nChez Eagle Ray, il s'occupe des expéditions les plus ambitieuses : les Français expérimentés qui cherchent un véritable partenaire en mer de Cortez, capable de s'adapter à tout, des apéros aux sessions kite, et de gérer tout type de nav.\n\nAvec Lou, vous avez donc un capitaine, un aventurier local et un passionné de sports nautiques dans une seule personne à bord.",
     "leader": {
       "member": "lou",
       "image": "",
-      "imageAlt": "Lou, skipper et Expedition Leader",
+      "imageAlt": "Lou, capitaine et Expedition Leader",
       "name": "Lou",
-      "role": "Skipper et Expedition Leader",
+      "role": "Capitaine et Expedition Leader",
       "facts": [
         "Capitaine de yacht à voile 200 GT",
+        "Instructeur de kite",
+        "Apnéiste AIDA 2",
         "Parle français, anglais et espagnol",
         "15 ans d'expérience"
       ],
-      "text": "Lou a fait de la Baja sa maison. Il lit la mer et les gens avec le même instinct : il sait quand vous laisser la barre et quand reprendre la main."
+      "text": "Lou a fait de la Baja sa maison. Il lit la mer et les gens avec le même instinct : il sait quand vous laisser la barre et quand reprendre la main.\n\nC'est Lou qui fait la vraie différence entre une bonne semaine de voile en mer de Cortez et une semaine inoubliable.\n\nIl reste le capitaine : il est responsable du bateau et de la sécurité, et il décide chaque jour de la route avec vous."
     }
   },
   "aboard": {
