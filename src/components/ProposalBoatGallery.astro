@@ -1,0 +1,40 @@
+---
+/**
+ * The photo gallery of a boat in a private proposal: one big photo across the
+ * column and, below it, the rest in rows (see ProposalPhotos). Every boat on
+ * a proposal uses this one component so they look the same.
+ */
+import { tinaField } from "@tinacms/astro/tina-field";
+import ProposalPhotos from "./ProposalPhotos.astro";
+
+interface Props {
+  photos?: ({ image?: string | null; alt?: string | null; caption?: string | null } | null)[] | null;
+  /** Photos open enlarged on click (the lightbox is on the page once). */
+  zoom?: boolean;
+  /** Where the big photo is anchored when it is cropped to a wide strip, e.g. "object-[50%_85%]" keeps the water line. */
+  focus?: string;
+}
+
+const { photos, zoom = false, focus = "" } = Astro.props;
+const [mainPhoto, ...restPhotos] = (photos ?? []).filter(Boolean) as { image?: string | null; alt?: string | null; caption?: string | null }[];
+const mainClass = `aspect-[4/3] w-full rounded-lg object-cover md:aspect-[21/9] ${focus}`;
+---
+
+<div class="mt-16">
+  {
+    mainPhoto && (
+      mainPhoto.image ? (
+        zoom ? (
+          <button type="button" data-lb-open class="block w-full cursor-zoom-in rounded-lg focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-current" aria-label={`Ampliar foto: ${mainPhoto.alt ?? ""}`}>
+            <img src={mainPhoto.image} alt={mainPhoto.alt ?? ""} loading="lazy" decoding="async" class={mainClass} data-tina-field={tinaField(mainPhoto, "image")} />
+          </button>
+        ) : (
+          <img src={mainPhoto.image} alt={mainPhoto.alt ?? ""} loading="lazy" decoding="async" class={mainClass} data-tina-field={tinaField(mainPhoto, "image")} />
+        )
+      ) : (
+        <div class="aspect-[4/3] w-full rounded-lg bg-ink/8 md:aspect-[21/9]" data-tina-field={tinaField(mainPhoto, "image")}></div>
+      )
+    )
+  }
+  <ProposalPhotos photos={restPhotos} slots zoom={zoom} class="mt-3 md:mt-6" />
+</div>

@@ -20,6 +20,7 @@
 import { tinaField } from "@tinacms/astro/tina-field";
 import Button from "./ui/Button.astro";
 import ProposalPhotos from "./ProposalPhotos.astro";
+import ProposalBoatGallery from "./ProposalBoatGallery.astro";
 import ProposalActivityCards from "./ProposalActivityCards.astro";
 import ProposalInfoSection from "./ProposalInfoSection.astro";
 import ProposalRegionMap from "./ProposalRegionMap.astro";
@@ -41,7 +42,7 @@ interface Props {
 }
 
 const { proposal, locale } = Astro.props;
-const { breaks, partner, whales, video, hero, notice, brief, about, scenes, days, itinerary, route, dive, boats, book, food, aboard, crew, practical, faq, closing, legal, footer, weather, trips, kite, season, family, regionMap } = proposal;
+const { breaks, partner, whales, video, hero, notice, brief, about, scenes, days, itinerary, route, dive, boats, book, food, aboard, crew, practical, faq, closing, legal, footer, weather, trips, kite, season, family, regionMap, smallGroup } = proposal;
 
 const [settings, sailResult, crewResult, crewSection] = await Promise.all([loadSiteSettings(), loadSailWithUsOrEnglish(locale as any), loadCrew(locale as any), loadCrewSection(locale as any)]);
 // A proposal booked through a partner shows no WhatsApp button at all: every button that needs the number is hidden.
@@ -127,6 +128,9 @@ const BoatName = options.length > 1 ? "h3" : "h2";
 
 const paragraphs = (text?: string | null) => (text ?? "").split(/\n{2,}/).map((p) => p.trim()).filter(Boolean);
 const list = (items?: (string | null)[] | null) => (items ?? []).filter((x): x is string => !!x);
+// Photos of the boats open enlarged only on proposals that carry the smaller-group block.
+const zoom = !!smallGroup;
+const smallGroupHref = smallGroup?.message && number ? `https://wa.me/${number}?text=${encodeURIComponent(smallGroup.message)}` : "";
 // Small text format for the long terms dropdown: blank line = new block, "## " small heading, "### " bold heading, "- " list, "1. " numbered list (an indented line continues the item above).
 type Node = { type: "h2" | "h3" | "p"; text: string } | { type: "ul" | "ol"; items: string[] };
 const termsNodes = (text?: string | null): Node[] => {
@@ -197,7 +201,7 @@ const light = "border-t border-ink/10 bg-surface";
 // swaps them back through the same tokens, so nothing inside the section needs to change.
 const night = !!proposal.night;
 const stayLight = ((proposal.lightSections ?? []) as (string | null)[]).map((k) => String(k ?? "").trim());
-const flipKeys = ["brief", "trips", "regionMap", "itinerary", "season", "family", "route", "dive", "boats", "pricing", "crew", "practical", "faq", "weather", "about", "closing", "legal"];
+const flipKeys = ["brief", "trips", "regionMap", "itinerary", "season", "family", "route", "dive", "boats", "pricing", "smallGroup", "crew", "practical", "faq", "weather", "about", "closing", "legal"];
 const nightWrap = "bg-surface text-ink [--color-ink:var(--night-cream)] [--color-surface:var(--night-navy)] [--color-white:var(--night-navy)] [--color-ink-hover:var(--night-white)]";
 
 const icons: Record<string, string> = {
@@ -569,10 +573,9 @@ const icons: Record<string, string> = {
           )}
           {options.map((o, i) => {
             const gallery = ((o.gallery ?? []) as any[]).filter(Boolean);
-            const [mainPhoto, ...restPhotos] = gallery;
             const features = list(o.features);
             return (
-              <article class:list={[options.length > 1 ? "mt-16" : "", options.length > 1 ? `hidden ${showPanel[i] ?? ""}` : ""]} data-tina-field={tinaField(o)}>
+              <article class:list={[options.length > 1 ? "mt-16" : "", options.length > 1 ? `hidden ${showPanel[i] ?? ""}` : ""]} data-tina-field={tinaField(o)} data-lb-group={zoom ? "" : undefined}>
                 {o.tag && <p class="mb-5 w-fit rounded-sm bg-ink px-3 py-1.5 font-mono text-[.6rem] tracking-[.14em] text-white uppercase" data-tina-field={tinaField(o, "tag")}>{o.tag}</p>}
                 <BoatName class={options.length > 1 ? `${compact ? "text-[clamp(1.3rem,4vw,1.8rem)]" : "text-[clamp(1.8rem,6vw,3rem)]"} leading-none font-semibold tracking-[-.02em]` : `${boatH} leading-none font-semibold tracking-[-.02em]`} data-tina-field={tinaField(o, "name")}>{o.name}</BoatName>
                 {o.intro && <div class={`mt-8 max-w-[52ch] space-y-5 ${body} text-ink/80`} data-tina-field={tinaField(o, "intro")}>{paragraphs(o.intro).map((p) => <p>{p}</p>)}</div>}
@@ -582,18 +585,7 @@ const icons: Record<string, string> = {
                     {o.moreText && <div class={`mt-3 space-y-3 text-[.95rem] leading-[1.8] text-ink/80`} data-tina-field={tinaField(o, "moreText")}>{paragraphs(o.moreText).map((p) => <p>{p}</p>)}</div>}
                   </div>
                 )}
-                <div class="mt-16">
-                  {mainPhoto && (
-                    <>
-                      {mainPhoto.image ? (
-                        <img src={mainPhoto.image} alt={mainPhoto.alt ?? ""} loading="lazy" decoding="async" class="aspect-[4/3] w-full rounded-lg object-cover md:aspect-[21/9]" data-tina-field={tinaField(mainPhoto, "image")} />
-                      ) : (
-                        <div class="aspect-[4/3] w-full rounded-lg bg-ink/8 md:aspect-[21/9]" data-tina-field={tinaField(mainPhoto, "image")}></div>
-                      )}
-                    </>
-                  )}
-                  <ProposalPhotos photos={restPhotos} slots class="mt-3 md:mt-6" />
-                </div>
+                <ProposalBoatGallery photos={gallery} zoom={zoom} />
                 {o.specs && <p class={`${small} mt-12 text-ink/64`} data-tina-field={tinaField(o, "specs")}>{o.specs}</p>}
                 {((o.featureGroups ?? []) as any[]).filter(Boolean).length > 0 ? (
                   <div class="mt-10 grid gap-x-12 gap-y-10 sm:grid-cols-2" data-tina-field={tinaField(o, "featureGroups")}>
@@ -1128,6 +1120,87 @@ const icons: Record<string, string> = {
   }
 
   {
+    key === "smallGroup" && smallGroup && (
+      <section class={light} data-tina-field={tinaField(proposal, "smallGroup")}>
+        <div class={box}>
+          {smallGroup.title && <h2 class={h2} data-tina-field={tinaField(smallGroup, "title")}>{smallGroup.title}</h2>}
+          {smallGroup.intro && <p class={`mt-8 max-w-[58ch] ${body} text-ink/80`} data-tina-field={tinaField(smallGroup, "intro")}>{smallGroup.intro}</p>}
+          {list(smallGroup.differences).length > 0 && (
+            <div class="mt-14">
+              {smallGroup.differencesTitle && <h3 class="text-[clamp(1.3rem,4vw,1.8rem)] leading-tight font-semibold" data-tina-field={tinaField(smallGroup, "differencesTitle")}>{smallGroup.differencesTitle}</h3>}
+              <ol class="mt-8 max-w-[62ch] space-y-5" data-tina-field={tinaField(smallGroup, "differences")}>
+                {list(smallGroup.differences).map((d, i) => (
+                  <li class="grid grid-cols-[2rem_1fr] gap-x-3">
+                    <span class={`${small} pt-[.55em] text-ink/64`}>{String(i + 1).padStart(2, "0")}</span>
+                    <p class={`${body} text-ink/80`}>{d}</p>
+                  </li>
+                ))}
+              </ol>
+            </div>
+          )}
+
+          {((smallGroup.boats ?? []) as any[]).filter(Boolean).length > 0 && (
+            <div class="mt-20 space-y-28 md:space-y-36" data-tina-field={tinaField(smallGroup, "boats")}>
+              {((smallGroup.boats ?? []) as any[]).filter(Boolean).map((b, bi) => {
+                return (
+                  <article data-tina-field={tinaField(b)} data-lb-group>
+                    <h3 class="text-[clamp(1.5rem,4.5vw,2.1rem)] leading-none font-semibold tracking-[-.02em]" data-tina-field={tinaField(b, "name")}>{b.name}</h3>
+                    <div class={`mt-8 max-w-[52ch] space-y-5 ${body} text-ink/80`} data-tina-field={tinaField(b, "facts")}>
+                      {list(b.facts).map((f) => <p>{f}</p>)}
+                    </div>
+                    <ProposalBoatGallery photos={b.photos} zoom focus={bi === 1 ? "md:object-[50%_88%]" : ""} />
+                    {b.specs && <p class={`${small} mt-12 text-ink/64`} data-tina-field={tinaField(b, "specs")}>{b.specs}</p>}
+                  </article>
+                );
+              })}
+            </div>
+          )}
+
+
+          {(smallGroup.priceAmount || smallGroup.priceTitle) && (
+            <div class="mt-24 border-t border-ink/14 pt-16">
+              {smallGroup.priceTitle && <p class={`${small} text-ink/64`} data-tina-field={tinaField(smallGroup, "priceTitle")}>{smallGroup.priceTitle}</p>}
+              {smallGroup.priceAmount && <p class="mt-4 text-[clamp(2.2rem,8vw,3.6rem)] leading-none font-semibold tracking-[-.02em]" data-tina-field={tinaField(smallGroup, "priceAmount")}>{smallGroup.priceAmount}</p>}
+              {smallGroup.priceText && <p class={`mt-6 max-w-[58ch] ${body} text-ink/80`} data-tina-field={tinaField(smallGroup, "priceText")}>{smallGroup.priceText}</p>}
+              {smallGroup.payment && <p class={`mt-4 max-w-[58ch] ${body} text-ink/80`} data-tina-field={tinaField(smallGroup, "payment")}>{smallGroup.payment}</p>}
+
+              {((smallGroup.tableRows ?? []) as any[]).filter(Boolean).length > 0 && (
+                <div class="mt-14" data-tina-field={tinaField(smallGroup, "tableRows")}>
+                  <div class="hidden gap-6 border-b border-ink/14 px-4 pb-5 md:grid md:grid-cols-[minmax(0,.8fr)_repeat(3,minmax(0,1fr))]" aria-hidden="true">
+                    <span class={`${small} text-ink/64`}>{smallGroup.tableFirst}</span>
+                    {list(smallGroup.tableColumns).map((c) => <span class={`${small} text-ink/64`}>{c}</span>)}
+                  </div>
+                  <ul>
+                    {((smallGroup.tableRows ?? []) as any[]).filter(Boolean).map((r) => (
+                      <li class="grid gap-3 border-b border-ink/14 py-6 md:grid-cols-[minmax(0,.8fr)_repeat(3,minmax(0,1fr))] md:items-baseline md:gap-6 md:px-4" data-tina-field={tinaField(r)}>
+                        <h4 class="text-[1.05rem] leading-snug font-semibold" data-tina-field={tinaField(r, "label")}>{r.label}</h4>
+                        {list(r.amounts).map((a, ai) => (
+                          <p class="flex items-baseline justify-between gap-4 md:block" data-tina-field={tinaField(r, "amounts")}>
+                            <span class={`${small} text-ink/64 md:hidden`}>{list(smallGroup.tableColumns)[ai]}</span>
+                            <span class="text-[1.15rem] font-semibold">{a}</span>
+                          </p>
+                        ))}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )}
+              {smallGroup.compare && <p class={`mt-8 max-w-[60ch] ${body} text-ink/80`} data-tina-field={tinaField(smallGroup, "compare")}>{smallGroup.compare}</p>}
+            </div>
+          )}
+
+          {smallGroup.outro && <p class={`mt-20 max-w-[58ch] ${body} text-ink/80`} data-tina-field={tinaField(smallGroup, "outro")}>{smallGroup.outro}</p>}
+          {smallGroupHref && smallGroup.buttonLabel && (
+            <div class="mt-8">
+              <Button href={smallGroupHref} variant="primary" context="default" data-tina-field={tinaField(smallGroup, "buttonLabel")}>{smallGroup.buttonLabel}</Button>
+            </div>
+          )}
+        </div>
+      </section>
+    )
+  }
+
+  {
     key === "closing" && closing && (
       <section class:list={["relative isolate overflow-hidden", closing.image ? "bg-ink text-white" : light]}>
         {closing.image && <img src={closing.image} alt="" loading="lazy" decoding="async" class="absolute inset-0 z-[-1] h-full w-full object-cover" data-tina-field={tinaField(closing, "image")} />}
@@ -1178,4 +1251,43 @@ const icons: Record<string, string> = {
     )
   }
   </div>))}
+  {zoom && (
+  <>
+    <dialog id="sg-lightbox" class="fixed inset-0 m-0 hidden h-full max-h-none w-full max-w-none items-center justify-center border-0 bg-ink p-0 text-surface backdrop:bg-ink open:flex" aria-label="Galería ampliada">
+      <button type="button" data-lb-close class="absolute top-4 right-4 z-10 rounded-full px-4 py-2 font-mono text-xs tracking-widest uppercase hover:bg-surface/15 focus-visible:outline-2 focus-visible:outline-current">Cerrar ✕</button>
+      <button type="button" data-lb-prev class="absolute left-2 z-10 rounded-full px-4 py-6 text-3xl hover:bg-surface/15 focus-visible:outline-2 focus-visible:outline-current md:left-6" aria-label="Foto anterior">←</button>
+      <img data-lb-img src="" alt="" class="max-h-[90vh] max-w-[calc(100vw-7rem)] object-contain" />
+      <button type="button" data-lb-next class="absolute right-2 z-10 rounded-full px-4 py-6 text-3xl hover:bg-surface/15 focus-visible:outline-2 focus-visible:outline-current md:right-6" aria-label="Foto siguiente">→</button>
+    </dialog>
+    <script>
+      const dlg = document.getElementById("sg-lightbox") as HTMLDialogElement | null;
+      if (dlg && typeof dlg.showModal === "function") {
+        const img = dlg.querySelector("[data-lb-img]") as HTMLImageElement;
+        let items: HTMLImageElement[] = [];
+        let i = 0;
+        let opener: HTMLElement | null = null;
+        const show = (n: number) => {
+          i = (n + items.length) % items.length;
+          img.src = items[i].currentSrc || items[i].src;
+          img.alt = items[i].alt;
+        };
+        document.querySelectorAll<HTMLElement>("[data-lb-group]").forEach((g) => {
+          const imgs = Array.from(g.querySelectorAll<HTMLImageElement>("[data-lb-open] img"));
+          g.querySelectorAll<HTMLElement>("[data-lb-open]").forEach((b, k) => {
+            b.addEventListener("click", () => { items = imgs; opener = b; show(k); dlg.showModal(); });
+          });
+        });
+        dlg.querySelector("[data-lb-close]")?.addEventListener("click", () => dlg.close());
+        dlg.querySelector("[data-lb-prev]")?.addEventListener("click", () => show(i - 1));
+        dlg.querySelector("[data-lb-next]")?.addEventListener("click", () => show(i + 1));
+        dlg.addEventListener("click", (ev) => { if (ev.target === dlg) dlg.close(); });
+        dlg.addEventListener("keydown", (ev) => {
+          if (ev.key === "ArrowLeft") { ev.preventDefault(); show(i - 1); }
+          if (ev.key === "ArrowRight") { ev.preventDefault(); show(i + 1); }
+        });
+        dlg.addEventListener("close", () => opener?.focus());
+      }
+    </script>
+  </>
+  )}
 </div>
