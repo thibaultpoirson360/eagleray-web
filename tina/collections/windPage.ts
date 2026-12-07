@@ -66,6 +66,7 @@ const windPage: Collection = {
             { value: "kite", label: "Kite" },
             { value: "calendar", label: "Calendar" },
           ],
+          ui: doNotTranslate,
         },
       ],
     },

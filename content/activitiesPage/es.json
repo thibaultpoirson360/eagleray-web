@@ -1,11 +1,14 @@
 {
-  "hideFromSearch": true,
+  "hideFromSearch": false,
   "title": "Actividades",
-  "intro": "Las actividades se suman a una expedición activa, para que tu grupo pase más tiempo en el agua o con el viento. El líder de expedición de cada actividad viene a bordo con tu grupo.",
+  "intro": "Las actividades se suman a una expedición, para que tu grupo pase más tiempo en el agua o con el viento. El líder de expedición de cada actividad viene a bordo con tu grupo.",
   "cards": [
     {
       "name": "Viento",
       "description": "Kitesurf y wing foil desde el barco, con el líder de expedición a bordo.",
+      "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/IMG_4661_pxxrl9.jpg",
+      "imageAlt": "Actividades de viento para añadir a tu expedición con Eagle Ray ",
+      "imageNote": "",
       "items": [
         {
           "name": "Kitesurf"
@@ -14,13 +17,14 @@
           "name": "Wing Foil"
         }
       ],
-      "imageAlt": "",
-      "imageNote": "[FOTO PENDIENTE]",
       "href": "/es/activities/wind/"
     },
     {
       "name": "Agua",
       "description": "Buceo con tanque y buceo libre, con un líder de expedición a bordo.",
+      "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/incluye-snorkel_jry4pr.webp",
+      "imageAlt": "Actividades de agua para añadir a tu expedición con Eagle Ray Expeditions",
+      "imageNote": "",
       "items": [
         {
           "name": "Buceo con tanque"
@@ -30,8 +34,6 @@
           "comingSoon": true
         }
       ],
-      "imageAlt": "",
-      "imageNote": "[FOTO PENDIENTE]",
       "href": "/es/activities/water/",
       "comingSoon": true
     }

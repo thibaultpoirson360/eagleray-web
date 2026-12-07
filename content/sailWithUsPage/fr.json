@@ -108,7 +108,8 @@
       "imageAlt": "Kitesurf",
       "imageNote": "",
       "priceNote": "à partir de 360 USD par personne et par jour",
-      "contactMessage": "J'aimerais avoir plus d'informations sur la manière d'intégrer Kite à mon expédition."
+      "contactMessage": "J'aimerais avoir plus d'informations sur la manière d'intégrer Kite à mon expédition.",
+      "moreInfoHref": "/en/activities/wind/"
     },
     {
       "name": "Sélection de vins",
@@ -276,5 +277,7 @@
     "ogTitle": "Expéditions privées à la voile à La Paz, sur mesure pour votre groupe. Choisissez une expédition, nous nous occupons du reste.",
     "ogDescription": "Eagle Ray Expeditions organise des expéditions à la voile privées, conçues pour garantir votre confort et votre sécurité. Choisissez les dates et la composition de votre groupe, et nous nous occupons du reste."
   },
-  "seeActivitiesLabel": "Voir les activités"
+  "seeActivitiesLabel": "Voir les activités",
+  "activitiesMoreInfoLabel": "En savoir plus",
+  "activitiesContactDirectLabel": "Contactez-nous directement"
 }

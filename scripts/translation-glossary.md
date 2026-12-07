@@ -50,6 +50,10 @@ Warm, direct, calm. No exclamation marks unless the English has one. Keep headin
 | Wind · Kite & Wing Foil | Viento · Kitesurf y Wing Foil | Vent · Kitesurf et Wing Foil | **guess**: "Wing Foil" stays in English in both |
 | Water · Scuba | Agua · Buceo con tanque | Eau · Plongée bouteille | **guess** |
 | See activities | Ver actividades | Voir les activités | **guess** |
+| Beginner / Intermediate / Advanced | Principiante / Intermedio / Avanzado | Débutant / Intermédiaire / Avancé | **guess** (Wind page levels) |
+| Where you start | Por dónde empezar | Par où commencer | **guess** |
+| Gear | Equipo | Matériel | **guess** |
+| Starts from the beach / boat | Empiezas desde la playa / el barco | Départ depuis la plage / le bateau | **guess** |
 | Kite / kitesurfing | Kitesurf | Kitesurf | Never "Cometa" (a literal translation of "kite"). Confirmed by a reviewer |
 | Spearfishing | Pesca submarina | Pêche sous-marine | |
 | Scuba diving | Buceo con tanque | Plongée bouteille | **guess** |

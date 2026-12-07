@@ -1,0 +1,167 @@
+{
+  "hideFromSearch": false,
+  "title": "Viento · Kitesurf y Wing Foil",
+  "subtitle": "Algunos días te lanzas desde la popa del barco. Otros días navegamos hasta la playa donde está el viento.",
+  "heroImage": "/assets/proposals/kite/hero-kite.webp",
+  "heroImageAlt": "Un kiter en el aire contra un cielo suave de atardecer, con las líneas del kite subiendo fuera del encuadre",
+  "facts": [
+    {
+      "label": "Clases a bordo",
+      "icon": "lessons"
+    },
+    {
+      "label": "Wing foil desde el barco",
+      "icon": "wing"
+    },
+    {
+      "label": "Base de kitesurf: La Ventana",
+      "icon": "kite"
+    },
+    {
+      "label": "Desde un fin de semana hasta 7 noches",
+      "icon": "calendar"
+    }
+  ],
+  "introPhoto": {
+    "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Activities/40276FC7-EB4C-411A-8F8E-718D7BB22D26_4_5005_c_gqt6qu.jpg",
+    "imageAlt": "Lou, instructor de kitesurf",
+    "imageNote": ""
+  },
+  "intro": "Tu líder de expedición de kitesurf navega contigo. Cada mañana mira el viento con el capitán y elige dónde practicas ese día. Si es tu primera vez, te enseña. Es parte del viaje.\n\nNo todo el grupo tiene que practicar. Mientras algunos están en el agua, el resto se queda a bordo, nada o no hace nada en absoluto.",
+  "anchors": {
+    "start": "Por dónde empezar",
+    "ventana": "La Ventana",
+    "weekend": "El fin de semana",
+    "gear": "Equipo"
+  },
+  "startTitle": "Por dónde empezar",
+  "startTagBeach": "Empiezas desde la playa",
+  "startTagBoat": "Empiezas desde el barco",
+  "startKitePhoto": {
+    "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/IMG_4666_pfeycm.jpg",
+    "imageAlt": "Instructor de kitesurf para principiantes",
+    "imageNote": ""
+  },
+  "startWingPhoto": {
+    "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/IMG_4651_ctsogf.jpg",
+    "imageAlt": "Wing foil",
+    "imageNote": ""
+  },
+  "startColumns": {
+    "level": "Nivel",
+    "kite": "Kitesurf",
+    "wing": "Wing foil"
+  },
+  "startRows": [
+    {
+      "level": "Principiante",
+      "kite": "Desde la playa. Llevamos el barco a La Ventana, donde están el equipo y las escuelas.",
+      "wing": "Desde el barco, fondeados o frente a Espíritu Santo.",
+      "kiteStart": "beach",
+      "wingStart": "boat"
+    },
+    {
+      "level": "Intermedio",
+      "kite": "Desde la playa, en La Ventana.",
+      "wing": "Desde el barco.",
+      "kiteStart": "beach",
+      "wingStart": "boat"
+    },
+    {
+      "level": "Avanzado",
+      "kite": "Desde el barco. Practicas por tu cuenta.",
+      "wing": "Desde el barco.",
+      "kiteStart": "boat",
+      "wingStart": "boat"
+    }
+  ],
+  "startNote": "El wing foil se aprende más rápido que el kitesurf, y los principiantes pueden empezar directamente desde el barco. Cuéntanos cuántas horas has practicado. Te diremos por dónde empezarías.",
+  "ventanaTitle": "La Ventana",
+  "ventanaText": "La zona de kitesurf está en la playa de La Ventana. La isla Jacques Cousteau queda al otro lado del agua. Después de un día de práctica subes por la arena a cenar, con música en la playa y buena comida. Si prefieres disfrutar en tierra, te recomendamos ir a La Tuna: buena comida y ambiente con música en vivo. No hay restaurantes en la playa en Espíritu Santo.",
+  "ventanaPhotoA": {
+    "image": "/assets/img/la-paz/la-ventana.webp",
+    "imageAlt": "Un kiter saltando sobre el agua azul frente a La Ventana",
+    "imageNote": ""
+  },
+  "ventanaPhotoB": {
+    "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/la_tuna_aqkpnb.jpg",
+    "imageAlt": "La Tuna beach club, La Ventana",
+    "imageNote": ""
+  },
+  "ventanaPhotoC": {
+    "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/IMG_4682_fbdb4r.jpg",
+    "imageAlt": "Kitesurf en la playa",
+    "imageNote": ""
+  },
+  "ventanaPlaces": [
+    "La Tuna"
+  ],
+  "weekendTitle": "De La Paz a La Ventana, en un fin de semana",
+  "weekendIntro": "La Ventana queda lejos navegando desde La Paz, así que los principiantes y los de nivel intermedio necesitan al menos de viernes a domingo.",
+  "weekendMap": [
+    "La Paz",
+    "Balandra",
+    "La Ventana"
+  ],
+  "weekendDays": [
+    {
+      "day": "Viernes.",
+      "text": "Salimos de La Paz por la mañana, probablemente pasando por Balandra. Dónde fondeamos para pasar la noche depende del viento. Lo decide el capitán.",
+      "photo": {
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/IMG_4639_lquu29.jpg",
+        "imageAlt": "Viernes: salida de La Paz",
+        "imageNote": "[FOTO PENDIENTE: viernes: salida de La Paz]"
+      }
+    },
+    {
+      "day": "Sábado.",
+      "text": "El barco ya navega antes de que despiertes. Desayunas con La Ventana enfrente y practicas hasta que baja el viento. La cena es en la playa, en La Tuna o en Chilo Chill.",
+      "photo": {
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/IMG_4668_ddgiwg.jpg",
+        "imageAlt": "Navegando en La Ventana",
+        "imageNote": "[FOTO PENDIENTE: sábado: navegando o en La Ventana]"
+      }
+    },
+    {
+      "day": "Domingo.",
+      "text": "Volvemos temprano. Estás en La Paz a principios de la tarde.",
+      "photo": {
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ERE_-_life_on_board_pdjnd9.jpg",
+        "imageAlt": "Domingo: de vuelta",
+        "imageNote": "[FOTO PENDIENTE: domingo: de vuelta]"
+      }
+    }
+  ],
+  "weekendOutro": "Tres, cinco o siete noches te dan más días de viento.",
+  "weekendDraftNote": "[PENDIENTE: validación del capitán]",
+  "ownTitle": "Si practicas por tu cuenta",
+  "ownText": "Si haces kitesurf sin supervisión, nos encargamos de todo lo demás. Trae tu propio equipo, o dinos qué usas: lo alquilamos en La Ventana y está en La Paz el día antes de zarpar. Te lanzas desde el barco, así que el viaje puede ir a Espíritu Santo en su lugar.",
+  "gearTitle": "Equipo",
+  "gearText": "Trae el tuyo, o dinos qué usas y lo traemos antes de zarpar.",
+  "beforeTitle": "Antes de zarpar",
+  "beforeText": "Después de reservar, te enviamos un breve formulario sobre tu nivel y el equipo que necesitas. Lo necesitamos de vuelta 7 días antes de la salida para tenerlo todo listo.",
+  "beforeSteps": [
+    "1 · Reserva",
+    "2 · Envíanos el formulario",
+    "3 · Equipo listo cuando subas a bordo"
+  ],
+  "wineHidden": true,
+  "wineTitle": "Kite & Wine",
+  "wineText": "[PENDIENTE: llega con la landing de Kite & Wine]",
+  "wineButtonLabel": "Kite & Wine",
+  "wineButtonHref": "",
+  "ctaPhoto": {
+    "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ERE_-_Atardecer_desde_barco_n9i4on.jpg",
+    "imageAlt": "Atardecer o barco fondeado",
+    "imageNote": "[FOTO PENDIENTE: atardecer o barco fondeado, ancha]"
+  },
+  "ctaTitle": "Cuéntanos quién viene",
+  "ctaText": "Tus fechas, cuántos son y cómo practica cada uno. Nosotros nos encargamos del resto.",
+  "whatsappLabel": "WhatsApp",
+  "contactLabel": "Contacto",
+  "contactHref": "/en/contact/",
+  "seo": {
+    "title": "Viento · Kitesurf y Wing Foil | Eagle Ray Expeditions",
+    "description": "Kitesurf y wing foil en una expedición activa desde La Paz, con un líder de expedición a bordo: desde el barco o desde la playa en La Ventana."
+  }
+}
