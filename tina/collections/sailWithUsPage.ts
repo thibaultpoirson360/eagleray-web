@@ -106,6 +106,18 @@ const sailWithUsPage: Collection = {
       label: '"See activities" text (link under the Active Expedition card and button below the activities)',
       description: 'e.g. "See activities". Both link to the Activities page and only show once it is published.',
     },
+    {
+      type: "string",
+      name: "activitiesMoreInfoLabel",
+      label: "Activities: \"More info\" button (cards that have an activity page)",
+      description: 'e.g. "More info". It goes to the activity\'s own page. Only cards with a link in "Link to the activity page" show it.',
+    },
+    {
+      type: "string",
+      name: "activitiesContactDirectLabel",
+      label: "Activities: contact button next to \"More info\"",
+      description: 'e.g. "Contact us directly". It opens the contact form, same as the single button on the other cards.',
+    },
     { type: "string", name: "activitiesButtonLabel", label: "Activities section: button on each card", description: 'e.g. "More info". It opens the contact form with the message below already written.' },
     {
       type: "object",
@@ -125,6 +137,12 @@ const sailWithUsPage: Collection = {
         { type: "image", name: "image", label: "Photo" },
         { type: "string", name: "imageAlt", label: "Photo alt text" },
         { type: "string", name: "imageNote", label: "Text shown while there is no photo", description: 'e.g. "[PENDIENTE]". Not shown once a photo is set.' },
+        {
+          type: "string",
+          name: "moreInfoHref",
+          label: "Link to the activity page (optional)",
+          description: 'e.g. "/en/activities/wind/". Adds a "More info" button next to the contact button. Leave empty until the activity page exists.',
+        },
         { type: "string", name: "priceNote", label: "Small price note (optional)", description: 'e.g. "from $360 USD per person per day". Leave empty for no price.' },
         {
           type: "string",
