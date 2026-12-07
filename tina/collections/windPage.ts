@@ -65,6 +65,7 @@ const windPage: Collection = {
             { value: "wing", label: "Wing" },
             { value: "kite", label: "Kite" },
             { value: "calendar", label: "Calendar" },
+            { value: "price", label: "Price tag" },
           ],
           ui: doNotTranslate,
         },
@@ -181,6 +182,10 @@ const windPage: Collection = {
     { type: "string", name: "ownText", label: "Ride on your own: text", ui: textarea },
     { type: "string", name: "gearTitle", label: "Gear: heading" },
     { type: "string", name: "gearText", label: "Gear: text", ui: textarea },
+    { type: "string", name: "priceHighlight", label: "Price: highlighted line", description: 'The one line that stands out, e.g. "From $360 per person per day on top of your expedition".' },
+    { type: "string", name: "priceText", label: "Price: sentence under it", ui: textarea },
+    { type: "string", name: "priceButton", label: "Price: WhatsApp button text", description: 'e.g. "Ask for a quote".' },
+    { type: "string", name: "priceMessage", label: "Price: WhatsApp message (optional)", ui: textarea },
     { type: "string", name: "beforeTitle", label: "Before you sail: heading" },
     { type: "string", name: "beforeText", label: "Before you sail: text", ui: textarea },
     {

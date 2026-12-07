@@ -20,6 +20,10 @@
     {
       "label": "From a weekend to 7 nights",
       "icon": "calendar"
+    },
+    {
+      "label": "From $360 pp",
+      "icon": "price"
     }
   ],
   "introPhoto": {
@@ -163,5 +167,8 @@
   "seo": {
     "title": "Wind · Kite & Wing Foil | Eagle Ray Expeditions",
     "description": "Kite and wing foil on an Active Expedition from La Paz, with an Expedition Leader on board: from the boat, or from the beach in La Ventana."
-  }
+  },
+  "priceHighlight": "From $360 per person per day on top of your expedition",
+  "priceText": "The final price depends on your group, your levels and the gear you need. Tell us and we'll quote it.",
+  "priceButton": "Ask for a quote"
 }
