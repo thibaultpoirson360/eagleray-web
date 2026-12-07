@@ -45,6 +45,9 @@ const wineText = noPending(page.wineText);
 const waHref = siteSettings.contact?.whatsapp
   ? `https://wa.me/${siteSettings.contact.whatsapp}${page.whatsappMessage ? `?text=${encodeURIComponent(page.whatsappMessage)}` : ""}`
   : undefined;
+const priceWaHref = siteSettings.contact?.whatsapp
+  ? `https://wa.me/${siteSettings.contact.whatsapp}${page.priceMessage ? `?text=${encodeURIComponent(page.priceMessage)}` : ""}`
+  : undefined;
 const contactHref = localize(page.contactHref);
 const wineHref = localize(page.wineButtonHref);
 const anchors = [
@@ -81,9 +84,9 @@ const eyebrow = "font-mono text-[.64rem] tracking-[.12em] uppercase md:text-[.7r
   {
     facts.length > 0 && (
       <section class="bg-ink text-surface">
-        <ul class={`${wrap} grid grid-cols-2 gap-y-8 py-10 md:grid-cols-4 md:py-12`} data-tina-field={tinaField(page, "facts")}>
+        <ul class={`${wrap} grid grid-cols-2 gap-y-8 py-10 md:py-12 ${facts.length >= 5 ? "md:grid-cols-5" : "md:grid-cols-4"}`} data-tina-field={tinaField(page, "facts")}>
           {facts.map((fact) => (
-            <li class="flex flex-col items-center gap-3 px-3 text-center md:border-l md:border-surface/20 md:first:border-l-0">
+            <li class="flex flex-col items-center gap-3 px-3 text-center last:odd:col-span-2 md:border-l md:border-surface/20 md:first:border-l-0 md:last:odd:col-span-1">
               <WindIcons name={fact.icon ?? "waves"} class="size-8 text-surface/80" />
               <span class="text-[.92rem] leading-[1.4]">{fact.label}</span>
             </li>
@@ -282,6 +285,26 @@ const eyebrow = "font-mono text-[.64rem] tracking-[.12em] uppercase md:text-[.7r
               {page.gearText && <p class="mt-5 text-lede leading-[1.7] text-surface/80" data-tina-field={tinaField(page, "gearText")}>{page.gearText}</p>}
             </div>
           )}
+        </div>
+      </section>
+    )
+  }
+
+  {
+    page.priceHighlight && (
+      <section class={`border-t border-ink/8 bg-white ${sectionY}`}>
+        <div class="mx-auto max-w-3xl px-5 text-center" data-reveal>
+          <p class="text-[1.6rem] leading-[1.25] font-semibold md:text-[2rem]" data-tina-field={tinaField(page, "priceHighlight")}>{page.priceHighlight}</p>
+          {page.priceText && <p class="mx-auto mt-5 max-w-[52ch] text-lede leading-[1.7] text-ink/80" data-tina-field={tinaField(page, "priceText")}>{page.priceText}</p>}
+          {
+            priceWaHref && page.priceButton && (
+              <div class="mt-8">
+                <Button href={priceWaHref} variant="primary" context="default" data-tina-field={tinaField(page, "priceButton")}>
+                  {page.priceButton}
+                </Button>
+              </div>
+            )
+          }
         </div>
       </section>
     )
