@@ -22,8 +22,9 @@
     {
       "name": "Water",
       "description": "Scuba diving and freediving, with an Expedition Leader on board.",
-      "imageAlt": "",
-      "imageNote": "[FOTO PENDIENTE]",
+      "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/incluye-snorkel_jry4pr.webp",
+      "imageAlt": "Water activities to add to your expedition with Eagle Ray Expeditions",
+      "imageNote": "",
       "items": [
         {
           "name": "Scuba"
