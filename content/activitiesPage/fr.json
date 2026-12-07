@@ -1,11 +1,14 @@
 {
-  "hideFromSearch": true,
+  "hideFromSearch": false,
   "title": "Activités",
-  "intro": "Les activités s'ajoutent à une expédition active, pour que votre groupe passe plus de temps sur l'eau ou dans le vent. Le chef d'expédition de chaque activité embarque avec votre groupe.",
+  "intro": "Les activités s'ajoutent à une expédition, pour que votre groupe passe plus de temps sur l'eau ou dans le vent. Le chef d'expédition de chaque activité embarque avec votre groupe.",
   "cards": [
     {
       "name": "Vent",
       "description": "Kitesurf et wing foil depuis le bateau, avec le chef d'expédition à bord.",
+      "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/IMG_4661_pxxrl9.jpg",
+      "imageAlt": "Activités de vent à ajouter à votre expédition avec Eagle Ray ",
+      "imageNote": "",
       "items": [
         {
           "name": "Kitesurf"
@@ -14,13 +17,14 @@
           "name": "Wing Foil"
         }
       ],
-      "imageAlt": "",
-      "imageNote": "[FOTO PENDIENTE]",
       "href": "/fr/activities/wind/"
     },
     {
       "name": "Eau",
       "description": "Plongée bouteille et plongée en apnée, avec un chef d'expédition à bord.",
+      "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/incluye-snorkel_jry4pr.webp",
+      "imageAlt": "Activités nautiques à ajouter à votre expédition avec Eagle Ray Expeditions",
+      "imageNote": "",
       "items": [
         {
           "name": "Plongée bouteille"
@@ -30,8 +34,6 @@
           "comingSoon": true
         }
       ],
-      "imageAlt": "",
-      "imageNote": "[FOTO PENDIENTE]",
       "href": "/fr/activities/water/",
       "comingSoon": true
     }

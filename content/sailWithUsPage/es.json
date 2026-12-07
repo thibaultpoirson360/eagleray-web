@@ -108,7 +108,8 @@
       "imageAlt": "Kitesurf",
       "imageNote": "",
       "priceNote": "desde 360 USD por persona y día",
-      "contactMessage": "Me gustaría recibir más información sobre cómo incorporar kitesurf a mi expedición."
+      "contactMessage": "Me gustaría recibir más información sobre cómo incorporar kitesurf a mi expedición.",
+      "moreInfoHref": "/en/activities/wind/"
     },
     {
       "name": "Selección de vinos",
@@ -276,5 +277,7 @@
     "ogTitle": "Expediciones privadas en velero en La Paz, adaptadas a tu grupo. Elige una expedición y nosotros nos encargaremos del resto.",
     "ogDescription": "Eagle Ray Expeditions organiza expediciones privadas en velero pensadas para garantizar tu comodidad y seguridad. Elige las fechas y el grupo, y nosotros nos encargaremos del resto."
   },
-  "seeActivitiesLabel": "Ver actividades"
+  "seeActivitiesLabel": "Ver actividades",
+  "activitiesMoreInfoLabel": "Más información",
+  "activitiesContactDirectLabel": "Contáctanos directamente"
 }
