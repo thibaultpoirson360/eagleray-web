@@ -25,7 +25,8 @@ const activities = (page.activities ?? []).flatMap((activity, i) => (activity?.n
 const large = activities.filter(({ activity }) => activity.featured);
 const regular = activities.filter(({ activity }) => !activity.featured);
 // With three large cards they share one row, so their text is a little smaller.
-const compactBig = large.length >= 3;
+// A link written as /en/... follows the visitor's language.
+const localize = (href?: string | null) => (href?.startsWith("/en/") ? `/${locale}/${href.slice(4)}` : href || undefined);
 const contactHref = (message?: string | null) =>
   localePath(locale, "contact/") + (message ? `?message=${encodeURIComponent(message)}` : "");
 ---
@@ -56,7 +57,7 @@ const contactHref = (message?: string | null) =>
             </p>
           )}
           <ul
-            class={`-mx-5 flex snap-x snap-mandatory gap-4 overflow-x-auto px-5 pb-2 [-webkit-overflow-scrolling:touch] [scrollbar-width:none] md:mx-0 md:grid md:gap-8 md:overflow-visible md:px-0 md:pb-0 [&::-webkit-scrollbar]:hidden ${group.columns} ${group.big ? "" : "mt-8"}`}
+            class={`-mx-5 flex snap-x snap-mandatory gap-4 overflow-x-auto px-5 pb-2 [-webkit-overflow-scrolling:touch] [scrollbar-width:none] md:mx-0 md:grid md:gap-8 md:overflow-visible md:px-0 md:pb-0 [&::-webkit-scrollbar]:hidden ${group.columns} ${group.big ? "" : "mt-8 lg:mx-auto lg:max-w-[calc(100%-7rem)]"}`}
             tabindex="0"
             role="group"
             aria-label={page.activitiesTitle ?? undefined}
@@ -84,20 +85,28 @@ const contactHref = (message?: string | null) =>
                   </span>
                   <p
                     aria-hidden="true"
-                    class={`pointer-events-none absolute right-5 bottom-5 left-5 font-display text-white [@media(hover:none)]:hidden ${group.big && !compactBig ? "text-[1.75rem]" : "text-[1.35rem]"}`}
+                    class={`pointer-events-none absolute right-5 bottom-5 left-5 font-display text-white [@media(hover:none)]:hidden ${group.big ? "text-[1.6rem]" : "text-[1.35rem]"}`}
                   >
                     {activity.name}
                   </p>
                 </div>
                 <div
-                  class={`absolute inset-x-0 bottom-0 flex translate-y-full flex-col bg-white transition-transform duration-500 ease-soft group-focus-within:translate-y-0 group-hover:translate-y-0 motion-reduce:transition-none [@media(hover:none)]:static [@media(hover:none)]:translate-y-0 ${group.big && !compactBig ? "p-8" : "p-6"}`}
+                  class={`absolute inset-x-0 bottom-0 flex translate-y-full flex-col bg-white transition-transform duration-500 ease-soft group-focus-within:translate-y-0 group-hover:translate-y-0 motion-reduce:transition-none [@media(hover:none)]:static [@media(hover:none)]:translate-y-0 ${group.big ? "p-7" : "p-6"}`}
                 >
-                  <h3 class={`font-display ${group.big && !compactBig ? "text-[1.75rem]" : "text-[1.35rem]"}`}>{activity.name}</h3>
+                  <h3 class={`font-display ${group.big ? "text-[1.6rem]" : "text-[1.35rem]"}`}>{activity.name}</h3>
                   {activity.text && (
-                    <p class={`mt-3 leading-[1.6] text-ink/74 ${group.big && !compactBig ? "text-[1rem]" : "text-[.92rem]"}`}>{activity.text}</p>
+                    <p class={`mt-3 leading-[1.6] text-ink/74 ${group.big ? "text-[.98rem]" : "text-[.92rem]"}`}>{activity.text}</p>
                   )}
                   {activity.priceNote && <p class="mt-3 font-display text-[.9rem] font-normal text-ink/64">{activity.priceNote}</p>}
-                  <div class="pt-5">
+                  <div class="flex flex-wrap gap-2 pt-5">
+                    {
+                      localize(activity.moreInfoHref) && page.activitiesMoreInfoLabel && (
+                        <Button href={localize(activity.moreInfoHref)} variant="primary" context="default" size="sm">
+                          {page.activitiesMoreInfoLabel}
+                          <span class="sr-only">: {activity.name}</span>
+                        </Button>
+                      )
+                    }
                     <Button
                       href={contactHref(activity.contactMessage)}
                       variant="ghost"
@@ -105,7 +114,7 @@ const contactHref = (message?: string | null) =>
                       size="sm"
                       class="border-ink! bg-transparent! text-ink transition-colors duration-500 group-focus-within:bg-ink! group-focus-within:text-white group-hover:bg-ink! group-hover:text-white hover:bg-ink-hover!"
                     >
-                      {page.activitiesButtonLabel}
+                      {localize(activity.moreInfoHref) && page.activitiesMoreInfoLabel && page.activitiesContactDirectLabel ? page.activitiesContactDirectLabel : page.activitiesButtonLabel}
                     </Button>
                   </div>
                 </div>

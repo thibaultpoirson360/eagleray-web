@@ -108,7 +108,8 @@
       "imageAlt": "Kite",
       "imageNote": "",
       "priceNote": "from $360 USD per person per day",
-      "contactMessage": "I'd like more information about adding Kite to my expedition."
+      "contactMessage": "I'd like more information about adding Kite to my expedition.",
+      "moreInfoHref": "/en/activities/wind/"
     },
     {
       "name": "Wine selection",
@@ -276,5 +277,7 @@
     "ogTitle": "Private sailing expeditions in La Paz, built around your group. Choose an expedition we will take care of the rest",
     "ogDescription": "Eagle Ray Expeditions creates private sailing expeditions built around your comfort and safety. Choose the dates, the group and we will take care of the rest."
   },
-  "seeActivitiesLabel": "See activities"
+  "seeActivitiesLabel": "See activities",
+  "activitiesMoreInfoLabel": "More info",
+  "activitiesContactDirectLabel": "Contact us directly"
 }
