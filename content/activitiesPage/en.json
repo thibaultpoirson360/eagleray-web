@@ -1,11 +1,14 @@
 {
   "hideFromSearch": false,
   "title": "Activities",
-  "intro": "Activities are added to an Active Expedition, so your group spends more time on the water or in the wind. The Expedition Leader of each activity comes aboard with your group.",
+  "intro": "Activities are added to an Expedition, so your group spends more time on the water or in the wind. The Expedition Leader of each activity comes aboard with your group.",
   "cards": [
     {
       "name": "Wind",
       "description": "Kite and wing foil from the boat, with the Expedition Leader on board.",
+      "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/IMG_4661_pxxrl9.jpg",
+      "imageAlt": "Wind activities to add to your expedition with Eagle Ray ",
+      "imageNote": "",
       "items": [
         {
           "name": "Kite"
@@ -14,13 +17,13 @@
           "name": "Wing Foil"
         }
       ],
-      "imageAlt": "",
-      "imageNote": "[FOTO PENDIENTE]",
       "href": "/en/activities/wind/"
     },
     {
       "name": "Water",
       "description": "Scuba diving and freediving, with an Expedition Leader on board.",
+      "imageAlt": "",
+      "imageNote": "[FOTO PENDIENTE]",
       "items": [
         {
           "name": "Scuba"
@@ -30,8 +33,6 @@
           "comingSoon": true
         }
       ],
-      "imageAlt": "",
-      "imageNote": "[FOTO PENDIENTE]",
       "href": "/en/activities/water/",
       "comingSoon": true
     }
