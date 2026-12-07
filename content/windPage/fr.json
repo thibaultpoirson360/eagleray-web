@@ -20,6 +20,10 @@
     {
       "label": "D'un week-end à 7 nuits",
       "icon": "calendar"
+    },
+    {
+      "label": "Dès 360 $ pp",
+      "icon": "price"
     }
   ],
   "introPhoto": {
@@ -163,5 +167,8 @@
   "seo": {
     "title": "Vent · Kitesurf et Wing Foil | Eagle Ray Expeditions",
     "description": "Kitesurf et wing foil lors d'une expédition active depuis La Paz, avec un chef d'expédition à bord : depuis le bateau ou depuis la plage de La Ventana."
-  }
+  },
+  "priceHighlight": "À partir de 360 $ par personne et par jour, en plus de votre expédition",
+  "priceText": "Le prix final dépend de votre groupe, de vos niveaux et du matériel dont vous avez besoin. Dites-nous et nous établirons un devis.",
+  "priceButton": "Demander un devis"
 }
