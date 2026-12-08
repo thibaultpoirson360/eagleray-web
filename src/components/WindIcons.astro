@@ -1,7 +1,7 @@
 ---
 /**
  * The line icons on the Wind page (24x24, drawn with the text colour). Plain
- * inline SVG, so no icon package: lessons (a sailboat), wing, kite, calendar, price (a tag),
+ * inline SVG, so no icon package: lessons (a sailboat), wing, kite, calendar, price (a tag), instructor (a person), dive (bubbles),
  * sun (the beach), bag (gear) and waves (riding on your own).
  */
 interface Props {
@@ -16,6 +16,8 @@ const paths: Record<string, string> = {
   kite: "M12 3l6 6-6 6-6-6zM12 15c0 3 2 5 4 6",
   calendar: "M4 6h16v14H4zM4 10h16M8 3v4M16 3v4",
   price: "M3 3h8l10 10-8 8L3 11zM7.5 7.5h.01",
+  instructor: "M12 4a3 3 0 100 6 3 3 0 000-6zM5 20c0-4 3-6 7-6s7 2 7 6",
+  dive: "M9 15a3 3 0 100 6 3 3 0 000-6zM16 10a2 2 0 100 4 2 2 0 000-4zM12 3a1.5 1.5 0 100 3 1.5 1.5 0 000-3z",
   sun: "M12 8a4 4 0 100 8 4 4 0 000-8zM12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2",
   bag: "M5 8h14l1 12H4zM9 8V6a3 3 0 016 0v2",
   waves: "M3 9c3 0 3-2 6-2s3 2 6 2 3-2 6-2M3 15c3 0 3-2 6-2s3 2 6 2 3-2 6-2",

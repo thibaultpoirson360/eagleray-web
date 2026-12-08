@@ -98,7 +98,8 @@
       "imageAlt": "Scuba diving",
       "imageNote": "",
       "priceNote": "from $360 USD per person per day",
-      "contactMessage": "I'd like more information about adding Scuba diving to my expedition."
+      "contactMessage": "I'd like more information about adding Scuba diving to my expedition.",
+      "moreInfoHref": "https://wa.me/525527419922"
     },
     {
       "name": "Kite",
