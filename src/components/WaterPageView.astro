@@ -1,0 +1,296 @@
+---
+/**
+ * The Water activity page (scuba), built from the same pieces and rhythm as the
+ * Wind page (Open Sans, navy and off-white sections that alternate, photo-led):
+ * full-screen hero and a strip of four facts, a menu that sticks under the
+ * header, intro with a tall photo, "two ways to dive" cards, the dive day as a
+ * timeline, where we dive (with a hidden grid of sites), first dive, gear,
+ * three steps before sailing, pricing and a closing call to action over a photo.
+ * Every text comes from content/waterPage/<locale>.json (English until that
+ * language is translated).
+ *
+ * The second "two ways" card and the dive-sites grid stay hidden until their
+ * switches are turned off. A photo space with no photo shows its placeholder
+ * text. The team notes show only where PUBLIC_SHOW_DRAFT_NOTES is "true" (a
+ * preview), never on the live site.
+ */
+import { tinaField } from "@tinacms/astro/tina-field";
+import PageHero from "./ui/PageHero.astro";
+import Button from "./ui/Button.astro";
+import WindIcons from "./WindIcons.astro";
+import WindPhoto from "./WindPhoto.astro";
+import type { Locale } from "../i18n/config";
+import type { WaterPageQuery, SiteSettingsQuery } from "../../tina/__generated__/types";
+
+interface Props {
+  page: WaterPageQuery["waterPage"];
+  siteSettings: SiteSettingsQuery["siteSettings"];
+  locale: Locale;
+}
+
+const { page, siteSettings, locale } = Astro.props;
+// A link written as /en/... follows the visitor's language, as everywhere else.
+const localize = (href?: string | null) => (href?.startsWith("/en/") ? `/${locale}/${href.slice(4)}` : href || undefined);
+
+const showDraftNotes = import.meta.env.PUBLIC_SHOW_DRAFT_NOTES === "true";
+const facts = (page.facts ?? []).flatMap((f) => (f?.label ? [f] : []));
+const ways = (page.waysCards ?? []).flatMap((c, i) => (c && !c.hidden ? [{ c, i }] : []));
+const dayItems = (page.dayItems ?? []).flatMap((d, i) => (d ? [{ d, i }] : []));
+const sites = (page.whereGrid ?? []).flatMap((s, i) => (s ? [{ s, i }] : []));
+const steps = (page.beforeSteps ?? []).flatMap((s) => (s ? [s] : []));
+const waHref = siteSettings.contact?.whatsapp
+  ? `https://wa.me/${siteSettings.contact.whatsapp}${page.whatsappMessage ? `?text=${encodeURIComponent(page.whatsappMessage)}` : ""}`
+  : undefined;
+const contactHref = localize(page.contactHref);
+const anchors = [
+  { id: "two-ways", label: page.anchors?.ways },
+  { id: "dive-day", label: page.anchors?.day },
+  { id: "where-we-dive", label: page.anchors?.where },
+  { id: "first-dive", label: page.anchors?.first },
+  { id: "gear", label: page.anchors?.gear },
+].filter((a) => !!a.label);
+
+const wrap = "mx-auto max-w-site px-5 lg:px-[calc(var(--spacing-pad)+var(--rail))]";
+const sectionY = "py-[calc(var(--spacing-section)*.9)]";
+const h2 = "text-h2 leading-[1.15] font-normal";
+const eyebrow = "font-mono text-[.64rem] tracking-[.12em] uppercase md:text-[.7rem] md:tracking-[.14em]";
+---
+
+<div class="font-['Open_Sans',sans-serif] [&_*]:font-['Open_Sans',sans-serif]">
+  <PageHero
+    full
+    title={page.title}
+    lede={page.subtitle}
+    image={page.heroImage}
+    imageAlt={page.heroImageAlt}
+    fields={{ title: tinaField(page, "title"), lede: tinaField(page, "subtitle"), image: tinaField(page, "heroImage") }}
+  />
+
+  {
+    facts.length > 0 && (
+      <section class="bg-ink text-surface">
+        <ul class={`${wrap} grid grid-cols-2 gap-y-8 py-10 md:grid-cols-4 md:py-12`} data-tina-field={tinaField(page, "facts")}>
+          {facts.map((fact) => (
+            <li class="flex flex-col items-center gap-3 px-3 text-center md:border-l md:border-surface/20 md:first:border-l-0">
+              <WindIcons name={fact.icon ?? "dive"} class="size-8 text-surface/80" />
+              <span class="text-[.92rem] leading-[1.4]">{fact.label}</span>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )
+  }
+
+  {
+    anchors.length > 0 && (
+      <nav
+        aria-label={page.title}
+        class="sticky top-[var(--spacing-nav-solid)] z-[90] border-b border-ink/14 bg-surface/95 backdrop-blur [html.promo_&]:top-[calc(var(--spacing-nav-solid)+2.25rem)]"
+        data-tina-field={tinaField(page, "anchors")}
+      >
+        <ul class={`${wrap} flex gap-5 overflow-x-auto py-3.5 whitespace-nowrap md:justify-center md:gap-8`}>
+          {anchors.map((a) => (
+            <li>
+              <a href={`#${a.id}`} class={`${eyebrow} text-ink/74 transition-colors hover:text-ink focus-visible:text-ink`}>{a.label}</a>
+            </li>
+          ))}
+        </ul>
+      </nav>
+    )
+  }
+
+  {
+    page.intro && (
+      <section class={`bg-surface ${sectionY}`}>
+        <div class={`${wrap} grid items-center gap-12 lg:grid-cols-2 lg:gap-20`}>
+          <p class="text-lede leading-[1.7] text-ink/80" data-reveal data-tina-field={tinaField(page, "intro")}>{page.intro}</p>
+          <WindPhoto photo={page.introPhoto} field={tinaField(page, "introPhoto")} class="mx-auto aspect-[3/4] w-full max-w-md rounded-lg lg:ml-auto" />
+        </div>
+      </section>
+    )
+  }
+
+  {
+    page.waysTitle && ways.length > 0 && (
+      <section id="two-ways" class={`scroll-mt-32 border-t border-ink/8 bg-white ${sectionY}`}>
+        <div class={wrap}>
+          <h2 class={h2} data-reveal data-tina-field={tinaField(page, "waysTitle")}>{page.waysTitle}</h2>
+          <div class={`mt-10 grid gap-8 ${ways.length > 1 ? "md:grid-cols-2" : "mx-auto max-w-xl"}`} data-reveal>
+            {ways.map(({ c, i }) => (
+              <article class="flex flex-col overflow-hidden rounded-lg border border-ink/14 bg-surface" data-tina-field={tinaField(page, "waysCards", i)}>
+                <WindPhoto photo={c.photo} class="aspect-[4/3]" />
+                <div class="flex flex-1 flex-col gap-5 p-8">
+                  {c.label && (
+                    <p class="flex w-fit items-center gap-2 rounded-sm bg-ink px-3 py-1.5 font-mono text-[.7rem] tracking-[.1em] text-surface uppercase">
+                      <WindIcons name="dive" class="size-4" />
+                      {c.label}
+                    </p>
+                  )}
+                  <p class="leading-[1.7] text-ink/80">{c.text}</p>
+                </div>
+              </article>
+            ))}
+          </div>
+          {
+            showDraftNotes && page.waysDraftNote && (
+              <p class="mt-8 max-w-[62ch] rounded border border-dashed border-ink/40 px-4 py-3 font-mono text-[.76rem] text-ink/74" data-tina-field={tinaField(page, "waysDraftNote")}>
+                {page.waysDraftNote}
+              </p>
+            )
+          }
+        </div>
+      </section>
+    )
+  }
+
+  {
+    page.dayTitle && dayItems.length > 0 && (
+      <section id="dive-day" class={`scroll-mt-32 bg-ink text-surface ${sectionY}`}>
+        <div class={wrap}>
+          <h2 class={h2} data-reveal data-tina-field={tinaField(page, "dayTitle")}>{page.dayTitle}</h2>
+
+          <div
+            class="-mx-5 mt-12 flex snap-x snap-mandatory scroll-px-5 gap-5 overflow-x-auto px-5 pb-4 [scrollbar-width:none] md:mx-0 md:grid md:grid-cols-4 md:gap-6 md:overflow-visible md:px-0 md:pb-0 [&::-webkit-scrollbar]:hidden"
+            tabindex="0"
+            role="group"
+            aria-label={page.dayTitle}
+            data-reveal
+          >
+            {dayItems.map(({ d, i }) => (
+              <article class="w-[78%] shrink-0 snap-start overflow-hidden rounded-lg border border-surface/20 bg-surface text-ink md:w-auto" data-tina-field={tinaField(page, "dayItems", i)}>
+                <WindPhoto photo={d.photo} class="aspect-[4/3]" />
+                <div class="p-6">
+                  <p class={`${eyebrow} text-ink/64`}>{d.day}</p>
+                  <p class="mt-3 leading-[1.65] text-ink/80">{d.text}</p>
+                </div>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+    )
+  }
+
+  {
+    page.whereTitle && (
+      <section id="where-we-dive" class={`scroll-mt-32 bg-surface ${sectionY}`}>
+        <div class={wrap}>
+          <WindPhoto photo={page.wherePhoto} field={tinaField(page, "wherePhoto")} class="aspect-[16/9] w-full rounded-lg md:aspect-[21/9]" />
+          <div class="mt-10 grid gap-6 lg:grid-cols-12 lg:gap-16" data-reveal>
+            <h2 class={`${h2} lg:col-span-5`} data-tina-field={tinaField(page, "whereTitle")}>{page.whereTitle}</h2>
+            {page.whereText && <p class="text-lede leading-[1.7] text-ink/80 lg:col-span-7" data-tina-field={tinaField(page, "whereText")}>{page.whereText}</p>}
+          </div>
+
+          {
+            !page.whereGridHidden && sites.length > 0 && (
+              <div class="mt-16" data-reveal>
+                {page.whereGridText && <p class="mb-8 max-w-[62ch] text-lede leading-[1.7] text-ink/80" data-tina-field={tinaField(page, "whereGridText")}>{page.whereGridText}</p>}
+                <ul class="grid gap-6 sm:grid-cols-2 lg:grid-cols-4" data-tina-field={tinaField(page, "whereGrid")}>
+                  {sites.map(({ s, i }) => (
+                    <li class="overflow-hidden rounded-lg border border-ink/14 bg-white" data-tina-field={tinaField(page, "whereGrid", i)}>
+                      <WindPhoto photo={s.photo} class="aspect-[4/3]" />
+                      <div class="p-5">
+                        {s.duration && <p class={`${eyebrow} text-ink/64`}>{s.duration}</p>}
+                        {s.name && <h3 class="mt-2 text-[1.1rem] font-semibold">{s.name}</h3>}
+                        {s.line && <p class="mt-2 leading-[1.6] text-ink/80">{s.line}</p>}
+                      </div>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )
+          }
+        </div>
+      </section>
+    )
+  }
+
+  {
+    page.firstTitle && (
+      <section id="first-dive" class={`scroll-mt-32 bg-ink text-surface ${sectionY}`}>
+        <div class={`${wrap} grid items-center gap-12 lg:grid-cols-2 lg:gap-20`}>
+          <WindPhoto photo={page.firstPhoto} field={tinaField(page, "firstPhoto")} tone="dark" class="aspect-[4/5] w-full max-w-md rounded-lg lg:aspect-[4/5]" />
+          <div data-reveal>
+            <h2 class={h2} data-tina-field={tinaField(page, "firstTitle")}>{page.firstTitle}</h2>
+            {page.firstText && <p class="mt-6 text-lede leading-[1.7] text-surface/80" data-tina-field={tinaField(page, "firstText")}>{page.firstText}</p>}
+          </div>
+        </div>
+      </section>
+    )
+  }
+
+  {
+    page.gearTitle && (
+      <section id="gear" class={`scroll-mt-32 bg-surface ${sectionY}`}>
+        <div class="mx-auto max-w-2xl px-5 text-center" data-reveal>
+          <WindIcons name="bag" class="mx-auto size-9 text-ink/80" />
+          <h2 class="mt-6 text-[1.8rem] leading-[1.2] font-normal" data-tina-field={tinaField(page, "gearTitle")}>{page.gearTitle}</h2>
+          {page.gearText && <p class="mt-5 text-lede leading-[1.7] text-ink/80" data-tina-field={tinaField(page, "gearText")}>{page.gearText}</p>}
+        </div>
+      </section>
+    )
+  }
+
+  {
+    page.beforeTitle && (
+      <section class={`border-t border-ink/8 bg-white ${sectionY}`}>
+        <div class="mx-auto max-w-3xl px-5 text-center" data-reveal>
+          <h2 class={h2} data-tina-field={tinaField(page, "beforeTitle")}>{page.beforeTitle}</h2>
+          {
+            steps.length > 0 && (
+              <ol class="mt-10 grid grid-cols-3 gap-3 sm:gap-6" data-tina-field={tinaField(page, "beforeSteps")}>
+                {steps.map((step) => (
+                  <li class="rounded-lg border border-ink/14 bg-surface px-3 py-5 text-[.88rem] leading-[1.4] font-medium sm:px-5 sm:text-[1rem]">{step}</li>
+                ))}
+              </ol>
+            )
+          }
+          {page.beforeText && <p class="mx-auto mt-8 max-w-[52ch] text-lede leading-[1.7] text-ink/80" data-tina-field={tinaField(page, "beforeText")}>{page.beforeText}</p>}
+        </div>
+      </section>
+    )
+  }
+
+  {
+    page.priceHighlight && (
+      <section class={`border-t border-ink/8 bg-surface ${sectionY}`}>
+        <div class="mx-auto max-w-3xl px-5 text-center" data-reveal>
+          {page.priceTitle && <p class={`${eyebrow} mb-5 text-ink/64`} data-tina-field={tinaField(page, "priceTitle")}>{page.priceTitle}</p>}
+          <p class="text-[1.6rem] leading-[1.25] font-semibold md:text-[2rem]" data-tina-field={tinaField(page, "priceHighlight")}>{page.priceHighlight}</p>
+          {page.priceText && <p class="mx-auto mt-5 max-w-[52ch] text-lede leading-[1.7] text-ink/80" data-tina-field={tinaField(page, "priceText")}>{page.priceText}</p>}
+        </div>
+      </section>
+    )
+  }
+
+  {
+    page.ctaTitle && (
+      <section class="relative isolate flex min-h-[70svh] items-center overflow-hidden bg-ink px-5 py-[calc(var(--spacing-section)*1.2)] text-center text-surface">
+        {page.ctaPhoto?.image ? (
+          <img src={page.ctaPhoto.image} alt={page.ctaPhoto.imageAlt ?? ""} loading="lazy" decoding="async" class="absolute inset-0 -z-10 h-full w-full object-cover" data-tina-field={tinaField(page, "ctaPhoto")} />
+        ) : (
+          page.ctaPhoto?.imageNote && (
+            <p class="absolute top-4 left-4 -z-10 font-mono text-[.72rem] tracking-[.12em] text-surface/60" data-tina-field={tinaField(page, "ctaPhoto")}>{page.ctaPhoto.imageNote}</p>
+          )
+        )}
+        <div class="absolute inset-0 -z-10 bg-ink/60"></div>
+        <div class="mx-auto w-full max-w-2xl" data-reveal>
+          <h2 class={h2} data-tina-field={tinaField(page, "ctaTitle")}>{page.ctaTitle}</h2>
+          {page.ctaText && <p class="mx-auto mt-5 max-w-[46ch] text-lede leading-[1.7] text-surface/85" data-tina-field={tinaField(page, "ctaText")}>{page.ctaText}</p>}
+          <div class="mt-10 flex flex-wrap items-center justify-center gap-3">
+            {waHref && page.whatsappLabel && (
+              <Button href={waHref} variant="primary" context="hero" data-tina-field={tinaField(page, "whatsappLabel")}>
+                {page.whatsappLabel}
+              </Button>
+            )}
+            {contactHref && page.contactLabel && (
+              <Button href={contactHref} variant="ghost" context="hero" data-tina-field={tinaField(page, "contactLabel")}>
+                {page.contactLabel}
+              </Button>
+            )}
+          </div>
+        </div>
+      </section>
+    )
+  }
+</div>

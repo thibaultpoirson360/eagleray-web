@@ -1,0 +1,207 @@
+{
+  "hideFromSearch": true,
+  "title": "Water · Scuba",
+  "subtitle": "Tell us which days you want to dive and how many of you. We sort out the rest.",
+  "heroImage": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/WhatsApp_Image_2026-10-15_at_23.35.41_1_mpim1h.jpg",
+  "heroImageAlt": "Two scuba divers underwater in clear blue water, one signalling to the other",
+  "facts": [
+    {
+      "label": "Instructor on board",
+      "icon": "instructor"
+    },
+    {
+      "label": "All gear provided",
+      "icon": "bag"
+    },
+    {
+      "label": "First dive welcome",
+      "icon": "dive"
+    },
+    {
+      "label": "You pick the days",
+      "icon": "calendar"
+    }
+  ],
+  "anchors": {
+    "ways": "Two ways to dive",
+    "day": "A dive day",
+    "where": "Where we dive",
+    "first": "First dive",
+    "gear": "Gear"
+  },
+  "introPhoto": {
+    "image": "/assets/img/crew/alexis-01.webp",
+    "imageAlt": "An Eagle Ray Expedition Leader scuba diving in open blue water, making a hand signal",
+    "imageNote": ""
+  },
+  "intro": "Your Expedition Leader is a diving instructor and sails with you. Diving fits into your trip in one of two ways: a few dives along the way, or a trip built around diving.",
+  "waysTitle": "Two ways to dive",
+  "waysCards": [
+    {
+      "label": "A dive day on your trip",
+      "text": "You keep the trip you came for: beaches, snorkel, quiet anchorages. On the days you choose, a dive boat meets us wherever we're anchored. One dive a day, on one day or several.",
+      "photo": {
+        "image": "/assets/img/crew/alexis-04.webp",
+        "imageAlt": "Three scuba divers in wetsuits sitting on the covered deck of a dive boat, fins at their feet",
+        "imageNote": ""
+      }
+    },
+    {
+      "label": "A dive trip",
+      "text": "If diving is the reason you're coming, the boat carries a compressor and we fill the tanks on board. Up to four dives a day, several days in a row, from a sailing catamaran with only your group aboard.",
+      "photo": {
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ERE_-_Crew_-_Captain_-_Expedition_Leader_-_Juan_Carlos_-_Scuba_whqadz.jpg",
+        "imageAlt": "A diver in a wetsuit and scuba vest adjusting his mask on a boat deck",
+        "imageNote": ""
+      },
+      "hidden": true
+    }
+  ],
+  "waysDraftNote": "[PENDIENTE: Thibault confirma qué barcos pueden llevar compresor. Mostrar esta nota solo en staging. La tarjeta 2 no se publica hasta que yo lo confirme]",
+  "dayTitle": "How a dive day works",
+  "dayItems": [
+    {
+      "day": "The day before.",
+      "text": "Your Expedition Leader picks the site and agrees the time and meeting point with the dive boat.",
+      "photo": {
+        "image": "/assets/proposals/familia/lagoon-450-vista-aerea-fondeado.webp",
+        "imageAlt": "Aerial view of a sailing catamaran at anchor in turquoise water",
+        "imageNote": ""
+      }
+    },
+    {
+      "day": "Morning.",
+      "text": "The dive boat arrives with its own captain, the tanks, all the gear and the safety equipment.",
+      "photo": {
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/WhatsApp_Image_2026-10-15_at_23.35.29_6_fkcump.jpg",
+        "imageAlt": "A group of divers with their tanks and gear on the deck of a dive boat, with a smiling instructor in front",
+        "imageNote": ""
+      }
+    },
+    {
+      "day": "In the water.",
+      "text": "Around an hour underwater per dive, about two hours from start to finish. Two dives take around four hours.",
+      "photo": {
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ERE_-_People_-_Expediton_Leader_-_Monik_Saab_-_Scuba_dxiktq.avif",
+        "imageAlt": "A diver underwater over a rocky reef, making a hand signal to the camera",
+        "imageNote": ""
+      }
+    },
+    {
+      "day": "Back on board.",
+      "text": "The dive boat leaves, and the day carries on.",
+      "photo": {
+        "image": "/assets/img/boats/lagoon-450-2018-03.webp",
+        "imageAlt": "Aerial view of a sailing catamaran anchored over clear green water",
+        "imageNote": ""
+      }
+    }
+  ],
+  "whereTitle": "Where we dive",
+  "whereText": "Your Expedition Leader chooses each site around your route, and tells you where you're diving before you go. On a trip from La Paz to Espíritu Santo and on to Isla San José, they pick the best site along the way.",
+  "wherePhoto": {
+    "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ERE_-_People_-_Expedition_Leader_-_Monik_Saab_-_diving_dupn3e.jpg",
+    "imageAlt": "A scuba diver floating in clear turquoise water over a sandy bottom",
+    "imageNote": ""
+  },
+  "whereGridHidden": true,
+  "whereGridText": "[PENDIENTE: lista de Monik y Alexis]",
+  "whereGrid": [
+    {
+      "name": "",
+      "line": "",
+      "duration": "",
+      "photo": {
+        "imageAlt": "",
+        "imageNote": "[FOTO PENDIENTE: sitio de buceo]"
+      }
+    },
+    {
+      "name": "",
+      "line": "",
+      "duration": "",
+      "photo": {
+        "imageAlt": "",
+        "imageNote": "[FOTO PENDIENTE: sitio de buceo]"
+      }
+    },
+    {
+      "name": "",
+      "line": "",
+      "duration": "",
+      "photo": {
+        "imageAlt": "",
+        "imageNote": "[FOTO PENDIENTE: sitio de buceo]"
+      }
+    },
+    {
+      "name": "",
+      "line": "",
+      "duration": "",
+      "photo": {
+        "imageAlt": "",
+        "imageNote": "[FOTO PENDIENTE: sitio de buceo]"
+      }
+    },
+    {
+      "name": "",
+      "line": "",
+      "duration": "",
+      "photo": {
+        "imageAlt": "",
+        "imageNote": "[FOTO PENDIENTE: sitio de buceo]"
+      }
+    },
+    {
+      "name": "",
+      "line": "",
+      "duration": "",
+      "photo": {
+        "imageAlt": "",
+        "imageNote": "[FOTO PENDIENTE: sitio de buceo]"
+      }
+    },
+    {
+      "name": "",
+      "line": "",
+      "duration": "",
+      "photo": {
+        "imageAlt": "",
+        "imageNote": "[FOTO PENDIENTE: sitio de buceo]"
+      }
+    }
+  ],
+  "firstPhoto": {
+    "image": "/assets/img/crew/alexis-09.webp",
+    "imageAlt": "An Expedition Leader in full scuba gear on a pier, making the OK sign, with a boat behind him",
+    "imageNote": ""
+  },
+  "firstTitle": "First dive?",
+  "firstText": "If you've never dived, you can do a Discover Scuba Diving session with your Expedition Leader, who is certified to teach it. You don't need a previous course.",
+  "gearTitle": "Gear",
+  "gearText": "All the gear comes with the dive boat. If you'd rather dive with your own, bring it.",
+  "beforeTitle": "Before you sail",
+  "beforeText": "After you book, we send you a short form: your certification, when you last dived and whether you're bringing gear. We need it back 7 days before departure.",
+  "beforeSteps": [
+    "1 · Book",
+    "2 · Send us the form",
+    "3 · Gear ready on dive day"
+  ],
+  "priceTitle": "Pricing",
+  "priceHighlight": "Diving is priced by the number of dives.",
+  "priceText": "Tell us how many and we'll include them in your quote.",
+  "ctaPhoto": {
+    "image": "/assets/proposals/despedida-anapau/espiritu-santo-agua-turquesa.webp",
+    "imageAlt": "Calm turquoise water off Espíritu Santo under a blue sky",
+    "imageNote": ""
+  },
+  "ctaTitle": "Tell us who's diving",
+  "ctaText": "Which days, how many of you, and your certification if you have one. We'll take it from there.",
+  "whatsappLabel": "WhatsApp",
+  "contactLabel": "Contact",
+  "contactHref": "/en/contact/",
+  "seo": {
+    "title": "Water · Scuba | Eagle Ray Expeditions",
+    "description": "Scuba diving on a sailing trip from La Paz: a dive day on your trip or a dive trip, with an Expedition Leader who is a diving instructor on board."
+  }
+}

@@ -35,6 +35,7 @@ import CookieBanner from "../../components/CookieBanner.astro";
 import PromoBanner from "../../components/PromoBanner.astro";
 import ActivitiesPageView from "../../components/ActivitiesPageView.astro";
 import WindPageView from "../../components/WindPageView.astro";
+import WaterPageView from "../../components/WaterPageView.astro";
 import Funnel from "../../components/Funnel.astro";
 import ContactPage from "../../components/ContactPage.astro";
 import GuestStoriesPage from "../../components/GuestStoriesPage.astro";
@@ -61,6 +62,7 @@ import {
   loadPromoBanner,
   loadActivitiesPage,
   loadWindPage,
+  loadWaterPage,
   loadSiteSettings,
   loadFunnel,
   loadContactPage,
@@ -261,6 +263,26 @@ const route = createIslandRoute({
       };
       return {
         page: windPage.data.windPage,
+        siteSettings: siteSettings.data.siteSettings,
+        locale: localeFromParams(params),
+      };
+    },
+  },
+  waterPage: {
+    fetch: async (_request: Request, params: URLSearchParams) => {
+      const locale = localeFromParams(params);
+      const [waterPage, siteSettings] = await Promise.all([loadWaterPage(locale), loadSiteSettings()]);
+      return { waterPage, siteSettings };
+    },
+    component: WaterPageView,
+    wrapper: { tag: "div" },
+    propsFromData: (result: unknown, params: URLSearchParams) => {
+      const { waterPage, siteSettings } = result as {
+        waterPage: Awaited<ReturnType<typeof loadWaterPage>>;
+        siteSettings: Awaited<ReturnType<typeof loadSiteSettings>>;
+      };
+      return {
+        page: waterPage.data.waterPage,
         siteSettings: siteSettings.data.siteSettings,
         locale: localeFromParams(params),
       };

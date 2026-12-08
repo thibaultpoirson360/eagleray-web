@@ -24,6 +24,7 @@ import cookieConsent from "./collections/cookieConsent";
 import promoBanner from "./collections/promoBanner";
 import activitiesPage from "./collections/activitiesPage";
 import windPage from "./collections/windPage";
+import waterPage from "./collections/waterPage";
 import groupProposal from "./collections/groupProposal";
 import partnershipsPage from "./collections/partnershipsPage";
 import guestStoriesPage from "./collections/guestStoriesPage";
@@ -105,6 +106,7 @@ export default defineConfig({
       experiencePage,
       activitiesPage,
       windPage,
+      waterPage,
       navPages,
       navigation,
       footer,

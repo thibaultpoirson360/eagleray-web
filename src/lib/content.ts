@@ -410,6 +410,31 @@ export async function windPageIsLive() {
   }
 }
 
+/**
+ * The Water activity page for `locale`, or the English one until that language
+ * has been translated. Never breaks the build for a missing translation.
+ */
+export async function loadWaterPage(locale: Locale, options?: RequestOptions) {
+  const load = (l: Locale) =>
+    requestWithMetadata(databaseClient.queries.waterPage({ relativePath: `${l}.json` }), options);
+  try {
+    const result = await load(locale);
+    if (result.data?.waterPage) return result;
+  } catch {
+    /* fall through to English */
+  }
+  return load(defaultLocale);
+}
+
+/** True once the Water page is published (the English document's draft switch is off). */
+export async function waterPageIsLive() {
+  try {
+    return !(await loadWaterPage(defaultLocale)).data.waterPage.hideFromSearch;
+  } catch {
+    return false;
+  }
+}
+
 /** The Recalibration Expedition page (content/recalibrationPage/<locale>.json). */
 export function loadRecalibrationPage(locale: Locale, options?: RequestOptions) {
   return requestWithMetadata(databaseClient.queries.recalibrationPage({ relativePath: `${locale}.json` }), options);

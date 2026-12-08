@@ -1,0 +1,38 @@
+---
+/**
+ * `/<locale>/activities/water/` — Water · Scuba. Content is
+ * content/waterPage/<locale>.json (English until that language is translated).
+ * The page stays `noindex` and out of the sitemap while the English document's
+ * draft switch (hideFromSearch) is on.
+ */
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import TinaIsland from "@tinacms/astro/TinaIsland.astro";
+import WaterPageView from "../../../components/WaterPageView.astro";
+import { loadSiteSettings, loadWaterPage, waterPageIsLive } from "../../../lib/content";
+import { liveLocales, type Locale } from "../../../i18n/config";
+
+export function getStaticPaths() {
+  return liveLocales.map((locale) => ({ params: { locale } }));
+}
+
+const locale = Astro.params.locale as Locale;
+const [pageResult, siteSettingsResult, live] = await Promise.all([loadWaterPage(locale), loadSiteSettings(), waterPageIsLive()]);
+const page = pageResult.data.waterPage;
+---
+
+<BaseLayout
+  title={page.seo?.title ?? `${page.title} | Eagle Ray Expeditions`}
+  description={page.seo?.description ?? page.subtitle ?? undefined}
+  ogTitle={page.seo?.ogTitle ?? undefined}
+  ogDescription={page.seo?.ogDescription ?? undefined}
+  ogImage={page.heroImage ?? undefined}
+  locale={locale}
+  path="activities/water/"
+  noindex={!live}
+>
+  <main id="main">
+    <TinaIsland name="waterPage" wrapper={{ tag: "div" }} params={{ locale }}>
+      <WaterPageView page={page} siteSettings={siteSettingsResult.data.siteSettings} locale={locale} />
+    </TinaIsland>
+  </main>
+</BaseLayout>
