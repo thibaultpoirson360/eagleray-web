@@ -29,9 +29,15 @@ interface Props {
   class?: string;
   /** Height in px, when the embed has a fixed one. */
   height?: number;
+  /** An id on the iframe, so a script on the page can find it (e.g. to start a video). */
+  iframeId?: string;
+  /** The iframe's `allow` list, when the embed needs one (a video: "autoplay; encrypted-media; fullscreen"). */
+  allow?: string;
+  /** Lets the embed go full screen. */
+  allowFullscreen?: boolean;
 }
 
-const { src, provider, title, class: className = "", height } = Astro.props;
+const { src, provider, title, class: className = "", height, iframeId, allow, allowFullscreen = false } = Astro.props;
 const locale = isLocale(Astro.params.locale) ? Astro.params.locale : defaultLocale;
 const consent = (await loadCookieConsent(locale)).data.cookieConsent;
 const placeholder = consent.embedPlaceholder;
@@ -54,5 +60,5 @@ const fill = (text?: string | null) => (text ?? "").replaceAll("{provider}", pro
       {fill(placeholder?.openLabel)}
     </a>
   </div>
-  <iframe data-src={src} hidden height={height} title={title} class={className}></iframe>
+  <iframe id={iframeId} data-src={src} hidden height={height} title={title} class={className} allow={allow} allowfullscreen={allowFullscreen} referrerpolicy={allow ? "strict-origin-when-cross-origin" : undefined}></iframe>
 </div>

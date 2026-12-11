@@ -313,6 +313,22 @@ export function loadGroupProposal(locale: Locale, slug: string, options?: Reques
   );
 }
 
+/** The hotel partner page (content/hotelPartner/<locale>/<slug>.json), shown with the proposals' URLs. */
+export async function loadHotelPartners(options?: RequestOptions) {
+  const result = await requestWithMetadata(databaseClient.queries.hotelPartnerConnection(), options);
+  const pages = (result.data.hotelPartnerConnection?.edges ?? [])
+    .map((edge) => edge?.node)
+    .filter((node): node is NonNullable<typeof node> => !!node);
+  return { ...result, pages };
+}
+
+export function loadHotelPartner(locale: Locale, slug: string, options?: RequestOptions) {
+  return requestWithMetadata(
+    databaseClient.queries.hotelPartner({ relativePath: `${locale}/${slug}.json` }),
+    options
+  );
+}
+
 /** The La Paz page (content/laPage/<locale>.json). */
 export function loadLaPage(locale: Locale, options?: RequestOptions) {
   return requestWithMetadata(databaseClient.queries.laPage({ relativePath: `${locale}.json` }), options);

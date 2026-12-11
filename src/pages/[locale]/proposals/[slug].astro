@@ -12,18 +12,26 @@
 import BaseLayout from "../../../layouts/BaseLayout.astro";
 import TinaIsland from "@tinacms/astro/TinaIsland.astro";
 import GroupProposalView from "../../../components/GroupProposalView.astro";
-import { loadGroupProposal, loadGroupProposals, loadSiteSettings } from "../../../lib/content";
+import HotelPartnerView from "../../../components/HotelPartnerView.astro";
+import { loadGroupProposal, loadGroupProposals, loadHotelPartner, loadHotelPartners, loadSiteSettings } from "../../../lib/content";
 import type { Locale } from "../../../i18n/config";
 
 export async function getStaticPaths() {
   const { pages } = await loadGroupProposals();
-  return pages.map((page) => ({ params: { locale: page._sys.breadcrumbs[0], slug: page._sys.filename } }));
+  const { pages: hotelPages } = await loadHotelPartners();
+  return [
+    ...pages.map((page) => ({ params: { locale: page._sys.breadcrumbs[0], slug: page._sys.filename }, props: { kind: "proposal" } })),
+    // The hotel partner page lives under the same private URLs (its own collection and template).
+    ...hotelPages.map((page) => ({ params: { locale: page._sys.breadcrumbs[0], slug: page._sys.filename }, props: { kind: "hotel" } })),
+  ];
 }
 
 const { slug } = Astro.params;
+const { kind } = Astro.props as { kind: "proposal" | "hotel" };
 const locale = Astro.params.locale as Locale;
-const result = await loadGroupProposal(locale, slug);
-const proposal = result.data.groupProposal;
+const hotel = kind === "hotel" ? (await loadHotelPartner(locale, slug)).data.hotelPartner : null;
+const result = kind === "hotel" ? null : await loadGroupProposal(locale, slug);
+const proposal = (result?.data.groupProposal ?? {}) as NonNullable<typeof result>["data"]["groupProposal"];
 // The link preview (WhatsApp) uses the opening photo; Cloudinary photos go as a light 1200x630 JPEG.
 const preview = proposal.hero?.image?.replace("/upload/f_auto,q_auto/", "/upload/f_jpg,q_auto:eco,w_1200,h_630,c_fill/");
 // A proposal can swap the site menu for a simple top bar: the logo and one WhatsApp button.
@@ -33,8 +41,22 @@ if (proposal.topBar?.label && !proposal.partner?.noDirectContact) {
   const number = String(settings.data.siteSettings.contact?.whatsapp ?? "").replace(/\D/g, "");
   if (number) topBar = { label: proposal.topBar.label, href: `https://wa.me/${number}${proposal.topBar.message ? `?text=${encodeURIComponent(proposal.topBar.message)}` : ""}` };
 }
+// The hotel page replaces the site menu with the logo and one WhatsApp button (Alexis).
+let hotelTopBar: { label: string; href: string } | undefined;
+if (hotel?.nav?.topWhatsappLabel && hotel.contact?.alexisNumber) {
+  hotelTopBar = { label: hotel.nav.topWhatsappLabel, href: `https://wa.me/${String(hotel.contact.alexisNumber).replace(/\D/g, "")}${hotel.nav.topWhatsappMessage ? `?text=${encodeURIComponent(hotel.nav.topWhatsappMessage)}` : ""}` };
+}
 ---
 
+{hotel ? (
+  <BaseLayout title={`${hotel.title} | Eagle Ray Expeditions`} ogImage={hotel.hero?.image ?? undefined} locale={locale} path={`proposals/${slug}/`} transparentNav={true} noindex={true} hideWhatsApp={true} topBar={hotelTopBar}>
+    <main id="main">
+      <TinaIsland name="hotelPartner" wrapper={{ tag: "div" }} params={{ locale, slug }}>
+        <HotelPartnerView page={hotel} locale={locale} slug={slug} />
+      </TinaIsland>
+    </main>
+  </BaseLayout>
+) : (
 <BaseLayout title={`${proposal.title} | Eagle Ray Expeditions`} ogImage={preview ?? undefined} locale={locale} path={`proposals/${slug}/`} transparentNav={true} noindex={true} hideWhatsApp={!!proposal.partner?.noDirectContact} topBar={topBar}>
   <main id="main">
     <TinaIsland name="groupProposal" wrapper={{ tag: "div" }} params={{ locale, slug }}>
@@ -42,3 +64,4 @@ if (proposal.topBar?.label && !proposal.partner?.noDirectContact) {
     </TinaIsland>
   </main>
 </BaseLayout>
+)}

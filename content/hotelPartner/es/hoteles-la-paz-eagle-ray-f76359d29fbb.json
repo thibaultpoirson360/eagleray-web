@@ -1,0 +1,434 @@
+{
+  "title": "Eagle Ray Expeditions × Hoteles de La Paz",
+  "nav": {
+    "items": [
+      {
+        "label": "Video",
+        "target": "video"
+      },
+      {
+        "label": "Eagle Ray",
+        "target": "eagle-ray"
+      },
+      {
+        "label": "Alexis",
+        "target": "alexis"
+      },
+      {
+        "label": "Experiencias",
+        "target": "experiencias"
+      },
+      {
+        "label": "Day Trips",
+        "target": "day-trips"
+      },
+      {
+        "label": "Itinerarios",
+        "target": "itinerarios"
+      },
+      {
+        "label": "Flota",
+        "target": "flota"
+      },
+      {
+        "label": "Para hoteles",
+        "target": "hoteles"
+      },
+      {
+        "label": "Contacto",
+        "target": "contacto"
+      }
+    ],
+    "videoButton": "▶ Video",
+    "topWhatsappLabel": "WhatsApp Alexis",
+    "topWhatsappMessage": "Hola Alexis, soy [nombre] del hotel [hotel]. Me interesa la alianza con Eagle Ray."
+  },
+  "hero": {
+    "image": "/assets/proposals/hotel-partners/espiritu-santo-aerea-playa.webp",
+    "alt": "Vista aérea de una playa de arena blanca y agua turquesa en Isla Espíritu Santo",
+    "title": "Eagle Ray Expeditions × Hoteles de La Paz",
+    "subtitle": "Días privados y expediciones en el mar de Cortés, guiados por Passionate Sea People.",
+    "button": "▶ Ver el video"
+  },
+  "video": {
+    "title": "Así es Eagle Ray Expeditions.",
+    "url": "https://www.youtube.com/watch?v=Zk1YfnQ9WE4",
+    "videoTitle": "Así es Eagle Ray Expeditions"
+  },
+  "points": {
+    "title": "Eagle Ray en 4 puntos",
+    "items": [
+      {
+        "title": "Barco privado",
+        "text": "Solo el grupo del huésped a bordo, con capitán."
+      },
+      {
+        "title": "Un Expedition Leader",
+        "text": "Buzo, apneísta o kiter, que guía al grupo en el agua."
+      },
+      {
+        "title": "Desde La Paz",
+        "text": "La marina está a minutos de su hotel. Espíritu Santo, Patrimonio de la Humanidad (UNESCO), es nuestro terreno."
+      },
+      {
+        "title": "Del día entero a la semana",
+        "text": "Desde una salida de un día hasta expediciones de 2 a 7 noches."
+      }
+    ]
+  },
+  "alexis": {
+    "eyebrow": "Su Expedition Leader",
+    "title": "Alexis «El Pirata»",
+    "opening": "Alexis conoce los dos lados: el servicio de un hotel de lujo y el agua del mar de Cortés. Recibe a sus huéspedes como lo haría su concierge, y los lleva donde están los lobos marinos.",
+    "image": "/assets/proposals/hotel-partners/alexis-hotel.webp",
+    "alt": "Alexis, Expedition Leader de Eagle Ray, de traje azul claro y bufanda",
+    "languages": [
+      "Español",
+      "English",
+      "Français"
+    ],
+    "figures": [
+      {
+        "value": "800+",
+        "label": "inmersiones en 7 meses, Siargao (Filipinas)"
+      },
+      {
+        "value": "100+",
+        "label": "alumnos certificados"
+      },
+      {
+        "value": "3",
+        "label": "hoteles de lujo en Barcelona, 2014–2017"
+      },
+      {
+        "value": "50+",
+        "label": "países recorridos"
+      }
+    ],
+    "groups": [
+      {
+        "title": "Hotelería",
+        "items": [
+          "Hotel W, Mandarin Oriental y Ritz-Carlton, Barcelona, 2014–2017: recepción, banquetes y ventas, chef de rang, sumiller.",
+          "Hyatt Resort, Santiago de Chile, 2014: management training.",
+          "Eureka 89 (fine dining), Melbourne, 2018: sumiller y supervisor de sala.",
+          "ESADE Business School, Barcelona: licenciatura en gestión hotelera y Máster en Dirección Comercial y de Ventas."
+        ]
+      },
+      {
+        "title": "Buceo",
+        "items": [
+          "PADI Open Water Scuba Instructor (OWSI).",
+          "Head / Senior Instructor, Sri Lanka, agosto 2025 – agosto 2026.",
+          "Head In-House Instructor, Palaka Dive Center, Siargao (Filipinas), 2024–2025: más de 800 inmersiones en 7 meses.",
+          "Instructor en centros PADI 5 estrellas, Cebú (Filipinas), 2024. Más de 100 alumnos certificados.",
+          "Especialidades: Nitrox, Deep, EFR, Night, Drift, Peak Performance Buoyancy, Digital Underwater Photography, AWARE Shark Conservation, AWARE Coral Reef Conservation, Dive Against Debris, Care for Children.",
+          "FFESSM niveles 2 y 3 / CMAS 2 y 3 estrellas; RIFAP (primeros auxilios en buceo)."
+        ]
+      },
+      {
+        "title": "Mar",
+        "items": [
+          "Curso intensivo Glénans nivel III (Bretaña).",
+          "Travesía del Atlántico: Canarias → Martinica; Martinica → Tobago Cays; Burdeos → Montenegro.",
+          "Licencia de navegación costera.",
+          "Guadalupe, 2020–2022: salidas de aventura en la reserva Cousteau para grupos y eventos de empresa; seguridad y rescate en zodiac."
+        ]
+      },
+      {
+        "title": "En Eagle Ray",
+        "items": [
+          "Dirige las operaciones de los Expedition Leaders en La Paz."
+        ]
+      }
+    ],
+    "photos": [
+      {
+        "image": "/assets/proposals/hotel-partners/alexis-buceo-superficie.webp",
+        "alt": "Alexis con el equipo de buceo completo junto al mar, haciendo la señal de OK"
+      },
+      {
+        "image": "/assets/proposals/hotel-partners/alexis-buceo-submarino.webp",
+        "alt": "Alexis bajo el agua con el equipo de buceo, haciendo la señal de OK"
+      },
+      {
+        "image": "/assets/proposals/hotel-partners/alexis-velero-timon.webp",
+        "alt": "Alexis al timón de un velero en el mar"
+      }
+    ]
+  },
+  "experiences": {
+    "title": "Experiencias",
+    "items": [
+      {
+        "title": "Día privado en Espíritu Santo y Los Islotes",
+        "text": "Un barco privado, la isla y los lobos marinos.",
+        "image": "/assets/proposals/hotel-partners/lobos-marinos.webp",
+        "alt": "Colonia de lobos marinos descansando"
+      },
+      {
+        "title": "Buceo con instructor",
+        "text": "Facturado aparte, según el nivel y el clima.",
+        "image": "/assets/proposals/hotel-partners/alexis-buceo-submarino.webp",
+        "alt": "Buzo bajo el agua con la mano en señal de OK"
+      },
+      {
+        "title": "Snorkel y apnea",
+        "text": "Iniciación a la apnea incluida.",
+        "image": "/assets/proposals/hotel-partners/snorkel.webp",
+        "alt": "Dos personas haciendo snorkel"
+      },
+      {
+        "title": "Kayak y paddle",
+        "text": "Desde el barco, en las calas.",
+        "image": "/assets/proposals/hotel-partners/kayak-atardecer.webp",
+        "alt": "Dos personas en kayak al atardecer"
+      },
+      {
+        "title": "Kite",
+        "text": "De diciembre a febrero, según el viento.",
+        "image": "/assets/proposals/hotel-partners/kite.webp",
+        "alt": "Kitesurfista en el aire al atardecer"
+      },
+      {
+        "title": "Expediciones de 2 a 7 noches",
+        "text": "Dormir a bordo, fondeados en las calas de la isla.",
+        "image": "/assets/proposals/hotel-partners/catamaran-fondeado-aerea.webp",
+        "alt": "Catamarán fondeado en agua turquesa, visto desde arriba"
+      }
+    ],
+    "note": "Actividades según temporada, clima y nivel de cada huésped. Confirmamos los detalles antes de la salida."
+  },
+  "dayTrips": {
+    "title": "Private Day Trips",
+    "intro": "Un barco privado para el grupo del huésped, con capitán y Expedition Leader.",
+    "tiers": [
+      {
+        "tier": "Bronze",
+        "boat": "Olympia",
+        "type": "Velero",
+        "guests": "2 a 6 invitados",
+        "price": "1 360 USD",
+        "image": "/assets/img/boats/olympia-06.webp",
+        "alt": "El velero Olympia"
+      },
+      {
+        "tier": "Silver",
+        "boat": "Beneteau Sense 55",
+        "type": "Velero",
+        "guests": "4 a 6 invitados",
+        "price": "2 500 USD",
+        "image": "/assets/img/boats/beneteau-sense-55-03.webp",
+        "alt": "El velero Beneteau Sense 55"
+      },
+      {
+        "tier": "Gold",
+        "boat": "Lagoon 45",
+        "type": "Catamarán",
+        "guests": "6 a 10 invitados",
+        "price": "3 700 USD",
+        "image": "/assets/img/boats/lagoon-450-2018-01.webp",
+        "alt": "El catamarán Lagoon 45"
+      }
+    ],
+    "priceNote": "Precio por barco, no por persona. Un solo grupo a bordo.",
+    "coupleLine": "Para una pareja: Bronze, 1 360 USD el barco privado.",
+    "includesTitle": "Qué incluye",
+    "includes": [],
+    "includesTodo": "[À CONFIRMER] Inclusions (comida, bebidas, equipo, tasas del parque…) y horarios de los Day Trips. No hay fuente confirmada para Bronze / Silver / Gold.",
+    "equivalentNote": "Barco equivalente de la misma categoría si el elegido no está disponible.",
+    "paidExtras": "Actividades de pago adicionales (buceo con botella, kite): precio a consultar, según el nivel y el clima."
+  },
+  "service": {
+    "title": "Servicio privado",
+    "items": [
+      "Respuesta en menos de 30 minutos, 7 días a la semana.",
+      "Un solo grupo por barco.",
+      "Capitán a bordo.",
+      "Expedition Leader que habla el idioma del huésped (español, inglés, francés).",
+      "Pago en línea con un enlace seguro: el hotel no gestiona nada."
+    ]
+  },
+  "itineraries": {
+    "title": "Itinerarios",
+    "dayTitle": "Un día en Espíritu Santo",
+    "daySteps": [
+      {
+        "when": "Mañana",
+        "text": "Salida de la marina."
+      },
+      {
+        "when": "Mañana",
+        "text": "Navegación hacia la isla."
+      },
+      {
+        "when": "Mediodía",
+        "text": "Los Islotes y los lobos marinos."
+      },
+      {
+        "when": "Mediodía",
+        "text": "Comida fondeados en una bahía de la isla."
+      },
+      {
+        "when": "Tarde",
+        "text": "Snorkel o buceo."
+      },
+      {
+        "when": "Tarde",
+        "text": "Regreso a la marina, a final de la tarde."
+      }
+    ],
+    "dayTodo": "[À CONFIRMER] Horarios del día (sin fuente confirmada para Bronze / Silver / Gold): se muestran solo mañana / mediodía / tarde.",
+    "nightsTitle": "3 noches en el archipiélago",
+    "nightsDays": [
+      {
+        "when": "Día 1",
+        "text": "Embarque en la marina de La Paz. Primer baño y comida a bordo. Rumbo a Espíritu Santo, primera cala."
+      },
+      {
+        "when": "Día 2",
+        "text": "Baño antes del desayuno. Snorkel, paddle o exploración de la costa. Otra cala, o el barco se queda donde está."
+      },
+      {
+        "when": "Día 3",
+        "text": "Comida larga fondeados. Último rato en el agua mientras baja el sol."
+      },
+      {
+        "when": "Día 4",
+        "text": "Desayuno y último baño. Regreso a la marina."
+      }
+    ],
+    "note": "Itinerario flexible según viento y mar; el capitán decide."
+  },
+  "gallery": {
+    "title": "Espíritu Santo",
+    "photos": [
+      {
+        "image": "/assets/proposals/hotel-partners/espiritu-santo-aerea-playa.webp",
+        "alt": "Playa de arena blanca y agua turquesa en Espíritu Santo, vista aérea"
+      },
+      {
+        "image": "/assets/proposals/hotel-partners/bahia-caleta-aerea.webp",
+        "alt": "Cala y bahía con montañas rojizas, vista aérea"
+      },
+      {
+        "image": "/assets/proposals/hotel-partners/balandra.webp",
+        "alt": "Bahía de aguas turquesa y acantilado"
+      },
+      {
+        "image": "/assets/proposals/hotel-partners/bahia-turquesa-aerea.webp",
+        "alt": "Bahía turquesa rodeada de tierra, vista aérea"
+      },
+      {
+        "image": "/assets/proposals/hotel-partners/costa-roca-roja.webp",
+        "alt": "Costa de roca roja y cala"
+      },
+      {
+        "image": "/assets/proposals/hotel-partners/cardones-mar.webp",
+        "alt": "Cardones con el mar al fondo"
+      },
+      {
+        "image": "/assets/proposals/hotel-partners/lobos-marinos.webp",
+        "alt": "Lobos marinos descansando"
+      },
+      {
+        "image": "/assets/proposals/hotel-partners/espiritu-santo-agua-turquesa.webp",
+        "alt": "Agua turquesa y costa de Espíritu Santo"
+      },
+      {
+        "image": "/assets/proposals/hotel-partners/espiritu-santo-isla-aerea.webp",
+        "alt": "Isla y cala de Espíritu Santo, vista aérea"
+      },
+      {
+        "image": "/assets/proposals/hotel-partners/atardecer-kayaks.webp",
+        "alt": "Atardecer en la playa con kayaks"
+      },
+      {
+        "image": "/assets/proposals/hotel-partners/catamaran-fondeado-aerea.webp",
+        "alt": "Catamarán fondeado, visto desde arriba"
+      },
+      {
+        "image": "/assets/proposals/hotel-partners/cardones-ladera.webp",
+        "alt": "Ladera con cardones"
+      }
+    ]
+  },
+  "fleet": {
+    "title": "La flota",
+    "items": [
+      {
+        "category": "S",
+        "name": "Beneteau Sense 55",
+        "cabins": "3 cabinas",
+        "guests": "hasta 6 invitados a bordo de noche",
+        "image": "/assets/img/boats/beneteau-sense-55-03.webp",
+        "alt": "Beneteau Sense 55"
+      },
+      {
+        "category": "M",
+        "name": "Lagoon 450",
+        "cabins": "4 cabinas",
+        "guests": "hasta 8 invitados a bordo de noche",
+        "image": "/assets/img/boats/lagoon-450-2018-02.webp",
+        "alt": "Lagoon 450"
+      },
+      {
+        "category": "L",
+        "name": "Fountaine Pajot Saona 47",
+        "cabins": "5 cabinas",
+        "guests": "hasta 8 invitados a bordo de noche",
+        "image": "/assets/img/boats/fountaine-pajot-saona-47-01.webp",
+        "alt": "Fountaine Pajot Saona 47"
+      },
+      {
+        "category": "XL",
+        "name": "Lagoon 52",
+        "cabins": "6 cabinas",
+        "guests": "hasta 10 invitados a bordo de noche",
+        "image": "/assets/img/boats/lagoon-52-01.webp",
+        "alt": "Lagoon 52"
+      }
+    ],
+    "note": "Red de catamaranes y veleros seleccionados en La Paz. Modelo exacto confirmado según disponibilidad."
+  },
+  "hotels": {
+    "title": "Lo que gana su hotel",
+    "columns": [
+      {
+        "title": "Para el huésped",
+        "text": "Un día privado en el mar, organizado sin esfuerzo, con un guía que habla su idioma."
+      },
+      {
+        "title": "Para el concierge",
+        "text": "Una respuesta en menos de 30 minutos y un enlace de pago. Nada que coordinar."
+      },
+      {
+        "title": "Para el hotel",
+        "text": "Un programa de comisiones para el hotel y su equipo, fotos y video de las salidas para sus redes, y un socio local para las solicitudes especiales."
+      }
+    ],
+    "howTitle": "Cómo funciona",
+    "steps": [
+      "El huésped pide algo en el mar.",
+      "El concierge nos escribe por WhatsApp con el código del hotel.",
+      "Confirmamos disponibilidad y enviamos el enlace de pago.",
+      "El huésped navega. Las comisiones se pagan cada mes."
+    ],
+    "finalLine": "Los detalles del programa de comisiones están en nuestra propuesta de alianza."
+  },
+  "invitation": {
+    "text": "Lo invitamos a navegar con nosotros al atardecer, para que conozca la experiencia antes de recomendarla. Escríbale a Alexis para reservar su lugar."
+  },
+  "contact": {
+    "title": "Contacto",
+    "alexisNumber": "525527419922",
+    "alexisLabel": "Escribir a Alexis por WhatsApp",
+    "alexisMessage": "Hola Alexis, soy [nombre] del hotel [hotel]. Me interesa la alianza con Eagle Ray.",
+    "alexisTodo": "[À CONFIRMER] Número de WhatsApp de Alexis",
+    "thibaultLabel": "Escribir a Thibault por WhatsApp",
+    "thibaultMessage": "Hola Thibault, soy [nombre] del hotel [hotel]. Me gustaría conocer la alianza con Eagle Ray.",
+    "qr": "/assets/proposals/hotel-partners/qr-hoteles-la-paz.svg",
+    "qrAlt": "Código QR de esta página",
+    "qrCaption": "Escanee el código para guardar esta página en su teléfono."
+  }
+}
