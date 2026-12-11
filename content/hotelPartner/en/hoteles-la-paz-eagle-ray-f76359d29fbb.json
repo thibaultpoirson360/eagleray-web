@@ -7,20 +7,24 @@
         "target": "video"
       },
       {
-        "label": "Eagle Ray",
-        "target": "eagle-ray"
+        "label": "For hotels",
+        "target": "hoteles"
+      },
+      {
+        "label": "Quick card",
+        "target": "ficha"
+      },
+      {
+        "label": "Day Trips",
+        "target": "day-trips"
       },
       {
         "label": "Alexis",
         "target": "alexis"
       },
       {
-        "label": "Experiences",
-        "target": "experiencias"
-      },
-      {
-        "label": "Day Trips",
-        "target": "day-trips"
+        "label": "Safety",
+        "target": "seguridad"
       },
       {
         "label": "Itineraries",
@@ -31,8 +35,8 @@
         "target": "flota"
       },
       {
-        "label": "For hotels",
-        "target": "hoteles"
+        "label": "Experiences",
+        "target": "experiencias"
       },
       {
         "label": "Contact",
@@ -40,15 +44,16 @@
       }
     ],
     "videoButton": "▶ Video",
-    "topWhatsappLabel": "WhatsApp Alexis",
-    "topWhatsappMessage": "Hello Alexis, I am [name] from the hotel [hotel]. I am interested in the partnership with Eagle Ray."
+    "topWhatsappLabel": "Write to Alexis"
   },
   "hero": {
     "image": "/assets/proposals/hotel-partners/espiritu-santo-aerea-playa.webp",
     "alt": "Aerial view of a white sand beach and turquoise water on Isla Espíritu Santo",
     "title": "Eagle Ray Expeditions × La Paz Hotels",
     "subtitle": "Private days and expeditions in the Sea of Cortez, led by Passionate Sea People.",
-    "button": "▶ Watch the video"
+    "button": "▶ Watch the video",
+    "conciergeButton": "For the concierge · 1 min",
+    "directionButton": "For management · 5 min"
   },
   "video": {
     "title": "This is Eagle Ray Expeditions.",
@@ -76,128 +81,68 @@
       }
     ]
   },
-  "alexis": {
-    "eyebrow": "Your Expedition Leader",
-    "title": "Alexis “El Pirata”",
-    "opening": "Alexis knows both sides: the service of a luxury hotel and the water of the Sea of Cortez. He welcomes your guests the way your concierge would, and takes them to where the sea lions are.",
-    "image": "/assets/proposals/hotel-partners/alexis-hotel.webp",
-    "alt": "Alexis, Eagle Ray Expedition Leader, in a light blue jacket and scarf",
-    "languages": [
-      "Español",
-      "English",
-      "Français"
+  "datos": {
+    "responseHours": "from 8:00 am to 9:00 pm, every day",
+    "departure": "From a marina in La Paz, a few minutes from your hotel. The exact point is confirmed when booking.",
+    "daySchedule": "Departure around 9:00 am, return around 5:00 pm. Schedule adaptable to the guest.",
+    "leadTime": "Book 24 hours in advance. Subject to availability, sometimes the same day.",
+    "children": "Children are welcome on board, with a life jacket in their size. Scuba diving from age 10, following the PADI standard.",
+    "included": [
+      "Private boat with a captain: only the guest's group on board.",
+      "Eagle Ray Expedition Leader, who speaks Spanish, English and French.",
+      "Lunch on board, water, soft drinks and fresh fruit.",
+      "Snorkel equipment and an introduction to freediving with the Expedition Leader.",
+      "Towels on board.",
+      "Espíritu Santo National Park wristband."
     ],
-    "figures": [
-      {
-        "value": "800+",
-        "label": "dives in 7 months, Siargao (Philippines)"
-      },
-      {
-        "value": "100+",
-        "label": "certified students"
-      },
-      {
-        "value": "3",
-        "label": "luxury hotels in Barcelona, 2014–2017"
-      },
-      {
-        "value": "50+",
-        "label": "countries travelled"
-      }
+    "notIncluded": [
+      "Scuba diving and kite (with a supplement, depending on level and weather).",
+      "Wine and alcoholic drinks (a wine selection on request).",
+      "Hotel ↔ marina transfer (we coordinate it on request).",
+      "Tips for the crew."
     ],
-    "groups": [
-      {
-        "title": "Hospitality",
-        "items": [
-          "Hotel W, Mandarin Oriental and Ritz-Carlton, Barcelona, 2014–2017: reception, banquets and sales, chef de rang, sommelier.",
-          "Hyatt Resort, Santiago, Chile, 2014: management training.",
-          "Eureka 89 (fine dining), Melbourne, 2018: sommelier and floor supervisor.",
-          "ESADE Business School, Barcelona: degree in hospitality management and Master in Commercial and Sales Management."
-        ]
-      },
-      {
-        "title": "Diving",
-        "items": [
-          "PADI Open Water Scuba Instructor (OWSI).",
-          "Head / Senior Instructor, Sri Lanka, August 2025 – August 2026.",
-          "Head In-House Instructor, Palaka Dive Center, Siargao (Philippines), 2024–2025: more than 800 dives in 7 months.",
-          "Instructor at PADI 5-star centers, Cebu (Philippines), 2024. More than 100 certified students.",
-          "Specialties: Nitrox, Deep, EFR, Night, Drift, Peak Performance Buoyancy, Digital Underwater Photography, AWARE Shark Conservation, AWARE Coral Reef Conservation, Dive Against Debris, Care for Children.",
-          "FFESSM levels 2 and 3 / CMAS 2 and 3 stars; RIFAP (diving first aid)."
-        ]
-      },
-      {
-        "title": "Sea",
-        "items": [
-          "Intensive Glénans level III course (Brittany).",
-          "Atlantic crossing: Canary Islands → Martinique; Martinique → Tobago Cays; Bordeaux → Montenegro.",
-          "Coastal boating licence.",
-          "Guadeloupe, 2020–2022: adventure outings in the Cousteau reserve for groups and corporate events; safety and rescue by zodiac."
-        ]
-      },
-      {
-        "title": "At Eagle Ray",
-        "items": [
-          "Runs the Expedition Leaders' operations in La Paz."
-        ]
-      }
-    ],
-    "photos": [
-      {
-        "image": "/assets/proposals/hotel-partners/alexis-buceo-superficie.webp",
-        "alt": "Alexis in full diving gear by the sea, making the OK sign"
-      },
-      {
-        "image": "/assets/proposals/hotel-partners/alexis-buceo-submarino.webp",
-        "alt": "Alexis underwater in diving gear, making the OK sign"
-      },
-      {
-        "image": "/assets/proposals/hotel-partners/alexis-velero-timon.webp",
-        "alt": "Alexis at the helm of a sailboat at sea"
-      }
-    ]
+    "whatToBring": "Swimsuit, biodegradable sunscreen, cap, sunglasses and a change of clothes.",
+    "weatherPolicy": "If the captain cancels the outing because of wind or sea, the guest chooses a new date or receives a 100% refund.",
+    "cancellationPolicy": "Free cancellation up to 72 hours before departure. After that, the booking is non-refundable, but the date can be changed depending on availability.",
+    "payment": "100% when booking, through a secure payment link.",
+    "onboardComms": "VHF radio on board.",
+    "hotelCodeExample": "BAJACLUB",
+    "testimonials": []
   },
-  "experiences": {
-    "title": "Experiences",
-    "items": [
+  "hotels": {
+    "title": "What your hotel gains",
+    "columns": [
       {
-        "title": "Private day at Espíritu Santo and Los Islotes",
-        "text": "A private boat, the island and the sea lions.",
-        "image": "/assets/proposals/hotel-partners/lobos-marinos.webp",
-        "alt": "Sea lion colony resting"
+        "title": "For the guest",
+        "text": "A private day at sea, organized without effort, with a guide who speaks their language."
       },
       {
-        "title": "Diving with an instructor",
-        "text": "Billed separately, depending on level and weather.",
-        "image": "/assets/proposals/hotel-partners/alexis-buceo-submarino.webp",
-        "alt": "Diver underwater making the OK sign"
+        "title": "For the concierge",
+        "text": "A reply in under 30 minutes, {responseHours}, and a payment link. Nothing to coordinate."
       },
       {
-        "title": "Snorkel and freediving",
-        "text": "Introduction to freediving included.",
-        "image": "/assets/proposals/hotel-partners/snorkel.webp",
-        "alt": "Two people snorkeling"
-      },
-      {
-        "title": "Kayak and paddle",
-        "text": "From the boat, in the coves.",
-        "image": "/assets/proposals/hotel-partners/kayak-atardecer.webp",
-        "alt": "Two people in a kayak at sunset"
-      },
-      {
-        "title": "Kite",
-        "text": "From December to February, depending on the wind.",
-        "image": "/assets/proposals/hotel-partners/kite.webp",
-        "alt": "Kitesurfer in the air at dusk"
-      },
-      {
-        "title": "Expeditions of 2 to 7 nights",
-        "text": "Sleeping aboard, at anchor in the island's coves.",
-        "image": "/assets/proposals/hotel-partners/catamaran-fondeado-aerea.webp",
-        "alt": "Catamaran at anchor in turquoise water, seen from above"
+        "title": "For the hotel",
+        "text": "A commission program for the hotel and its team, photos and video of the outings for your social media, and a local partner for special requests."
       }
     ],
-    "note": "Activities depend on season, weather and each guest's level. We confirm the details before departure."
+    "finalLine": "Alexis will present the commission program for the hotel and its team."
+  },
+  "card": {
+    "title": "Quick card for the concierge",
+    "priceNote": "Price per boat, not per person.",
+    "scheduleLabel": "Schedule",
+    "departureLabel": "Departure",
+    "bookingLabel": "Booking",
+    "bookingText": "{leadTime} By WhatsApp to Alexis.",
+    "responseLabel": "Reply",
+    "responseText": "In under 30 minutes, {responseHours}.",
+    "paymentLabel": "Payment",
+    "weatherLabel": "Weather",
+    "codeLabel": "Hotel code:",
+    "codeText": "Always give your hotel's code (e.g. {hotelCode}).",
+    "qr": "/assets/proposals/hotel-partners/qr-whatsapp-en.svg",
+    "qrAlt": "QR code to write to Alexis on WhatsApp",
+    "qrCaption": "Scan to write to Alexis on WhatsApp."
   },
   "dayTrips": {
     "title": "Private Day Trips",
@@ -233,52 +178,165 @@
     ],
     "priceNote": "Price per boat, not per person. One group on board.",
     "coupleLine": "For a couple: Bronze, 1 360 USD for the private boat.",
-    "includesTitle": "What is included",
-    "includes": [],
-    "includesTodo": "[À CONFIRMER] Inclusions (comida, bebidas, equipo, tasas del parque…) y horarios de los Day Trips. No hay fuente confirmada para Bronze / Silver / Gold.",
-    "equivalentNote": "An equivalent boat of the same category if the chosen one is not available.",
-    "paidExtras": "Paid extra activities (scuba diving, kite): price on request, depending on level and weather."
+    "includedTitle": "Included",
+    "notIncludedTitle": "Not included",
+    "bringTitle": "What to bring",
+    "childrenTitle": "Children",
+    "cancellationTitle": "Cancellation",
+    "equivalentNote": "An equivalent boat of the same category if the chosen one is not available."
   },
-  "service": {
-    "title": "Private service",
-    "items": [
-      "Reply in under 30 minutes, 7 days a week.",
-      "One group per boat.",
-      "Captain on board.",
-      "An Expedition Leader who speaks the guest's language (Spanish, English, French).",
-      "Online payment through a secure link: the hotel handles nothing."
+  "alexis": {
+    "eyebrow": "Your Expedition Leader",
+    "title": "Alexis “El Pirata”",
+    "opening": "Alexis knows both sides: the service of a luxury hotel and the water of the Sea of Cortez. He welcomes your guests the way your concierge would, and takes them to where the sea lions are.",
+    "image": "/assets/proposals/hotel-partners/alexis-hotel.webp",
+    "alt": "Alexis, Eagle Ray Expedition Leader, in a light blue jacket and scarf",
+    "languages": [
+      "Español",
+      "English",
+      "Français"
+    ],
+    "figures": [
+      {
+        "value": "1 200+",
+        "label": "guided dives"
+      },
+      {
+        "value": "360",
+        "label": "certified students"
+      },
+      {
+        "value": "60",
+        "label": "countries"
+      },
+      {
+        "value": "4",
+        "label": "luxury hotels: Mandarin Oriental, Ritz-Carlton, W Barcelona and Grand Hyatt Santiago de Chile"
+      }
+    ],
+    "groups": [
+      {
+        "title": "Hospitality",
+        "items": [
+          "Mandarin Oriental, Ritz-Carlton and W, Barcelona, 2014–2017: reception, banquets and sales, chef de rang, sommelier.",
+          "Grand Hyatt, Santiago, Chile, 2014: management training.",
+          "Eureka 89 (fine dining), Melbourne, 2018: sommelier and floor supervisor.",
+          "ESADE Business School, Barcelona: degree in hospitality management and Master in Commercial and Sales Management."
+        ]
+      },
+      {
+        "title": "Diving",
+        "items": [
+          "PADI Open Water Scuba Instructor (OWSI).",
+          "Head / Senior Instructor, Sri Lanka, August 2025 – August 2026.",
+          "Head In-House Instructor, Palaka Dive Center, Siargao (Philippines).",
+          "Instructor at PADI 5-star centers, Cebu (Philippines), 2024.",
+          "Specialties: Nitrox, Deep, EFR, Night, Drift, Peak Performance Buoyancy, Digital Underwater Photography, AWARE Shark Conservation, AWARE Coral Reef Conservation, Dive Against Debris, Care for Children.",
+          "FFESSM levels 2 and 3 / CMAS 2 and 3 stars; RIFAP (diving first aid)."
+        ]
+      },
+      {
+        "title": "Sea",
+        "items": [
+          "Intensive Glénans level III course (Brittany).",
+          "Atlantic crossing: Canary Islands → Martinique; Martinique → Tobago Cays; Bordeaux → Montenegro.",
+          "Coastal boating licence.",
+          "Guadeloupe, 2020–2022: adventure outings in the Cousteau reserve for groups and corporate events; safety and rescue by zodiac."
+        ]
+      },
+      {
+        "title": "At Eagle Ray",
+        "items": [
+          "Runs the Expedition Leaders' operations in La Paz."
+        ]
+      }
+    ],
+    "photos": [
+      {
+        "image": "/assets/proposals/hotel-partners/alexis-buceo-superficie.webp",
+        "alt": "Alexis in full diving gear by the sea, making the OK sign"
+      },
+      {
+        "image": "/assets/proposals/hotel-partners/alexis-buceo-submarino.webp",
+        "alt": "Alexis underwater in diving gear, making the OK sign"
+      },
+      {
+        "image": "/assets/proposals/hotel-partners/alexis-velero-timon.webp",
+        "alt": "Alexis at the helm of a sailboat at sea"
+      }
     ]
+  },
+  "safety": {
+    "title": "Your guest, in good hands",
+    "items": [
+      "Professional licensed captains.",
+      "PADI-certified diving instructors.",
+      "Safety briefing before every outing.",
+      "The captain decides the route and the departure according to wind and sea.",
+      "Life jackets for adults and children.",
+      "{onboardComms}",
+      "Private groups: only the guest's group on board."
+    ]
+  },
+  "onboard": {
+    "title": "A hotel's standard, at sea",
+    "text": "Alexis worked at Mandarin Oriental, Ritz-Carlton, W and Grand Hyatt. On board, the same care applies: a welcome at the marina, towels and cool water, lunch served in a bay of the island, and back in time for dinner at your hotel.",
+    "photos": [
+      {
+        "image": "/assets/img/boats/beneteau-sense-55-05.webp",
+        "alt": "A plate of fresh fruit on board"
+      },
+      {
+        "image": "/assets/img/boats/beneteau-sense-55-08.webp",
+        "alt": "A set table in the sailboat's saloon"
+      },
+      {
+        "image": "/assets/img/boats/fountaine-pajot-saona-47-06.webp",
+        "alt": "A table prepared on the catamaran's deck"
+      },
+      {
+        "image": "/assets/img/boats/olympia-02.webp",
+        "alt": "Towels and cushions on board the Olympia"
+      },
+      {
+        "image": "/assets/img/boats/olympia-05.webp",
+        "alt": "The Olympia's cockpit, ready for the guests"
+      }
+    ]
+  },
+  "testimonials": {
+    "title": "What guests say"
   },
   "itineraries": {
     "title": "Itineraries",
     "dayTitle": "A day at Espíritu Santo",
     "daySteps": [
       {
-        "when": "Morning",
+        "when": "9:00 am",
         "text": "Departure from the marina."
       },
       {
-        "when": "Morning",
+        "when": "9:30 am",
         "text": "Sailing to the island."
       },
       {
-        "when": "Midday",
+        "when": "11:00 am",
         "text": "Los Islotes and the sea lions."
       },
       {
-        "when": "Midday",
+        "when": "12:30 pm",
         "text": "Lunch at anchor in a bay of the island."
       },
       {
-        "when": "Afternoon",
+        "when": "2:30 pm",
         "text": "Snorkel or dive."
       },
       {
-        "when": "Afternoon",
-        "text": "Back to the marina in the late afternoon."
+        "when": "5:00 pm",
+        "text": "Back to the marina."
       }
     ],
-    "dayTodo": "[À CONFIRMER] Horarios del día (sin fuente confirmada para Bronze / Silver / Gold): se muestran solo mañana / mediodía / tarde.",
+    "dayNote": "Approximate schedule. The itinerary adapts to wind and sea; the captain decides.",
     "nightsTitle": "3 nights in the archipelago",
     "nightsDays": [
       {
@@ -299,6 +357,44 @@
       }
     ],
     "note": "Flexible itinerary depending on wind and sea; the captain decides."
+  },
+  "fleet": {
+    "title": "The fleet",
+    "items": [
+      {
+        "category": "S",
+        "name": "Beneteau Sense 55",
+        "cabins": "3 cabins",
+        "guests": "up to 6 guests on board overnight",
+        "image": "/assets/img/boats/beneteau-sense-55-03.webp",
+        "alt": "Beneteau Sense 55"
+      },
+      {
+        "category": "M",
+        "name": "Lagoon 450",
+        "cabins": "4 cabins",
+        "guests": "up to 8 guests on board overnight",
+        "image": "/assets/img/boats/lagoon-450-2018-02.webp",
+        "alt": "Lagoon 450"
+      },
+      {
+        "category": "L",
+        "name": "Fountaine Pajot Saona 47",
+        "cabins": "5 cabins",
+        "guests": "up to 8 guests on board overnight",
+        "image": "/assets/img/boats/fountaine-pajot-saona-47-01.webp",
+        "alt": "Fountaine Pajot Saona 47"
+      },
+      {
+        "category": "XL",
+        "name": "Lagoon 52",
+        "cabins": "6 cabins",
+        "guests": "up to 10 guests on board overnight",
+        "image": "/assets/img/boats/lagoon-52-01.webp",
+        "alt": "Lagoon 52"
+      }
+    ],
+    "note": "A network of selected catamarans and sailboats in La Paz. Exact model confirmed depending on availability."
   },
   "gallery": {
     "title": "Espíritu Santo",
@@ -353,80 +449,67 @@
       }
     ]
   },
-  "fleet": {
-    "title": "The fleet",
+  "experiences": {
+    "title": "Experiences",
     "items": [
       {
-        "category": "S",
-        "name": "Beneteau Sense 55",
-        "cabins": "3 cabins",
-        "guests": "up to 6 guests on board overnight",
-        "image": "/assets/img/boats/beneteau-sense-55-03.webp",
-        "alt": "Beneteau Sense 55"
+        "title": "Private day at Espíritu Santo and Los Islotes",
+        "text": "A private boat, the island and the sea lions.",
+        "image": "/assets/proposals/hotel-partners/lobos-marinos.webp",
+        "alt": "Sea lion colony resting"
       },
       {
-        "category": "M",
-        "name": "Lagoon 450",
-        "cabins": "4 cabins",
-        "guests": "up to 8 guests on board overnight",
-        "image": "/assets/img/boats/lagoon-450-2018-02.webp",
-        "alt": "Lagoon 450"
+        "title": "Diving with an instructor",
+        "text": "Billed separately, depending on level and weather.",
+        "image": "/assets/proposals/hotel-partners/alexis-buceo-submarino.webp",
+        "alt": "Diver underwater making the OK sign"
       },
       {
-        "category": "L",
-        "name": "Fountaine Pajot Saona 47",
-        "cabins": "5 cabins",
-        "guests": "up to 8 guests on board overnight",
-        "image": "/assets/img/boats/fountaine-pajot-saona-47-01.webp",
-        "alt": "Fountaine Pajot Saona 47"
+        "title": "Snorkel and freediving",
+        "text": "Introduction to freediving included.",
+        "image": "/assets/proposals/hotel-partners/snorkel.webp",
+        "alt": "Two people snorkeling"
       },
       {
-        "category": "XL",
-        "name": "Lagoon 52",
-        "cabins": "6 cabins",
-        "guests": "up to 10 guests on board overnight",
-        "image": "/assets/img/boats/lagoon-52-01.webp",
-        "alt": "Lagoon 52"
+        "title": "Kayak and paddle",
+        "text": "From the boat, in the coves.",
+        "image": "/assets/proposals/hotel-partners/kayak-atardecer.webp",
+        "alt": "Two people in a kayak at sunset"
+      },
+      {
+        "title": "Kite",
+        "text": "From December to February, depending on the wind.",
+        "image": "/assets/proposals/hotel-partners/kite.webp",
+        "alt": "Kitesurfer in the air at dusk"
+      },
+      {
+        "title": "Expeditions of 2 to 7 nights",
+        "text": "Sleeping aboard, at anchor in the island's coves.",
+        "image": "/assets/proposals/hotel-partners/catamaran-fondeado-aerea.webp",
+        "alt": "Catamaran at anchor in turquoise water, seen from above"
       }
     ],
-    "note": "A network of selected catamarans and sailboats in La Paz. Exact model confirmed depending on availability."
+    "note": "Activities depend on season, weather and each guest's level. We confirm the details before departure."
   },
-  "hotels": {
-    "title": "What your hotel gains",
-    "columns": [
-      {
-        "title": "For the guest",
-        "text": "A private day at sea, organized without effort, with a guide who speaks their language."
-      },
-      {
-        "title": "For the concierge",
-        "text": "A reply in under 30 minutes and a payment link. Nothing to coordinate."
-      },
-      {
-        "title": "For the hotel",
-        "text": "A commission program for the hotel and its team, photos and video of the outings for your social media, and a local partner for special requests."
-      }
-    ],
-    "howTitle": "How it works",
+  "how": {
+    "title": "How it works",
     "steps": [
       "The guest asks for something at sea.",
       "The concierge writes to us on WhatsApp with the hotel code.",
       "We confirm availability and send the payment link.",
       "The guest sails. Commissions are paid every month."
     ],
-    "finalLine": "The details of the commission program are in our partnership proposal."
+    "brandTitle": "An experience with your hotel's name",
+    "brandText": "We can present the outing as “Private Day [Your hotel] × Eagle Ray”: your brand and ours, together, in the material for your guests. We define it together.",
+    "brandExample": "Private Day Baja Club × Eagle Ray"
   },
   "invitation": {
     "text": "We invite you to sail with us at sunset, so you can see the experience before recommending it. Write to Alexis to reserve your place."
   },
   "contact": {
     "title": "Contact",
-    "alexisNumber": "525527419922",
-    "alexisLabel": "Write to Alexis on WhatsApp",
+    "alexisLabel": "Write to Alexis",
     "alexisMessage": "Hello Alexis, I am [name] from the hotel [hotel]. I am interested in the partnership with Eagle Ray.",
-    "alexisTodo": "[À CONFIRMER] Número de WhatsApp de Alexis",
-    "thibaultLabel": "Write to Thibault on WhatsApp",
-    "thibaultMessage": "Hello Thibault, I am [name] from the hotel [hotel]. I would like to know more about the partnership with Eagle Ray.",
     "qr": "/assets/proposals/hotel-partners/qr-hoteles-la-paz.svg",
     "qrAlt": "QR code for this page",
     "qrCaption": "Scan the code to keep this page on your phone."

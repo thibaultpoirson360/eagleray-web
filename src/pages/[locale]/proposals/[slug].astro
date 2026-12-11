@@ -43,8 +43,10 @@ if (proposal.topBar?.label && !proposal.partner?.noDirectContact) {
 }
 // The hotel page replaces the site menu with the logo and one WhatsApp button (Alexis).
 let hotelTopBar: { label: string; href: string } | undefined;
-if (hotel?.nav?.topWhatsappLabel && hotel.contact?.alexisNumber) {
-  hotelTopBar = { label: hotel.nav.topWhatsappLabel, href: `https://wa.me/${String(hotel.contact.alexisNumber).replace(/\D/g, "")}${hotel.nav.topWhatsappMessage ? `?text=${encodeURIComponent(hotel.nav.topWhatsappMessage)}` : ""}` };
+if (hotel?.nav?.topWhatsappLabel) {
+  const settings = await loadSiteSettings();
+  const number = String(settings.data.siteSettings.contact?.whatsapp ?? "").replace(/\D/g, "");
+  if (number) hotelTopBar = { label: hotel.nav.topWhatsappLabel, href: `https://wa.me/${number}${hotel.contact?.alexisMessage ? `?text=${encodeURIComponent(hotel.contact.alexisMessage)}` : ""}` };
 }
 ---
 
