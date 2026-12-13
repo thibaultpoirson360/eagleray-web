@@ -11,6 +11,7 @@
  * below: no cookies, no server).
  */
 import { tinaField } from "@tinacms/astro/tina-field";
+import ConsentEmbed from "./ConsentEmbed.astro";
 import { loadSiteSettings } from "../lib/content";
 
 interface Props {
@@ -20,7 +21,7 @@ interface Props {
 }
 
 const { page, locale, slug } = Astro.props;
-const { cover, mainSection, nightsSection, includedSection, modulesSection, seaPeople, fullTable, booking, partnerTerms, footer } = page;
+const { cover, video, mainSection, nightsSection, includedSection, modulesSection, seaPeople, fullTable, booking, partnerTerms, footer } = page;
 
 const list = (value: unknown) => ((value ?? []) as any[]).filter(Boolean);
 const has = (value?: string | null) => !!String(value ?? "").trim();
@@ -46,10 +47,20 @@ const h2 = "text-[clamp(1.9rem,4.2vw,3rem)] leading-[1.08] font-semibold trackin
 const small = "font-mono text-[.7rem] tracking-[.14em] uppercase";
 const card = "rounded-lg border border-ink/14 bg-white";
 const btn = "inline-flex min-h-14 items-center justify-center rounded px-8 text-[1.05rem] font-semibold transition focus-visible:outline-2 focus-visible:outline-offset-4";
+const videoId = (() => {
+  try {
+    const u = new URL(String(video?.url ?? "").trim());
+    const id = u.hostname.includes("youtu.be") ? u.pathname.slice(1) : (u.searchParams.get("v") ?? "");
+    return /^[\w-]{6,}$/.test(id) ? id : "";
+  } catch {
+    return "";
+  }
+})();
+const videoSrc = videoId ? `https://www.youtube-nocookie.com/embed/${videoId}?playsinline=1&rel=0` : "";
 const footerText = String(footer?.text ?? "").replace("{validUntil}", page.validUntil ?? "");
 ---
 
-<div id="hp-root" data-ref-label={footer?.refLabel ?? ""}>
+<div id="hp-root" data-ref-label={footer?.refLabel ?? ""} data-ask-label={footer?.askHotelLabel ?? ""}>
   {/* 1. Cover */}
   <section class="relative flex min-h-[70svh] items-end overflow-hidden bg-ink text-white" data-tina-field={tinaField(page, "cover")}>
     {cover?.image && <img src={cover.image} alt={cover.alt ?? ""} class="absolute inset-0 size-full object-cover" fetchpriority="high" decoding="async" data-tina-field={tinaField(cover, "image")} />}
@@ -74,6 +85,18 @@ const footerText = String(footer?.text ?? "").replace("{validUntil}", page.valid
       )}
     </div>
   </section>
+
+  {/* 1b. Video */}
+  {videoSrc && (
+    <section id="video" class={`${section} bg-ink text-white`} data-tina-field={tinaField(page, "video")}>
+      <div class={box}>
+        {video.title && <h2 class={h2} data-tina-field={tinaField(video, "title")}>{video.title}</h2>}
+        <div class="mt-10 aspect-video w-full overflow-hidden rounded-lg bg-white/10">
+          <ConsentEmbed src={videoSrc} provider="YouTube" title={video.videoTitle || video.title || "Video"} class="size-full border-0 text-ink" allowFullscreen />
+        </div>
+      </div>
+    </section>
+  )}
 
   {/* 2. The two experiences */}
   {list(page.main).length > 0 && (
@@ -118,6 +141,13 @@ const footerText = String(footer?.text ?? "").replace("{validUntil}", page.valid
             </article>
           ))}
         </div>
+        {list(booking?.steps).length > 0 && (
+          <ol class="mt-6 grid gap-3 md:grid-cols-3" data-tina-field={tinaField(booking, "steps")}>
+            {list(booking.steps).map((t: string, i: number) => (
+              <li class="flex items-center gap-4 rounded-lg bg-ink p-5 text-[1.05rem] leading-[1.4] text-white"><span class="flex size-9 shrink-0 items-center justify-center rounded-full bg-white text-[1rem] font-semibold text-ink">{i + 1}</span><span>{t}</span></li>
+            ))}
+          </ol>
+        )}
         {mainSection?.priceNote && <p class="mt-8 max-w-[64ch] text-[1.1rem] leading-[1.6] font-semibold" data-tina-field={tinaField(mainSection, "priceNote")}>{mainSection.priceNote}</p>}
         {list(mainSection?.help).length > 0 && (
           <div class={`${card} mt-8 p-6 md:p-8`}>
@@ -294,17 +324,21 @@ const footerText = String(footer?.text ?? "").replace("{validUntil}", page.valid
 </div>
 
 <script>
-  // Hotel code: a link ending in ?ref=C1880 adds "Código de hotel: C1880" to every WhatsApp message.
+  // Hotel code: a link ending in ?ref=C1880 adds "Código de hotel: C1880" to every WhatsApp message;
+  // without a code, the message ends with a question line ("Hotel donde me hospedo: ___").
   // Nothing is stored and nothing is sent anywhere.
   const root = document.getElementById("hp-root");
   const code = (new URLSearchParams(location.search).get("ref") ?? "").trim();
   const label = root?.dataset.refLabel ?? "";
-  if (root && label && /^[\w-]{1,40}$/.test(code)) {
-    const line = label.replace("{code}", code);
+  const ask = root?.dataset.askLabel ?? "";
+  const valid = /^[\w-]{1,40}$/.test(code);
+  const line = valid ? label.replace("{code}", code) : ask;
+  if (root && line) {
     document.querySelectorAll<HTMLAnchorElement>('a[href^="https://wa.me/"]').forEach((a) => {
       const url = new URL(a.href);
       const text = url.searchParams.get("text");
-      url.searchParams.set("text", text ? `${text}\n${line}` : line);
+      if (!text) return; // links without a message (footer) stay as they are
+      url.searchParams.set("text", `${text}\n${line}`);
       a.href = url.toString();
     });
   }

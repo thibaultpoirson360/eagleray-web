@@ -18,6 +18,11 @@
     ],
     "button": "Reservar por WhatsApp"
   },
+  "video": {
+    "title": "Así es Eagle Ray Expeditions.",
+    "url": "https://www.youtube.com/watch?v=Zk1YfnQ9WE4",
+    "videoTitle": "Así es Eagle Ray Expeditions"
+  },
   "mainSection": {
     "title": "Las dos experiencias para sus huéspedes",
     "priceNote": "Precio final por barco para su grupo, no por persona. Mismo precio todo el año.",
@@ -270,9 +275,9 @@
   "booking": {
     "title": "Cómo reservar",
     "steps": [
-      "Escríbanos por WhatsApp con la fecha, la experiencia y el número de invitados.",
-      "Confirmamos el barco y le enviamos el enlace de pago seguro.",
-      "El huésped recibe el punto de encuentro en la marina y el contacto de su Expedition Leader."
+      "Toque Reservar.",
+      "Confirmamos el barco en menos de 30 minutos (8:00–21:00).",
+      "Pague con el enlace seguro y listo."
     ],
     "conditionsTitle": "Condiciones",
     "conditions": [
@@ -294,6 +299,7 @@
   },
   "footer": {
     "text": "Eagle Ray Expeditions · eaglerayexpeditions.com · Modelo de barco según disponibilidad; barco equivalente de la misma categoría. Tarifas válidas hasta el {validUntil}.",
+    "askHotelLabel": "Hotel donde me hospedo: ___",
     "refLabel": "Código de hotel: {code}"
   }
 }

@@ -18,6 +18,11 @@
     ],
     "button": "Book on WhatsApp"
   },
+  "video": {
+    "title": "This is Eagle Ray Expeditions.",
+    "url": "https://www.youtube.com/watch?v=Zk1YfnQ9WE4",
+    "videoTitle": "This is Eagle Ray Expeditions"
+  },
   "mainSection": {
     "title": "The two experiences for your guests",
     "priceNote": "Final price per boat for your group, not per person. Same price all year.",
@@ -270,9 +275,9 @@
   "booking": {
     "title": "How to book",
     "steps": [
-      "Message us on WhatsApp with the date, the experience and the number of guests.",
-      "We confirm the boat and send you a secure payment link.",
-      "The guest receives the meeting point at the marina and the contact of their Expedition Leader."
+      "Tap Book.",
+      "We confirm the boat within 30 minutes (8am–9pm).",
+      "Pay with the secure link and you're set."
     ],
     "conditionsTitle": "Terms",
     "conditions": [
@@ -294,6 +299,7 @@
   },
   "footer": {
     "text": "Eagle Ray Expeditions · eaglerayexpeditions.com · Boat model subject to availability; equivalent boat of the same category. Rates valid until {validUntil}.",
+    "askHotelLabel": "Hotel I'm staying at: ___",
     "refLabel": "Hotel code: {code}"
   }
 }

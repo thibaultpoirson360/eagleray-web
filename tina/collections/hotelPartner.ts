@@ -59,6 +59,17 @@ const hotelPartner: Collection = {
     },
     {
       type: "object",
+      name: "video",
+      label: "1b. Video (after the cover)",
+      description: "Loads only after the visitor allows embedded content. Leave the link empty to hide the section.",
+      fields: [
+        { type: "string", name: "title", label: "Line above the video" },
+        { type: "string", name: "url", label: "YouTube link" },
+        { type: "string", name: "videoTitle", label: "Video title (for screen readers)" },
+      ],
+    },
+    {
+      type: "object",
       name: "mainSection",
       label: "2. The two experiences (section texts)",
       fields: [
@@ -236,6 +247,7 @@ const hotelPartner: Collection = {
       label: "10. Footer",
       fields: [
         { type: "string", name: "text", label: "Text", ui: textarea },
+        { type: "string", name: "askHotelLabel", label: "Hotel question line (no code in the link)", description: "Added to the WhatsApp message when the link has no ?ref=. Example: Hotel donde me hospedo: ___" },
         { type: "string", name: "refLabel", label: "Hotel code line", description: "Added to the WhatsApp message when the link has ?ref=. Write {code}. Example: Código de hotel: {code}" },
       ],
     },
