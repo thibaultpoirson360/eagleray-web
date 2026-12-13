@@ -1,517 +1,293 @@
 {
-  "title": "Eagle Ray Expeditions × La Paz Hotels",
-  "nav": {
-    "items": [
-      {
-        "label": "Video",
-        "target": "video"
-      },
-      {
-        "label": "For hotels",
-        "target": "hoteles"
-      },
-      {
-        "label": "Quick card",
-        "target": "ficha"
-      },
-      {
-        "label": "Day Trips",
-        "target": "day-trips"
-      },
-      {
-        "label": "Alexis",
-        "target": "alexis"
-      },
-      {
-        "label": "Safety",
-        "target": "seguridad"
-      },
-      {
-        "label": "Itineraries",
-        "target": "itinerarios"
-      },
-      {
-        "label": "Fleet",
-        "target": "flota"
-      },
-      {
-        "label": "Experiences",
-        "target": "experiencias"
-      },
-      {
-        "label": "Contact",
-        "target": "contacto"
-      }
-    ],
-    "videoButton": "▶ Video",
-    "topWhatsappLabel": "Write to Alexis"
+  "title": "Your private boat in the Sea of Cortez",
+  "validUntil": "30 Apr 2027",
+  "showPartnerTerms": false,
+  "topBar": {
+    "whatsappLabel": "Book on WhatsApp",
+    "whatsappMessage": "Hello, I would like to book a private boat experience."
   },
-  "hero": {
+  "cover": {
     "image": "/assets/proposals/hotel-partners/espiritu-santo-aerea-playa.webp",
     "alt": "Aerial view of a white sand beach and turquoise water on Isla Espíritu Santo",
-    "title": "Eagle Ray Expeditions × La Paz Hotels",
-    "subtitle": "Private days and expeditions in the Sea of Cortez, led by Passionate Sea People.",
-    "button": "▶ Watch the video",
-    "conciergeButton": "For the concierge · 1 min",
-    "directionButton": "For management · 5 min"
+    "title": "Your private boat in the Sea of Cortez",
+    "subtitle": "Private experiences from La Paz for your guests. One group on board, never shared.",
+    "badges": [
+      "Private boat with a captain",
+      "Expedition Leader in the water",
+      "Food, wine and snorkeling included"
+    ],
+    "button": "Book on WhatsApp"
   },
-  "video": {
-    "title": "This is Eagle Ray Expeditions.",
-    "url": "https://www.youtube.com/watch?v=Zk1YfnQ9WE4",
-    "videoTitle": "This is Eagle Ray Expeditions"
+  "mainSection": {
+    "title": "The two experiences for your guests",
+    "priceNote": "Final price per boat for your group, not per person. Same price all year.",
+    "perPersonLabel": "With 8 guests: {price} per person",
+    "perBoatLabel": "per boat",
+    "helpTitle": "How to choose",
+    "help": [
+      "Couple or small family: classic sailboat.",
+      "A group that wants a chef on board and more space: 55 ft sailboat.",
+      "Tighter budget: classic sailboat, the same island and the same Expedition Leader."
+    ]
   },
-  "points": {
-    "title": "Eagle Ray in 4 points",
+  "main": [
+    {
+      "id": "sunset",
+      "name": "Sunset & Wine",
+      "duration": "3 hours",
+      "description": "3 hours in the bay of La Paz. Wine and tapas on board, sunset at anchor.",
+      "image": "/assets/proposals/hotel-partners/atardecer-kayaks.webp",
+      "alt": "Sunset over the sea with kayaks on the beach",
+      "classic": {
+        "range": "Classic range · Classic sailboat",
+        "prices": [
+          {
+            "guests": "2 to 4 guests",
+            "price": 1050
+          },
+          {
+            "guests": "5 to 8 guests",
+            "price": 1250
+          }
+        ],
+        "perPerson": 156,
+        "image": "/assets/proposals/hotel-partners/velero-clasico-01.webp",
+        "alt": "Classic sailboat docked at the marina"
+      },
+      "eagleRay": {
+        "range": "Eagle Ray range · 55 ft sailboat",
+        "price": 1950,
+        "guests": "up to 8 guests",
+        "perPerson": 244,
+        "image": "/assets/proposals/hotel-partners/velero-55-02.webp",
+        "alt": "Saloon of the 55 ft sailboat with the table set"
+      }
+    },
+    {
+      "id": "dia",
+      "name": "Day at Espíritu Santo",
+      "duration": "8 hours",
+      "description": "8 hours. Balandra and the bays of the south of the island. Lunch on board, snorkeling, kayak, paddle. You take the helm.",
+      "image": "/assets/proposals/hotel-partners/balandra.webp",
+      "alt": "Turquoise bay at Balandra",
+      "classic": {
+        "range": "Classic range · Classic sailboat",
+        "prices": [
+          {
+            "guests": "2 to 4 guests",
+            "price": 1700
+          },
+          {
+            "guests": "5 to 8 guests",
+            "price": 1950
+          }
+        ],
+        "perPerson": 244,
+        "image": "/assets/proposals/hotel-partners/velero-clasico-03.webp",
+        "alt": "Helm of a classic sailboat, with cushions"
+      },
+      "eagleRay": {
+        "range": "Eagle Ray range · 55 ft sailboat",
+        "price": 3100,
+        "guests": "up to 8 guests",
+        "perPerson": 388,
+        "image": "/assets/proposals/hotel-partners/velero-55-01.webp",
+        "alt": "55 ft sailboat at anchor, seen from above"
+      }
+    }
+  ],
+  "nightsSection": {
+    "title": "Nights on board and expeditions",
+    "fromLabel": "from",
+    "fleetText": "For trips with nights on board, we suggest the boat that best fits your guests. We work with a fleet of 30 catamarans and sailboats in La Paz, with 3 to 6 cabins, for groups of 2 to 12 guests. We send you a proposal within 24 hours.",
+    "button": "Request a proposal",
+    "message": "Hello, I would like a proposal for a trip with nights on board",
+    "foundingSeason": "Founding season: expeditions booked before 31 Jan 2027, departing by 30 Apr 2027, include one speedboat day (diving, fishing or Los Islotes)."
+  },
+  "nights": [
+    {
+      "name": "One Night on the Island",
+      "subtitle": "2 days, 1 night",
+      "description": "Departure 9:00 am, return 3:00 pm the next day. Dinner at anchor, Los Islotes at sunrise.",
+      "from": 4500,
+      "fromNote": "55 ft sailboat, up to 4 guests",
+      "image": "/assets/proposals/hotel-partners/velero-55-02.webp",
+      "alt": "Saloon of the 55 ft sailboat with the table set"
+    },
+    {
+      "name": "3-Day Expedition",
+      "subtitle": "all inclusive",
+      "description": "2 nights at Espíritu Santo and Isla Partida. One activity day per guest, airport transfers and house wine.",
+      "from": 9400,
+      "fromNote": "55 ft sailboat, up to 4 guests",
+      "image": "/assets/proposals/hotel-partners/espiritu-santo-isla-aerea.webp",
+      "alt": "Island and cove of Espíritu Santo, aerial view"
+    },
+    {
+      "name": "4-Day Expedition",
+      "subtitle": "all inclusive",
+      "description": "3 nights between Espíritu Santo, Isla Partida and Los Islotes. One activity day per guest, airport transfers and house wine.",
+      "from": 12600,
+      "fromNote": "55 ft sailboat, up to 4 guests",
+      "image": "/assets/proposals/hotel-partners/bahia-caleta-aerea.webp",
+      "alt": "Cove and bay with reddish mountains, aerial view"
+    }
+  ],
+  "includedSection": {
+    "title": "Always included",
+    "items": [
+      "Private boat with a captain. 55 ft sailboat and catamaran: chef on board. Classic sailboat: ceviche lunch served on board.",
+      "Your Expedition Leader in the water with you, in Spanish, English or French.",
+      "Meals, water and soft drinks; house wine and beer; French cheeses at sunset.",
+      "Snorkeling, kayak, paddle, wetsuits, National Park wristband. From the Day trip on, a freediving or spearfishing Discovery."
+    ]
+  },
+  "modulesSection": {
+    "title": "Add-ons",
     "items": [
       {
-        "title": "Private boat",
-        "text": "Only the guest's group on board, with a captain."
+        "name": "Discovery dive, no certification needed",
+        "price": "$220 per person"
       },
       {
-        "title": "An Expedition Leader",
-        "text": "A diver, freediver or kiter who guides the group in the water."
+        "name": "Advanced diving, 2 dives",
+        "price": "$180 per person"
       },
       {
-        "title": "From La Paz",
-        "text": "The marina is minutes from your hotel. Espíritu Santo, a UNESCO World Heritage site, is our ground."
+        "name": "Advanced kite, Dec–Feb, from One Night",
+        "price": "$320 per person · $120 with your own gear"
       },
       {
-        "title": "From a full day to a week",
-        "text": "From a one-day outing to expeditions of 2 to 7 nights."
+        "name": "Speedboat: fishing, diving, Los Islotes",
+        "price": "$1,000 per day"
+      },
+      {
+        "name": "Dive support panga, more than 4 divers",
+        "price": "$900 per group"
+      },
+      {
+        "name": "Private transfer from Todos Santos or La Ventana",
+        "price": "On request"
       }
     ]
   },
-  "datos": {
-    "responseHours": "from 8:00 am to 9:00 pm, every day",
-    "departure": "From a marina in La Paz, a few minutes from your hotel. The exact point is confirmed when booking.",
-    "daySchedule": "Departure around 9:00 am, return around 5:00 pm. Schedule adaptable to the guest.",
-    "leadTime": "Book 24 hours in advance. Subject to availability, sometimes the same day.",
-    "children": "Children are welcome on board, with a life jacket in their size. Scuba diving from age 10, following the PADI standard.",
-    "included": [
-      "Private boat with a captain: only the guest's group on board.",
-      "Eagle Ray Expedition Leader, who speaks Spanish, English and French.",
-      "Lunch on board, water, soft drinks and fresh fruit.",
-      "Snorkel equipment and an introduction to freediving with the Expedition Leader.",
-      "Towels on board.",
-      "Espíritu Santo National Park wristband."
+  "seaPeople": {
+    "title": "Your Sea People",
+    "people": [
+      {
+        "name": "Alexis",
+        "role": "diving, PADI instructor",
+        "image": "/assets/proposals/hotel-partners/alexis-hotel.webp",
+        "alt": "Alexis, Expedition Leader"
+      },
+      {
+        "name": "Lou",
+        "role": "captain, kite and freediving",
+        "image": "/assets/proposals/hotel-partners/sea-people-lou.webp",
+        "alt": "Lou, captain and Expedition Leader"
+      },
+      {
+        "name": "Monique",
+        "role": "diving",
+        "image": "/assets/proposals/hotel-partners/sea-people-monique.webp",
+        "alt": "Monique, Expedition Leader"
+      },
+      {
+        "name": "Sergio",
+        "role": "spearfishing",
+        "image": "/assets/proposals/hotel-partners/sea-people-sergio.webp",
+        "alt": "Sergio, Expedition Leader, diving among fish"
+      }
     ],
-    "notIncluded": [
-      "Scuba diving and kite (with a supplement, depending on level and weather).",
-      "Wine and alcoholic drinks (a wine selection on request).",
-      "Hotel ↔ marina transfer (we coordinate it on request).",
-      "Tips for the crew."
-    ],
-    "whatToBring": "Swimsuit, biodegradable sunscreen, cap, sunglasses and a change of clothes.",
-    "weatherPolicy": "If the captain cancels the outing because of wind or sea, the guest chooses a new date or receives a 100% refund.",
-    "cancellationPolicy": "Free cancellation up to 72 hours before departure. After that, the booking is non-refundable, but the date can be changed depending on availability.",
-    "payment": "100% when booking, through a secure payment link.",
-    "onboardComms": "VHF radio on board.",
-    "hotelCodeExample": "BAJACLUB",
-    "testimonials": []
+    "note": "We choose the Expedition Leader according to what your group wants to experience."
   },
-  "hotels": {
-    "title": "What your hotel gains",
+  "fullTable": {
+    "title": "See all rates",
+    "firstColumn": "Experience",
     "columns": [
-      {
-        "title": "For the guest",
-        "text": "A private day at sea, organized without effort, with a guide who speaks their language."
-      },
-      {
-        "title": "For the concierge",
-        "text": "A reply in under 30 minutes, {responseHours}, and a payment link. Nothing to coordinate."
-      },
-      {
-        "title": "For the hotel",
-        "text": "A commission program for the hotel and its team, photos and video of the outings for your social media, and a local partner for special requests."
-      }
+      "Classic sailboat",
+      "55 ft sailboat",
+      "45 ft catamaran"
     ],
-    "finalLine": "Alexis will present the commission program for the hotel and its team."
-  },
-  "card": {
-    "title": "Quick card for the concierge",
-    "priceNote": "Price per boat, not per person.",
-    "scheduleLabel": "Schedule",
-    "departureLabel": "Departure",
-    "bookingLabel": "Booking",
-    "bookingText": "{leadTime} By WhatsApp to Alexis.",
-    "responseLabel": "Reply",
-    "responseText": "In under 30 minutes, {responseHours}.",
-    "paymentLabel": "Payment",
-    "weatherLabel": "Weather",
-    "codeLabel": "Hotel code:",
-    "codeText": "Always give your hotel's code (e.g. {hotelCode}).",
-    "qr": "/assets/proposals/hotel-partners/qr-whatsapp-en.svg",
-    "qrAlt": "QR code to write to Alexis on WhatsApp",
-    "qrCaption": "Scan to write to Alexis on WhatsApp."
-  },
-  "dayTrips": {
-    "title": "Private Day Trips",
-    "intro": "A private boat for the guest's group, with a captain and an Expedition Leader.",
-    "tiers": [
+    "rows": [
       {
-        "tier": "Bronze",
-        "boat": "Olympia",
-        "type": "Sailboat",
-        "guests": "2 to 6 guests",
-        "price": "1 360 USD",
-        "image": "/assets/img/boats/olympia-06.webp",
-        "alt": "The sailboat Olympia"
-      },
-      {
-        "tier": "Silver",
-        "boat": "Beneteau Sense 55",
-        "type": "Sailboat",
-        "guests": "4 to 6 guests",
-        "price": "2 500 USD",
-        "image": "/assets/img/boats/beneteau-sense-55-03.webp",
-        "alt": "The sailboat Beneteau Sense 55"
-      },
-      {
-        "tier": "Gold",
-        "boat": "Lagoon 45",
-        "type": "Catamaran",
-        "guests": "6 to 10 guests",
-        "price": "3 700 USD",
-        "image": "/assets/img/boats/lagoon-450-2018-01.webp",
-        "alt": "The catamaran Lagoon 45"
-      }
-    ],
-    "priceNote": "Price per boat, not per person. One group on board.",
-    "coupleLine": "For a couple: Bronze, 1 360 USD for the private boat.",
-    "includedTitle": "Included",
-    "notIncludedTitle": "Not included",
-    "bringTitle": "What to bring",
-    "childrenTitle": "Children",
-    "cancellationTitle": "Cancellation",
-    "equivalentNote": "An equivalent boat of the same category if the chosen one is not available."
-  },
-  "alexis": {
-    "eyebrow": "Your Expedition Leader",
-    "title": "Alexis “El Pirata”",
-    "opening": "Alexis knows both sides: the service of a luxury hotel and the water of the Sea of Cortez. He welcomes your guests the way your concierge would, and takes them to where the sea lions are.",
-    "image": "/assets/proposals/hotel-partners/alexis-hotel.webp",
-    "alt": "Alexis, Eagle Ray Expedition Leader, in a light blue jacket and scarf",
-    "languages": [
-      "Español",
-      "English",
-      "Français"
-    ],
-    "figures": [
-      {
-        "value": "1 200+",
-        "label": "guided dives"
-      },
-      {
-        "value": "360",
-        "label": "certified students"
-      },
-      {
-        "value": "60",
-        "label": "countries"
-      },
-      {
-        "value": "4",
-        "label": "luxury hotels: Mandarin Oriental, Ritz-Carlton, W Barcelona and Grand Hyatt Santiago de Chile"
-      }
-    ],
-    "groups": [
-      {
-        "title": "Hospitality",
-        "items": [
-          "Mandarin Oriental, Ritz-Carlton and W, Barcelona, 2014–2017: reception, banquets and sales, chef de rang, sommelier.",
-          "Grand Hyatt, Santiago, Chile, 2014: management training.",
-          "Eureka 89 (fine dining), Melbourne, 2018: sommelier and floor supervisor.",
-          "ESADE Business School, Barcelona: degree in hospitality management and Master in Commercial and Sales Management."
+        "name": "Sunset & Wine (3 hours)",
+        "cells": [
+          "$1,050 2 to 4 guests · $1,250 5 to 8 guests",
+          "$1,950 up to 8 guests",
+          "$2,450 up to 8 guests"
         ]
       },
       {
-        "title": "Diving",
-        "items": [
-          "PADI Open Water Scuba Instructor (OWSI).",
-          "Head / Senior Instructor, Sri Lanka, August 2025 – August 2026.",
-          "Head In-House Instructor, Palaka Dive Center, Siargao (Philippines).",
-          "Instructor at PADI 5-star centers, Cebu (Philippines), 2024.",
-          "Specialties: Nitrox, Deep, EFR, Night, Drift, Peak Performance Buoyancy, Digital Underwater Photography, AWARE Shark Conservation, AWARE Coral Reef Conservation, Dive Against Debris, Care for Children.",
-          "FFESSM levels 2 and 3 / CMAS 2 and 3 stars; RIFAP (diving first aid)."
+        "name": "Day at Espíritu Santo (8 hours)",
+        "cells": [
+          "$1,700 2 to 4 guests · $1,950 5 to 8 guests",
+          "$3,100 up to 8 guests",
+          "$4,000 up to 8 guests"
         ]
       },
       {
-        "title": "Sea",
-        "items": [
-          "Intensive Glénans level III course (Brittany).",
-          "Atlantic crossing: Canary Islands → Martinique; Martinique → Tobago Cays; Bordeaux → Montenegro.",
-          "Coastal boating licence.",
-          "Guadeloupe, 2020–2022: adventure outings in the Cousteau reserve for groups and corporate events; safety and rescue by zodiac."
+        "name": "Los Islotes Day (8 hours, with speedboat)",
+        "cells": [
+          "—",
+          "$4,000 up to 8 guests",
+          "$4,900 up to 8 guests"
         ]
       },
       {
-        "title": "At Eagle Ray",
-        "items": [
-          "Runs the Expedition Leaders' operations in La Paz."
+        "name": "One Night on the Island (2 days)",
+        "cells": [
+          "—",
+          "$4,500 up to 4 guests",
+          "$8,700 up to 6 guests"
+        ]
+      },
+      {
+        "name": "3-Day Expedition · all inclusive",
+        "cells": [
+          "—",
+          "$9,400 up to 4 guests",
+          "$14,400 up to 6 guests"
+        ]
+      },
+      {
+        "name": "4-Day Expedition · all inclusive",
+        "cells": [
+          "—",
+          "$12,600 up to 4 guests",
+          "$18,400 up to 6 guests"
         ]
       }
     ],
-    "photos": [
-      {
-        "image": "/assets/proposals/hotel-partners/alexis-buceo-superficie.webp",
-        "alt": "Alexis in full diving gear by the sea, making the OK sign"
-      },
-      {
-        "image": "/assets/proposals/hotel-partners/alexis-buceo-submarino.webp",
-        "alt": "Alexis underwater in diving gear, making the OK sign"
-      },
-      {
-        "image": "/assets/proposals/hotel-partners/alexis-velero-timon.webp",
-        "alt": "Alexis at the helm of a sailboat at sea"
-      }
-    ]
+    "note": "Price per boat for your group. Larger groups or 5 and 6 cabin boats: proposal within 24 hours."
   },
-  "safety": {
-    "title": "Your guest, in good hands",
-    "items": [
-      "Professional licensed captains.",
-      "PADI-certified diving instructors.",
-      "Safety briefing before every outing.",
-      "The captain decides the route and the departure according to wind and sea.",
-      "Life jackets for adults and children.",
-      "{onboardComms}",
-      "Private groups: only the guest's group on board."
-    ]
-  },
-  "onboard": {
-    "title": "A hotel's standard, at sea",
-    "text": "Alexis worked at Mandarin Oriental, Ritz-Carlton, W and Grand Hyatt. On board, the same care applies: a welcome at the marina, towels and cool water, lunch served in a bay of the island, and back in time for dinner at your hotel.",
-    "photos": [
-      {
-        "image": "/assets/img/boats/beneteau-sense-55-05.webp",
-        "alt": "A plate of fresh fruit on board"
-      },
-      {
-        "image": "/assets/img/boats/beneteau-sense-55-08.webp",
-        "alt": "A set table in the sailboat's saloon"
-      },
-      {
-        "image": "/assets/img/boats/fountaine-pajot-saona-47-06.webp",
-        "alt": "A table prepared on the catamaran's deck"
-      },
-      {
-        "image": "/assets/img/boats/olympia-02.webp",
-        "alt": "Towels and cushions on board the Olympia"
-      },
-      {
-        "image": "/assets/img/boats/olympia-05.webp",
-        "alt": "The Olympia's cockpit, ready for the guests"
-      }
-    ]
-  },
-  "testimonials": {
-    "title": "What guests say"
-  },
-  "itineraries": {
-    "title": "Itineraries",
-    "dayTitle": "A day at Espíritu Santo",
-    "daySteps": [
-      {
-        "when": "9:00 am",
-        "text": "Departure from the marina."
-      },
-      {
-        "when": "9:30 am",
-        "text": "Sailing to the island."
-      },
-      {
-        "when": "11:00 am",
-        "text": "Los Islotes and the sea lions."
-      },
-      {
-        "when": "12:30 pm",
-        "text": "Lunch at anchor in a bay of the island."
-      },
-      {
-        "when": "2:30 pm",
-        "text": "Snorkel or dive."
-      },
-      {
-        "when": "5:00 pm",
-        "text": "Back to the marina."
-      }
-    ],
-    "dayNote": "Approximate schedule. The itinerary adapts to wind and sea; the captain decides.",
-    "nightsTitle": "3 nights in the archipelago",
-    "nightsDays": [
-      {
-        "when": "Day 1",
-        "text": "Boarding at the La Paz marina. First swim and lunch on board. Heading to Espíritu Santo, first cove."
-      },
-      {
-        "when": "Day 2",
-        "text": "A swim before breakfast. Snorkel, paddle or exploring the coast. Another cove, or the boat stays where it is."
-      },
-      {
-        "when": "Day 3",
-        "text": "A long lunch at anchor. A last stretch in the water as the sun goes down."
-      },
-      {
-        "when": "Day 4",
-        "text": "Breakfast and a last swim. Back to the marina."
-      }
-    ],
-    "note": "Flexible itinerary depending on wind and sea; the captain decides."
-  },
-  "fleet": {
-    "title": "The fleet",
-    "items": [
-      {
-        "category": "S",
-        "name": "Beneteau Sense 55",
-        "cabins": "3 cabins",
-        "guests": "up to 6 guests on board overnight",
-        "image": "/assets/img/boats/beneteau-sense-55-03.webp",
-        "alt": "Beneteau Sense 55"
-      },
-      {
-        "category": "M",
-        "name": "Lagoon 450",
-        "cabins": "4 cabins",
-        "guests": "up to 8 guests on board overnight",
-        "image": "/assets/img/boats/lagoon-450-2018-02.webp",
-        "alt": "Lagoon 450"
-      },
-      {
-        "category": "L",
-        "name": "Fountaine Pajot Saona 47",
-        "cabins": "5 cabins",
-        "guests": "up to 8 guests on board overnight",
-        "image": "/assets/img/boats/fountaine-pajot-saona-47-01.webp",
-        "alt": "Fountaine Pajot Saona 47"
-      },
-      {
-        "category": "XL",
-        "name": "Lagoon 52",
-        "cabins": "6 cabins",
-        "guests": "up to 10 guests on board overnight",
-        "image": "/assets/img/boats/lagoon-52-01.webp",
-        "alt": "Lagoon 52"
-      }
-    ],
-    "note": "A network of selected catamarans and sailboats in La Paz. Exact model confirmed depending on availability."
-  },
-  "gallery": {
-    "title": "Espíritu Santo",
-    "photos": [
-      {
-        "image": "/assets/proposals/hotel-partners/espiritu-santo-aerea-playa.webp",
-        "alt": "White sand beach and turquoise water at Espíritu Santo, aerial view"
-      },
-      {
-        "image": "/assets/proposals/hotel-partners/bahia-caleta-aerea.webp",
-        "alt": "Cove and bay with reddish mountains, aerial view"
-      },
-      {
-        "image": "/assets/proposals/hotel-partners/balandra.webp",
-        "alt": "Turquoise bay and cliff"
-      },
-      {
-        "image": "/assets/proposals/hotel-partners/bahia-turquesa-aerea.webp",
-        "alt": "Turquoise bay surrounded by land, aerial view"
-      },
-      {
-        "image": "/assets/proposals/hotel-partners/costa-roca-roja.webp",
-        "alt": "Red rock coast and cove"
-      },
-      {
-        "image": "/assets/proposals/hotel-partners/cardones-mar.webp",
-        "alt": "Cardón cacti with the sea behind"
-      },
-      {
-        "image": "/assets/proposals/hotel-partners/lobos-marinos.webp",
-        "alt": "Sea lions resting"
-      },
-      {
-        "image": "/assets/proposals/hotel-partners/espiritu-santo-agua-turquesa.webp",
-        "alt": "Turquoise water and coast of Espíritu Santo"
-      },
-      {
-        "image": "/assets/proposals/hotel-partners/espiritu-santo-isla-aerea.webp",
-        "alt": "Island and cove of Espíritu Santo, aerial view"
-      },
-      {
-        "image": "/assets/proposals/hotel-partners/atardecer-kayaks.webp",
-        "alt": "Sunset on the beach with kayaks"
-      },
-      {
-        "image": "/assets/proposals/hotel-partners/catamaran-fondeado-aerea.webp",
-        "alt": "Catamaran at anchor, seen from above"
-      },
-      {
-        "image": "/assets/proposals/hotel-partners/cardones-ladera.webp",
-        "alt": "Hillside with cardón cacti"
-      }
-    ]
-  },
-  "experiences": {
-    "title": "Experiences",
-    "items": [
-      {
-        "title": "Private day at Espíritu Santo and Los Islotes",
-        "text": "A private boat, the island and the sea lions.",
-        "image": "/assets/proposals/hotel-partners/lobos-marinos.webp",
-        "alt": "Sea lion colony resting"
-      },
-      {
-        "title": "Diving with an instructor",
-        "text": "Billed separately, depending on level and weather.",
-        "image": "/assets/proposals/hotel-partners/alexis-buceo-submarino.webp",
-        "alt": "Diver underwater making the OK sign"
-      },
-      {
-        "title": "Snorkel and freediving",
-        "text": "Introduction to freediving included.",
-        "image": "/assets/proposals/hotel-partners/snorkel.webp",
-        "alt": "Two people snorkeling"
-      },
-      {
-        "title": "Kayak and paddle",
-        "text": "From the boat, in the coves.",
-        "image": "/assets/proposals/hotel-partners/kayak-atardecer.webp",
-        "alt": "Two people in a kayak at sunset"
-      },
-      {
-        "title": "Kite",
-        "text": "From December to February, depending on the wind.",
-        "image": "/assets/proposals/hotel-partners/kite.webp",
-        "alt": "Kitesurfer in the air at dusk"
-      },
-      {
-        "title": "Expeditions of 2 to 7 nights",
-        "text": "Sleeping aboard, at anchor in the island's coves.",
-        "image": "/assets/proposals/hotel-partners/catamaran-fondeado-aerea.webp",
-        "alt": "Catamaran at anchor in turquoise water, seen from above"
-      }
-    ],
-    "note": "Activities depend on season, weather and each guest's level. We confirm the details before departure."
-  },
-  "how": {
-    "title": "How it works",
+  "booking": {
+    "title": "How to book",
     "steps": [
-      "The guest asks for something at sea.",
-      "The concierge writes to us on WhatsApp with the hotel code.",
-      "We confirm availability and send the payment link.",
-      "The guest sails. Commissions are paid every month."
+      "Message us on WhatsApp with the date, the experience and the number of guests.",
+      "We confirm the boat and send you a secure payment link.",
+      "The guest receives the meeting point at the marina and the contact of their Expedition Leader."
     ],
-    "brandTitle": "An experience with your hotel's name",
-    "brandText": "We can present the outing as “Private Day [Your hotel] × Eagle Ray”: your brand and ours, together, in the material for your guests. We define it together.",
-    "brandExample": "Private Day Baja Club × Eagle Ray"
+    "conditionsTitle": "Terms",
+    "conditions": [
+      "Final price per boat, no extra charges. Same price all year.",
+      "100% payment when booking, by secure link or charged to the room. Expeditions: 40% when booking and the balance 30 days before, by bank transfer.",
+      "Free cancellation up to 72 hours before (expeditions: 30 days). Weather: rescheduling or a full refund.",
+      "Route depends on the wind; the captain decides."
+    ],
+    "button": "Book on WhatsApp"
   },
-  "invitation": {
-    "text": "We invite you to sail with us at sunset, so you can see the experience before recommending it. Write to Alexis to reserve your place."
+  "partnerTerms": {
+    "title": "For the hotel",
+    "items": [
+      "Commission on the published price: 10% on Sunset, Day and Los Islotes; 15% on One Night and expeditions.",
+      "Payment: the guest pays by secure link, or it is charged to the room and the hotel pays us the net amount.",
+      "Statement and commission transfer before the 5th of each month.",
+      "Your hotel code goes in the link (?ref=...) so we can identify your bookings."
+    ]
   },
-  "contact": {
-    "title": "Contact",
-    "alexisLabel": "Write to Alexis",
-    "alexisMessage": "Hello Alexis, I am [name] from the hotel [hotel]. I am interested in the partnership with Eagle Ray.",
-    "qr": "/assets/proposals/hotel-partners/qr-hoteles-la-paz.svg",
-    "qrAlt": "QR code for this page",
-    "qrCaption": "Scan the code to keep this page on your phone."
+  "footer": {
+    "text": "Eagle Ray Expeditions · eaglerayexpeditions.com · Boat model subject to availability; equivalent boat of the same category. Rates valid until {validUntil}.",
+    "refLabel": "Hotel code: {code}"
   }
 }

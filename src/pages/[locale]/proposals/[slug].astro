@@ -41,17 +41,17 @@ if (proposal.topBar?.label && !proposal.partner?.noDirectContact) {
   const number = String(settings.data.siteSettings.contact?.whatsapp ?? "").replace(/\D/g, "");
   if (number) topBar = { label: proposal.topBar.label, href: `https://wa.me/${number}${proposal.topBar.message ? `?text=${encodeURIComponent(proposal.topBar.message)}` : ""}` };
 }
-// The hotel page replaces the site menu with the logo and one WhatsApp button (Alexis).
+// The hotel page replaces the site menu with the logo and one WhatsApp button.
 let hotelTopBar: { label: string; href: string } | undefined;
-if (hotel?.nav?.topWhatsappLabel) {
+if (hotel?.topBar?.whatsappLabel) {
   const settings = await loadSiteSettings();
   const number = String(settings.data.siteSettings.contact?.whatsapp ?? "").replace(/\D/g, "");
-  if (number) hotelTopBar = { label: hotel.nav.topWhatsappLabel, href: `https://wa.me/${number}${hotel.contact?.alexisMessage ? `?text=${encodeURIComponent(hotel.contact.alexisMessage)}` : ""}` };
+  if (number) hotelTopBar = { label: hotel.topBar.whatsappLabel, href: `https://wa.me/${number}${hotel.topBar.whatsappMessage ? `?text=${encodeURIComponent(hotel.topBar.whatsappMessage)}` : ""}` };
 }
 ---
 
 {hotel ? (
-  <BaseLayout title={`${hotel.title} | Eagle Ray Expeditions`} ogImage={hotel.hero?.image ?? undefined} locale={locale} path={`proposals/${slug}/`} transparentNav={true} noindex={true} hideWhatsApp={true} topBar={hotelTopBar}>
+  <BaseLayout title={`${hotel.title} | Eagle Ray Expeditions`} ogImage={hotel.cover?.image ?? undefined} locale={locale} path={`proposals/${slug}/`} transparentNav={true} noindex={true} hideWhatsApp={true} topBar={hotelTopBar}>
     <main id="main">
       <TinaIsland name="hotelPartner" wrapper={{ tag: "div" }} params={{ locale, slug }}>
         <HotelPartnerView page={hotel} locale={locale} slug={slug} />

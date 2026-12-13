@@ -1,23 +1,16 @@
 ---
 /**
- * The hotel partner page ("Eagle Ray × Hoteles de La Paz"), built to be shown
- * by Alexis on an iPad at a concierge desk or with a General Manager.
+ * The hotel price page ("Su barco privado en el mar de Cortés"), shown by Alexis
+ * on an iPad in a hotel lobby and opened by concierges from WhatsApp on a phone.
  * Collection: tina/collections/hotelPartner.ts. Shown at the private proposal
  * URLs, in Spanish and in English (same slug).
  *
- * Made for touch: big tap targets, a sticky bar of anchors, a floating video
- * button, a language switch, photo galleries that swipe. Reading works without
- * JavaScript; only the floating button needs it (to start the video).
- *
- * The facts that repeat across the page (hours, policies, what is included…)
- * live once in the `datos` block of the content file. A block that needs a
- * fact that is empty is not shown.
- *
- * The video goes through ConsentEmbed (the visitor allows embedded content once).
+ * Every price and text comes from the content file. The "For the hotel" section
+ * (commissions) shows only when `showPartnerTerms` is on. When the link carries
+ * ?ref=CODE, every WhatsApp button adds the hotel code to its message (plain JS
+ * below: no cookies, no server).
  */
 import { tinaField } from "@tinacms/astro/tina-field";
-import Button from "./ui/Button.astro";
-import ConsentEmbed from "./ConsentEmbed.astro";
 import { loadSiteSettings } from "../lib/content";
 
 interface Props {
@@ -27,537 +20,292 @@ interface Props {
 }
 
 const { page, locale, slug } = Astro.props;
-const { nav, hero, video, points, datos, hotels, card, dayTrips, alexis, safety, onboard, itineraries, fleet, gallery, experiences, how, invitation, contact } = page;
+const { cover, mainSection, nightsSection, includedSection, modulesSection, seaPeople, fullTable, booking, partnerTerms, footer } = page;
 
-// One switch to remove the sunset-sail invitation later (section 15).
-const SHOW_INVITATION = true;
-
-const list = (value: unknown) => ((value ?? []) as any[]).filter(Boolean).filter((v) => (typeof v === "string" ? v.trim() !== "" : true));
+const list = (value: unknown) => ((value ?? []) as any[]).filter(Boolean);
 const has = (value?: string | null) => !!String(value ?? "").trim();
-const dev = import.meta.env.DEV;
+const usd = (n: number) => `$${Number(n).toLocaleString("en-US")}`;
 
 const settings = (await loadSiteSettings()).data.siteSettings;
 const number = String(settings.contact?.whatsapp ?? "").replace(/\D/g, "");
-const email = settings.contact?.email ?? "";
-const alexisHref = number ? `https://wa.me/${number}${contact?.alexisMessage ? `?text=${encodeURIComponent(contact.alexisMessage)}` : ""}` : undefined;
-
-/** Puts a fact from `datos` into a text. A ", {fact}" tail disappears when the fact is empty. */
-const facts: Record<string, string> = {
-  responseHours: datos?.responseHours ?? "",
-  leadTime: datos?.leadTime ?? "",
-  hotelCode: datos?.hotelCodeExample ?? "",
-  onboardComms: datos?.onboardComms ?? "",
-};
-const fill = (text?: string | null) =>
-  String(text ?? "")
-    .replace(/,\s*\{(\w+)\}/g, (_m, k) => (has(facts[k]) ? `, ${facts[k]}` : ""))
-    .replace(/\{(\w+)\}/g, (_m, k) => facts[k] ?? "")
-    .trim();
-const usesEmptyFact = (text?: string | null) => [...String(text ?? "").matchAll(/\{(\w+)\}/g)].some(([, k]) => !has(facts[k]) && k !== "responseHours");
-
-const videoId = (() => {
-  const raw = String(video?.url ?? "").trim();
-  try {
-    const u = new URL(raw);
-    const id = u.hostname.includes("youtu.be") ? u.pathname.slice(1) : u.searchParams.get("v") ?? "";
-    return /^[\w-]{6,}$/.test(id) ? id : "";
-  } catch {
-    return "";
-  }
-})();
-const videoSrc = videoId ? `https://www.youtube-nocookie.com/embed/${videoId}?enablejsapi=1&playsinline=1&rel=0` : "";
+const wa = (message?: string | null) => (number ? `https://wa.me/${number}${has(message) ? `?text=${encodeURIComponent(message as string)}` : ""}` : undefined);
+const generalHref = wa(page.topBar?.whatsappMessage);
+const nightsHref = wa(nightsSection?.message);
 
 const langSwitch = [
   { code: "es", label: "ES", href: `/es/proposals/${slug}/` },
   { code: "en", label: "EN", href: `/en/proposals/${slug}/` },
 ];
 
-const tiers = list(dayTrips?.tiers);
-const testimonials = list(datos?.testimonials).filter((t: any) => has(t.quote));
-const onboardPhotos = list(onboard?.photos);
-const safetyLines = list(safety?.items).filter((t: string) => !usesEmptyFact(t)).map((t: string) => fill(t)).filter(has);
-
-// Facts that are still empty: shown only while building locally, never in the published page.
-const emptyFacts = dev
-  ? Object.entries(datos ?? {}).filter(([k, v]) => k !== "__typename" && (Array.isArray(v) ? list(v).length === 0 : !has(v as string))).map(([k]) => k)
-  : [];
-
 const gutter = "px-pad lg:pl-[calc(var(--spacing-pad)+var(--rail))]";
 const section = `scroll-mt-20 ${gutter} py-section`;
 const box = "mx-auto max-w-site";
-const h2 = "text-[clamp(1.9rem,4.6vw,3.2rem)] leading-[1.08] font-semibold tracking-[-.02em]";
+const h2 = "text-[clamp(1.9rem,4.2vw,3rem)] leading-[1.08] font-semibold tracking-[-.02em]";
 const small = "font-mono text-[.7rem] tracking-[.14em] uppercase";
-const card2 = "rounded-lg border border-ink/14 bg-white";
-const swipe = "flex snap-x snap-mandatory gap-4 overflow-x-auto pb-4 [scrollbar-width:thin]";
+const card = "rounded-lg border border-ink/14 bg-white";
+const btn = "inline-flex min-h-14 items-center justify-center rounded px-8 text-[1.05rem] font-semibold transition focus-visible:outline-2 focus-visible:outline-offset-4";
+const footerText = String(footer?.text ?? "").replace("{validUntil}", page.validUntil ?? "");
 ---
 
-{
-  nav?.items && (
-    <>
-      {dev && emptyFacts.length > 0 && (
-        <p class="fixed bottom-0 left-0 z-50 max-w-[60ch] rounded-tr bg-ink/90 px-3 py-1.5 text-[.7rem] text-white/80">Datos vacíos (bloques ocultos): {emptyFacts.join(", ")}</p>
+<div id="hp-root" data-ref-label={footer?.refLabel ?? ""}>
+  {/* 1. Cover */}
+  <section class="relative flex min-h-[70svh] items-end overflow-hidden bg-ink text-white" data-tina-field={tinaField(page, "cover")}>
+    {cover?.image && <img src={cover.image} alt={cover.alt ?? ""} class="absolute inset-0 size-full object-cover" fetchpriority="high" decoding="async" data-tina-field={tinaField(cover, "image")} />}
+    <div class="absolute inset-0 bg-gradient-to-t from-ink/85 via-ink/30 to-ink/25"></div>
+    <nav class="absolute top-28 right-pad z-10 flex overflow-hidden rounded border border-white/60 bg-ink/40 backdrop-blur" aria-label="Idioma / Language">
+      {langSwitch.map((l) => (
+        <a href={l.href} hreflang={l.code} lang={l.code} aria-current={l.code === locale ? "page" : undefined} class:list={["flex min-h-12 min-w-14 items-center justify-center px-5 text-[1rem] font-semibold", l.code === locale ? "bg-white text-ink" : "text-white"]}>{l.label}</a>
+      ))}
+    </nav>
+    <div class={`${box} relative w-full pb-hero-b ${gutter}`}>
+      <h1 class="max-w-[20ch] text-[clamp(2.3rem,6.4vw,4.6rem)] leading-[1.04] font-semibold tracking-[-.025em]" data-tina-field={tinaField(cover, "title")}>{cover?.title}</h1>
+      {cover?.subtitle && <p class="mt-7 max-w-[48ch] text-[clamp(1.1rem,2.1vw,1.4rem)] leading-[1.55] text-white/90" data-tina-field={tinaField(cover, "subtitle")}>{cover.subtitle}</p>}
+      {list(cover?.badges).length > 0 && (
+        <ul class="mt-8 flex flex-wrap gap-3" data-tina-field={tinaField(cover, "badges")}>
+          {list(cover.badges).map((b: string) => <li class="rounded-full border border-white/50 bg-ink/35 px-5 py-2.5 text-[1rem] font-semibold backdrop-blur">{b}</li>)}
+        </ul>
       )}
-
-      <section class="relative flex min-h-[72svh] items-end overflow-hidden bg-ink text-white" data-tina-field={tinaField(page, "hero")}>
-        {hero?.image && <img src={hero.image} alt={hero.alt ?? ""} class="absolute inset-0 size-full object-cover" fetchpriority="high" decoding="async" data-tina-field={tinaField(hero, "image")} />}
-        <div class="absolute inset-0 bg-gradient-to-t from-ink/85 via-ink/30 to-ink/25"></div>
-        <nav class="absolute top-28 right-pad z-10 flex overflow-hidden rounded border border-white/60 bg-ink/40 backdrop-blur" aria-label="Idioma / Language">
-          {langSwitch.map((l) => (
-            <a href={l.href} hreflang={l.code} lang={l.code} aria-current={l.code === locale ? "page" : undefined} class:list={["flex min-h-12 min-w-14 items-center justify-center px-5 text-[1rem] font-semibold", l.code === locale ? "bg-white text-ink" : "text-white"]}>{l.label}</a>
-          ))}
-        </nav>
-        <div class={`${box} relative w-full pb-hero-b ${gutter}`}>
-          <h1 class="max-w-[18ch] text-[clamp(2.4rem,7vw,5rem)] leading-[1.02] font-semibold tracking-[-.025em]" data-tina-field={tinaField(hero, "title")}>{hero?.title}</h1>
-          {hero?.subtitle && <p class="mt-8 max-w-[44ch] text-[clamp(1.1rem,2.2vw,1.4rem)] leading-[1.55] text-white/90" data-tina-field={tinaField(hero, "subtitle")}>{hero.subtitle}</p>}
-          {videoSrc && hero?.button && (
-            <div class="mt-10" data-tina-field={tinaField(hero, "button")}>
-              <button type="button" data-video-play class="inline-flex min-h-14 cursor-pointer items-center rounded bg-white px-8 text-[1.05rem] font-semibold text-ink transition hover:bg-surface focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">{hero.button}</button>
-            </div>
-          )}
+      {generalHref && cover?.button && (
+        <div class="mt-9" data-tina-field={tinaField(cover, "button")}>
+          <a href={generalHref} class={`${btn} bg-white text-ink hover:bg-surface focus-visible:outline-white`}>{cover.button}</a>
         </div>
-      </section>
-
-      <div class="sticky top-0 [.promo_&]:top-9 z-30 border-b border-white/15 bg-ink text-white">
-        <div class={`flex items-center gap-2 ${gutter}`}>
-          <div class="flex min-w-0 flex-1 gap-1 overflow-x-auto py-2 [scrollbar-width:none]" role="group" aria-label="Menu" tabindex="0" data-tina-field={tinaField(nav, "items")}>
-            {list(nav.items).map((item) => (
-              <a href={`#${item.target}`} class="flex min-h-12 shrink-0 items-center rounded px-4 text-[1rem] font-semibold whitespace-nowrap text-white/90 hover:bg-white/10 focus-visible:outline-2 focus-visible:outline-white" data-tina-field={tinaField(item, "label")}>{item.label}</a>
-            ))}
-          </div>
-          <nav class="flex shrink-0 overflow-hidden rounded border border-white/60" aria-label="Idioma / Language">
-            {langSwitch.map((l) => (
-              <a href={l.href} hreflang={l.code} lang={l.code} aria-current={l.code === locale ? "page" : undefined} class:list={["flex min-h-11 min-w-12 items-center justify-center px-4 text-[1rem] font-semibold", l.code === locale ? "bg-white text-ink" : "text-white"]}>{l.label}</a>
-            ))}
-          </nav>
-        </div>
-      </div>
-
-      {videoSrc && (
-        <button type="button" data-video-play class="fixed right-5 bottom-5 z-40 flex min-h-14 cursor-pointer items-center rounded-full bg-ink px-7 text-[1rem] font-semibold text-white shadow-lg ring-1 ring-white/40 transition hover:bg-ink-hover focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ink" data-tina-field={tinaField(nav, "videoButton")}>{nav.videoButton}</button>
       )}
+    </div>
+  </section>
 
-      {/* Presentation mode + Eagle Ray in 4 points */}
-      <section class={`${gutter} bg-surface py-12`}>
-        <div class={box}>
-          <div class="grid gap-4 sm:grid-cols-2">
-            {hero?.conciergeButton && <span data-tina-field={tinaField(hero, "conciergeButton")}><Button href="#ficha" variant="primary" context="default" wide>{hero.conciergeButton}</Button></span>}
-            {hero?.directionButton && <span data-tina-field={tinaField(hero, "directionButton")}><Button href="#hoteles" variant="primary" context="default" wide>{hero.directionButton}</Button></span>}
-          </div>
-          {list(points?.items).length > 0 && (
-            <div id="eagle-ray" class="mt-10 grid gap-x-8 gap-y-6 sm:grid-cols-2 lg:grid-cols-4" data-tina-field={tinaField(page, "points")}>
-              {list(points.items).map((p) => (
-                <div class="border-t border-ink/20 pt-4" data-tina-field={tinaField(p)}>
-                  <h3 class="text-[1.05rem] font-semibold" data-tina-field={tinaField(p, "title")}>{p.title}</h3>
-                  <p class="mt-2 text-[1rem] leading-[1.55] text-ink/80" data-tina-field={tinaField(p, "text")}>{p.text}</p>
+  {/* 2. The two experiences */}
+  {list(page.main).length > 0 && (
+    <section id="experiencias" class={`${section} bg-surface`}>
+      <div class={box}>
+        {mainSection?.title && <h2 class={h2} data-tina-field={tinaField(mainSection, "title")}>{mainSection.title}</h2>}
+        <div class="mt-10 grid gap-6 lg:grid-cols-2" data-tina-field={tinaField(page, "main")}>
+          {list(page.main).map((m) => (
+            <article class="overflow-hidden rounded-lg border-2 border-ink bg-white" data-tina-field={tinaField(m)}>
+              {m.image && <img src={m.image} alt={m.alt ?? ""} loading="lazy" decoding="async" class="aspect-[16/8] w-full object-cover" data-tina-field={tinaField(m, "image")} />}
+              <div class="p-6 md:p-8">
+                <div class="flex flex-wrap items-baseline justify-between gap-x-4">
+                  <h3 class="text-[1.7rem] leading-tight font-semibold" data-tina-field={tinaField(m, "name")}>{m.name}</h3>
+                  <p class={`${small} text-ink/64`} data-tina-field={tinaField(m, "duration")}>{m.duration}</p>
                 </div>
-              ))}
-            </div>
-          )}
-        </div>
-      </section>
-
-      {/* 2. Video */}
-      {videoSrc && (
-        <section id="video" class={`${section} bg-ink text-white`} data-tina-field={tinaField(page, "video")}>
-          <div class={box}>
-            {video.title && <h2 class={h2} data-tina-field={tinaField(video, "title")}>{video.title}</h2>}
-            <div class="mt-10 aspect-video w-full overflow-hidden rounded-lg bg-white/10">
-              <ConsentEmbed src={videoSrc} provider="YouTube" title={video.videoTitle || video.title || "Video"} class="size-full border-0 text-ink" iframeId="hp-video-frame" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowFullscreen />
-            </div>
-          </div>
-        </section>
-      )}
-
-      {/* 3. What the hotel gains */}
-      {hotels && (
-        <section id="hoteles" class={`${section} bg-white`} data-tina-field={tinaField(page, "hotels")}>
-          <div class={box}>
-            {hotels.title && <h2 class={h2} data-tina-field={tinaField(hotels, "title")}>{hotels.title}</h2>}
-            <div class="mt-12 grid gap-5 md:grid-cols-3" data-tina-field={tinaField(hotels, "columns")}>
-              {list(hotels.columns).map((c) => (
-                <article class="rounded-lg bg-ink p-8 text-white" data-tina-field={tinaField(c)}>
-                  <h3 class={`${small} text-white/70`} data-tina-field={tinaField(c, "title")}>{c.title}</h3>
-                  <p class="mt-5 text-[1.1rem] leading-[1.65]" data-tina-field={tinaField(c, "text")}>{fill(c.text)}</p>
-                </article>
-              ))}
-            </div>
-            {hotels.finalLine && <p class="mt-10 max-w-[64ch] text-[1.1rem] leading-[1.7] text-ink/90" data-tina-field={tinaField(hotels, "finalLine")}>{hotels.finalLine}</p>}
-          </div>
-        </section>
-      )}
-
-      {/* 4. Concierge quick card */}
-      {card && tiers.length > 0 && (
-        <section id="ficha" class={`${section} bg-surface`} data-tina-field={tinaField(page, "card")}>
-          <div class={`${box} max-w-[68rem]`}>
-            <div class="rounded-lg border-2 border-ink bg-white p-6 md:p-8">
-              {card.title && <h2 class="text-[clamp(1.6rem,3vw,2.1rem)] leading-tight font-semibold tracking-[-.01em]" data-tina-field={tinaField(card, "title")}>{card.title}</h2>}
-              <div class="mt-5 grid gap-x-10 gap-y-5 lg:grid-cols-[minmax(0,.9fr)_minmax(0,1.1fr)]">
-                <div>
-                  <ul class="divide-y divide-ink/14 border-y border-ink/14" data-tina-field={tinaField(page, "dayTrips")}>
-                    {tiers.map((t) => (
-                      <li class="flex items-baseline justify-between gap-4 py-3">
-                        <span class="text-[1rem] leading-snug"><span class="font-semibold">{t.tier}</span> · {t.boat}<span class="block text-ink/75">{t.guests}</span></span>
-                        <span class="shrink-0 text-[1.2rem] font-semibold">{t.price}</span>
-                      </li>
-                    ))}
-                  </ul>
-                  {card.priceNote && <p class="mt-2 text-[1rem] text-ink/80" data-tina-field={tinaField(card, "priceNote")}>{card.priceNote}</p>}
-                  {has(datos?.hotelCodeExample) && card.codeText && (
-                    <p class="mt-4 rounded bg-surface p-3 text-[1rem] leading-snug" data-tina-field={tinaField(card, "codeText")}><span class="font-semibold">{card.codeLabel}</span> {fill(card.codeText)}</p>
+                <p class="mt-3 text-[1.05rem] leading-[1.6] text-ink/85" data-tina-field={tinaField(m, "description")}>{m.description}</p>
+                <div class="mt-6 grid gap-4 sm:grid-cols-2">
+                  {m.classic && (
+                    <div class="rounded-lg bg-surface p-5" data-tina-field={tinaField(m, "classic")}>
+                      {m.classic.image && <img src={m.classic.image} alt={m.classic.alt ?? ""} loading="lazy" decoding="async" class="mb-4 aspect-[16/10] w-full rounded object-cover" />}
+                      <p class={`${small} text-ink/64`}>{m.classic.range}</p>
+                      <ul class="mt-3 space-y-3">
+                        {list(m.classic.prices).map((p) => (
+                          <li>
+                            <p class="text-[1.9rem] leading-none font-semibold tracking-[-.02em]">{usd(p.price)} <span class="text-[1rem] font-normal tracking-normal text-ink/80">{mainSection?.perBoatLabel}</span></p>
+                            <p class="mt-1 text-[1rem] text-ink/80">{p.guests}</p>
+                          </li>
+                        ))}
+                      </ul>
+                      {m.classic.perPerson && has(mainSection?.perPersonLabel) && <p class="mt-3 text-[.9rem] text-ink/70">{mainSection.perPersonLabel.replace("{price}", usd(m.classic.perPerson))}</p>}
+                    </div>
+                  )}
+                  {m.eagleRay && (
+                    <div class="rounded-lg bg-surface p-5" data-tina-field={tinaField(m, "eagleRay")}>
+                      {m.eagleRay.image && <img src={m.eagleRay.image} alt={m.eagleRay.alt ?? ""} loading="lazy" decoding="async" class="mb-4 aspect-[16/10] w-full rounded object-cover" />}
+                      <p class={`${small} text-ink/64`}>{m.eagleRay.range}</p>
+                      <p class="mt-3 text-[1.9rem] leading-none font-semibold tracking-[-.02em]">{usd(m.eagleRay.price)} <span class="text-[1rem] font-normal tracking-normal text-ink/80">{mainSection?.perBoatLabel}</span></p>
+                      <p class="mt-1 text-[1rem] text-ink/80">{m.eagleRay.guests}</p>
+                      {m.eagleRay.perPerson && has(mainSection?.perPersonLabel) && <p class="mt-3 text-[.9rem] text-ink/70">{mainSection.perPersonLabel.replace("{price}", usd(m.eagleRay.perPerson))}</p>}
+                    </div>
                   )}
                 </div>
-                <dl class="space-y-3 text-[1rem] leading-snug">
-                  {has(datos?.daySchedule) && <div><dt class="font-semibold" data-tina-field={tinaField(card, "scheduleLabel")}>{card.scheduleLabel}</dt><dd class="text-ink/85" data-tina-field={tinaField(datos, "daySchedule")}>{datos.daySchedule}</dd></div>}
-                  {has(datos?.departure) && <div><dt class="font-semibold" data-tina-field={tinaField(card, "departureLabel")}>{card.departureLabel}</dt><dd class="text-ink/85" data-tina-field={tinaField(datos, "departure")}>{datos.departure}</dd></div>}
-                  {has(datos?.leadTime) && card.bookingText && <div><dt class="font-semibold" data-tina-field={tinaField(card, "bookingLabel")}>{card.bookingLabel}</dt><dd class="text-ink/85" data-tina-field={tinaField(card, "bookingText")}>{fill(card.bookingText)}</dd></div>}
-                  {card.responseText && <div><dt class="font-semibold" data-tina-field={tinaField(card, "responseLabel")}>{card.responseLabel}</dt><dd class="text-ink/85" data-tina-field={tinaField(card, "responseText")}>{fill(card.responseText)}</dd></div>}
-                  {has(datos?.payment) && <div><dt class="font-semibold" data-tina-field={tinaField(card, "paymentLabel")}>{card.paymentLabel}</dt><dd class="text-ink/85" data-tina-field={tinaField(datos, "payment")}>{datos.payment}</dd></div>}
-                  {has(datos?.weatherPolicy) && <div><dt class="font-semibold" data-tina-field={tinaField(card, "weatherLabel")}>{card.weatherLabel}</dt><dd class="text-ink/85" data-tina-field={tinaField(datos, "weatherPolicy")}>{datos.weatherPolicy}</dd></div>}
-                </dl>
               </div>
-              {card.qr && (
-                <div class="mt-5 flex items-center gap-5 border-t border-ink/14 pt-4">
-                  <img src={card.qr} alt={card.qrAlt ?? ""} loading="lazy" class="size-24 shrink-0 rounded border border-ink/14 bg-white p-1" data-tina-field={tinaField(card, "qr")} />
-                  {card.qrCaption && <p class="text-[1rem] leading-snug text-ink/85" data-tina-field={tinaField(card, "qrCaption")}>{card.qrCaption}</p>}
-                </div>
-              )}
-            </div>
-          </div>
-        </section>
-      )}
-
-      {/* 5. Private Day Trips */}
-      {tiers.length > 0 && (
-        <section id="day-trips" class={`${section} bg-ink text-white`} data-tina-field={tinaField(page, "dayTrips")}>
-          <div class={box}>
-            {dayTrips.title && <h2 class={h2} data-tina-field={tinaField(dayTrips, "title")}>{dayTrips.title}</h2>}
-            {dayTrips.intro && <p class="mt-6 max-w-[56ch] text-[1.1rem] leading-[1.7] text-white/80" data-tina-field={tinaField(dayTrips, "intro")}>{dayTrips.intro}</p>}
-            <div class="mt-12 grid gap-5 md:grid-cols-3" data-tina-field={tinaField(dayTrips, "tiers")}>
-              {tiers.map((t) => (
-                <article class="overflow-hidden rounded-lg bg-white text-ink" data-tina-field={tinaField(t)}>
-                  {t.image && <img src={t.image} alt={t.alt ?? ""} loading="lazy" decoding="async" class="aspect-[4/3] w-full object-cover" data-tina-field={tinaField(t, "image")} />}
-                  <div class="p-7">
-                    <p class={`${small} text-ink/64`} data-tina-field={tinaField(t, "tier")}>{t.tier}</p>
-                    <h3 class="mt-3 text-[1.5rem] leading-tight font-semibold" data-tina-field={tinaField(t, "boat")}>{t.boat}</h3>
-                    {t.type && <p class="mt-1 text-[1rem] text-ink/70" data-tina-field={tinaField(t, "type")}>{t.type}</p>}
-                    <p class="mt-5 text-[1.05rem] text-ink/86" data-tina-field={tinaField(t, "guests")}>{t.guests}</p>
-                    <p class="mt-2 text-[2rem] leading-none font-semibold tracking-[-.02em]" data-tina-field={tinaField(t, "price")}>{t.price}</p>
-                  </div>
-                </article>
-              ))}
-            </div>
-            {dayTrips.priceNote && <p class="mt-8 text-[1.1rem] font-semibold" data-tina-field={tinaField(dayTrips, "priceNote")}>{dayTrips.priceNote}</p>}
-            {dayTrips.coupleLine && <p class="mt-3 text-[1.1rem] text-white/90" data-tina-field={tinaField(dayTrips, "coupleLine")}>{dayTrips.coupleLine}</p>}
-            {(list(datos?.included).length > 0 || list(datos?.notIncluded).length > 0) && (
-              <div class="mt-12 grid gap-10 md:grid-cols-2">
-                {list(datos.included).length > 0 && (
-                  <div>
-                    {dayTrips.includedTitle && <h3 class={`${small} border-t border-white/25 pt-5 pb-5 text-white/70`} data-tina-field={tinaField(dayTrips, "includedTitle")}>{dayTrips.includedTitle}</h3>}
-                    <ul class="space-y-3 text-[1.05rem] leading-[1.55] text-white/92" data-tina-field={tinaField(datos, "included")}>
-                      {list(datos.included).map((i) => <li class="flex gap-3"><span class="text-white/45" aria-hidden="true">·</span><span>{i}</span></li>)}
-                    </ul>
-                  </div>
-                )}
-                {list(datos.notIncluded).length > 0 && (
-                  <div>
-                    {dayTrips.notIncludedTitle && <h3 class={`${small} border-t border-white/25 pt-5 pb-5 text-white/70`} data-tina-field={tinaField(dayTrips, "notIncludedTitle")}>{dayTrips.notIncludedTitle}</h3>}
-                    <ul class="space-y-3 text-[1.05rem] leading-[1.55] text-white/80" data-tina-field={tinaField(datos, "notIncluded")}>
-                      {list(datos.notIncluded).map((i) => <li class="flex gap-3"><span class="text-white/45" aria-hidden="true">·</span><span>{i}</span></li>)}
-                    </ul>
-                  </div>
-                )}
-              </div>
-            )}
-            <div class="mt-12 grid gap-10 md:grid-cols-3">
-              {has(datos?.whatToBring) && (
-                <div>
-                  <h3 class={`${small} border-t border-white/25 pt-5 pb-4 text-white/70`} data-tina-field={tinaField(dayTrips, "bringTitle")}>{dayTrips.bringTitle}</h3>
-                  <p class="text-[1.05rem] leading-[1.6] text-white/92" data-tina-field={tinaField(datos, "whatToBring")}>{datos.whatToBring}</p>
-                </div>
-              )}
-              {has(datos?.children) && (
-                <div>
-                  <h3 class={`${small} border-t border-white/25 pt-5 pb-4 text-white/70`} data-tina-field={tinaField(dayTrips, "childrenTitle")}>{dayTrips.childrenTitle}</h3>
-                  <p class="text-[1.05rem] leading-[1.6] text-white/92" data-tina-field={tinaField(datos, "children")}>{datos.children}</p>
-                </div>
-              )}
-              {(has(datos?.weatherPolicy) || has(datos?.cancellationPolicy)) && (
-                <div>
-                  <h3 class={`${small} border-t border-white/25 pt-5 pb-4 text-white/70`} data-tina-field={tinaField(dayTrips, "cancellationTitle")}>{dayTrips.cancellationTitle}</h3>
-                  <div class="space-y-3 text-[1.05rem] leading-[1.6] text-white/92">
-                    {has(datos?.weatherPolicy) && <p data-tina-field={tinaField(datos, "weatherPolicy")}>{datos.weatherPolicy}</p>}
-                    {has(datos?.cancellationPolicy) && <p data-tina-field={tinaField(datos, "cancellationPolicy")}>{datos.cancellationPolicy}</p>}
-                  </div>
-                </div>
-              )}
-            </div>
-            {dayTrips.equivalentNote && <p class="mt-10 max-w-[64ch] text-[1rem] leading-[1.7] text-white/75" data-tina-field={tinaField(dayTrips, "equivalentNote")}>{dayTrips.equivalentNote}</p>}
-          </div>
-        </section>
-      )}
-
-      {/* 6. Alexis */}
-      {alexis && (
-        <section id="alexis" class={`${section} bg-white`} data-tina-field={tinaField(page, "alexis")}>
-          <div class={box}>
-            <div class="grid items-start gap-12 lg:grid-cols-[minmax(0,.8fr)_minmax(0,1.2fr)] lg:gap-20">
-              {alexis.image && <img src={alexis.image} alt={alexis.alt ?? ""} loading="lazy" decoding="async" class="aspect-[4/5] w-full rounded-lg object-cover lg:sticky lg:top-28" data-tina-field={tinaField(alexis, "image")} />}
-              <div>
-                {alexis.eyebrow && <p class={`${small} text-ink/64`} data-tina-field={tinaField(alexis, "eyebrow")}>{alexis.eyebrow}</p>}
-                {alexis.title && <h2 class={`${h2} mt-4`} data-tina-field={tinaField(alexis, "title")}>{alexis.title}</h2>}
-                {alexis.opening && <p class="mt-8 max-w-[52ch] text-[1.2rem] leading-[1.65] text-ink/90" data-tina-field={tinaField(alexis, "opening")}>{alexis.opening}</p>}
-                <ul class="mt-8 flex flex-wrap gap-3" data-tina-field={tinaField(alexis, "languages")}>
-                  {list(alexis.languages).map((l) => <li class="rounded-full bg-ink px-6 py-3 text-[1rem] font-semibold text-white">{l}</li>)}
-                </ul>
-                <dl class="mt-12 grid grid-cols-2 gap-4 lg:grid-cols-4" data-tina-field={tinaField(alexis, "figures")}>
-                  {list(alexis.figures).map((f) => (
-                    <div class="flex min-h-[10.5rem] flex-col rounded-lg bg-surface p-6" data-tina-field={tinaField(f)}>
-                      <dt class="text-[clamp(2.2rem,4.4vw,3rem)] leading-none font-semibold tracking-[-.02em]" data-tina-field={tinaField(f, "value")}>{f.value}</dt>
-                      <dd class="mt-3 text-[1rem] leading-snug text-ink/80" data-tina-field={tinaField(f, "label")}>{f.label}</dd>
-                    </div>
-                  ))}
-                </dl>
-                <div class="mt-12 grid gap-10 md:grid-cols-2" data-tina-field={tinaField(alexis, "groups")}>
-                  {list(alexis.groups).map((g) => (
-                    <div data-tina-field={tinaField(g)}>
-                      <h3 class={`${small} border-t border-ink/20 pt-5 pb-5 text-ink/64`} data-tina-field={tinaField(g, "title")}>{g.title}</h3>
-                      <ul class="space-y-3 text-[1rem] leading-[1.6] text-ink/86" data-tina-field={tinaField(g, "items")}>
-                        {list(g.items).map((item) => <li class="flex gap-3"><span class="text-ink/35" aria-hidden="true">·</span><span>{item}</span></li>)}
-                      </ul>
-                    </div>
-                  ))}
-                </div>
-              </div>
-            </div>
-            {list(alexis.photos).length > 0 && (
-              <div class="mt-16 grid grid-cols-2 gap-4 sm:grid-cols-3" data-tina-field={tinaField(alexis, "photos")}>
-                {list(alexis.photos).map((ph) => <img src={ph.image} alt={ph.alt ?? ""} loading="lazy" decoding="async" class="aspect-[4/5] w-full rounded-lg object-cover" data-tina-field={tinaField(ph, "image")} />)}
-              </div>
-            )}
-          </div>
-        </section>
-      )}
-
-      {/* 7. Safety */}
-      {safetyLines.length > 0 && (
-        <section id="seguridad" class={`${section} bg-surface`} data-tina-field={tinaField(page, "safety")}>
-          <div class={box}>
-            {safety.title && <h2 class={h2} data-tina-field={tinaField(safety, "title")}>{safety.title}</h2>}
-            <ul class="mt-12 grid gap-4 sm:grid-cols-2" data-tina-field={tinaField(safety, "items")}>
-              {safetyLines.map((t: string) => <li class={`${card2} p-6 text-[1.1rem] leading-[1.55]`}>{t}</li>)}
+            </article>
+          ))}
+        </div>
+        {mainSection?.priceNote && <p class="mt-8 max-w-[64ch] text-[1.1rem] leading-[1.6] font-semibold" data-tina-field={tinaField(mainSection, "priceNote")}>{mainSection.priceNote}</p>}
+        {list(mainSection?.help).length > 0 && (
+          <div class={`${card} mt-8 p-6 md:p-8`}>
+            {mainSection.helpTitle && <h3 class={`${small} text-ink/64`} data-tina-field={tinaField(mainSection, "helpTitle")}>{mainSection.helpTitle}</h3>}
+            <ul class="mt-4 space-y-3 text-[1.1rem] leading-[1.55]" data-tina-field={tinaField(mainSection, "help")}>
+              {list(mainSection.help).map((t: string) => <li class="flex gap-3"><span class="text-ink/40" aria-hidden="true">·</span><span>{t}</span></li>)}
             </ul>
           </div>
-        </section>
-      )}
+        )}
+      </div>
+    </section>
+  )}
 
-      {/* 8. Service on board */}
-      {onboard && (has(onboard.text) || onboardPhotos.length >= 3) && (
-        <section class={`${section} bg-white`} data-tina-field={tinaField(page, "onboard")}>
-          <div class={box}>
-            {onboard.title && <h2 class={h2} data-tina-field={tinaField(onboard, "title")}>{onboard.title}</h2>}
-            {onboard.text && <p class="mt-8 max-w-[60ch] text-[1.2rem] leading-[1.7] text-ink/90" data-tina-field={tinaField(onboard, "text")}>{onboard.text}</p>}
-            {onboardPhotos.length >= 3 && (
-              <div class="mt-12 grid grid-cols-2 gap-4 lg:grid-cols-3" data-tina-field={tinaField(onboard, "photos")}>
-                {onboardPhotos.slice(0, 6).map((ph) => <img src={ph.image} alt={ph.alt ?? ""} loading="lazy" decoding="async" class="aspect-[4/3] w-full rounded-lg object-cover" data-tina-field={tinaField(ph, "image")} />)}
+  {/* 3. Nights on board and expeditions */}
+  {list(page.nights).length > 0 && (
+    <section id="noches" class={`${section} bg-ink text-white`}>
+      <div class={box}>
+        {nightsSection?.title && <h2 class={h2} data-tina-field={tinaField(nightsSection, "title")}>{nightsSection.title}</h2>}
+        <div class="mt-10 grid gap-5 md:grid-cols-3" data-tina-field={tinaField(page, "nights")}>
+          {list(page.nights).map((n) => (
+            <article class="overflow-hidden rounded-lg bg-white text-ink" data-tina-field={tinaField(n)}>
+              {n.image && <img src={n.image} alt={n.alt ?? ""} loading="lazy" decoding="async" class="aspect-[16/9] w-full object-cover" data-tina-field={tinaField(n, "image")} />}
+              <div class="p-6">
+                <h3 class="text-[1.35rem] leading-tight font-semibold" data-tina-field={tinaField(n, "name")}>{n.name}</h3>
+                <p class={`${small} mt-2 text-ink/64`} data-tina-field={tinaField(n, "subtitle")}>{n.subtitle}</p>
+                <p class="mt-3 text-[1rem] leading-[1.55] text-ink/85" data-tina-field={tinaField(n, "description")}>{n.description}</p>
+                <p class="mt-5 text-[2rem] leading-none font-semibold tracking-[-.02em]" data-tina-field={tinaField(n, "from")}><span class="text-[1rem] font-normal tracking-normal text-ink/75">{nightsSection?.fromLabel}</span> {usd(n.from)}</p>
+                <p class="mt-1 text-[.95rem] text-ink/75" data-tina-field={tinaField(n, "fromNote")}>{n.fromNote}</p>
               </div>
-            )}
+            </article>
+          ))}
+        </div>
+        {nightsSection?.fleetText && <p class="mt-8 max-w-[64ch] text-[1.1rem] leading-[1.7] text-white/90" data-tina-field={tinaField(nightsSection, "fleetText")}>{nightsSection.fleetText}</p>}
+        {nightsHref && nightsSection?.button && (
+          <div class="mt-8" data-tina-field={tinaField(nightsSection, "button")}>
+            <a href={nightsHref} class={`${btn} bg-white text-ink hover:bg-surface focus-visible:outline-white`}>{nightsSection.button}</a>
           </div>
-        </section>
-      )}
+        )}
+        {nightsSection?.foundingSeason && (
+          <p class="mt-10 rounded-lg border border-white/40 p-6 text-[1.05rem] leading-[1.6]" data-tina-field={tinaField(nightsSection, "foundingSeason")}>{nightsSection.foundingSeason}</p>
+        )}
+      </div>
+    </section>
+  )}
 
-      {/* 9. Testimonials: shown only when there are real ones */}
-      {testimonials.length > 0 && (
-        <section class={`${section} bg-ink text-white`} data-tina-field={tinaField(page, "testimonials")}>
-          <div class={box}>
-            {page.testimonials?.title && <h2 class={h2} data-tina-field={tinaField(page.testimonials, "title")}>{page.testimonials.title}</h2>}
-            <div class="mt-12 grid gap-5 md:grid-cols-3" data-tina-field={tinaField(datos, "testimonials")}>
-              {testimonials.slice(0, 3).map((t: any) => (
-                <figure class="rounded-lg border border-white/25 bg-white/5 p-8">
-                  <blockquote class="text-[1.15rem] leading-[1.6]">{t.quote}</blockquote>
-                  <figcaption class={`${small} mt-6 text-white/70`}>{t.name}{has(t.country) ? ` · ${t.country}` : ""}</figcaption>
-                </figure>
-              ))}
-            </div>
+  {/* 4. Always included */}
+  {list(includedSection?.items).length > 0 && (
+    <section id="incluido" class={`${section} bg-white`} data-tina-field={tinaField(page, "includedSection")}>
+      <div class={box}>
+        {includedSection.title && <h2 class={h2} data-tina-field={tinaField(includedSection, "title")}>{includedSection.title}</h2>}
+        <ul class="mt-10 grid gap-4 md:grid-cols-2" data-tina-field={tinaField(includedSection, "items")}>
+          {list(includedSection.items).map((t: string) => <li class={`${card} p-6 text-[1.1rem] leading-[1.55]`}>{t}</li>)}
+        </ul>
+      </div>
+    </section>
+  )}
+
+  {/* 5. Add-ons */}
+  {list(modulesSection?.items).length > 0 && (
+    <section id="modulos" class={`${section} bg-surface`} data-tina-field={tinaField(page, "modulesSection")}>
+      <div class={box}>
+        {modulesSection.title && <h2 class={h2} data-tina-field={tinaField(modulesSection, "title")}>{modulesSection.title}</h2>}
+        <ul class="mt-10 divide-y divide-ink/14 border-y border-ink/14" data-tina-field={tinaField(modulesSection, "items")}>
+          {list(modulesSection.items).map((m) => (
+            <li class="flex flex-wrap items-baseline justify-between gap-x-8 gap-y-1 py-4" data-tina-field={tinaField(m)}>
+              <span class="text-[1.1rem]" data-tina-field={tinaField(m, "name")}>{m.name}</span>
+              <span class="text-[1.15rem] font-semibold" data-tina-field={tinaField(m, "price")}>{m.price}</span>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
+  )}
+
+  {/* 6. Sea People */}
+  {list(seaPeople?.people).length > 0 && (
+    <section id="sea-people" class={`${section} bg-white`} data-tina-field={tinaField(page, "seaPeople")}>
+      <div class={box}>
+        {seaPeople.title && <h2 class={h2} data-tina-field={tinaField(seaPeople, "title")}>{seaPeople.title}</h2>}
+        <ul class="mt-10 grid grid-cols-2 gap-4 lg:grid-cols-4" data-tina-field={tinaField(seaPeople, "people")}>
+          {list(seaPeople.people).map((p) => (
+            <li data-tina-field={tinaField(p)}>
+              {p.image && <img src={p.image} alt={p.alt ?? ""} loading="lazy" decoding="async" class="aspect-[4/5] w-full rounded-lg object-cover" data-tina-field={tinaField(p, "image")} />}
+              <p class="mt-3 text-[1.2rem] font-semibold" data-tina-field={tinaField(p, "name")}>{p.name}</p>
+              <p class="text-[1rem] text-ink/80" data-tina-field={tinaField(p, "role")}>{p.role}</p>
+            </li>
+          ))}
+        </ul>
+        {seaPeople.note && <p class="mt-8 max-w-[60ch] text-[1.1rem] leading-[1.6]" data-tina-field={tinaField(seaPeople, "note")}>{seaPeople.note}</p>}
+      </div>
+    </section>
+  )}
+
+  {/* 7. All the prices */}
+  {list(fullTable?.rows).length > 0 && (
+    <section id="tarifas" class={`${section} bg-surface`} data-tina-field={tinaField(page, "fullTable")}>
+      <div class={box}>
+        <details class={`${card} group`}>
+          <summary class="flex min-h-16 cursor-pointer list-none items-center justify-between gap-4 p-6 text-[1.3rem] font-semibold focus-visible:outline-2 focus-visible:outline-offset-4 [&::-webkit-details-marker]:hidden">
+            <span data-tina-field={tinaField(fullTable, "title")}>{fullTable.title}</span>
+            <span class="text-[1.6rem] leading-none transition group-open:rotate-45" aria-hidden="true">+</span>
+          </summary>
+          <div class="overflow-x-auto px-6 pb-6" role="group" aria-label={fullTable.title} tabindex="0">
+            <table class="w-full min-w-[46rem] border-collapse text-left text-[1rem] leading-[1.5]">
+              <thead>
+                <tr class="border-b-2 border-ink">
+                  <th scope="col" class="py-3 pr-4 font-semibold">{fullTable.firstColumn}</th>
+                  {list(fullTable.columns).map((c: string) => <th scope="col" class="px-3 py-3 font-semibold">{c}</th>)}
+                </tr>
+              </thead>
+              <tbody>
+                {list(fullTable.rows).map((r) => (
+                  <tr class="border-b border-ink/14 align-top">
+                    <th scope="row" class="py-4 pr-4 font-semibold">{r.name}</th>
+                    {list(r.cells).map((cell: string) => (
+                      <td class="px-3 py-4">{String(cell).split(" · ").map((part) => <span class="block">{part}</span>)}</td>
+                    ))}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+            {fullTable.note && <p class="mt-5 text-[1rem] leading-[1.6] text-ink/80" data-tina-field={tinaField(fullTable, "note")}>{fullTable.note}</p>}
           </div>
-        </section>
-      )}
+        </details>
+      </div>
+    </section>
+  )}
 
-      {/* 10. Itineraries */}
-      {itineraries && (
-        <section id="itinerarios" class={`${section} bg-surface`} data-tina-field={tinaField(page, "itineraries")}>
-          <div class={box}>
-            {itineraries.title && <h2 class={h2} data-tina-field={tinaField(itineraries, "title")}>{itineraries.title}</h2>}
-            <div class="mt-14 grid gap-16 lg:grid-cols-2">
-              <div>
-                {itineraries.dayTitle && <h3 class="text-[1.5rem] leading-tight font-semibold" data-tina-field={tinaField(itineraries, "dayTitle")}>{itineraries.dayTitle}</h3>}
-                <ol class="mt-8 border-t border-ink/14" data-tina-field={tinaField(itineraries, "daySteps")}>
-                  {list(itineraries.daySteps).map((s) => (
-                    <li class="grid gap-2 border-b border-ink/14 py-5 sm:grid-cols-[6rem_1fr] sm:gap-8" data-tina-field={tinaField(s)}>
-                      <p class="pt-0.5 text-[1.05rem] font-semibold tabular-nums" data-tina-field={tinaField(s, "when")}>{s.when}</p>
-                      <p class="text-[1.05rem] leading-[1.55]" data-tina-field={tinaField(s, "text")}>{s.text}</p>
-                    </li>
-                  ))}
-                </ol>
-                {itineraries.dayNote && <p class="mt-5 text-[1rem] leading-[1.6] text-ink/75" data-tina-field={tinaField(itineraries, "dayNote")}>{itineraries.dayNote}</p>}
-              </div>
-              <div>
-                {itineraries.nightsTitle && <h3 class="text-[1.5rem] leading-tight font-semibold" data-tina-field={tinaField(itineraries, "nightsTitle")}>{itineraries.nightsTitle}</h3>}
-                <ol class="mt-8 border-t border-ink/14" data-tina-field={tinaField(itineraries, "nightsDays")}>
-                  {list(itineraries.nightsDays).map((s) => (
-                    <li class="grid gap-2 border-b border-ink/14 py-5 sm:grid-cols-[6rem_1fr] sm:gap-8" data-tina-field={tinaField(s)}>
-                      <p class="pt-0.5 text-[1.05rem] font-semibold" data-tina-field={tinaField(s, "when")}>{s.when}</p>
-                      <p class="text-[1.05rem] leading-[1.55]" data-tina-field={tinaField(s, "text")}>{s.text}</p>
-                    </li>
-                  ))}
-                </ol>
-              </div>
-            </div>
-            {itineraries.note && <p class="mt-10 text-[1rem] text-ink/75" data-tina-field={tinaField(itineraries, "note")}>{itineraries.note}</p>}
-          </div>
-        </section>
-      )}
-
-      {/* 11. Fleet */}
-      {list(fleet?.items).length > 0 && (
-        <section id="flota" class={`${section} bg-white`} data-tina-field={tinaField(page, "fleet")}>
-          <div class={box}>
-            {fleet.title && <h2 class={h2} data-tina-field={tinaField(fleet, "title")}>{fleet.title}</h2>}
-            <div class="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4" data-tina-field={tinaField(fleet, "items")}>
-              {list(fleet.items).map((b) => (
-                <article class={`${card2} overflow-hidden`} data-tina-field={tinaField(b)}>
-                  {b.image && <img src={b.image} alt={b.alt ?? ""} loading="lazy" decoding="async" class="aspect-[4/3] w-full object-cover" data-tina-field={tinaField(b, "image")} />}
-                  <div class="p-6">
-                    <p class={`${small} text-ink/64`} data-tina-field={tinaField(b, "category")}>{b.category}</p>
-                    <h3 class="mt-2 text-[1.25rem] leading-tight font-semibold" data-tina-field={tinaField(b, "name")}>{b.name}</h3>
-                    <p class="mt-3 text-[1rem] text-ink/80" data-tina-field={tinaField(b, "cabins")}>{b.cabins}</p>
-                    <p class="text-[1rem] text-ink/80" data-tina-field={tinaField(b, "guests")}>{b.guests}</p>
-                  </div>
-                </article>
-              ))}
-            </div>
-            {fleet.note && <p class="mt-10 max-w-[64ch] text-[1rem] leading-[1.7] text-ink/75" data-tina-field={tinaField(fleet, "note")}>{fleet.note}</p>}
-          </div>
-        </section>
-      )}
-
-      {/* 12. Gallery */}
-      {list(gallery?.photos).length > 0 && (
-        <section class="bg-ink py-section text-white" data-tina-field={tinaField(page, "gallery")}>
-          <div class={`${box} ${gutter}`}>{gallery.title && <h2 class={h2} data-tina-field={tinaField(gallery, "title")}>{gallery.title}</h2>}</div>
-          <div class={`${swipe} mt-10 ${gutter}`} role="group" aria-label={gallery.title} tabindex="0" data-tina-field={tinaField(gallery, "photos")}>
-            {list(gallery.photos).slice(0, 12).map((ph) => (
-              <img src={ph.image} alt={ph.alt ?? ""} loading="lazy" decoding="async" class="h-[62svh] max-h-[34rem] w-auto max-w-[88vw] shrink-0 snap-center rounded-lg object-cover" data-tina-field={tinaField(ph, "image")} />
+  {/* 8. How to book and terms */}
+  {booking && (
+    <section id="reservar" class={`${section} bg-white`} data-tina-field={tinaField(page, "booking")}>
+      <div class={`${box} grid gap-14 lg:grid-cols-2`}>
+        <div>
+          {booking.title && <h2 class={h2} data-tina-field={tinaField(booking, "title")}>{booking.title}</h2>}
+          <ol class="mt-8 space-y-4" data-tina-field={tinaField(booking, "steps")}>
+            {list(booking.steps).map((s: string, i: number) => (
+              <li class="flex gap-4 text-[1.1rem] leading-[1.55]"><span class="flex size-9 shrink-0 items-center justify-center rounded-full bg-ink text-[1rem] font-semibold text-white">{i + 1}</span><span class="pt-1">{s}</span></li>
             ))}
-          </div>
-        </section>
-      )}
-
-      {/* 13. Experiences */}
-      {list(experiences?.items).length > 0 && (
-        <section id="experiencias" class={`${gutter} scroll-mt-20 bg-surface py-14`} data-tina-field={tinaField(page, "experiences")}>
-          <div class={box}>
-            {experiences.title && <h2 class={h2} data-tina-field={tinaField(experiences, "title")}>{experiences.title}</h2>}
-            <div class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3" data-tina-field={tinaField(experiences, "items")}>
-              {list(experiences.items).map((e) => (
-                <article class={`${card2} overflow-hidden`} data-tina-field={tinaField(e)}>
-                  {e.image && <img src={e.image} alt={e.alt ?? ""} loading="lazy" decoding="async" class="aspect-[16/8] w-full object-cover" data-tina-field={tinaField(e, "image")} />}
-                  <div class="p-5">
-                    <h3 class="text-[1.1rem] leading-tight font-semibold" data-tina-field={tinaField(e, "title")}>{e.title}</h3>
-                    {e.text && <p class="mt-2 text-[1rem] leading-[1.5] text-ink/80" data-tina-field={tinaField(e, "text")}>{e.text}</p>}
-                  </div>
-                </article>
-              ))}
+          </ol>
+          {generalHref && booking.button && (
+            <div class="mt-8" data-tina-field={tinaField(booking, "button")}>
+              <a href={generalHref} class={`${btn} bg-ink text-white hover:bg-ink-hover focus-visible:outline-ink`}>{booking.button}</a>
             </div>
-            {experiences.note && <p class="mt-6 max-w-[64ch] text-[1rem] leading-[1.6] text-ink/75" data-tina-field={tinaField(experiences, "note")}>{experiences.note}</p>}
-          </div>
-        </section>
-      )}
+          )}
+        </div>
+        <div>
+          {booking.conditionsTitle && <h2 class={h2} data-tina-field={tinaField(booking, "conditionsTitle")}>{booking.conditionsTitle}</h2>}
+          <ul class="mt-8 space-y-4 text-[1.05rem] leading-[1.6]" data-tina-field={tinaField(booking, "conditions")}>
+            {list(booking.conditions).map((t: string) => <li class="flex gap-3"><span class="text-ink/40" aria-hidden="true">·</span><span>{t}</span></li>)}
+          </ul>
+        </div>
+      </div>
+    </section>
+  )}
 
-      {/* 14. How it works + a trip with the hotel's name */}
-      {how && (
-        <section id="como-funciona" class={`${section} bg-ink text-white`} data-tina-field={tinaField(page, "how")}>
-          <div class={box}>
-            {how.title && <h2 class={h2} data-tina-field={tinaField(how, "title")}>{how.title}</h2>}
-            <ol class="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4" data-tina-field={tinaField(how, "steps")}>
-              {list(how.steps).map((s: string, i: number) => (
-                <li class="rounded-lg bg-white p-7 text-ink">
-                  <svg viewBox="0 0 48 48" class="size-12 text-ink" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    {i === 0 && <path d="M4 32c5 0 5-4 10-4s5 4 10 4 5-4 10-4 5 4 10 4M4 40c5 0 5-4 10-4s5 4 10 4 5-4 10-4 5 4 10 4M24 6v16M14 22h20" />}
-                    {i === 1 && <path d="M8 10h32v22H20l-8 8v-8H8z M16 19h16M16 25h10" />}
-                    {i === 2 && <path d="M6 14h36v22H6z M6 22h36 M12 30h8" />}
-                    {i === 3 && <path d="M6 32 24 36 42 32 36 22H12z M24 6v16 M24 8l10 12H24" />}
-                  </svg>
-                  <p class={`${small} mt-5 text-ink/64`}>{String(i + 1).padStart(2, "0")}</p>
-                  <p class="mt-3 text-[1.05rem] leading-[1.55]">{s}</p>
-                </li>
-              ))}
-            </ol>
-            {(how.brandTitle || how.brandText) && (
-              <div class="mt-16 max-w-[60ch] border-t border-white/25 pt-10">
-                {how.brandTitle && <h3 class="text-[clamp(1.4rem,2.6vw,1.9rem)] leading-tight font-semibold" data-tina-field={tinaField(how, "brandTitle")}>{how.brandTitle}</h3>}
-                {how.brandText && <p class="mt-5 text-[1.1rem] leading-[1.7] text-white/90" data-tina-field={tinaField(how, "brandText")}>{how.brandText}</p>}
-                {how.brandExample && <p class="mt-6 inline-block rounded border border-white/40 px-5 py-3 text-[1.05rem] font-semibold" data-tina-field={tinaField(how, "brandExample")}>{how.brandExample}</p>}
-              </div>
-            )}
-          </div>
-        </section>
-      )}
+  {/* 9. For the hotel: only when the switch is on */}
+  {page.showPartnerTerms && list(partnerTerms?.items).length > 0 && (
+    <section id="hotel" class={`${section} bg-ink text-white`} data-tina-field={tinaField(page, "partnerTerms")}>
+      <div class={box}>
+        {partnerTerms.title && <h2 class={h2} data-tina-field={tinaField(partnerTerms, "title")}>{partnerTerms.title}</h2>}
+        <ul class="mt-10 grid gap-4 md:grid-cols-2" data-tina-field={tinaField(partnerTerms, "items")}>
+          {list(partnerTerms.items).map((t: string) => <li class="rounded-lg border border-white/30 p-6 text-[1.1rem] leading-[1.55]">{t}</li>)}
+        </ul>
+      </div>
+    </section>
+  )}
 
-      {/* 15. Invitation */}
-      {SHOW_INVITATION && invitation?.text && (
-        <section class={`bg-surface ${gutter} py-section`} data-tina-field={tinaField(page, "invitation")}>
-          <div class={`${box} max-w-[56rem]`}>
-            <div class="rounded-lg border-2 border-ink p-10 md:p-14">
-              <p class="text-[clamp(1.3rem,2.8vw,1.8rem)] leading-[1.5] font-semibold" data-tina-field={tinaField(invitation, "text")}>{invitation.text}</p>
-            </div>
-          </div>
-        </section>
-      )}
-
-      {/* 16. Contact */}
-      {contact && (
-        <section id="contacto" class={`${section} bg-white`} data-tina-field={tinaField(page, "contact")}>
-          <div class={`${box} grid items-center gap-14 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,.9fr)]`}>
-            <div>
-              {contact.title && <h2 class={h2} data-tina-field={tinaField(contact, "title")}>{contact.title}</h2>}
-              {alexisHref && (
-                <div class="mt-10" data-tina-field={tinaField(contact, "alexisLabel")}>
-                  <Button href={alexisHref} variant="primary" context="default">{contact.alexisLabel}</Button>
-                </div>
-              )}
-              {email && <p class="mt-8 text-[1.1rem]"><a class="underline underline-offset-4" href={`mailto:${email}`}>{email}</a></p>}
-            </div>
-            {contact.qr && (
-              <div class="flex flex-col items-center gap-5 text-center lg:items-start lg:text-left">
-                <img src={contact.qr} alt={contact.qrAlt ?? ""} loading="lazy" class="size-72 rounded-lg border border-ink/14 bg-white p-4 md:size-80" data-tina-field={tinaField(contact, "qr")} />
-                {contact.qrCaption && <p class="max-w-[32ch] text-[1.05rem] leading-[1.6] text-ink/80" data-tina-field={tinaField(contact, "qrCaption")}>{contact.qrCaption}</p>}
-              </div>
-            )}
-          </div>
-        </section>
-      )}
-    </>
-  )
-}
+  {/* 10. Footer text */}
+  {footerText && (
+    <section class={`bg-surface ${gutter} py-12`} data-tina-field={tinaField(page, "footer")}>
+      <p class={`${box} text-[1rem] leading-[1.7] text-ink/80`} data-tina-field={tinaField(footer, "text")}>{footerText}</p>
+    </section>
+  )}
+</div>
 
 <script>
-  const frame = document.getElementById("hp-video-frame") as HTMLIFrameElement | null;
-  let pending = false;
-  const play = () => frame?.contentWindow?.postMessage(JSON.stringify({ event: "command", func: "playVideo", args: [] }), "*");
-  document.querySelectorAll<HTMLElement>("[data-video-play]").forEach((btn) => {
-    btn.addEventListener("click", () => {
-      const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-      document.getElementById("video")?.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" });
-      // Consent already given (the frame has its address): start the video. Otherwise the consent
-      // button stays on screen, and the video starts as soon as it loads after that tap.
-      if (frame?.getAttribute("src")) play();
-      else pending = true;
+  // Hotel code: a link ending in ?ref=C1880 adds "Código de hotel: C1880" to every WhatsApp message.
+  // Nothing is stored and nothing is sent anywhere.
+  const root = document.getElementById("hp-root");
+  const code = (new URLSearchParams(location.search).get("ref") ?? "").trim();
+  const label = root?.dataset.refLabel ?? "";
+  if (root && label && /^[\w-]{1,40}$/.test(code)) {
+    const line = label.replace("{code}", code);
+    document.querySelectorAll<HTMLAnchorElement>('a[href^="https://wa.me/"]').forEach((a) => {
+      const url = new URL(a.href);
+      const text = url.searchParams.get("text");
+      url.searchParams.set("text", text ? `${text}\n${line}` : line);
+      a.href = url.toString();
     });
-  });
-  frame?.addEventListener("load", () => {
-    if (!pending) return;
-    pending = false;
-    setTimeout(play, 900);
-  });
+  }
 </script>
