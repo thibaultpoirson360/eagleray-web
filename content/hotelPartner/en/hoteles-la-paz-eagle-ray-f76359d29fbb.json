@@ -1,0 +1,483 @@
+{
+  "title": "Your private boat in the Sea of Cortez",
+  "validUntil": "30 Apr 2027",
+  "showPartnerTerms": false,
+  "topBar": {
+    "whatsappLabel": "Book on WhatsApp",
+    "whatsappMessage": "Hello, I would like to book a private boat experience."
+  },
+  "cover": {
+    "image": "/assets/proposals/hotel-partners/espiritu-santo-aerea-playa.webp",
+    "alt": "Aerial view of a white sand beach and turquoise water on Isla Espíritu Santo",
+    "title": "Your private boat in the Sea of Cortez",
+    "subtitle": "Private experiences from La Paz for your guests. One group on board, never shared.",
+    "badges": [
+      "Private boat with a captain",
+      "Expedition Leader in the water",
+      "Food, wine and snorkeling included"
+    ],
+    "button": "Book on WhatsApp"
+  },
+  "video": {
+    "title": "This is Eagle Ray Expeditions.",
+    "url": "https://www.youtube.com/watch?v=Zk1YfnQ9WE4",
+    "videoTitle": "This is Eagle Ray Expeditions"
+  },
+  "mainSection": {
+    "title": "The two experiences for your guests",
+    "priceNote": "Final price per boat for your group, not per person. Same price all year.",
+    "perPersonLabel": "With 8 guests: {price} per person",
+    "perBoatLabel": "per boat",
+    "bookButton": "Book",
+    "bookMessage": "Hi, I'd like to book: {experience}, {boat}. Date: ___ Guests: ___",
+    "helpTitle": "How to choose",
+    "help": [
+      "Couple or small family: classic sailboat.",
+      "A group that wants a chef on board and more space: 55 ft sailboat.",
+      "Tighter budget: classic sailboat, the same island and the same Expedition Leader."
+    ]
+  },
+  "main": [
+    {
+      "id": "sunset",
+      "name": "Sunset & Wine",
+      "duration": "3 hours",
+      "description": "3 hours in the bay of La Paz. Wine and tapas on board, sunset at anchor.",
+      "image": "/assets/proposals/hotel-partners/sunset-atardecer-01.webp",
+      "alt": "Silhouette on a paddleboard at sunset, with a golden sky",
+      "gallery": [
+        {
+          "image": "/assets/proposals/hotel-partners/velero-clasico-06.webp",
+          "alt": "Wine bottles and an ice bucket at the sailboat's bar"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/velero-55-05.webp",
+          "alt": "A glass of wine and a grill on board, at night"
+        }
+      ],
+      "classic": {
+        "range": "Classic range · Classic sailboat",
+        "boat": "classic sailboat",
+        "boatId": "velero-clasico",
+        "prices": [
+          {
+            "guests": "2 to 4 guests",
+            "price": 1050
+          },
+          {
+            "guests": "5 to 8 guests",
+            "price": 1250
+          }
+        ],
+        "perPerson": 156
+      },
+      "eagleRay": {
+        "range": "Eagle Ray range · 55 ft sailboat",
+        "boat": "55 ft sailboat",
+        "boatId": "velero-55",
+        "price": 1950,
+        "guests": "up to 8 guests",
+        "perPerson": 244
+      }
+    },
+    {
+      "id": "dia",
+      "name": "Day at Espíritu Santo",
+      "duration": "8 hours",
+      "description": "8 hours. Balandra and the bays of the south of the island. Lunch on board, snorkeling, kayak, paddle. You take the helm.",
+      "image": "/assets/proposals/hotel-partners/espiritu-santo-aerea-playa.webp",
+      "alt": "Aerial view of a white sand beach and turquoise water at Espíritu Santo",
+      "gallery": [
+        {
+          "image": "/assets/proposals/hotel-partners/snorkel.webp",
+          "alt": "Two people snorkeling in clear water"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/paddle.webp",
+          "alt": "Two people paddleboarding at dusk"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/balandra.webp",
+          "alt": "Turquoise bay and cliff at Balandra"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/espiritu-santo-agua-turquesa.webp",
+          "alt": "Crystal-clear water and coast of Espíritu Santo"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/dia-nadadores-01.webp",
+          "alt": "Swimmers next to the sailboat in clear water"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/dia-comida-ceviche.webp",
+          "alt": "Ceviche served on a white plate"
+        }
+      ],
+      "classic": {
+        "range": "Classic range · Classic sailboat",
+        "boat": "classic sailboat",
+        "boatId": "velero-clasico",
+        "prices": [
+          {
+            "guests": "2 to 4 guests",
+            "price": 1700
+          },
+          {
+            "guests": "5 to 8 guests",
+            "price": 1950
+          }
+        ],
+        "perPerson": 244
+      },
+      "eagleRay": {
+        "range": "Eagle Ray range · 55 ft sailboat",
+        "boat": "55 ft sailboat",
+        "boatId": "velero-55",
+        "price": 3100,
+        "guests": "up to 8 guests",
+        "perPerson": 388
+      }
+    }
+  ],
+  "boatsSection": {
+    "title": "Our boats",
+    "viewPhotos": "View photos ({n})",
+    "carouselLabel": "Photos: {boat}"
+  },
+  "boats": [
+    {
+      "id": "velero-clasico",
+      "name": "Classic sailboat",
+      "range": "Classic range",
+      "description": "Up to 8 guests for a day trip. Ceviche lunch served on board.",
+      "photos": [
+        {
+          "image": "/assets/proposals/hotel-partners/velero-clasico-01.webp",
+          "alt": "Classic sailboat underway in open water, seen from the bow"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/velero-clasico-02.webp",
+          "alt": "Classic sailboat docked at the marina, side view"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/velero-clasico-03.webp",
+          "alt": "Cockpit of the classic sailboat with the helm, cushions and towels"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/velero-clasico-04.webp",
+          "alt": "Bow of the sailboat with cushions and striped towels"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/velero-clasico-05.webp",
+          "alt": "Wooden helm and a cushion with a compass rose"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/velero-clasico-06.webp",
+          "alt": "Wine bottles and an ice bucket at the sailboat's bar"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/velero-clasico-07.webp",
+          "alt": "Deck of the classic sailboat under the mast, open sea ahead"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/velero-clasico-08.webp",
+          "alt": "Mainsail and mast against a blue sky"
+        }
+      ]
+    },
+    {
+      "id": "velero-55",
+      "name": "55 ft sailboat",
+      "range": "Eagle Ray range",
+      "description": "Up to 8 guests for a day trip. Chef on board.",
+      "photos": [
+        {
+          "image": "/assets/proposals/hotel-partners/velero-55-01.webp",
+          "alt": "55 ft sailboat at anchor in front of a pale rocky coast"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/velero-55-02.webp",
+          "alt": "Saloon of the 55 ft sailboat with the table set"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/velero-55-03.webp",
+          "alt": "Cockpit of the 55 ft sailboat under the hood"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/velero-55-04.webp",
+          "alt": "Plate of fresh fruit served on board"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/velero-55-05.webp",
+          "alt": "A glass of wine and a grill on board, at night"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/velero-55-06.webp",
+          "alt": "Double cabin of the 55 ft sailboat"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/velero-55-07.webp",
+          "alt": "Cabin with daylight and the saloon beyond"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/velero-55-08.webp",
+          "alt": "Dressing area with a desk in the cabin"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/velero-55-09.webp",
+          "alt": "Bathroom with a washbasin and mirror"
+        }
+      ]
+    },
+    {
+      "id": "catamaran",
+      "name": "45 ft catamaran",
+      "range": "Eagle Ray range",
+      "description": "Up to 8 guests for a day trip. Chef on board.",
+      "photos": [
+        {
+          "image": "/assets/proposals/hotel-partners/catamaran-01.webp",
+          "alt": "Catamaran seen from above over turquoise water, bow towards the horizon"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/catamaran-02.webp",
+          "alt": "Catamaran cockpit with a teak table and a sea view"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/catamaran-03.webp",
+          "alt": "Outdoor lounge with a sofa and cushions, facing the bay"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/catamaran-04.webp",
+          "alt": "Helm and teak table under the catamaran's roof"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/catamaran-05.webp",
+          "alt": "Catamaran deck seen from the stern, with the saloon and galley beyond"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/catamaran-06.webp",
+          "alt": "Sofa with orange cushions and a straw hat on deck"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/catamaran-07.webp",
+          "alt": "Double cabin with natural light and a window onto the sea"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/catamaran-08.webp",
+          "alt": "Cabin with a double bed and folded blankets"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/catamaran-09.webp",
+          "alt": "Bow of the catamaran with open sea"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/catamaran-10.webp",
+          "alt": "Bathroom with a washbasin, shower and towels"
+        }
+      ]
+    }
+  ],
+  "lightbox": {
+    "open": "Enlarge photo",
+    "close": "Close",
+    "prev": "Previous photo",
+    "next": "Next photo",
+    "dialog": "Photo gallery"
+  },
+  "nightsSection": {
+    "title": "Nights on board and expeditions",
+    "fromLabel": "from",
+    "fleetText": "For trips with nights on board, we suggest the boat that best fits your guests. We work with a fleet of 30 catamarans and sailboats in La Paz, with 3 to 6 cabins, for groups of 2 to 12 guests. We send you a proposal within 24 hours.",
+    "button": "Request a proposal",
+    "message": "Hello, I would like a proposal for a trip with nights on board",
+    "foundingSeason": "Founding season: expeditions booked before 31 Jan 2027, departing by 30 Apr 2027, include one speedboat day (diving, fishing or Los Islotes)."
+  },
+  "nights": [
+    {
+      "name": "One Night on the Island",
+      "subtitle": "2 days, 1 night",
+      "description": "Departure 9:00 am, return 3:00 pm the next day. Dinner at anchor, Los Islotes at sunrise.",
+      "from": 4500,
+      "fromNote": "55 ft sailboat, up to 4 guests",
+      "boatId": "velero-55",
+      "photoIndex": 6
+    },
+    {
+      "name": "3-Day Expedition",
+      "subtitle": "all inclusive",
+      "description": "2 nights at Espíritu Santo and Isla Partida. One activity day per guest, airport transfers and house wine.",
+      "from": 9400,
+      "fromNote": "55 ft sailboat, up to 4 guests",
+      "boatId": "velero-55",
+      "photoIndex": 2
+    },
+    {
+      "name": "4-Day Expedition",
+      "subtitle": "all inclusive",
+      "description": "3 nights between Espíritu Santo, Isla Partida and Los Islotes. One activity day per guest, airport transfers and house wine.",
+      "from": 12600,
+      "fromNote": "55 ft sailboat, up to 4 guests",
+      "boatId": "velero-55",
+      "photoIndex": 1
+    }
+  ],
+  "includedSection": {
+    "title": "Always included",
+    "items": [
+      "Private boat with a captain. 55 ft sailboat and catamaran: chef on board. Classic sailboat: ceviche lunch served on board.",
+      "Your Expedition Leader in the water with you, in Spanish, English or French.",
+      "Meals, water and soft drinks; house wine and beer; French cheeses at sunset.",
+      "Snorkeling, kayak, paddle, wetsuits, National Park wristband. From the Day trip on, a freediving or spearfishing Discovery."
+    ]
+  },
+  "modulesSection": {
+    "title": "Add-ons",
+    "items": [
+      {
+        "name": "Discovery dive, no certification needed",
+        "price": "$220 per person"
+      },
+      {
+        "name": "Advanced diving, 2 dives",
+        "price": "$180 per person"
+      },
+      {
+        "name": "Advanced kite, Dec–Feb, from One Night",
+        "price": "$320 per person · $120 with your own gear"
+      },
+      {
+        "name": "Speedboat: fishing, diving, Los Islotes",
+        "price": "$1,000 per day"
+      },
+      {
+        "name": "Dive support panga, more than 4 divers",
+        "price": "$900 per group"
+      },
+      {
+        "name": "Private transfer from Todos Santos or La Ventana",
+        "price": "On request"
+      }
+    ]
+  },
+  "seaPeople": {
+    "title": "Your Sea People",
+    "people": [
+      {
+        "name": "Alexis",
+        "role": "diving, PADI instructor",
+        "image": "/assets/proposals/hotel-partners/alexis-hotel.webp",
+        "alt": "Alexis, Expedition Leader"
+      },
+      {
+        "name": "Lou",
+        "role": "captain, kite and freediving",
+        "image": "/assets/proposals/hotel-partners/sea-people-lou.webp",
+        "alt": "Lou, captain and Expedition Leader"
+      },
+      {
+        "name": "Monique",
+        "role": "diving",
+        "image": "/assets/proposals/hotel-partners/sea-people-monique.webp",
+        "alt": "Monique, Expedition Leader"
+      },
+      {
+        "name": "Sergio",
+        "role": "spearfishing",
+        "image": "/assets/proposals/hotel-partners/sea-people-sergio.webp",
+        "alt": "Sergio, Expedition Leader, diving among fish"
+      }
+    ],
+    "note": "We choose the Expedition Leader according to what your group wants to experience."
+  },
+  "fullTable": {
+    "title": "See all rates",
+    "firstColumn": "Experience",
+    "columns": [
+      "Classic sailboat",
+      "55 ft sailboat",
+      "45 ft catamaran"
+    ],
+    "rows": [
+      {
+        "name": "Sunset & Wine (3 hours)",
+        "cells": [
+          "$1,050 2 to 4 guests · $1,250 5 to 8 guests",
+          "$1,950 up to 8 guests",
+          "$2,450 up to 8 guests"
+        ]
+      },
+      {
+        "name": "Day at Espíritu Santo (8 hours)",
+        "cells": [
+          "$1,700 2 to 4 guests · $1,950 5 to 8 guests",
+          "$3,100 up to 8 guests",
+          "$4,000 up to 8 guests"
+        ]
+      },
+      {
+        "name": "Los Islotes Day (8 hours, with speedboat)",
+        "cells": [
+          "—",
+          "$4,000 up to 8 guests",
+          "$4,900 up to 8 guests"
+        ]
+      },
+      {
+        "name": "One Night on the Island (2 days)",
+        "cells": [
+          "—",
+          "$4,500 up to 4 guests",
+          "$8,700 up to 6 guests"
+        ]
+      },
+      {
+        "name": "3-Day Expedition · all inclusive",
+        "cells": [
+          "—",
+          "$9,400 up to 4 guests",
+          "$14,400 up to 6 guests"
+        ]
+      },
+      {
+        "name": "4-Day Expedition · all inclusive",
+        "cells": [
+          "—",
+          "$12,600 up to 4 guests",
+          "$18,400 up to 6 guests"
+        ]
+      }
+    ],
+    "note": "Price per boat for your group. Larger groups or 5 and 6 cabin boats: proposal within 24 hours."
+  },
+  "booking": {
+    "title": "How to book",
+    "steps": [
+      "Tap Book.",
+      "We confirm the boat within 30 minutes (8am–9pm).",
+      "Pay with the secure link and you're set."
+    ],
+    "conditionsTitle": "Terms",
+    "conditions": [
+      "Final price per boat, no extra charges. Same price all year.",
+      "100% payment when booking, by secure payment link. Expeditions: 40% when booking and the balance 30 days before, by bank transfer.",
+      "Free cancellation up to 72 hours before (expeditions: 30 days). Weather: rescheduling or a full refund.",
+      "Route depends on the wind; the captain decides."
+    ],
+    "button": "Book on WhatsApp"
+  },
+  "partnerTerms": {
+    "title": "For the hotel",
+    "items": [
+      "Commission on the published price: 10% on Sunset, Day and Los Islotes; 15% on One Night and expeditions.",
+      "Payment: the guest pays through a secure payment link.",
+      "Statement and commission transfer before the 5th of each month.",
+      "Your hotel code goes in the link (?ref=...) so we can identify your bookings."
+    ]
+  },
+  "footer": {
+    "text": "Eagle Ray Expeditions · eaglerayexpeditions.com · Boat model subject to availability; equivalent boat of the same category. Rates valid until {validUntil}.",
+    "askHotelLabel": "Hotel I'm staying at: ___",
+    "refLabel": "Hotel code: {code}"
+  }
+}

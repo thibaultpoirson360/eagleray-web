@@ -43,6 +43,7 @@ import BlogListing from "../../components/BlogListing.astro";
 import BlogPostView from "../../components/BlogPostView.astro";
 import LandingPageView from "../../components/LandingPageView.astro";
 import GroupProposalView from "../../components/GroupProposalView.astro";
+import HotelPartnerView from "../../components/HotelPartnerView.astro";
 import {
   loadHero,
   loadDifference,
@@ -73,6 +74,7 @@ import {
   loadBlogPost,
   loadLandingPage,
   loadGroupProposal,
+  loadHotelPartner,
 } from "../../lib/content";
 import { defaultLocale, isLocale, type Locale } from "../../i18n/config";
 
@@ -452,6 +454,15 @@ const route = createIslandRoute({
     wrapper: { tag: "div" },
     propsFromData: (result: unknown, params: URLSearchParams) => ({
       proposal: (result as Awaited<ReturnType<typeof loadGroupProposal>>).data.groupProposal,
+      locale: localeFromParams(params),
+    }),
+  },
+  hotelPartner: {
+    fetch: async (_request: Request, params: URLSearchParams) => loadHotelPartner(localeFromParams(params), params.get("slug") ?? ""),
+    component: HotelPartnerView,
+    wrapper: { tag: "div" },
+    propsFromData: (result: unknown, params: URLSearchParams) => ({
+      page: (result as Awaited<ReturnType<typeof loadHotelPartner>>).data.hotelPartner,
       locale: localeFromParams(params),
     }),
   },

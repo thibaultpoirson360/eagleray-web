@@ -1,0 +1,498 @@
+---
+/**
+ * The hotel price page ("Su barco privado en el mar de Cortés"), shown by Alexis
+ * on an iPad in a hotel lobby and opened by concierges from WhatsApp on a phone.
+ * Collection: tina/collections/hotelPartner.ts. Shown at the private proposal
+ * URLs, in Spanish and in English (same slug).
+ *
+ * Every price and text comes from the content file. The "For the hotel" section
+ * (commissions) shows only when `showPartnerTerms` is on. When the link carries
+ * ?ref=CODE, every WhatsApp button adds the hotel code to its message (plain JS
+ * below: no cookies, no server).
+ */
+import { tinaField } from "@tinacms/astro/tina-field";
+import ConsentEmbed from "./ConsentEmbed.astro";
+import { loadSiteSettings } from "../lib/content";
+
+interface Props {
+  page: any;
+  locale: string;
+  slug: string;
+}
+
+const { page, locale, slug } = Astro.props;
+const { cover, video, mainSection, boatsSection, lightbox, nightsSection, includedSection, modulesSection, seaPeople, fullTable, booking, partnerTerms, footer } = page;
+
+const list = (value: unknown) => ((value ?? []) as any[]).filter(Boolean);
+const has = (value?: string | null) => !!String(value ?? "").trim();
+const usd = (n: number) => `$${Number(n).toLocaleString("en-US")}`;
+
+const settings = (await loadSiteSettings()).data.siteSettings;
+const number = String(settings.contact?.whatsapp ?? "").replace(/\D/g, "");
+const wa = (message?: string | null) => (number ? `https://wa.me/${number}${has(message) ? `?text=${encodeURIComponent(message as string)}` : ""}` : undefined);
+const generalHref = wa(page.topBar?.whatsappMessage);
+const bookHref = (experience: string, boat?: string | null) =>
+  wa(String(mainSection?.bookMessage ?? "").replace("{experience}", experience).replace("{boat}", boat ?? ""));
+const nightsHref = wa(nightsSection?.message);
+
+const langSwitch = [
+  { code: "es", label: "ES", href: `/es/proposals/${slug}/` },
+  { code: "en", label: "EN", href: `/en/proposals/${slug}/` },
+];
+
+const gutter = "px-pad lg:pl-[calc(var(--spacing-pad)+var(--rail))]";
+const section = `scroll-mt-20 ${gutter} py-section`;
+const box = "mx-auto max-w-site";
+const h2 = "text-[clamp(1.9rem,4.2vw,3rem)] leading-[1.08] font-semibold tracking-[-.02em]";
+const small = "font-mono text-[.7rem] tracking-[.14em] uppercase";
+const card = "rounded-lg border border-ink/14 bg-white";
+const btn = "inline-flex min-h-14 items-center justify-center rounded px-8 text-[1.05rem] font-semibold transition focus-visible:outline-2 focus-visible:outline-offset-4";
+const videoId = (() => {
+  try {
+    const u = new URL(String(video?.url ?? "").trim());
+    const id = u.hostname.includes("youtu.be") ? u.pathname.slice(1) : (u.searchParams.get("v") ?? "");
+    return /^[\w-]{6,}$/.test(id) ? id : "";
+  } catch {
+    return "";
+  }
+})();
+const videoSrc = videoId ? `https://www.youtube-nocookie.com/embed/${videoId}?playsinline=1&rel=0` : "";
+// Photos: a small copy (640 px) for cards and strips, the full one for the viewer.
+const smallOf = (src: string) => src.replace(/\.webp$/, "-s.webp");
+const boats = list(page.boats);
+const boatById = (id?: string | null) => boats.find((b: any) => b.id === id);
+const viewLabel = (n: number) => String(boatsSection?.viewPhotos ?? "{n}").replace("{n}", String(n));
+// One list of photos per gallery; the viewer reads them from the page.
+const galleries: Record<string, { src: string; alt: string }[]> = {};
+for (const b of boats) galleries[b.id] = list(b.photos).map((p: any) => ({ src: p.image, alt: p.alt ?? "" }));
+for (const m of list(page.main)) galleries[m.id] = [m, ...list(m.gallery)].filter((p: any) => p.image).map((p: any) => ({ src: p.image, alt: p.alt ?? "" }));
+const photoBtn = "group relative block w-full cursor-zoom-in overflow-hidden focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink";
+const zoomImg = "size-full object-cover motion-safe:transition-transform motion-safe:duration-300 motion-safe:lg:group-hover:scale-105";
+const sizes = "(min-width: 1024px) 40vw, 92vw";
+const footerText = String(footer?.text ?? "").replace("{validUntil}", page.validUntil ?? "");
+---
+
+<div id="hp-root" data-ref-label={footer?.refLabel ?? ""} data-ask-label={footer?.askHotelLabel ?? ""}>
+  {/* 1. Cover */}
+  <section class="relative flex min-h-[70svh] items-end overflow-hidden bg-ink text-white" data-tina-field={tinaField(page, "cover")}>
+    {cover?.image && <img src={cover.image} alt={cover.alt ?? ""} class="absolute inset-0 size-full object-cover" fetchpriority="high" decoding="async" data-tina-field={tinaField(cover, "image")} />}
+    <div class="absolute inset-0 bg-gradient-to-t from-ink/85 via-ink/30 to-ink/25"></div>
+    <nav class="absolute top-28 right-pad z-10 flex overflow-hidden rounded border border-white/60 bg-ink/40 backdrop-blur" aria-label="Idioma / Language">
+      {langSwitch.map((l) => (
+        <a href={l.href} hreflang={l.code} lang={l.code} aria-current={l.code === locale ? "page" : undefined} class:list={["flex min-h-12 min-w-14 items-center justify-center px-5 text-[1rem] font-semibold", l.code === locale ? "bg-white text-ink" : "text-white"]}>{l.label}</a>
+      ))}
+    </nav>
+    <div class={`${box} relative w-full pt-44 pb-hero-b ${gutter}`}>
+      <h1 class="max-w-[20ch] text-[clamp(2.3rem,6.4vw,4.6rem)] leading-[1.04] font-semibold tracking-[-.025em]" data-tina-field={tinaField(cover, "title")}>{cover?.title}</h1>
+      {cover?.subtitle && <p class="mt-7 max-w-[48ch] text-[clamp(1.1rem,2.1vw,1.4rem)] leading-[1.55] text-white/90" data-tina-field={tinaField(cover, "subtitle")}>{cover.subtitle}</p>}
+      {list(cover?.badges).length > 0 && (
+        <ul class="mt-8 flex flex-wrap gap-3" data-tina-field={tinaField(cover, "badges")}>
+          {list(cover.badges).map((b: string) => <li class="rounded-full border border-white/50 bg-ink/35 px-5 py-2.5 text-[1rem] font-semibold backdrop-blur">{b}</li>)}
+        </ul>
+      )}
+      {generalHref && cover?.button && (
+        <div class="mt-9" data-tina-field={tinaField(cover, "button")}>
+          <a href={generalHref} class={`${btn} bg-white text-ink hover:bg-surface focus-visible:outline-white`}>{cover.button}</a>
+        </div>
+      )}
+    </div>
+  </section>
+
+  {/* 1b. Video */}
+  {videoSrc && (
+    <section id="video" class={`${section} bg-ink text-white`} data-tina-field={tinaField(page, "video")}>
+      <div class={box}>
+        {video.title && <h2 class={h2} data-tina-field={tinaField(video, "title")}>{video.title}</h2>}
+        <div class="mt-10 aspect-video w-full overflow-hidden rounded-lg bg-white/10">
+          <ConsentEmbed src={videoSrc} provider="YouTube" title={video.videoTitle || video.title || "Video"} class="size-full border-0 text-ink" allowFullscreen />
+        </div>
+      </div>
+    </section>
+  )}
+
+  {/* 2. The two experiences */}
+  {list(page.main).length > 0 && (
+    <section id="experiencias" class={`${section} bg-surface`}>
+      <div class={box}>
+        {mainSection?.title && <h2 class={h2} data-tina-field={tinaField(mainSection, "title")}>{mainSection.title}</h2>}
+        <div class="mt-10 grid gap-6" data-tina-field={tinaField(page, "main")}>
+          {list(page.main).map((m: any) => {
+              const g = list(m.gallery);
+              const side = g.slice(0, 2);
+              const thumbs = g.slice(2, 6);
+              const open = (id: string, i: number, alt: string) => ({ "data-gallery": id, "data-index": String(i), "aria-label": `${lightbox?.open ?? ""}: ${alt}` });
+              return (
+            <article class="overflow-hidden rounded-lg border-2 border-ink bg-white shadow-sm lg:grid lg:grid-cols-[minmax(0,.8fr)_minmax(0,1.2fr)]" data-tina-field={tinaField(m)}>
+              <div class="flex flex-col">
+                {m.image && (
+                  <div class="grid aspect-[4/3] grid-cols-3 grid-rows-2 gap-1 bg-ink lg:aspect-auto lg:min-h-[18rem] lg:flex-1" data-tina-field={tinaField(m, "image")}>
+                    <button type="button" class={`${photoBtn} ${side.length ? "col-span-2 row-span-2" : "col-span-3 row-span-2"}`} {...open(m.id, 0, m.alt ?? "")}>
+                      <img src={smallOf(m.image)} srcset={`${smallOf(m.image)} 640w, ${m.image} 1600w`} sizes={sizes} alt={m.alt ?? ""} loading="lazy" decoding="async" class={zoomImg} />
+                    </button>
+                    {side.map((p: any, i: number) => (
+                      <button type="button" class={photoBtn} {...open(m.id, i + 1, p.alt ?? "")}>
+                        <img src={smallOf(p.image)} alt={p.alt ?? ""} loading="lazy" decoding="async" class={zoomImg} />
+                      </button>
+                    ))}
+                  </div>
+                )}
+                {thumbs.length > 0 && (
+                  <div class={`grid gap-1 bg-ink pt-1 ${["", "grid-cols-1", "grid-cols-2", "grid-cols-3", "grid-cols-4"][thumbs.length]}`}>
+                    {thumbs.map((p: any, i: number) => (
+                      <button type="button" class={`${photoBtn} aspect-[3/2]`} {...open(m.id, i + 3, p.alt ?? "")}>
+                        <img src={smallOf(p.image)} alt={p.alt ?? ""} loading="lazy" decoding="async" class={zoomImg} />
+                        {i === thumbs.length - 1 && g.length > 6 && <span class="absolute inset-0 flex items-center justify-center bg-ink/60 text-[1.1rem] font-semibold text-white">+{g.length - 6}</span>}
+                      </button>
+                    ))}
+                  </div>
+                )}
+                <div class="p-6 md:p-8">
+                  <div class="flex flex-wrap items-baseline justify-between gap-x-4">
+                    <h3 class="text-[1.7rem] leading-tight font-semibold" data-tina-field={tinaField(m, "name")}>{m.name}</h3>
+                    <p class={`${small} text-ink/64`} data-tina-field={tinaField(m, "duration")}>{m.duration}</p>
+                  </div>
+                  <p class="mt-3 text-[1.05rem] leading-[1.6] text-ink/85" data-tina-field={tinaField(m, "description")}>{m.description}</p>
+                </div>
+              </div>
+              <div class="grid content-start gap-4 p-6 sm:grid-cols-2 md:p-8 lg:border-l-2 lg:border-ink">
+                {[m.classic, m.eagleRay].filter(Boolean).map((o: any, i: number) => {
+                  const prices = i === 0 ? list(o.prices) : [{ price: o.price, guests: o.guests }];
+                  const href = bookHref(m.name, o.boat);
+                  const bt = boatById(o.boatId);
+                  const first = bt ? list(bt.photos)[0] : null;
+                  return (
+                    <div class="flex flex-col rounded-lg bg-surface p-5" data-tina-field={tinaField(m, i === 0 ? "classic" : "eagleRay")}>
+                      {first && (
+                        <>
+                          <button type="button" class={`${photoBtn} aspect-[16/9] rounded`} data-gallery={bt.id} data-index="0" aria-label={`${lightbox?.open ?? ""}: ${first.alt ?? ""}`}>
+                            <img src={smallOf(first.image)} alt={first.alt ?? ""} loading="lazy" decoding="async" class={`${zoomImg} object-[50%_70%]`} />
+                          </button>
+                          <button type="button" class="mt-2 mb-4 self-start text-[.95rem] font-semibold underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-ink" data-gallery={bt.id} data-index="0">{viewLabel(list(bt.photos).length)}</button>
+                        </>
+                      )}
+                      <p class={`${small} text-ink/64`}>{o.range}</p>
+                      <ul class="mt-3 flex-1 space-y-4">
+                        {prices.map((p: any) => (
+                          <li>
+                            <p class="whitespace-nowrap text-[1.8rem] leading-none font-semibold tracking-[-.02em]">{usd(p.price)} <span class="text-[1rem] font-normal tracking-normal text-ink/80">{mainSection?.perBoatLabel}</span></p>
+                            <p class="mt-1 text-[1rem] text-ink/80">{p.guests}</p>
+                          </li>
+                        ))}
+                      </ul>
+                      {o.perPerson && has(mainSection?.perPersonLabel) && <p class="mt-4 text-[.9rem] text-ink/70">{mainSection.perPersonLabel.replace("{price}", usd(o.perPerson))}</p>}
+                      {href && mainSection?.bookButton && <a href={href} class={`${btn} mt-5 w-full bg-ink text-white hover:bg-ink-hover focus-visible:outline-ink`} data-tina-field={tinaField(mainSection, "bookButton")}>{mainSection.bookButton}</a>}
+                    </div>
+                  );
+                })}
+              </div>
+            </article>
+              );
+            })}
+        </div>
+        {list(booking?.steps).length > 0 && (
+          <ol class="mt-6 grid gap-3 md:grid-cols-3" data-tina-field={tinaField(booking, "steps")}>
+            {list(booking.steps).map((t: string, i: number) => (
+              <li class="flex items-center gap-4 rounded-lg bg-ink p-5 text-[1.05rem] leading-[1.4] text-white"><span class="flex size-9 shrink-0 items-center justify-center rounded-full bg-white text-[1rem] font-semibold text-ink">{i + 1}</span><span>{t}</span></li>
+            ))}
+          </ol>
+        )}
+        {mainSection?.priceNote && <p class="mt-8 max-w-[64ch] text-[1.1rem] leading-[1.6] font-semibold" data-tina-field={tinaField(mainSection, "priceNote")}>{mainSection.priceNote}</p>}
+        {list(mainSection?.help).length > 0 && (
+          <div class={`${card} mt-8 p-6 md:p-8`}>
+            {mainSection.helpTitle && <h3 class={`${small} text-ink/64`} data-tina-field={tinaField(mainSection, "helpTitle")}>{mainSection.helpTitle}</h3>}
+            <ul class="mt-4 space-y-3 text-[1.1rem] leading-[1.55]" data-tina-field={tinaField(mainSection, "help")}>
+              {list(mainSection.help).map((t: string) => <li class="flex gap-3"><span class="text-ink/40" aria-hidden="true">·</span><span>{t}</span></li>)}
+            </ul>
+          </div>
+        )}
+      </div>
+    </section>
+  )}
+
+  {/* 2b. Our boats */}
+  {boats.length > 0 && (
+    <section id="barcos" class={`${section} bg-white`} data-tina-field={tinaField(page, "boats")}>
+      <div class={box}>
+        {boatsSection?.title && <h2 class={h2} data-tina-field={tinaField(boatsSection, "title")}>{boatsSection.title}</h2>}
+        <div class="mt-10 space-y-14">
+          {boats.map((b: any) => {
+            const ph = list(b.photos);
+            return (
+              <article data-tina-field={tinaField(b)}>
+                <div class="grid items-center gap-6 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,.9fr)] lg:gap-10">
+                  {ph[0] && (
+                    <button type="button" class={`${photoBtn} aspect-[16/10] rounded-lg shadow-sm`} data-gallery={b.id} data-index="0" aria-label={`${lightbox?.open ?? ""}: ${ph[0].alt ?? ""}`}>
+                      <img src={smallOf(ph[0].image)} srcset={`${smallOf(ph[0].image)} 640w, ${ph[0].image} 1600w`} sizes={sizes} alt={ph[0].alt ?? ""} loading="lazy" decoding="async" class={`${zoomImg} object-[50%_70%]`} />
+                    </button>
+                  )}
+                  <div>
+                    {b.range && <p class={`${small} text-ink/64`} data-tina-field={tinaField(b, "range")}>{b.range}</p>}
+                    <h3 class="mt-2 text-[1.9rem] leading-tight font-semibold" data-tina-field={tinaField(b, "name")}>{b.name}</h3>
+                    {b.description && <p class="mt-3 text-[1.1rem] leading-[1.6] text-ink/85" data-tina-field={tinaField(b, "description")}>{b.description}</p>}
+                    <button type="button" class={`${btn} mt-6 border-2 border-ink text-ink hover:bg-surface focus-visible:outline-ink`} data-gallery={b.id} data-index="0">{viewLabel(ph.length)}</button>
+                  </div>
+                </div>
+                <div class="mt-5 flex snap-x snap-mandatory gap-2 overflow-x-auto pb-3 [scrollbar-width:thin]" role="group" tabindex="0" aria-label={String(boatsSection?.carouselLabel ?? "{boat}").replace("{boat}", b.name)} data-tina-field={tinaField(b, "photos")}>
+                  {ph.map((p: any, i: number) => (
+                    <button type="button" class={`${photoBtn} aspect-[4/3] w-48 shrink-0 snap-start rounded md:w-60`} data-gallery={b.id} data-index={String(i)} aria-label={`${lightbox?.open ?? ""}: ${p.alt ?? ""}`}>
+                      <img src={smallOf(p.image)} alt={p.alt ?? ""} loading="lazy" decoding="async" class={zoomImg} />
+                    </button>
+                  ))}
+                </div>
+              </article>
+            );
+          })}
+        </div>
+      </div>
+    </section>
+  )}
+
+  {/* 3. Nights on board and expeditions */}
+  {list(page.nights).length > 0 && (
+    <section id="noches" class={`${section} bg-ink text-white`}>
+      <div class={box}>
+        {nightsSection?.title && <h2 class={h2} data-tina-field={tinaField(nightsSection, "title")}>{nightsSection.title}</h2>}
+        <div class="mt-10 grid gap-5 md:grid-cols-3" data-tina-field={tinaField(page, "nights")}>
+          {list(page.nights).map((n) => (
+            <article class="overflow-hidden rounded-lg bg-white text-ink" data-tina-field={tinaField(n)}>
+              {(() => {
+                const bt = boatById(n.boatId);
+                const ph = bt ? list(bt.photos)[Math.max(0, (n.photoIndex ?? 1) - 1)] : n;
+                if (!ph?.image) return null;
+                return bt ? (
+                  <button type="button" class={`${photoBtn} aspect-[16/9]`} data-gallery={bt.id} data-index={String(Math.max(0, (n.photoIndex ?? 1) - 1))} aria-label={`${lightbox?.open ?? ""}: ${ph.alt ?? ""}`}>
+                    <img src={smallOf(ph.image)} alt={ph.alt ?? ""} loading="lazy" decoding="async" class={zoomImg} />
+                  </button>
+                ) : <img src={ph.image} alt={ph.alt ?? ""} loading="lazy" decoding="async" class="aspect-[16/9] w-full object-cover" />;
+              })()}
+              <div class="p-6">
+                <h3 class="text-[1.35rem] leading-tight font-semibold" data-tina-field={tinaField(n, "name")}>{n.name}</h3>
+                <p class={`${small} mt-2 text-ink/64`} data-tina-field={tinaField(n, "subtitle")}>{n.subtitle}</p>
+                <p class="mt-3 text-[1rem] leading-[1.55] text-ink/85" data-tina-field={tinaField(n, "description")}>{n.description}</p>
+                <p class="mt-5 text-[2rem] leading-none font-semibold tracking-[-.02em]" data-tina-field={tinaField(n, "from")}><span class="text-[1rem] font-normal tracking-normal text-ink/75">{nightsSection?.fromLabel}</span> {usd(n.from)}</p>
+                <p class="mt-1 text-[.95rem] text-ink/75" data-tina-field={tinaField(n, "fromNote")}>{n.fromNote}</p>
+              </div>
+            </article>
+          ))}
+        </div>
+        {nightsSection?.fleetText && <p class="mt-8 max-w-[64ch] text-[1.1rem] leading-[1.7] text-white/90" data-tina-field={tinaField(nightsSection, "fleetText")}>{nightsSection.fleetText}</p>}
+        {nightsHref && nightsSection?.button && (
+          <div class="mt-8" data-tina-field={tinaField(nightsSection, "button")}>
+            <a href={nightsHref} class={`${btn} bg-white text-ink hover:bg-surface focus-visible:outline-white`}>{nightsSection.button}</a>
+          </div>
+        )}
+        {nightsSection?.foundingSeason && (
+          <p class="mt-10 rounded-lg border border-white/40 p-6 text-[1.05rem] leading-[1.6]" data-tina-field={tinaField(nightsSection, "foundingSeason")}>{nightsSection.foundingSeason}</p>
+        )}
+      </div>
+    </section>
+  )}
+
+  {/* 4. Always included */}
+  {list(includedSection?.items).length > 0 && (
+    <section id="incluido" class={`${section} bg-white`} data-tina-field={tinaField(page, "includedSection")}>
+      <div class={box}>
+        {includedSection.title && <h2 class={h2} data-tina-field={tinaField(includedSection, "title")}>{includedSection.title}</h2>}
+        <ul class="mt-10 grid gap-4 md:grid-cols-2" data-tina-field={tinaField(includedSection, "items")}>
+          {list(includedSection.items).map((t: string) => <li class={`${card} p-6 text-[1.1rem] leading-[1.55]`}>{t}</li>)}
+        </ul>
+      </div>
+    </section>
+  )}
+
+  {/* 5. Add-ons */}
+  {list(modulesSection?.items).length > 0 && (
+    <section id="modulos" class={`${section} bg-surface`} data-tina-field={tinaField(page, "modulesSection")}>
+      <div class={box}>
+        {modulesSection.title && <h2 class={h2} data-tina-field={tinaField(modulesSection, "title")}>{modulesSection.title}</h2>}
+        <ul class="mt-10 divide-y divide-ink/14 border-y border-ink/14" data-tina-field={tinaField(modulesSection, "items")}>
+          {list(modulesSection.items).map((m) => (
+            <li class="flex flex-wrap items-baseline justify-between gap-x-8 gap-y-1 py-4" data-tina-field={tinaField(m)}>
+              <span class="text-[1.1rem]" data-tina-field={tinaField(m, "name")}>{m.name}</span>
+              <span class="text-[1.15rem] font-semibold" data-tina-field={tinaField(m, "price")}>{m.price}</span>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
+  )}
+
+  {/* 6. Sea People */}
+  {list(seaPeople?.people).length > 0 && (
+    <section id="sea-people" class={`${section} bg-white`} data-tina-field={tinaField(page, "seaPeople")}>
+      <div class={box}>
+        {seaPeople.title && <h2 class={h2} data-tina-field={tinaField(seaPeople, "title")}>{seaPeople.title}</h2>}
+        <ul class="mt-10 grid grid-cols-2 gap-4 lg:grid-cols-4" data-tina-field={tinaField(seaPeople, "people")}>
+          {list(seaPeople.people).map((p) => (
+            <li data-tina-field={tinaField(p)}>
+              {p.image && <img src={p.image} alt={p.alt ?? ""} loading="lazy" decoding="async" class="aspect-[4/5] w-full rounded-lg object-cover" data-tina-field={tinaField(p, "image")} />}
+              <p class="mt-3 text-[1.2rem] font-semibold" data-tina-field={tinaField(p, "name")}>{p.name}</p>
+              <p class="text-[1rem] text-ink/80" data-tina-field={tinaField(p, "role")}>{p.role}</p>
+            </li>
+          ))}
+        </ul>
+        {seaPeople.note && <p class="mt-8 max-w-[60ch] text-[1.1rem] leading-[1.6]" data-tina-field={tinaField(seaPeople, "note")}>{seaPeople.note}</p>}
+      </div>
+    </section>
+  )}
+
+  {/* 7. All the prices */}
+  {list(fullTable?.rows).length > 0 && (
+    <section id="tarifas" class={`${section} bg-surface`} data-tina-field={tinaField(page, "fullTable")}>
+      <div class={box}>
+        <details class={`${card} group`}>
+          <summary class="flex min-h-16 cursor-pointer list-none items-center justify-between gap-4 p-6 text-[1.3rem] font-semibold focus-visible:outline-2 focus-visible:outline-offset-4 [&::-webkit-details-marker]:hidden">
+            <span data-tina-field={tinaField(fullTable, "title")}>{fullTable.title}</span>
+            <span class="text-[1.6rem] leading-none transition group-open:rotate-45" aria-hidden="true">+</span>
+          </summary>
+          <div class="overflow-x-auto px-6 pb-6" role="group" aria-label={fullTable.title} tabindex="0">
+            <table class="w-full min-w-[46rem] border-collapse text-left text-[1rem] leading-[1.5]">
+              <thead>
+                <tr class="border-b-2 border-ink">
+                  <th scope="col" class="py-3 pr-4 font-semibold">{fullTable.firstColumn}</th>
+                  {list(fullTable.columns).map((c: string) => <th scope="col" class="px-3 py-3 font-semibold">{c}</th>)}
+                </tr>
+              </thead>
+              <tbody>
+                {list(fullTable.rows).map((r) => (
+                  <tr class="border-b border-ink/14 align-top">
+                    <th scope="row" class="py-4 pr-4 font-semibold">{r.name}</th>
+                    {list(r.cells).map((cell: string) => (
+                      <td class="px-3 py-4">{String(cell).split(" · ").map((part) => <span class="block">{part}</span>)}</td>
+                    ))}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+            {fullTable.note && <p class="mt-5 text-[1rem] leading-[1.6] text-ink/80" data-tina-field={tinaField(fullTable, "note")}>{fullTable.note}</p>}
+          </div>
+        </details>
+      </div>
+    </section>
+  )}
+
+  {/* 8. How to book and terms */}
+  {booking && (
+    <section id="reservar" class={`${section} bg-white`} data-tina-field={tinaField(page, "booking")}>
+      <div class={`${box} grid gap-14 lg:grid-cols-2`}>
+        <div>
+          {booking.title && <h2 class={h2} data-tina-field={tinaField(booking, "title")}>{booking.title}</h2>}
+          <ol class="mt-8 space-y-4" data-tina-field={tinaField(booking, "steps")}>
+            {list(booking.steps).map((s: string, i: number) => (
+              <li class="flex gap-4 text-[1.1rem] leading-[1.55]"><span class="flex size-9 shrink-0 items-center justify-center rounded-full bg-ink text-[1rem] font-semibold text-white">{i + 1}</span><span class="pt-1">{s}</span></li>
+            ))}
+          </ol>
+          {generalHref && booking.button && (
+            <div class="mt-8" data-tina-field={tinaField(booking, "button")}>
+              <a href={generalHref} class={`${btn} bg-ink text-white hover:bg-ink-hover focus-visible:outline-ink`}>{booking.button}</a>
+            </div>
+          )}
+        </div>
+        <div>
+          {booking.conditionsTitle && <h2 class={h2} data-tina-field={tinaField(booking, "conditionsTitle")}>{booking.conditionsTitle}</h2>}
+          <ul class="mt-8 space-y-4 text-[1.05rem] leading-[1.6]" data-tina-field={tinaField(booking, "conditions")}>
+            {list(booking.conditions).map((t: string) => <li class="flex gap-3"><span class="text-ink/40" aria-hidden="true">·</span><span>{t}</span></li>)}
+          </ul>
+        </div>
+      </div>
+    </section>
+  )}
+
+  {/* 9. For the hotel: only when the switch is on */}
+  {page.showPartnerTerms && list(partnerTerms?.items).length > 0 && (
+    <section id="hotel" class={`${section} bg-ink text-white`} data-tina-field={tinaField(page, "partnerTerms")}>
+      <div class={box}>
+        {partnerTerms.title && <h2 class={h2} data-tina-field={tinaField(partnerTerms, "title")}>{partnerTerms.title}</h2>}
+        <ul class="mt-10 grid gap-4 md:grid-cols-2" data-tina-field={tinaField(partnerTerms, "items")}>
+          {list(partnerTerms.items).map((t: string) => <li class="rounded-lg border border-white/30 p-6 text-[1.1rem] leading-[1.55]">{t}</li>)}
+        </ul>
+      </div>
+    </section>
+  )}
+
+  {/* 10. Footer text */}
+  {footerText && (
+    <section class={`bg-surface ${gutter} py-12`} data-tina-field={tinaField(page, "footer")}>
+      <p class={`${box} text-[1rem] leading-[1.7] text-ink/80`} data-tina-field={tinaField(footer, "text")}>{footerText}</p>
+    </section>
+  )}
+  {/* Photo viewer (plain dialog; the script below fills it) */}
+  <script type="application/json" id="hp-galleries" set:html={JSON.stringify(galleries)} />
+  <dialog id="hp-lightbox" aria-label={lightbox?.dialog ?? ""} class="fixed inset-0 m-0 h-full max-h-none w-full max-w-none bg-ink/95 p-0 text-white backdrop:bg-ink">
+    <div class="relative flex size-full flex-col items-center justify-center px-4 py-14" data-lb-stage>
+      <img id="hp-lb-img" src="" alt="" class="max-h-[78svh] max-w-full rounded object-contain shadow-lg" />
+      <p id="hp-lb-count" class="mt-4 font-mono text-[.8rem] tracking-[.14em]" aria-live="polite"></p>
+      <button type="button" data-lb-close class="absolute top-4 right-4 flex size-12 items-center justify-center rounded-full bg-white/15 text-[1.4rem] hover:bg-white/25 focus-visible:outline-2 focus-visible:outline-white" aria-label={lightbox?.close ?? "Close"}>×</button>
+      <button type="button" data-lb-prev class="absolute top-1/2 left-3 flex size-12 -translate-y-1/2 items-center justify-center rounded-full bg-white/15 text-[1.6rem] hover:bg-white/25 focus-visible:outline-2 focus-visible:outline-white" aria-label={lightbox?.prev ?? "Previous"}>‹</button>
+      <button type="button" data-lb-next class="absolute top-1/2 right-3 flex size-12 -translate-y-1/2 items-center justify-center rounded-full bg-white/15 text-[1.6rem] hover:bg-white/25 focus-visible:outline-2 focus-visible:outline-white" aria-label={lightbox?.next ?? "Next"}>›</button>
+    </div>
+  </dialog>
+</div>
+
+<script>
+  // Photo viewer: arrows, swipe, Escape or a tap on the background to close, "3 / 8" counter.
+  const dlg = document.getElementById("hp-lightbox") as HTMLDialogElement | null;
+  const data: Record<string, { src: string; alt: string }[]> = JSON.parse(document.getElementById("hp-galleries")?.textContent || "{}");
+  if (dlg) {
+    const img = dlg.querySelector<HTMLImageElement>("#hp-lb-img")!;
+    const count = dlg.querySelector<HTMLElement>("#hp-lb-count")!;
+    let items: { src: string; alt: string }[] = [];
+    let at = 0;
+    const show = (i: number) => {
+      at = (i + items.length) % items.length;
+      img.src = items[at].src;
+      img.alt = items[at].alt;
+      count.textContent = `${at + 1} / ${items.length}`;
+      const next = items[(at + 1) % items.length];
+      if (next) new Image().src = next.src;
+    };
+    document.querySelectorAll<HTMLElement>("[data-gallery]").forEach((el) => {
+      el.addEventListener("click", () => {
+        items = data[el.dataset.gallery ?? ""] ?? [];
+        if (!items.length) return;
+        show(Number(el.dataset.index ?? 0));
+        dlg.showModal();
+        document.documentElement.classList.add("overflow-hidden");
+      });
+    });
+    dlg.addEventListener("close", () => document.documentElement.classList.remove("overflow-hidden"));
+    dlg.querySelector("[data-lb-close]")?.addEventListener("click", () => dlg.close());
+    dlg.querySelector("[data-lb-prev]")?.addEventListener("click", () => show(at - 1));
+    dlg.querySelector("[data-lb-next]")?.addEventListener("click", () => show(at + 1));
+    dlg.addEventListener("click", (e) => {
+      const t = e.target as HTMLElement;
+      if (t === dlg || t.hasAttribute("data-lb-stage")) dlg.close();
+    });
+    dlg.addEventListener("keydown", (e) => {
+      if (e.key === "ArrowLeft") show(at - 1);
+      if (e.key === "ArrowRight") show(at + 1);
+    });
+    let x0 = 0;
+    dlg.addEventListener("touchstart", (e) => { x0 = e.touches[0].clientX; }, { passive: true });
+    dlg.addEventListener("touchend", (e) => {
+      const dx = e.changedTouches[0].clientX - x0;
+      if (Math.abs(dx) > 50) show(dx < 0 ? at + 1 : at - 1);
+    }, { passive: true });
+  }
+</script>
+
+<script>
+  // Hotel code: a link ending in ?ref=C1880 adds "Código de hotel: C1880" to every WhatsApp message;
+  // without a code, the message ends with a question line ("Hotel donde me hospedo: ___").
+  // Nothing is stored and nothing is sent anywhere.
+  const root = document.getElementById("hp-root");
+  const code = (new URLSearchParams(location.search).get("ref") ?? "").trim();
+  const label = root?.dataset.refLabel ?? "";
+  const ask = root?.dataset.askLabel ?? "";
+  const valid = /^[\w-]{1,40}$/.test(code);
+  const line = valid ? label.replace("{code}", code) : ask;
+  if (root && line) {
+    document.querySelectorAll<HTMLAnchorElement>('a[href^="https://wa.me/"]').forEach((a) => {
+      const url = new URL(a.href);
+      const text = url.searchParams.get("text");
+      if (!text) return; // links without a message (footer) stay as they are
+      url.searchParams.set("text", `${text}\n${line}`);
+      a.href = url.toString();
+    });
+  }
+</script>

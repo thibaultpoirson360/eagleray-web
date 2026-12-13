@@ -26,6 +26,7 @@ import activitiesPage from "./collections/activitiesPage";
 import windPage from "./collections/windPage";
 import waterPage from "./collections/waterPage";
 import groupProposal from "./collections/groupProposal";
+import hotelPartner from "./collections/hotelPartner";
 import partnershipsPage from "./collections/partnershipsPage";
 import guestStoriesPage from "./collections/guestStoriesPage";
 import notFoundPage from "./collections/notFoundPage";
@@ -125,6 +126,7 @@ export default defineConfig({
       blogPost,
       landingPage,
       groupProposal,
+      hotelPartner,
       siteSettings,
       // access list for Google sign-in
       editors,
