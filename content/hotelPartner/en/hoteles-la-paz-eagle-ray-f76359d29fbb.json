@@ -47,7 +47,7 @@
       "alt": "Silhouette on a paddleboard at sunset, with a golden sky",
       "gallery": [
         {
-          "image": "/assets/proposals/hotel-partners/velero-clasico-05.webp",
+          "image": "/assets/proposals/hotel-partners/velero-clasico-06.webp",
           "alt": "Wine bottles and an ice bucket at the sailboat's bar"
         },
         {
@@ -105,6 +105,10 @@
           "alt": "Crystal-clear water and coast of Espíritu Santo"
         },
         {
+          "image": "/assets/proposals/hotel-partners/dia-nadadores-01.webp",
+          "alt": "Swimmers next to the sailboat in clear water"
+        },
+        {
           "image": "/assets/proposals/hotel-partners/dia-comida-ceviche.webp",
           "alt": "Ceviche served on a white plate"
         }
@@ -149,39 +153,35 @@
       "photos": [
         {
           "image": "/assets/proposals/hotel-partners/velero-clasico-01.webp",
-          "alt": "Classic sailboat docked at the marina, side view"
+          "alt": "Classic sailboat underway in open water, seen from the bow"
         },
         {
           "image": "/assets/proposals/hotel-partners/velero-clasico-02.webp",
-          "alt": "Cockpit of the classic sailboat with the helm, cushions and towels"
+          "alt": "Classic sailboat docked at the marina, side view"
         },
         {
           "image": "/assets/proposals/hotel-partners/velero-clasico-03.webp",
-          "alt": "Bow of the sailboat with cushions and striped towels"
+          "alt": "Cockpit of the classic sailboat with the helm, cushions and towels"
         },
         {
           "image": "/assets/proposals/hotel-partners/velero-clasico-04.webp",
-          "alt": "Wooden helm and a cushion with a compass rose"
+          "alt": "Bow of the sailboat with cushions and striped towels"
         },
         {
           "image": "/assets/proposals/hotel-partners/velero-clasico-05.webp",
-          "alt": "Wine bottles and an ice bucket at the sailboat's bar"
+          "alt": "Wooden helm and a cushion with a compass rose"
         },
         {
           "image": "/assets/proposals/hotel-partners/velero-clasico-06.webp",
-          "alt": "Hull and deck of the classic sailboat, angled view"
+          "alt": "Wine bottles and an ice bucket at the sailboat's bar"
         },
         {
           "image": "/assets/proposals/hotel-partners/velero-clasico-07.webp",
-          "alt": "Deck of the classic sailboat seen from the dock"
+          "alt": "Deck of the classic sailboat under the mast, open sea ahead"
         },
         {
           "image": "/assets/proposals/hotel-partners/velero-clasico-08.webp",
-          "alt": "Bow of the classic sailboat, head on"
-        },
-        {
-          "image": "/assets/proposals/hotel-partners/velero-clasico-09.webp",
-          "alt": "Grill at the stern of the classic sailboat"
+          "alt": "Mainsail and mast against a blue sky"
         }
       ]
     },
@@ -237,51 +237,43 @@
       "photos": [
         {
           "image": "/assets/proposals/hotel-partners/catamaran-01.webp",
-          "alt": "Catamaran sailing with its sails up"
+          "alt": "Catamaran seen from above over turquoise water, bow towards the horizon"
         },
         {
           "image": "/assets/proposals/hotel-partners/catamaran-02.webp",
-          "alt": "Catamaran at anchor in turquoise water, aerial view"
+          "alt": "Catamaran cockpit with a teak table and a sea view"
         },
         {
           "image": "/assets/proposals/hotel-partners/catamaran-03.webp",
-          "alt": "Catamaran seen from the side over turquoise water, aerial view"
+          "alt": "Outdoor lounge with a sofa and cushions, facing the bay"
         },
         {
           "image": "/assets/proposals/hotel-partners/catamaran-04.webp",
-          "alt": "Catamaran from above with the mast and furled sails"
+          "alt": "Helm and teak table under the catamaran's roof"
         },
         {
           "image": "/assets/proposals/hotel-partners/catamaran-05.webp",
-          "alt": "Overhead view of the catamaran, with a person lying on the net"
+          "alt": "Catamaran deck seen from the stern, with the saloon and galley beyond"
         },
         {
           "image": "/assets/proposals/hotel-partners/catamaran-06.webp",
-          "alt": "Cockpit with a dining table and a sea view"
+          "alt": "Sofa with orange cushions and a straw hat on deck"
         },
         {
           "image": "/assets/proposals/hotel-partners/catamaran-07.webp",
-          "alt": "Teak table at the stern of the catamaran"
+          "alt": "Double cabin with natural light and a window onto the sea"
         },
         {
           "image": "/assets/proposals/hotel-partners/catamaran-08.webp",
-          "alt": "Catamaran galley with a view of the water"
+          "alt": "Cabin with a double bed and folded blankets"
         },
         {
           "image": "/assets/proposals/hotel-partners/catamaran-09.webp",
-          "alt": "Double cabin of the catamaran"
+          "alt": "Bow of the catamaran with open sea"
         },
         {
           "image": "/assets/proposals/hotel-partners/catamaran-10.webp",
-          "alt": "Interior saloon with an L-shaped sofa and a table"
-        },
-        {
-          "image": "/assets/proposals/hotel-partners/catamaran-11.webp",
-          "alt": "Catamaran at anchor at dusk, with the lights on"
-        },
-        {
-          "image": "/assets/proposals/hotel-partners/catamaran-12.webp",
-          "alt": "Detail of the sail and deck from below"
+          "alt": "Bathroom with a washbasin, shower and towels"
         }
       ]
     }

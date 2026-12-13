@@ -47,7 +47,7 @@
       "alt": "Silueta sobre una tabla de paddle al atardecer, con el cielo dorado",
       "gallery": [
         {
-          "image": "/assets/proposals/hotel-partners/velero-clasico-05.webp",
+          "image": "/assets/proposals/hotel-partners/velero-clasico-06.webp",
           "alt": "Botellas de vino y cubo de hielo en la barra del velero"
         },
         {
@@ -105,6 +105,10 @@
           "alt": "Agua cristalina y costa de Espíritu Santo"
         },
         {
+          "image": "/assets/proposals/hotel-partners/dia-nadadores-01.webp",
+          "alt": "Nadadores junto al velero en aguas claras"
+        },
+        {
           "image": "/assets/proposals/hotel-partners/dia-comida-ceviche.webp",
           "alt": "Ceviche servido en un plato blanco"
         }
@@ -149,39 +153,35 @@
       "photos": [
         {
           "image": "/assets/proposals/hotel-partners/velero-clasico-01.webp",
-          "alt": "Velero clásico amarrado en la marina, visto de costado"
+          "alt": "Velero clásico navegando en mar abierto, visto desde la proa"
         },
         {
           "image": "/assets/proposals/hotel-partners/velero-clasico-02.webp",
-          "alt": "Bañera del velero clásico con timón, cojines y toallas"
+          "alt": "Velero clásico amarrado en la marina, visto de costado"
         },
         {
           "image": "/assets/proposals/hotel-partners/velero-clasico-03.webp",
-          "alt": "Proa del velero con cojines y toallas a rayas"
+          "alt": "Bañera del velero clásico con timón, cojines y toallas"
         },
         {
           "image": "/assets/proposals/hotel-partners/velero-clasico-04.webp",
-          "alt": "Timón de madera y cojín con rosa de los vientos"
+          "alt": "Proa del velero con cojines y toallas a rayas"
         },
         {
           "image": "/assets/proposals/hotel-partners/velero-clasico-05.webp",
-          "alt": "Botellas de vino y cubo de hielo en la barra del velero"
+          "alt": "Timón de madera y cojín con rosa de los vientos"
         },
         {
           "image": "/assets/proposals/hotel-partners/velero-clasico-06.webp",
-          "alt": "Casco y cubierta del velero clásico, vista oblicua"
+          "alt": "Botellas de vino y cubo de hielo en la barra del velero"
         },
         {
           "image": "/assets/proposals/hotel-partners/velero-clasico-07.webp",
-          "alt": "Cubierta del velero clásico vista desde el pantalán"
+          "alt": "Cubierta del velero clásico bajo el mástil, con el mar abierto delante"
         },
         {
           "image": "/assets/proposals/hotel-partners/velero-clasico-08.webp",
-          "alt": "Proa del velero clásico, de frente"
-        },
-        {
-          "image": "/assets/proposals/hotel-partners/velero-clasico-09.webp",
-          "alt": "Parrilla en la popa del velero clásico"
+          "alt": "Vela mayor y mástil contra el cielo azul"
         }
       ]
     },
@@ -237,51 +237,43 @@
       "photos": [
         {
           "image": "/assets/proposals/hotel-partners/catamaran-01.webp",
-          "alt": "Catamarán navegando con las velas desplegadas"
+          "alt": "Catamarán visto desde arriba sobre agua turquesa, con la proa hacia el horizonte"
         },
         {
           "image": "/assets/proposals/hotel-partners/catamaran-02.webp",
-          "alt": "Catamarán fondeado en aguas turquesa, vista aérea"
+          "alt": "Cockpit del catamarán con mesa de teca y vista al mar"
         },
         {
           "image": "/assets/proposals/hotel-partners/catamaran-03.webp",
-          "alt": "Catamarán de costado sobre agua turquesa, vista aérea"
+          "alt": "Salón exterior con sofá y cojines, frente a la bahía"
         },
         {
           "image": "/assets/proposals/hotel-partners/catamaran-04.webp",
-          "alt": "Catamarán desde arriba con el mástil y las velas recogidas"
+          "alt": "Timón y mesa de teca bajo el techo del catamarán"
         },
         {
           "image": "/assets/proposals/hotel-partners/catamaran-05.webp",
-          "alt": "Vista cenital del catamarán, con una persona tumbada en la red"
+          "alt": "Cubierta del catamarán vista desde popa, con salón y cocina al fondo"
         },
         {
           "image": "/assets/proposals/hotel-partners/catamaran-06.webp",
-          "alt": "Cockpit con mesa comedor y vista al mar"
+          "alt": "Sofá con cojines naranjas y sombrero de paja en cubierta"
         },
         {
           "image": "/assets/proposals/hotel-partners/catamaran-07.webp",
-          "alt": "Mesa de teca en la popa del catamarán"
+          "alt": "Cabina doble con luz natural y ventana al mar"
         },
         {
           "image": "/assets/proposals/hotel-partners/catamaran-08.webp",
-          "alt": "Cocina del catamarán con vistas al agua"
+          "alt": "Cabina con cama doble y mantas dobladas"
         },
         {
           "image": "/assets/proposals/hotel-partners/catamaran-09.webp",
-          "alt": "Cabina doble del catamarán"
+          "alt": "Proa del catamarán con el mar abierto"
         },
         {
           "image": "/assets/proposals/hotel-partners/catamaran-10.webp",
-          "alt": "Salón interior con sofá en L y mesa"
-        },
-        {
-          "image": "/assets/proposals/hotel-partners/catamaran-11.webp",
-          "alt": "Catamarán fondeado al anochecer, con luces encendidas"
-        },
-        {
-          "image": "/assets/proposals/hotel-partners/catamaran-12.webp",
-          "alt": "Detalle de la vela y la cubierta desde abajo"
+          "alt": "Baño con lavabo, ducha y toallas"
         }
       ]
     }
