@@ -23,6 +23,8 @@
     "priceNote": "Precio final por barco para su grupo, no por persona. Mismo precio todo el año.",
     "perPersonLabel": "Con 8 invitados: {price} por persona",
     "perBoatLabel": "por barco",
+    "bookButton": "Reservar",
+    "bookMessage": "Hola, quiero reservar: {experience}, {boat}. Fecha: ___ Invitados: ___",
     "helpTitle": "Cómo elegir",
     "help": [
       "Pareja o familia pequeña: velero clásico.",
@@ -40,6 +42,7 @@
       "alt": "Atardecer sobre el mar con kayaks en la playa",
       "classic": {
         "range": "Gama Clásica · Velero clásico",
+        "boat": "velero clásico",
         "prices": [
           {
             "guests": "de 2 a 4 invitados",
@@ -56,6 +59,7 @@
       },
       "eagleRay": {
         "range": "Gama Eagle Ray · Velero 55 pies",
+        "boat": "velero 55",
         "price": 1950,
         "guests": "hasta 8 invitados",
         "perPerson": 244,
@@ -72,6 +76,7 @@
       "alt": "Bahía de aguas turquesa en Balandra",
       "classic": {
         "range": "Gama Clásica · Velero clásico",
+        "boat": "velero clásico",
         "prices": [
           {
             "guests": "de 2 a 4 invitados",
@@ -88,6 +93,7 @@
       },
       "eagleRay": {
         "range": "Gama Eagle Ray · Velero 55 pies",
+        "boat": "velero 55",
         "price": 3100,
         "guests": "hasta 8 invitados",
         "perPerson": 388,
@@ -271,7 +277,7 @@
     "conditionsTitle": "Condiciones",
     "conditions": [
       "Precio final por barco, sin cargos extra. Mismo precio todo el año.",
-      "Pago 100 % al reservar, con enlace seguro o cargo a la habitación. Expediciones: 40 % al reservar y saldo 30 días antes, por transferencia.",
+      "Pago 100 % al reservar, con enlace de pago seguro. Expediciones: 40 % al reservar y saldo 30 días antes, por transferencia.",
       "Cancelación sin costo hasta 72 h antes (expediciones: 30 días). Por clima: reprogramación o reembolso total.",
       "Ruta según el viento; decide el capitán."
     ],
@@ -281,7 +287,7 @@
     "title": "Para el hotel",
     "items": [
       "Comisión sobre el precio publicado: 10 % en Sunset, Día y Los Islotes; 15 % en Una Noche y expediciones.",
-      "Pago: el huésped paga con enlace seguro, o cargo a la habitación y el hotel nos paga el neto.",
+      "Pago: el huésped paga con enlace de pago seguro.",
       "Estado de cuenta y transferencia de comisiones antes del día 5 de cada mes.",
       "Su código de hotel va en el enlace (?ref=...) para identificar sus reservas."
     ]

@@ -30,6 +30,8 @@ const settings = (await loadSiteSettings()).data.siteSettings;
 const number = String(settings.contact?.whatsapp ?? "").replace(/\D/g, "");
 const wa = (message?: string | null) => (number ? `https://wa.me/${number}${has(message) ? `?text=${encodeURIComponent(message as string)}` : ""}` : undefined);
 const generalHref = wa(page.topBar?.whatsappMessage);
+const bookHref = (experience: string, boat?: string | null) =>
+  wa(String(mainSection?.bookMessage ?? "").replace("{experience}", experience).replace("{boat}", boat ?? ""));
 const nightsHref = wa(nightsSection?.message);
 
 const langSwitch = [
@@ -57,7 +59,7 @@ const footerText = String(footer?.text ?? "").replace("{validUntil}", page.valid
         <a href={l.href} hreflang={l.code} lang={l.code} aria-current={l.code === locale ? "page" : undefined} class:list={["flex min-h-12 min-w-14 items-center justify-center px-5 text-[1rem] font-semibold", l.code === locale ? "bg-white text-ink" : "text-white"]}>{l.label}</a>
       ))}
     </nav>
-    <div class={`${box} relative w-full pb-hero-b ${gutter}`}>
+    <div class={`${box} relative w-full pt-44 pb-hero-b ${gutter}`}>
       <h1 class="max-w-[20ch] text-[clamp(2.3rem,6.4vw,4.6rem)] leading-[1.04] font-semibold tracking-[-.025em]" data-tina-field={tinaField(cover, "title")}>{cover?.title}</h1>
       {cover?.subtitle && <p class="mt-7 max-w-[48ch] text-[clamp(1.1rem,2.1vw,1.4rem)] leading-[1.55] text-white/90" data-tina-field={tinaField(cover, "subtitle")}>{cover.subtitle}</p>}
       {list(cover?.badges).length > 0 && (
@@ -78,42 +80,40 @@ const footerText = String(footer?.text ?? "").replace("{validUntil}", page.valid
     <section id="experiencias" class={`${section} bg-surface`}>
       <div class={box}>
         {mainSection?.title && <h2 class={h2} data-tina-field={tinaField(mainSection, "title")}>{mainSection.title}</h2>}
-        <div class="mt-10 grid gap-6 lg:grid-cols-2" data-tina-field={tinaField(page, "main")}>
+        <div class="mt-10 grid gap-6" data-tina-field={tinaField(page, "main")}>
           {list(page.main).map((m) => (
-            <article class="overflow-hidden rounded-lg border-2 border-ink bg-white" data-tina-field={tinaField(m)}>
-              {m.image && <img src={m.image} alt={m.alt ?? ""} loading="lazy" decoding="async" class="aspect-[16/8] w-full object-cover" data-tina-field={tinaField(m, "image")} />}
-              <div class="p-6 md:p-8">
-                <div class="flex flex-wrap items-baseline justify-between gap-x-4">
-                  <h3 class="text-[1.7rem] leading-tight font-semibold" data-tina-field={tinaField(m, "name")}>{m.name}</h3>
-                  <p class={`${small} text-ink/64`} data-tina-field={tinaField(m, "duration")}>{m.duration}</p>
+            <article class="overflow-hidden rounded-lg border-2 border-ink bg-white lg:grid lg:grid-cols-[minmax(0,.75fr)_minmax(0,1.25fr)]" data-tina-field={tinaField(m)}>
+              <div class="flex flex-col">
+                {m.image && <img src={m.image} alt={m.alt ?? ""} loading="lazy" decoding="async" class="aspect-[16/8] w-full object-cover lg:aspect-auto lg:min-h-[14rem] lg:flex-1" data-tina-field={tinaField(m, "image")} />}
+                <div class="p-6 md:p-8">
+                  <div class="flex flex-wrap items-baseline justify-between gap-x-4">
+                    <h3 class="text-[1.7rem] leading-tight font-semibold" data-tina-field={tinaField(m, "name")}>{m.name}</h3>
+                    <p class={`${small} text-ink/64`} data-tina-field={tinaField(m, "duration")}>{m.duration}</p>
+                  </div>
+                  <p class="mt-3 text-[1.05rem] leading-[1.6] text-ink/85" data-tina-field={tinaField(m, "description")}>{m.description}</p>
                 </div>
-                <p class="mt-3 text-[1.05rem] leading-[1.6] text-ink/85" data-tina-field={tinaField(m, "description")}>{m.description}</p>
-                <div class="mt-6 grid gap-4 sm:grid-cols-2">
-                  {m.classic && (
-                    <div class="rounded-lg bg-surface p-5" data-tina-field={tinaField(m, "classic")}>
-                      {m.classic.image && <img src={m.classic.image} alt={m.classic.alt ?? ""} loading="lazy" decoding="async" class="mb-4 aspect-[16/10] w-full rounded object-cover" />}
-                      <p class={`${small} text-ink/64`}>{m.classic.range}</p>
-                      <ul class="mt-3 space-y-3">
-                        {list(m.classic.prices).map((p) => (
+              </div>
+              <div class="grid gap-4 p-6 sm:grid-cols-2 md:p-8 lg:border-l-2 lg:border-ink">
+                {[m.classic, m.eagleRay].filter(Boolean).map((o: any, i: number) => {
+                  const prices = i === 0 ? list(o.prices) : [{ price: o.price, guests: o.guests }];
+                  const href = bookHref(m.name, o.boat);
+                  return (
+                    <div class="flex flex-col rounded-lg bg-surface p-5" data-tina-field={tinaField(m, i === 0 ? "classic" : "eagleRay")}>
+                      {o.image && <img src={o.image} alt={o.alt ?? ""} loading="lazy" decoding="async" class="mb-4 aspect-[16/9] w-full rounded object-cover" />}
+                      <p class={`${small} text-ink/64`}>{o.range}</p>
+                      <ul class="mt-3 flex-1 space-y-4">
+                        {prices.map((p: any) => (
                           <li>
-                            <p class="text-[1.9rem] leading-none font-semibold tracking-[-.02em]">{usd(p.price)} <span class="text-[1rem] font-normal tracking-normal text-ink/80">{mainSection?.perBoatLabel}</span></p>
+                            <p class="whitespace-nowrap text-[1.8rem] leading-none font-semibold tracking-[-.02em]">{usd(p.price)} <span class="text-[1rem] font-normal tracking-normal text-ink/80">{mainSection?.perBoatLabel}</span></p>
                             <p class="mt-1 text-[1rem] text-ink/80">{p.guests}</p>
                           </li>
                         ))}
                       </ul>
-                      {m.classic.perPerson && has(mainSection?.perPersonLabel) && <p class="mt-3 text-[.9rem] text-ink/70">{mainSection.perPersonLabel.replace("{price}", usd(m.classic.perPerson))}</p>}
+                      {o.perPerson && has(mainSection?.perPersonLabel) && <p class="mt-4 text-[.9rem] text-ink/70">{mainSection.perPersonLabel.replace("{price}", usd(o.perPerson))}</p>}
+                      {href && mainSection?.bookButton && <a href={href} class={`${btn} mt-5 w-full bg-ink text-white hover:bg-ink-hover focus-visible:outline-ink`} data-tina-field={tinaField(mainSection, "bookButton")}>{mainSection.bookButton}</a>}
                     </div>
-                  )}
-                  {m.eagleRay && (
-                    <div class="rounded-lg bg-surface p-5" data-tina-field={tinaField(m, "eagleRay")}>
-                      {m.eagleRay.image && <img src={m.eagleRay.image} alt={m.eagleRay.alt ?? ""} loading="lazy" decoding="async" class="mb-4 aspect-[16/10] w-full rounded object-cover" />}
-                      <p class={`${small} text-ink/64`}>{m.eagleRay.range}</p>
-                      <p class="mt-3 text-[1.9rem] leading-none font-semibold tracking-[-.02em]">{usd(m.eagleRay.price)} <span class="text-[1rem] font-normal tracking-normal text-ink/80">{mainSection?.perBoatLabel}</span></p>
-                      <p class="mt-1 text-[1rem] text-ink/80">{m.eagleRay.guests}</p>
-                      {m.eagleRay.perPerson && has(mainSection?.perPersonLabel) && <p class="mt-3 text-[.9rem] text-ink/70">{mainSection.perPersonLabel.replace("{price}", usd(m.eagleRay.perPerson))}</p>}
-                    </div>
-                  )}
-                </div>
+                  );
+                })}
               </div>
             </article>
           ))}

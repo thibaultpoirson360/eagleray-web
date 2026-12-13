@@ -51,7 +51,7 @@ if (hotel?.topBar?.whatsappLabel) {
 ---
 
 {hotel ? (
-  <BaseLayout title={`${hotel.title} | Eagle Ray Expeditions`} ogImage={hotel.cover?.image ?? undefined} locale={locale} path={`proposals/${slug}/`} transparentNav={true} noindex={true} hideWhatsApp={true} topBar={hotelTopBar}>
+  <BaseLayout title={`${hotel.title} | Eagle Ray Expeditions`} ogImage={hotel.cover?.image ?? undefined} locale={locale} path={`proposals/${slug}/`} transparentNav={true} noindex={true} hideWhatsApp={true} hidePromo={true} topBar={hotelTopBar}>
     <main id="main">
       <TinaIsland name="hotelPartner" wrapper={{ tag: "div" }} params={{ locale, slug }}>
         <HotelPartnerView page={hotel} locale={locale} slug={slug} />

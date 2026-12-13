@@ -23,6 +23,8 @@
     "priceNote": "Final price per boat for your group, not per person. Same price all year.",
     "perPersonLabel": "With 8 guests: {price} per person",
     "perBoatLabel": "per boat",
+    "bookButton": "Book",
+    "bookMessage": "Hi, I'd like to book: {experience}, {boat}. Date: ___ Guests: ___",
     "helpTitle": "How to choose",
     "help": [
       "Couple or small family: classic sailboat.",
@@ -40,6 +42,7 @@
       "alt": "Sunset over the sea with kayaks on the beach",
       "classic": {
         "range": "Classic range · Classic sailboat",
+        "boat": "classic sailboat",
         "prices": [
           {
             "guests": "2 to 4 guests",
@@ -56,6 +59,7 @@
       },
       "eagleRay": {
         "range": "Eagle Ray range · 55 ft sailboat",
+        "boat": "55 ft sailboat",
         "price": 1950,
         "guests": "up to 8 guests",
         "perPerson": 244,
@@ -72,6 +76,7 @@
       "alt": "Turquoise bay at Balandra",
       "classic": {
         "range": "Classic range · Classic sailboat",
+        "boat": "classic sailboat",
         "prices": [
           {
             "guests": "2 to 4 guests",
@@ -88,6 +93,7 @@
       },
       "eagleRay": {
         "range": "Eagle Ray range · 55 ft sailboat",
+        "boat": "55 ft sailboat",
         "price": 3100,
         "guests": "up to 8 guests",
         "perPerson": 388,
@@ -271,7 +277,7 @@
     "conditionsTitle": "Terms",
     "conditions": [
       "Final price per boat, no extra charges. Same price all year.",
-      "100% payment when booking, by secure link or charged to the room. Expeditions: 40% when booking and the balance 30 days before, by bank transfer.",
+      "100% payment when booking, by secure payment link. Expeditions: 40% when booking and the balance 30 days before, by bank transfer.",
       "Free cancellation up to 72 hours before (expeditions: 30 days). Weather: rescheduling or a full refund.",
       "Route depends on the wind; the captain decides."
     ],
@@ -281,7 +287,7 @@
     "title": "For the hotel",
     "items": [
       "Commission on the published price: 10% on Sunset, Day and Los Islotes; 15% on One Night and expeditions.",
-      "Payment: the guest pays by secure link, or it is charged to the room and the hotel pays us the net amount.",
+      "Payment: the guest pays through a secure payment link.",
       "Statement and commission transfer before the 5th of each month.",
       "Your hotel code goes in the link (?ref=...) so we can identify your bookings."
     ]

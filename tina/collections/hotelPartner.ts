@@ -66,6 +66,8 @@ const hotelPartner: Collection = {
         { type: "string", name: "priceNote", label: "Line under the prices", ui: textarea },
         { type: "string", name: "perPersonLabel", label: "Per-person line", description: "Write {price} where the amount goes. Example: Con 8 invitados: {price} por persona." },
         { type: "string", name: "perBoatLabel", label: "Words after each price", description: "Example: por barco" },
+        { type: "string", name: "bookButton", label: "Book button text (one per boat option)" },
+        { type: "string", name: "bookMessage", label: "Book button WhatsApp message", description: "Write {experience} and {boat} where they go. Example: Hola, quiero reservar: {experience}, {boat}. Fecha: ___ Invitados: ___", ui: textarea },
         { type: "string", name: "helpTitle", label: "Help to choose: title" },
         { type: "string", name: "help", label: "Help to choose: lines", list: true },
       ],
@@ -88,6 +90,7 @@ const hotelPartner: Collection = {
           label: "Classic range (two prices)",
           fields: [
             { type: "string", name: "range", label: "Range and boat" },
+            { type: "string", name: "boat", label: "Boat name for the booking message", description: "Example: velero clásico" },
             {
               type: "object",
               name: "prices",
@@ -107,6 +110,7 @@ const hotelPartner: Collection = {
           label: "Eagle Ray range (one price)",
           fields: [
             { type: "string", name: "range", label: "Range and boat" },
+            { type: "string", name: "boat", label: "Boat name for the booking message", description: "Example: velero 55" },
             { type: "number", name: "price", label: "Price per boat (USD)" },
             { type: "string", name: "guests", label: "Guests" },
             { type: "number", name: "perPerson", label: "Per person at 8 guests (USD)" },
