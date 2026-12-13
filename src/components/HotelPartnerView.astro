@@ -21,7 +21,7 @@ interface Props {
 }
 
 const { page, locale, slug } = Astro.props;
-const { cover, video, mainSection, nightsSection, includedSection, modulesSection, seaPeople, fullTable, booking, partnerTerms, footer } = page;
+const { cover, video, mainSection, boatsSection, lightbox, nightsSection, includedSection, modulesSection, seaPeople, fullTable, booking, partnerTerms, footer } = page;
 
 const list = (value: unknown) => ((value ?? []) as any[]).filter(Boolean);
 const has = (value?: string | null) => !!String(value ?? "").trim();
@@ -57,6 +57,18 @@ const videoId = (() => {
   }
 })();
 const videoSrc = videoId ? `https://www.youtube-nocookie.com/embed/${videoId}?playsinline=1&rel=0` : "";
+// Photos: a small copy (640 px) for cards and strips, the full one for the viewer.
+const smallOf = (src: string) => src.replace(/\.webp$/, "-s.webp");
+const boats = list(page.boats);
+const boatById = (id?: string | null) => boats.find((b: any) => b.id === id);
+const viewLabel = (n: number) => String(boatsSection?.viewPhotos ?? "{n}").replace("{n}", String(n));
+// One list of photos per gallery; the viewer reads them from the page.
+const galleries: Record<string, { src: string; alt: string }[]> = {};
+for (const b of boats) galleries[b.id] = list(b.photos).map((p: any) => ({ src: p.image, alt: p.alt ?? "" }));
+for (const m of list(page.main)) galleries[m.id] = [m, ...list(m.gallery)].filter((p: any) => p.image).map((p: any) => ({ src: p.image, alt: p.alt ?? "" }));
+const photoBtn = "group relative block w-full cursor-zoom-in overflow-hidden focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink";
+const zoomImg = "size-full object-cover motion-safe:transition-transform motion-safe:duration-300 motion-safe:lg:group-hover:scale-105";
+const sizes = "(min-width: 1024px) 40vw, 92vw";
 const footerText = String(footer?.text ?? "").replace("{validUntil}", page.validUntil ?? "");
 ---
 
@@ -104,10 +116,36 @@ const footerText = String(footer?.text ?? "").replace("{validUntil}", page.valid
       <div class={box}>
         {mainSection?.title && <h2 class={h2} data-tina-field={tinaField(mainSection, "title")}>{mainSection.title}</h2>}
         <div class="mt-10 grid gap-6" data-tina-field={tinaField(page, "main")}>
-          {list(page.main).map((m) => (
-            <article class="overflow-hidden rounded-lg border-2 border-ink bg-white lg:grid lg:grid-cols-[minmax(0,.75fr)_minmax(0,1.25fr)]" data-tina-field={tinaField(m)}>
+          {list(page.main).map((m: any) => {
+              const g = list(m.gallery);
+              const side = g.slice(0, 2);
+              const thumbs = g.slice(2, 6);
+              const open = (id: string, i: number, alt: string) => ({ "data-gallery": id, "data-index": String(i), "aria-label": `${lightbox?.open ?? ""}: ${alt}` });
+              return (
+            <article class="overflow-hidden rounded-lg border-2 border-ink bg-white shadow-sm lg:grid lg:grid-cols-[minmax(0,.8fr)_minmax(0,1.2fr)]" data-tina-field={tinaField(m)}>
               <div class="flex flex-col">
-                {m.image && <img src={m.image} alt={m.alt ?? ""} loading="lazy" decoding="async" class="aspect-[16/8] w-full object-cover lg:aspect-auto lg:min-h-[14rem] lg:flex-1" data-tina-field={tinaField(m, "image")} />}
+                {m.image && (
+                  <div class="grid aspect-[4/3] grid-cols-3 grid-rows-2 gap-1 bg-ink lg:aspect-auto lg:min-h-[18rem] lg:flex-1" data-tina-field={tinaField(m, "image")}>
+                    <button type="button" class={`${photoBtn} ${side.length ? "col-span-2 row-span-2" : "col-span-3 row-span-2"}`} {...open(m.id, 0, m.alt ?? "")}>
+                      <img src={smallOf(m.image)} srcset={`${smallOf(m.image)} 640w, ${m.image} 1600w`} sizes={sizes} alt={m.alt ?? ""} loading="lazy" decoding="async" class={zoomImg} />
+                    </button>
+                    {side.map((p: any, i: number) => (
+                      <button type="button" class={photoBtn} {...open(m.id, i + 1, p.alt ?? "")}>
+                        <img src={smallOf(p.image)} alt={p.alt ?? ""} loading="lazy" decoding="async" class={zoomImg} />
+                      </button>
+                    ))}
+                  </div>
+                )}
+                {thumbs.length > 0 && (
+                  <div class={`grid gap-1 bg-ink pt-1 ${["", "grid-cols-1", "grid-cols-2", "grid-cols-3", "grid-cols-4"][thumbs.length]}`}>
+                    {thumbs.map((p: any, i: number) => (
+                      <button type="button" class={`${photoBtn} aspect-[3/2]`} {...open(m.id, i + 3, p.alt ?? "")}>
+                        <img src={smallOf(p.image)} alt={p.alt ?? ""} loading="lazy" decoding="async" class={zoomImg} />
+                        {i === thumbs.length - 1 && g.length > 6 && <span class="absolute inset-0 flex items-center justify-center bg-ink/60 text-[1.1rem] font-semibold text-white">+{g.length - 6}</span>}
+                      </button>
+                    ))}
+                  </div>
+                )}
                 <div class="p-6 md:p-8">
                   <div class="flex flex-wrap items-baseline justify-between gap-x-4">
                     <h3 class="text-[1.7rem] leading-tight font-semibold" data-tina-field={tinaField(m, "name")}>{m.name}</h3>
@@ -116,13 +154,22 @@ const footerText = String(footer?.text ?? "").replace("{validUntil}", page.valid
                   <p class="mt-3 text-[1.05rem] leading-[1.6] text-ink/85" data-tina-field={tinaField(m, "description")}>{m.description}</p>
                 </div>
               </div>
-              <div class="grid gap-4 p-6 sm:grid-cols-2 md:p-8 lg:border-l-2 lg:border-ink">
+              <div class="grid content-start gap-4 p-6 sm:grid-cols-2 md:p-8 lg:border-l-2 lg:border-ink">
                 {[m.classic, m.eagleRay].filter(Boolean).map((o: any, i: number) => {
                   const prices = i === 0 ? list(o.prices) : [{ price: o.price, guests: o.guests }];
                   const href = bookHref(m.name, o.boat);
+                  const bt = boatById(o.boatId);
+                  const first = bt ? list(bt.photos)[0] : null;
                   return (
                     <div class="flex flex-col rounded-lg bg-surface p-5" data-tina-field={tinaField(m, i === 0 ? "classic" : "eagleRay")}>
-                      {o.image && <img src={o.image} alt={o.alt ?? ""} loading="lazy" decoding="async" class="mb-4 aspect-[16/9] w-full rounded object-cover" />}
+                      {first && (
+                        <>
+                          <button type="button" class={`${photoBtn} aspect-[16/9] rounded`} data-gallery={bt.id} data-index="0" aria-label={`${lightbox?.open ?? ""}: ${first.alt ?? ""}`}>
+                            <img src={smallOf(first.image)} alt={first.alt ?? ""} loading="lazy" decoding="async" class={`${zoomImg} object-[50%_70%]`} />
+                          </button>
+                          <button type="button" class="mt-2 mb-4 self-start text-[.95rem] font-semibold underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-ink" data-gallery={bt.id} data-index="0">{viewLabel(list(bt.photos).length)}</button>
+                        </>
+                      )}
                       <p class={`${small} text-ink/64`}>{o.range}</p>
                       <ul class="mt-3 flex-1 space-y-4">
                         {prices.map((p: any) => (
@@ -139,7 +186,8 @@ const footerText = String(footer?.text ?? "").replace("{validUntil}", page.valid
                 })}
               </div>
             </article>
-          ))}
+              );
+            })}
         </div>
         {list(booking?.steps).length > 0 && (
           <ol class="mt-6 grid gap-3 md:grid-cols-3" data-tina-field={tinaField(booking, "steps")}>
@@ -161,6 +209,44 @@ const footerText = String(footer?.text ?? "").replace("{validUntil}", page.valid
     </section>
   )}
 
+  {/* 2b. Our boats */}
+  {boats.length > 0 && (
+    <section id="barcos" class={`${section} bg-white`} data-tina-field={tinaField(page, "boats")}>
+      <div class={box}>
+        {boatsSection?.title && <h2 class={h2} data-tina-field={tinaField(boatsSection, "title")}>{boatsSection.title}</h2>}
+        <div class="mt-10 space-y-14">
+          {boats.map((b: any) => {
+            const ph = list(b.photos);
+            return (
+              <article data-tina-field={tinaField(b)}>
+                <div class="grid items-center gap-6 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,.9fr)] lg:gap-10">
+                  {ph[0] && (
+                    <button type="button" class={`${photoBtn} aspect-[16/10] rounded-lg shadow-sm`} data-gallery={b.id} data-index="0" aria-label={`${lightbox?.open ?? ""}: ${ph[0].alt ?? ""}`}>
+                      <img src={smallOf(ph[0].image)} srcset={`${smallOf(ph[0].image)} 640w, ${ph[0].image} 1600w`} sizes={sizes} alt={ph[0].alt ?? ""} loading="lazy" decoding="async" class={`${zoomImg} object-[50%_70%]`} />
+                    </button>
+                  )}
+                  <div>
+                    {b.range && <p class={`${small} text-ink/64`} data-tina-field={tinaField(b, "range")}>{b.range}</p>}
+                    <h3 class="mt-2 text-[1.9rem] leading-tight font-semibold" data-tina-field={tinaField(b, "name")}>{b.name}</h3>
+                    {b.description && <p class="mt-3 text-[1.1rem] leading-[1.6] text-ink/85" data-tina-field={tinaField(b, "description")}>{b.description}</p>}
+                    <button type="button" class={`${btn} mt-6 border-2 border-ink text-ink hover:bg-surface focus-visible:outline-ink`} data-gallery={b.id} data-index="0">{viewLabel(ph.length)}</button>
+                  </div>
+                </div>
+                <div class="mt-5 flex snap-x snap-mandatory gap-2 overflow-x-auto pb-3 [scrollbar-width:thin]" role="group" tabindex="0" aria-label={String(boatsSection?.carouselLabel ?? "{boat}").replace("{boat}", b.name)} data-tina-field={tinaField(b, "photos")}>
+                  {ph.map((p: any, i: number) => (
+                    <button type="button" class={`${photoBtn} aspect-[4/3] w-48 shrink-0 snap-start rounded md:w-60`} data-gallery={b.id} data-index={String(i)} aria-label={`${lightbox?.open ?? ""}: ${p.alt ?? ""}`}>
+                      <img src={smallOf(p.image)} alt={p.alt ?? ""} loading="lazy" decoding="async" class={zoomImg} />
+                    </button>
+                  ))}
+                </div>
+              </article>
+            );
+          })}
+        </div>
+      </div>
+    </section>
+  )}
+
   {/* 3. Nights on board and expeditions */}
   {list(page.nights).length > 0 && (
     <section id="noches" class={`${section} bg-ink text-white`}>
@@ -169,7 +255,16 @@ const footerText = String(footer?.text ?? "").replace("{validUntil}", page.valid
         <div class="mt-10 grid gap-5 md:grid-cols-3" data-tina-field={tinaField(page, "nights")}>
           {list(page.nights).map((n) => (
             <article class="overflow-hidden rounded-lg bg-white text-ink" data-tina-field={tinaField(n)}>
-              {n.image && <img src={n.image} alt={n.alt ?? ""} loading="lazy" decoding="async" class="aspect-[16/9] w-full object-cover" data-tina-field={tinaField(n, "image")} />}
+              {(() => {
+                const bt = boatById(n.boatId);
+                const ph = bt ? list(bt.photos)[Math.max(0, (n.photoIndex ?? 1) - 1)] : n;
+                if (!ph?.image) return null;
+                return bt ? (
+                  <button type="button" class={`${photoBtn} aspect-[16/9]`} data-gallery={bt.id} data-index={String(Math.max(0, (n.photoIndex ?? 1) - 1))} aria-label={`${lightbox?.open ?? ""}: ${ph.alt ?? ""}`}>
+                    <img src={smallOf(ph.image)} alt={ph.alt ?? ""} loading="lazy" decoding="async" class={zoomImg} />
+                  </button>
+                ) : <img src={ph.image} alt={ph.alt ?? ""} loading="lazy" decoding="async" class="aspect-[16/9] w-full object-cover" />;
+              })()}
               <div class="p-6">
                 <h3 class="text-[1.35rem] leading-tight font-semibold" data-tina-field={tinaField(n, "name")}>{n.name}</h3>
                 <p class={`${small} mt-2 text-ink/64`} data-tina-field={tinaField(n, "subtitle")}>{n.subtitle}</p>
@@ -321,7 +416,65 @@ const footerText = String(footer?.text ?? "").replace("{validUntil}", page.valid
       <p class={`${box} text-[1rem] leading-[1.7] text-ink/80`} data-tina-field={tinaField(footer, "text")}>{footerText}</p>
     </section>
   )}
+  {/* Photo viewer (plain dialog; the script below fills it) */}
+  <script type="application/json" id="hp-galleries" set:html={JSON.stringify(galleries)} />
+  <dialog id="hp-lightbox" aria-label={lightbox?.dialog ?? ""} class="fixed inset-0 m-0 h-full max-h-none w-full max-w-none bg-ink/95 p-0 text-white backdrop:bg-ink">
+    <div class="relative flex size-full flex-col items-center justify-center px-4 py-14" data-lb-stage>
+      <img id="hp-lb-img" src="" alt="" class="max-h-[78svh] max-w-full rounded object-contain shadow-lg" />
+      <p id="hp-lb-count" class="mt-4 font-mono text-[.8rem] tracking-[.14em]" aria-live="polite"></p>
+      <button type="button" data-lb-close class="absolute top-4 right-4 flex size-12 items-center justify-center rounded-full bg-white/15 text-[1.4rem] hover:bg-white/25 focus-visible:outline-2 focus-visible:outline-white" aria-label={lightbox?.close ?? "Close"}>×</button>
+      <button type="button" data-lb-prev class="absolute top-1/2 left-3 flex size-12 -translate-y-1/2 items-center justify-center rounded-full bg-white/15 text-[1.6rem] hover:bg-white/25 focus-visible:outline-2 focus-visible:outline-white" aria-label={lightbox?.prev ?? "Previous"}>‹</button>
+      <button type="button" data-lb-next class="absolute top-1/2 right-3 flex size-12 -translate-y-1/2 items-center justify-center rounded-full bg-white/15 text-[1.6rem] hover:bg-white/25 focus-visible:outline-2 focus-visible:outline-white" aria-label={lightbox?.next ?? "Next"}>›</button>
+    </div>
+  </dialog>
 </div>
+
+<script>
+  // Photo viewer: arrows, swipe, Escape or a tap on the background to close, "3 / 8" counter.
+  const dlg = document.getElementById("hp-lightbox") as HTMLDialogElement | null;
+  const data: Record<string, { src: string; alt: string }[]> = JSON.parse(document.getElementById("hp-galleries")?.textContent || "{}");
+  if (dlg) {
+    const img = dlg.querySelector<HTMLImageElement>("#hp-lb-img")!;
+    const count = dlg.querySelector<HTMLElement>("#hp-lb-count")!;
+    let items: { src: string; alt: string }[] = [];
+    let at = 0;
+    const show = (i: number) => {
+      at = (i + items.length) % items.length;
+      img.src = items[at].src;
+      img.alt = items[at].alt;
+      count.textContent = `${at + 1} / ${items.length}`;
+      const next = items[(at + 1) % items.length];
+      if (next) new Image().src = next.src;
+    };
+    document.querySelectorAll<HTMLElement>("[data-gallery]").forEach((el) => {
+      el.addEventListener("click", () => {
+        items = data[el.dataset.gallery ?? ""] ?? [];
+        if (!items.length) return;
+        show(Number(el.dataset.index ?? 0));
+        dlg.showModal();
+        document.documentElement.classList.add("overflow-hidden");
+      });
+    });
+    dlg.addEventListener("close", () => document.documentElement.classList.remove("overflow-hidden"));
+    dlg.querySelector("[data-lb-close]")?.addEventListener("click", () => dlg.close());
+    dlg.querySelector("[data-lb-prev]")?.addEventListener("click", () => show(at - 1));
+    dlg.querySelector("[data-lb-next]")?.addEventListener("click", () => show(at + 1));
+    dlg.addEventListener("click", (e) => {
+      const t = e.target as HTMLElement;
+      if (t === dlg || t.hasAttribute("data-lb-stage")) dlg.close();
+    });
+    dlg.addEventListener("keydown", (e) => {
+      if (e.key === "ArrowLeft") show(at - 1);
+      if (e.key === "ArrowRight") show(at + 1);
+    });
+    let x0 = 0;
+    dlg.addEventListener("touchstart", (e) => { x0 = e.touches[0].clientX; }, { passive: true });
+    dlg.addEventListener("touchend", (e) => {
+      const dx = e.changedTouches[0].clientX - x0;
+      if (Math.abs(dx) > 50) show(dx < 0 ? at + 1 : at - 1);
+    }, { passive: true });
+  }
+</script>
 
 <script>
   // Hotel code: a link ending in ?ref=C1880 adds "Código de hotel: C1880" to every WhatsApp message;

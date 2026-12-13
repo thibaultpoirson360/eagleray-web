@@ -94,7 +94,15 @@ const hotelPartner: Collection = {
         { type: "string", name: "name", label: "Name" },
         { type: "string", name: "duration", label: "Duration" },
         { type: "string", name: "description", label: "Description", ui: textarea },
-        ...photo("Leave empty if there is no good photo."),
+        ...photo("Main photo of the experience. Replace it here to change the big photo."),
+        {
+          type: "object",
+          name: "gallery",
+          label: "More photos (the first two sit beside the main photo, the rest below)",
+          list: true,
+          ui: { itemProps: (item: Record<string, string>) => ({ label: item?.alt || item?.image || "Photo" }) },
+          fields: photo(),
+        },
         {
           type: "object",
           name: "classic",
@@ -102,6 +110,7 @@ const hotelPartner: Collection = {
           fields: [
             { type: "string", name: "range", label: "Range and boat" },
             { type: "string", name: "boat", label: "Boat name for the booking message", description: "Example: velero clásico" },
+            { type: "string", name: "boatId", label: "Boat gallery id", description: "velero-clasico, velero-55 or catamaran. Its photos open from this option." },
             {
               type: "object",
               name: "prices",
@@ -111,8 +120,6 @@ const hotelPartner: Collection = {
               fields: [{ type: "string", name: "guests", label: "Guests" }, { type: "number", name: "price", label: "Price per boat (USD)" }],
             },
             { type: "number", name: "perPerson", label: "Per person at 8 guests (USD)" },
-            { type: "image", name: "image", label: "Boat photo" },
-            { type: "string", name: "alt", label: "Boat photo description" },
           ],
         },
         {
@@ -122,13 +129,55 @@ const hotelPartner: Collection = {
           fields: [
             { type: "string", name: "range", label: "Range and boat" },
             { type: "string", name: "boat", label: "Boat name for the booking message", description: "Example: velero 55" },
+            { type: "string", name: "boatId", label: "Boat gallery id", description: "velero-clasico, velero-55 or catamaran. Its photos open from this option." },
             { type: "number", name: "price", label: "Price per boat (USD)" },
             { type: "string", name: "guests", label: "Guests" },
             { type: "number", name: "perPerson", label: "Per person at 8 guests (USD)" },
-            { type: "image", name: "image", label: "Boat photo" },
-            { type: "string", name: "alt", label: "Boat photo description" },
           ],
         },
+      ],
+    },
+    {
+      type: "object",
+      name: "boatsSection",
+      label: "2b. Our boats (section texts)",
+      fields: [
+        { type: "string", name: "title", label: "Title" },
+        { type: "string", name: "viewPhotos", label: "View photos button", description: "Write {n} for the number of photos. Example: Ver fotos ({n})" },
+        { type: "string", name: "carouselLabel", label: "Photo strip label (screen readers)", description: "Write {boat} for the boat name." },
+      ],
+    },
+    {
+      type: "object",
+      name: "boats",
+      label: "2b. Our boats (one block per boat)",
+      list: true,
+      ui: labelFrom("name"),
+      fields: [
+        { type: "string", name: "id", label: "Id", description: "velero-clasico, velero-55 or catamaran." },
+        { type: "string", name: "name", label: "Boat" },
+        { type: "string", name: "range", label: "Range" },
+        { type: "string", name: "description", label: "Description", ui: textarea },
+        {
+          type: "object",
+          name: "photos",
+          label: "Photos (the first one is the main photo; up to 12)",
+          list: true,
+          ui: { itemProps: (item: Record<string, string>) => ({ label: item?.alt || item?.image || "Photo" }) },
+          fields: photo(),
+        },
+      ],
+    },
+    {
+      type: "object",
+      name: "lightbox",
+      label: "Photo viewer texts",
+      fields: [
+        { type: "string", name: "open", label: "Open photo (screen readers)" },
+        { type: "string", name: "close", label: "Close" },
+        { type: "string", name: "prev", label: "Previous photo" },
+        { type: "string", name: "next", label: "Next photo" },
+        { type: "string", name: "dialog", label: "Viewer name (screen readers)" },
       ],
     },
     {
@@ -156,7 +205,9 @@ const hotelPartner: Collection = {
         { type: "string", name: "description", label: "Description", ui: textarea },
         { type: "number", name: "from", label: "From price (USD)" },
         { type: "string", name: "fromNote", label: "Note under the price" },
-        ...photo(),
+        { type: "string", name: "boatId", label: "Boat gallery id", description: "When set, the photo comes from that boat's gallery (no second copy) and opens it." },
+        { type: "number", name: "photoIndex", label: "Photo number in that gallery (1 = first)" },
+        ...photo("Used only when no boat gallery id is set."),
       ],
     },
     {

@@ -43,11 +43,22 @@
       "name": "Sunset & Wine",
       "duration": "3 hours",
       "description": "3 hours in the bay of La Paz. Wine and tapas on board, sunset at anchor.",
-      "image": "/assets/proposals/hotel-partners/atardecer-kayaks.webp",
-      "alt": "Sunset over the sea with kayaks on the beach",
+      "image": "/assets/proposals/hotel-partners/sunset-atardecer-01.webp",
+      "alt": "Silhouette on a paddleboard at sunset, with a golden sky",
+      "gallery": [
+        {
+          "image": "/assets/proposals/hotel-partners/velero-clasico-05.webp",
+          "alt": "Wine bottles and an ice bucket at the sailboat's bar"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/velero-55-05.webp",
+          "alt": "A glass of wine and a grill on board, at night"
+        }
+      ],
       "classic": {
         "range": "Classic range · Classic sailboat",
         "boat": "classic sailboat",
+        "boatId": "velero-clasico",
         "prices": [
           {
             "guests": "2 to 4 guests",
@@ -58,18 +69,15 @@
             "price": 1250
           }
         ],
-        "perPerson": 156,
-        "image": "/assets/proposals/hotel-partners/velero-clasico-01.webp",
-        "alt": "Classic sailboat docked at the marina"
+        "perPerson": 156
       },
       "eagleRay": {
         "range": "Eagle Ray range · 55 ft sailboat",
         "boat": "55 ft sailboat",
+        "boatId": "velero-55",
         "price": 1950,
         "guests": "up to 8 guests",
-        "perPerson": 244,
-        "image": "/assets/proposals/hotel-partners/velero-55-02.webp",
-        "alt": "Saloon of the 55 ft sailboat with the table set"
+        "perPerson": 244
       }
     },
     {
@@ -77,11 +85,34 @@
       "name": "Day at Espíritu Santo",
       "duration": "8 hours",
       "description": "8 hours. Balandra and the bays of the south of the island. Lunch on board, snorkeling, kayak, paddle. You take the helm.",
-      "image": "/assets/proposals/hotel-partners/balandra.webp",
-      "alt": "Turquoise bay at Balandra",
+      "image": "/assets/proposals/hotel-partners/espiritu-santo-aerea-playa.webp",
+      "alt": "Aerial view of a white sand beach and turquoise water at Espíritu Santo",
+      "gallery": [
+        {
+          "image": "/assets/proposals/hotel-partners/snorkel.webp",
+          "alt": "Two people snorkeling in clear water"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/paddle.webp",
+          "alt": "Two people paddleboarding at dusk"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/balandra.webp",
+          "alt": "Turquoise bay and cliff at Balandra"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/espiritu-santo-agua-turquesa.webp",
+          "alt": "Crystal-clear water and coast of Espíritu Santo"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/dia-comida-ceviche.webp",
+          "alt": "Ceviche served on a white plate"
+        }
+      ],
       "classic": {
         "range": "Classic range · Classic sailboat",
         "boat": "classic sailboat",
+        "boatId": "velero-clasico",
         "prices": [
           {
             "guests": "2 to 4 guests",
@@ -92,21 +123,176 @@
             "price": 1950
           }
         ],
-        "perPerson": 244,
-        "image": "/assets/proposals/hotel-partners/velero-clasico-03.webp",
-        "alt": "Helm of a classic sailboat, with cushions"
+        "perPerson": 244
       },
       "eagleRay": {
         "range": "Eagle Ray range · 55 ft sailboat",
         "boat": "55 ft sailboat",
+        "boatId": "velero-55",
         "price": 3100,
         "guests": "up to 8 guests",
-        "perPerson": 388,
-        "image": "/assets/proposals/hotel-partners/velero-55-01.webp",
-        "alt": "55 ft sailboat at anchor, seen from above"
+        "perPerson": 388
       }
     }
   ],
+  "boatsSection": {
+    "title": "Our boats",
+    "viewPhotos": "View photos ({n})",
+    "carouselLabel": "Photos: {boat}"
+  },
+  "boats": [
+    {
+      "id": "velero-clasico",
+      "name": "Classic sailboat",
+      "range": "Classic range",
+      "description": "Up to 8 guests for a day trip. Ceviche lunch served on board.",
+      "photos": [
+        {
+          "image": "/assets/proposals/hotel-partners/velero-clasico-01.webp",
+          "alt": "Classic sailboat docked at the marina, side view"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/velero-clasico-02.webp",
+          "alt": "Cockpit of the classic sailboat with the helm, cushions and towels"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/velero-clasico-03.webp",
+          "alt": "Bow of the sailboat with cushions and striped towels"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/velero-clasico-04.webp",
+          "alt": "Wooden helm and a cushion with a compass rose"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/velero-clasico-05.webp",
+          "alt": "Wine bottles and an ice bucket at the sailboat's bar"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/velero-clasico-06.webp",
+          "alt": "Hull and deck of the classic sailboat, angled view"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/velero-clasico-07.webp",
+          "alt": "Deck of the classic sailboat seen from the dock"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/velero-clasico-08.webp",
+          "alt": "Bow of the classic sailboat, head on"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/velero-clasico-09.webp",
+          "alt": "Grill at the stern of the classic sailboat"
+        }
+      ]
+    },
+    {
+      "id": "velero-55",
+      "name": "55 ft sailboat",
+      "range": "Eagle Ray range",
+      "description": "Up to 8 guests for a day trip. Chef on board.",
+      "photos": [
+        {
+          "image": "/assets/proposals/hotel-partners/velero-55-01.webp",
+          "alt": "55 ft sailboat at anchor in front of a pale rocky coast"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/velero-55-02.webp",
+          "alt": "Saloon of the 55 ft sailboat with the table set"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/velero-55-03.webp",
+          "alt": "Cockpit of the 55 ft sailboat under the hood"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/velero-55-04.webp",
+          "alt": "Plate of fresh fruit served on board"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/velero-55-05.webp",
+          "alt": "A glass of wine and a grill on board, at night"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/velero-55-06.webp",
+          "alt": "Double cabin of the 55 ft sailboat"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/velero-55-07.webp",
+          "alt": "Cabin with daylight and the saloon beyond"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/velero-55-08.webp",
+          "alt": "Dressing area with a desk in the cabin"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/velero-55-09.webp",
+          "alt": "Bathroom with a washbasin and mirror"
+        }
+      ]
+    },
+    {
+      "id": "catamaran",
+      "name": "45 ft catamaran",
+      "range": "Eagle Ray range",
+      "description": "Up to 8 guests for a day trip. Chef on board.",
+      "photos": [
+        {
+          "image": "/assets/proposals/hotel-partners/catamaran-01.webp",
+          "alt": "Catamaran sailing with its sails up"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/catamaran-02.webp",
+          "alt": "Catamaran at anchor in turquoise water, aerial view"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/catamaran-03.webp",
+          "alt": "Catamaran seen from the side over turquoise water, aerial view"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/catamaran-04.webp",
+          "alt": "Catamaran from above with the mast and furled sails"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/catamaran-05.webp",
+          "alt": "Overhead view of the catamaran, with a person lying on the net"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/catamaran-06.webp",
+          "alt": "Cockpit with a dining table and a sea view"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/catamaran-07.webp",
+          "alt": "Teak table at the stern of the catamaran"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/catamaran-08.webp",
+          "alt": "Catamaran galley with a view of the water"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/catamaran-09.webp",
+          "alt": "Double cabin of the catamaran"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/catamaran-10.webp",
+          "alt": "Interior saloon with an L-shaped sofa and a table"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/catamaran-11.webp",
+          "alt": "Catamaran at anchor at dusk, with the lights on"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/catamaran-12.webp",
+          "alt": "Detail of the sail and deck from below"
+        }
+      ]
+    }
+  ],
+  "lightbox": {
+    "open": "Enlarge photo",
+    "close": "Close",
+    "prev": "Previous photo",
+    "next": "Next photo",
+    "dialog": "Photo gallery"
+  },
   "nightsSection": {
     "title": "Nights on board and expeditions",
     "fromLabel": "from",
@@ -122,8 +308,8 @@
       "description": "Departure 9:00 am, return 3:00 pm the next day. Dinner at anchor, Los Islotes at sunrise.",
       "from": 4500,
       "fromNote": "55 ft sailboat, up to 4 guests",
-      "image": "/assets/proposals/hotel-partners/velero-55-02.webp",
-      "alt": "Saloon of the 55 ft sailboat with the table set"
+      "boatId": "velero-55",
+      "photoIndex": 6
     },
     {
       "name": "3-Day Expedition",
@@ -131,8 +317,8 @@
       "description": "2 nights at Espíritu Santo and Isla Partida. One activity day per guest, airport transfers and house wine.",
       "from": 9400,
       "fromNote": "55 ft sailboat, up to 4 guests",
-      "image": "/assets/proposals/hotel-partners/espiritu-santo-isla-aerea.webp",
-      "alt": "Island and cove of Espíritu Santo, aerial view"
+      "boatId": "velero-55",
+      "photoIndex": 2
     },
     {
       "name": "4-Day Expedition",
@@ -140,8 +326,8 @@
       "description": "3 nights between Espíritu Santo, Isla Partida and Los Islotes. One activity day per guest, airport transfers and house wine.",
       "from": 12600,
       "fromNote": "55 ft sailboat, up to 4 guests",
-      "image": "/assets/proposals/hotel-partners/bahia-caleta-aerea.webp",
-      "alt": "Cove and bay with reddish mountains, aerial view"
+      "boatId": "velero-55",
+      "photoIndex": 1
     }
   ],
   "includedSection": {

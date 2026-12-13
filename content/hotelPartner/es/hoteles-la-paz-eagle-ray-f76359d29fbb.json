@@ -43,11 +43,22 @@
       "name": "Sunset & Wine",
       "duration": "3 h",
       "description": "3 h en la bahía de La Paz. Vinos y tapas a bordo, atardecer al fondeo.",
-      "image": "/assets/proposals/hotel-partners/atardecer-kayaks.webp",
-      "alt": "Atardecer sobre el mar con kayaks en la playa",
+      "image": "/assets/proposals/hotel-partners/sunset-atardecer-01.webp",
+      "alt": "Silueta sobre una tabla de paddle al atardecer, con el cielo dorado",
+      "gallery": [
+        {
+          "image": "/assets/proposals/hotel-partners/velero-clasico-05.webp",
+          "alt": "Botellas de vino y cubo de hielo en la barra del velero"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/velero-55-05.webp",
+          "alt": "Copa de vino y parrilla a bordo, de noche"
+        }
+      ],
       "classic": {
         "range": "Gama Clásica · Velero clásico",
         "boat": "velero clásico",
+        "boatId": "velero-clasico",
         "prices": [
           {
             "guests": "de 2 a 4 invitados",
@@ -58,18 +69,15 @@
             "price": 1250
           }
         ],
-        "perPerson": 156,
-        "image": "/assets/proposals/hotel-partners/velero-clasico-01.webp",
-        "alt": "Velero clásico amarrado en la marina"
+        "perPerson": 156
       },
       "eagleRay": {
         "range": "Gama Eagle Ray · Velero 55 pies",
         "boat": "velero 55",
+        "boatId": "velero-55",
         "price": 1950,
         "guests": "hasta 8 invitados",
-        "perPerson": 244,
-        "image": "/assets/proposals/hotel-partners/velero-55-02.webp",
-        "alt": "Salón del velero de 55 pies con la mesa puesta"
+        "perPerson": 244
       }
     },
     {
@@ -77,11 +85,34 @@
       "name": "Día en Espíritu Santo",
       "duration": "8 h",
       "description": "8 h. Balandra y las bahías del sur de la isla. Almuerzo a bordo, snorkel, kayak, paddle. Usted toma el timón.",
-      "image": "/assets/proposals/hotel-partners/balandra.webp",
-      "alt": "Bahía de aguas turquesa en Balandra",
+      "image": "/assets/proposals/hotel-partners/espiritu-santo-aerea-playa.webp",
+      "alt": "Vista aérea de una playa de arena blanca y agua turquesa en Espíritu Santo",
+      "gallery": [
+        {
+          "image": "/assets/proposals/hotel-partners/snorkel.webp",
+          "alt": "Dos personas haciendo snorkel en aguas claras"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/paddle.webp",
+          "alt": "Dos personas en paddle al atardecer"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/balandra.webp",
+          "alt": "Bahía de aguas turquesa y acantilado en Balandra"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/espiritu-santo-agua-turquesa.webp",
+          "alt": "Agua cristalina y costa de Espíritu Santo"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/dia-comida-ceviche.webp",
+          "alt": "Ceviche servido en un plato blanco"
+        }
+      ],
       "classic": {
         "range": "Gama Clásica · Velero clásico",
         "boat": "velero clásico",
+        "boatId": "velero-clasico",
         "prices": [
           {
             "guests": "de 2 a 4 invitados",
@@ -92,21 +123,176 @@
             "price": 1950
           }
         ],
-        "perPerson": 244,
-        "image": "/assets/proposals/hotel-partners/velero-clasico-03.webp",
-        "alt": "Puesto de mando de un velero clásico, con cojines"
+        "perPerson": 244
       },
       "eagleRay": {
         "range": "Gama Eagle Ray · Velero 55 pies",
         "boat": "velero 55",
+        "boatId": "velero-55",
         "price": 3100,
         "guests": "hasta 8 invitados",
-        "perPerson": 388,
-        "image": "/assets/proposals/hotel-partners/velero-55-01.webp",
-        "alt": "Velero de 55 pies fondeado, visto desde arriba"
+        "perPerson": 388
       }
     }
   ],
+  "boatsSection": {
+    "title": "Nuestros barcos",
+    "viewPhotos": "Ver fotos ({n})",
+    "carouselLabel": "Fotos: {boat}"
+  },
+  "boats": [
+    {
+      "id": "velero-clasico",
+      "name": "Velero clásico",
+      "range": "Gama Clásica",
+      "description": "Hasta 8 invitados de día. Almuerzo de ceviche servido a bordo.",
+      "photos": [
+        {
+          "image": "/assets/proposals/hotel-partners/velero-clasico-01.webp",
+          "alt": "Velero clásico amarrado en la marina, visto de costado"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/velero-clasico-02.webp",
+          "alt": "Bañera del velero clásico con timón, cojines y toallas"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/velero-clasico-03.webp",
+          "alt": "Proa del velero con cojines y toallas a rayas"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/velero-clasico-04.webp",
+          "alt": "Timón de madera y cojín con rosa de los vientos"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/velero-clasico-05.webp",
+          "alt": "Botellas de vino y cubo de hielo en la barra del velero"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/velero-clasico-06.webp",
+          "alt": "Casco y cubierta del velero clásico, vista oblicua"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/velero-clasico-07.webp",
+          "alt": "Cubierta del velero clásico vista desde el pantalán"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/velero-clasico-08.webp",
+          "alt": "Proa del velero clásico, de frente"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/velero-clasico-09.webp",
+          "alt": "Parrilla en la popa del velero clásico"
+        }
+      ]
+    },
+    {
+      "id": "velero-55",
+      "name": "Velero 55 pies",
+      "range": "Gama Eagle Ray",
+      "description": "Hasta 8 invitados de día. Chef a bordo.",
+      "photos": [
+        {
+          "image": "/assets/proposals/hotel-partners/velero-55-01.webp",
+          "alt": "Velero de 55 pies fondeado frente a una costa de roca clara"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/velero-55-02.webp",
+          "alt": "Salón del velero de 55 pies con la mesa puesta"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/velero-55-03.webp",
+          "alt": "Bañera del velero de 55 pies bajo la capota"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/velero-55-04.webp",
+          "alt": "Plato de fruta fresca servido a bordo"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/velero-55-05.webp",
+          "alt": "Copa de vino y parrilla a bordo, de noche"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/velero-55-06.webp",
+          "alt": "Cabina doble del velero de 55 pies"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/velero-55-07.webp",
+          "alt": "Cabina con luz de día y salón al fondo"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/velero-55-08.webp",
+          "alt": "Vestidor con escritorio en la cabina"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/velero-55-09.webp",
+          "alt": "Baño con lavabo y espejo"
+        }
+      ]
+    },
+    {
+      "id": "catamaran",
+      "name": "Catamarán 45 pies",
+      "range": "Gama Eagle Ray",
+      "description": "Hasta 8 invitados de día. Chef a bordo.",
+      "photos": [
+        {
+          "image": "/assets/proposals/hotel-partners/catamaran-01.webp",
+          "alt": "Catamarán navegando con las velas desplegadas"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/catamaran-02.webp",
+          "alt": "Catamarán fondeado en aguas turquesa, vista aérea"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/catamaran-03.webp",
+          "alt": "Catamarán de costado sobre agua turquesa, vista aérea"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/catamaran-04.webp",
+          "alt": "Catamarán desde arriba con el mástil y las velas recogidas"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/catamaran-05.webp",
+          "alt": "Vista cenital del catamarán, con una persona tumbada en la red"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/catamaran-06.webp",
+          "alt": "Cockpit con mesa comedor y vista al mar"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/catamaran-07.webp",
+          "alt": "Mesa de teca en la popa del catamarán"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/catamaran-08.webp",
+          "alt": "Cocina del catamarán con vistas al agua"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/catamaran-09.webp",
+          "alt": "Cabina doble del catamarán"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/catamaran-10.webp",
+          "alt": "Salón interior con sofá en L y mesa"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/catamaran-11.webp",
+          "alt": "Catamarán fondeado al anochecer, con luces encendidas"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/catamaran-12.webp",
+          "alt": "Detalle de la vela y la cubierta desde abajo"
+        }
+      ]
+    }
+  ],
+  "lightbox": {
+    "open": "Ampliar foto",
+    "close": "Cerrar",
+    "prev": "Foto anterior",
+    "next": "Foto siguiente",
+    "dialog": "Galería de fotos"
+  },
   "nightsSection": {
     "title": "Noches a bordo y expediciones",
     "fromLabel": "desde",
@@ -122,8 +308,8 @@
       "description": "Salida 9:00, regreso 15:00 del día siguiente. Cena al fondeo, Los Islotes al amanecer.",
       "from": 4500,
       "fromNote": "velero 55, hasta 4 invitados",
-      "image": "/assets/proposals/hotel-partners/velero-55-02.webp",
-      "alt": "Salón del velero de 55 pies con la mesa puesta"
+      "boatId": "velero-55",
+      "photoIndex": 6
     },
     {
       "name": "Expedición 3 días",
@@ -131,8 +317,8 @@
       "description": "2 noches en Espíritu Santo e Isla Partida. Una jornada de actividad por huésped, traslados del aeropuerto y vino de la casa.",
       "from": 9400,
       "fromNote": "velero 55, hasta 4 invitados",
-      "image": "/assets/proposals/hotel-partners/espiritu-santo-isla-aerea.webp",
-      "alt": "Isla y cala de Espíritu Santo, vista aérea"
+      "boatId": "velero-55",
+      "photoIndex": 2
     },
     {
       "name": "Expedición 4 días",
@@ -140,8 +326,8 @@
       "description": "3 noches entre Espíritu Santo, Isla Partida y Los Islotes. Una jornada de actividad por huésped, traslados del aeropuerto y vino de la casa.",
       "from": 12600,
       "fromNote": "velero 55, hasta 4 invitados",
-      "image": "/assets/proposals/hotel-partners/bahia-caleta-aerea.webp",
-      "alt": "Cala y bahía con montañas rojizas, vista aérea"
+      "boatId": "velero-55",
+      "photoIndex": 1
     }
   ],
   "includedSection": {
