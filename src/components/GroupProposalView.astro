@@ -46,7 +46,7 @@ const { breaks, partner, whales, video, hero, notice, brief, about, scenes, days
 
 const [settings, sailResult, crewResult, crewSection] = await Promise.all([loadSiteSettings(), loadSailWithUsOrEnglish(locale as any), loadCrew(locale as any), loadCrewSection(locale as any)]);
 // A proposal booked through a partner shows no WhatsApp button at all: every button that needs the number is hidden.
-const number = proposal.partner?.noDirectContact ? "" : String(settings.data.siteSettings.contact?.whatsapp ?? "").replace(/\D/g, "");
+const number = proposal.partner?.noDirectContact || proposal.partner?.whiteLabel ? "" : String(settings.data.siteSettings.contact?.whatsapp ?? "").replace(/\D/g, "");
 const whatsapp = number ? `https://wa.me/${number}${closing?.message ? `?text=${encodeURIComponent(closing.message)}` : ""}` : "";
 const closingHref: string = closing?.href || whatsapp;
 
@@ -104,6 +104,8 @@ const embed = (() => {
   return "";
 })();
 // The logos of Eagle Ray and the partner, on white cards of the same height.
+// White label: Eagle Ray's own logo never shows, only the partner's (and nothing at all while the partner logo is missing).
+const showEagleRay = !partner?.partnerOnly && !partner?.whiteLabel;
 const logoCard = "flex h-16 items-center rounded-lg bg-white px-5 md:h-[4.5rem]";
 const options = ((boats?.options ?? []) as any[]).filter(Boolean);
 // The day by day: one list, or several in tabs (e.g. Loreto and La Paz, 4 and 5 nights), shown with radio buttons and CSS like the boat tabs.
@@ -222,8 +224,8 @@ const icons: Record<string, string> = {
     <div class={`mx-auto w-full ${wrap} ${gutter} pt-32 ${compact ? "pb-12 md:pb-16" : "pb-16 md:pb-24"}`}>
       {partner?.logo && (
         <div class="mb-8 flex flex-wrap items-center gap-4">
-          {!partner.partnerOnly && <div class={logoCard}><img src="/assets/img/logo-wordmark-navy.png" alt="Eagle Ray Expeditions" class="h-8 w-auto md:h-9" /></div>}
-          {!partner.partnerOnly && <span class="text-white/70" aria-hidden="true">×</span>}
+          {showEagleRay && <div class={logoCard}><img src="/assets/img/logo-wordmark-navy.png" alt="Eagle Ray Expeditions" class="h-8 w-auto md:h-9" /></div>}
+          {showEagleRay && <span class="text-white/70" aria-hidden="true">×</span>}
           <div class={logoCard}><img src={partner.logo} alt={partner.logoAlt ?? ""} class="h-12 w-auto md:h-14" data-tina-field={tinaField(partner, "logo")} /></div>
         </div>
       )}
@@ -526,7 +528,7 @@ const icons: Record<string, string> = {
           <h2 class:list={[h2, dive.sideBySide && "md:col-start-1"]} data-tina-field={tinaField(dive, "title")}>{dive.title}</h2>
           {dive.text && <div class:list={[`mt-10 max-w-[52ch] space-y-5 ${body} text-ink/80`, dive.sideBySide && "md:col-start-1"]} data-tina-field={tinaField(dive, "text")}>{paragraphs(dive.text).map((p) => <p>{p}</p>)}</div>}
           <div class:list={[dive.sideBySide ? "pt-14 md:col-start-2 md:row-span-4 md:row-start-1 md:pt-0" : "mt-20"]}>
-            <ProposalActivityCards items={activityItems} page={sailPage} whatsapp={number ? `https://wa.me/${number}` : ""} label={sailPage.activitiesExtraLabel} cols={dive.sideBySide ? 2 : 3} />
+            <ProposalActivityCards items={activityItems} page={sailPage} whatsapp={number ? `https://wa.me/${number}` : ""} label={dive.cardsLabel || sailPage.activitiesExtraLabel} cols={dive.sideBySide ? 2 : 3} />
           </div>
           {dive.note && <p class:list={["mt-10 max-w-[60ch] text-[.8rem] leading-relaxed text-ink/64", dive.sideBySide && "md:col-start-1"]} data-tina-field={tinaField(dive, "note")}>{dive.note}</p>}
           {(dive.tellTitle || dive.tellText || dive.buttonLabel) && (
@@ -1307,18 +1309,18 @@ const icons: Record<string, string> = {
   {key === "legal" && legal && <p class={`mx-auto ${wrap} ${gutter} py-14 text-[.72rem] leading-[1.8] text-ink/50`} data-tina-field={tinaField(proposal, "legal")}>{legal}</p>}
 
   {
-    key === "footer" && footer && (
+    key === "footer" && (footer || (partner?.whiteLabel && partner?.logo)) && (
       <div class="bg-ink text-white">
         <div class={`mx-auto ${wrap} ${gutter} space-y-2 py-12 text-center text-[.8rem] leading-relaxed text-white/70`}>
           {partner?.logo && (
             <div class="mb-8 flex flex-wrap items-center justify-center gap-4">
-              <div class={logoCard}><img src="/assets/img/logo-wordmark-navy.png" alt="Eagle Ray Expeditions" class="h-8 w-auto md:h-9" /></div>
-              <span class="text-white/70" aria-hidden="true">×</span>
+              {!partner.whiteLabel && <div class={logoCard}><img src="/assets/img/logo-wordmark-navy.png" alt="Eagle Ray Expeditions" class="h-8 w-auto md:h-9" /></div>}
+              {!partner.whiteLabel && <span class="text-white/70" aria-hidden="true">×</span>}
               <div class={logoCard}><img src={partner.logo} alt={partner.logoAlt ?? ""} class="h-12 w-auto md:h-14" /></div>
             </div>
           )}
-          {footer.line1 && <p data-tina-field={tinaField(footer, "line1")}>{footer.line1}</p>}
-          {footer.line2 && <p data-tina-field={tinaField(footer, "line2")}>{footer.line2}</p>}
+          {footer?.line1 && <p data-tina-field={tinaField(footer, "line1")}>{footer.line1}</p>}
+          {footer?.line2 && <p data-tina-field={tinaField(footer, "line2")}>{footer.line2}</p>}
         </div>
       </div>
     )

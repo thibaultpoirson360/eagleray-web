@@ -1,0 +1,353 @@
+{
+  "compact": true,
+  "title": "Two boats, one expedition",
+  "order": [
+    "brief",
+    "family",
+    "boats",
+    "days",
+    "dive",
+    "food",
+    "aboard",
+    "crew",
+    "pricing",
+    "closing",
+    "footer"
+  ],
+  "hero": {
+    "image": "/assets/proposals/october-2027-eight-couples/dia3-laguna.webp",
+    "imageAlt": "Turquoise shallows and white sand seen from above, in the Sea of Cortez",
+    "title": "Two boats, one expedition",
+    "subtitle": "Eight couples, two private catamarans, three nights in the Sea of Cortez. October 2027.",
+    "button": {
+      "label": "See your boats",
+      "href": "#boat"
+    }
+  },
+  "brief": {
+    "title": "Your trip at a glance",
+    "text": "Two catamarans leave La Paz together and spend each night anchored in the same bay. Four couples on each boat, every couple in its own cabin. Each boat has its own captain and chef, and the days belong to the whole group: breakfast on one boat, sunset on the other, the dinghy going back and forth in between.",
+    "facts": [
+      {
+        "icon": "calendar",
+        "text": "October 2027, dates to choose together"
+      },
+      {
+        "icon": "people",
+        "text": "16 guests · 8 couples · 4 couples per boat"
+      },
+      {
+        "icon": "clock",
+        "text": "3 nights on board"
+      },
+      {
+        "icon": "pin",
+        "text": "La Paz, Baja California Sur"
+      }
+    ]
+  },
+  "family": {
+    "title": "How two boats work",
+    "items": [
+      "Both boats follow the same route and anchor side by side.",
+      "Each boat has its own captain and chef. Meals can be shared on one deck or served on each boat.",
+      "Your Expedition Leader plans the days with the group and moves between both boats.",
+      "If some of the group want to dive while others kayak, both plans happen the same day."
+    ]
+  },
+  "boats": {
+    "title": "Your boats",
+    "note": "Once you decide which couples sail together, we'll send a cabin plan for each boat.",
+    "options": [
+      {
+        "name": "Lagoon 52F",
+        "intro": "Two six-cabin catamarans of 50 to 54 feet, with air conditioning, a generator and a watermaker on board. Each couple has a private cabin. The final models are confirmed when you book, according to availability for your dates.",
+        "gallery": [
+          {
+            "image": "/assets/img/boats/lagoon-52-11.webp",
+            "alt": "Lagoon 52F catamaran",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/lagoon-52-01.webp",
+            "alt": "Lagoon 52F catamaran",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/lagoon-52-02.webp",
+            "alt": "Lagoon 52F catamaran",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/lagoon-52-03.webp",
+            "alt": "Lagoon 52F catamaran",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/lagoon-52-04.webp",
+            "alt": "Lagoon 52F catamaran",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/lagoon-52-05.webp",
+            "alt": "Lagoon 52F catamaran",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/lagoon-52-06.webp",
+            "alt": "Lagoon 52F catamaran",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/lagoon-52-07.webp",
+            "alt": "Lagoon 52F catamaran",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/lagoon-52-08.webp",
+            "alt": "Lagoon 52F catamaran",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/lagoon-52-09.webp",
+            "alt": "Lagoon 52F catamaran",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/lagoon-52-10.webp",
+            "alt": "Lagoon 52F catamaran",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/lagoon-52-12.webp",
+            "alt": "Lagoon 52F catamaran",
+            "caption": ""
+          }
+        ],
+        "features": [
+          "Generator",
+          "Air conditioning",
+          "Watermaker",
+          "Flybridge"
+        ]
+      },
+      {
+        "name": "Lagoon 51",
+        "intro": "Two six-cabin catamarans of 50 to 54 feet, with air conditioning, a generator and a watermaker on board. Each couple has a private cabin. The final models are confirmed when you book, according to availability for your dates.",
+        "gallery": [
+          {
+            "image": "",
+            "alt": "",
+            "caption": ""
+          },
+          {
+            "image": "",
+            "alt": "",
+            "caption": ""
+          },
+          {
+            "image": "",
+            "alt": "",
+            "caption": ""
+          },
+          {
+            "image": "",
+            "alt": "",
+            "caption": ""
+          }
+        ],
+        "features": [
+          "Generator",
+          "Air conditioning",
+          "Watermaker",
+          "Flybridge"
+        ]
+      },
+      {
+        "name": "Bali 5.4",
+        "intro": "Two six-cabin catamarans of 50 to 54 feet, with air conditioning, a generator and a watermaker on board. Each couple has a private cabin. The final models are confirmed when you book, according to availability for your dates.",
+        "gallery": [
+          {
+            "image": "",
+            "alt": "",
+            "caption": ""
+          },
+          {
+            "image": "",
+            "alt": "",
+            "caption": ""
+          },
+          {
+            "image": "",
+            "alt": "",
+            "caption": ""
+          },
+          {
+            "image": "",
+            "alt": "",
+            "caption": ""
+          }
+        ],
+        "features": [
+          "Generator",
+          "Air conditioning",
+          "Watermaker",
+          "Flybridge",
+          "Ice maker"
+        ]
+      }
+    ],
+    "pricingTitle": "Price and booking",
+    "pricingText": "[PRECIO] per person for 3 nights, both boats included."
+  },
+  "food": {
+    "title": "What's cooking on board",
+    "text": "Each chef shops in La Paz the day before you board and cooks three meals a day on board: breakfast on deck, lunch at anchor, dinner as the sun goes down. Let the crew know about allergies or preferences before the trip and the menu is built around them.",
+    "photos": [
+      {
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Sashimi_2_xzj8ih.jpg",
+        "alt": "Sashimi",
+        "caption": ""
+      },
+      {
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Torre_de_atun_s1h0kk.jpg",
+        "alt": "Torre de atún",
+        "caption": ""
+      },
+      {
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Ceviche_y0mwb9.jpg",
+        "alt": "Ceviche ",
+        "caption": ""
+      },
+      {
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Lunch_en_el_cat_rvigvo.jpg",
+        "alt": "Fruit and cheese selection",
+        "caption": ""
+      },
+      {
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Pan_frances_qb1pqk.jpg",
+        "alt": "French toasts",
+        "caption": ""
+      },
+      {
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Fruta_desayuno_k3nllj.jpg",
+        "alt": "Desayuno",
+        "caption": ""
+      }
+    ]
+  },
+  "aboard": {
+    "title": "What's aboard",
+    "onTitle": "On board",
+    "onBoard": [
+      "Captain and chef on each boat",
+      "Expedition Leader",
+      "All meals on board",
+      "Airport pickup and private transfer",
+      "Starlink internet",
+      "Snorkel gear, kayaks and paddleboards"
+    ],
+    "offTitle": "Not on board",
+    "notOnBoard": [
+      "Flights",
+      "Alcoholic drinks",
+      "Scuba diving (priced per dive)",
+      "Travel insurance (recommended)",
+      "[PROPINAS: pendiente de decidir]"
+    ]
+  },
+  "crew": {
+    "title": "The people running the boat",
+    "text": "The captains read the sea. The chefs cook with what Baja has that week. And your Expedition Leader reads the group: when to swim, when to sail, when to leave everyone alone with a coffee on the bow.\n\nYou bring the people. The crew takes care of the rest.",
+    "photos": [
+      {
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ERE_-_People_-_Expedition_Leader_-_Andrea_Gutie%CC%81rrez_-_underwater_2_phmnnn.jpg",
+        "alt": ""
+      },
+      {
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/crew-lou_mnja7l.jpg",
+        "alt": ""
+      }
+    ]
+  },
+  "closing": {
+    "title": "Ready when you are",
+    "text": "To confirm the dates and reserve both boats, get in touch with:",
+    "agentLine": "[NOMBRE Y CONTACTO DE LA AGENCIA]"
+  },
+  "partner": {
+    "whiteLabel": true
+  },
+  "days": {
+    "title": "Days on board",
+    "text": "### Day 1 · Welcome aboard\nYour Expedition Leader meets you at La Paz airport and takes you to the marina. First swim off the stern and dinner at anchor.\n\n### Day 2 · Espíritu Santo\nSnorkel, kayak and paddleboard in the coves of Espíritu Santo, a protected national park. In October the water is still warm.\n\n### Day 3 · Your day\nSome go diving, some stay on deck with a book. Whale sharks start feeding in the Bay of La Paz in October. The last dinner at anchor, with both crews at one table.\n\n### Day 4 · Back to La Paz\nBreakfast at anchor, a last swim and the sail back to La Paz.",
+    "note": "Your captain sets the route each day according to the wind. No unbreakable agenda.",
+    "photos": [
+      {
+        "image": "/assets/proposals/october-2027-eight-couples/paz-costa.webp",
+        "alt": "A cove of red rock and sand on Espíritu Santo"
+      },
+      {
+        "image": "/assets/proposals/october-2027-eight-couples/paz-lobos.webp",
+        "alt": "Sea lions resting"
+      }
+    ]
+  },
+  "dive": {
+    "title": "Activities",
+    "text": "Each guest picks how to spend the day. Snorkel, kayak and paddleboard are on board. Scuba diving with an instructor can be added, with all equipment provided. Kite and wing foil are available on request. Before the trip, every guest fills in a short form with what they want to try, so the days are planned before you arrive.",
+    "activities": [],
+    "cardsLabel": "Choose how to spend the day",
+    "cards": [
+      {
+        "name": "Snorkel",
+        "text": "Easy access to reefs and marine life, with a guide who knows where to go.",
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/snorkeling_in_baja_a6twaz.jpg",
+        "imageAlt": "Snorkeling",
+        "priceNote": "On board"
+      },
+      {
+        "name": "Kayak",
+        "text": "Explore the coastline at water level, at your own pace.",
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/kayak_edha4e.jpg",
+        "imageAlt": "Kayak",
+        "priceNote": "On board"
+      },
+      {
+        "name": "Paddleboard",
+        "text": "Paddle from the boat, in calm conditions and at your own pace.",
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/paddelsurf_aojuxl.jpg",
+        "imageAlt": "Paddle surf",
+        "priceNote": "On board"
+      },
+      {
+        "name": "Scuba diving",
+        "text": "Dive with an instructor who guides the group, with all equipment provided.",
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ERE_-_People_-_Expedition_Leader_-_Monik_Saab_-_diving_dupn3e.jpg",
+        "imageAlt": "Scuba diving",
+        "priceNote": "Can be added"
+      },
+      {
+        "name": "Kite",
+        "text": "Kite sessions in the right conditions, with an experienced guide.",
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Kitesurf_prwle6.jpg",
+        "imageAlt": "Kite",
+        "priceNote": "On request"
+      },
+      {
+        "name": "Wing foil",
+        "text": "Wing foil sessions in the right conditions, with an experienced guide.",
+        "image": "",
+        "imageAlt": "",
+        "priceNote": "On request"
+      }
+    ]
+  },
+  "book": {
+    "title": "How to book",
+    "terms": [
+      "Booking: 40% deposit to confirm, 60% balance 30 days before departure.",
+      "Cancellations within 30 days of departure are not refundable."
+    ]
+  }
+}
