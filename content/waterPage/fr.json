@@ -23,7 +23,7 @@
     }
   ],
   "anchors": {
-    "ways": "Deux façons de plonger",
+    "ways": "Comment nous plongeons",
     "day": "Une journée de plongée",
     "where": "Où nous plongeons",
     "first": "Première plongée",
@@ -35,11 +35,21 @@
     "imageNote": ""
   },
   "intro": "Votre chef d'expédition est moniteur de plongée et navigue avec vous. La plongée s'intègre à votre voyage de deux façons : quelques plongées en chemin, ou un voyage construit autour de la plongée.",
-  "waysTitle": "Deux façons de plonger",
+  "waysTitle": "Comment nous organisons vos plongées",
+  "waysText": "Vous nous dites quels jours et combien vous êtes. Nous choisissons l'organisation qui convient à votre groupe et à votre bateau.",
   "waysCards": [
     {
-      "label": "Une journée de plongée pendant votre voyage",
-      "text": "Vous gardez le voyage pour lequel vous êtes venu : plages, snorkeling, mouillages tranquilles. Les jours que vous choisissez, un bateau de plongée nous rejoint là où nous sommes au mouillage. Une plongée par jour, sur un jour ou plusieurs.",
+      "label": "Plongée depuis le bateau",
+      "text": "Pour les petits groupes. Les bouteilles et le matériel montent à bord avec nous depuis la marina, et votre chef d'expédition plonge avec vous directement depuis la poupe.",
+      "photo": {
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ERE_-_Crew_-_Captain_-_Expedition_Leader_-_Juan_Carlos_-_Scuba_whqadz.jpg",
+        "imageAlt": "Un plongeur en combinaison et gilet de plongée ajustant son masque sur le pont d'un bateau",
+        "imageNote": ""
+      }
+    },
+    {
+      "label": "Avec un bateau de plongée",
+      "text": "Pour les groupes plus grands ou les sites plus éloignés. Un bateau de plongée nous attend au mouillage, avec son propre capitaine, les bouteilles et tout le matériel.",
       "photo": {
         "image": "/assets/img/crew/alexis-04.webp",
         "imageAlt": "Trois plongeurs en combinaison assis sur le pont couvert d'un bateau de plongée, les palmes à leurs pieds",
@@ -62,7 +72,7 @@
   "dayItems": [
     {
       "day": "La veille.",
-      "text": "Votre chef d'expédition choisit le site et convient de l'heure et du point de rendez-vous avec le bateau de plongée.",
+      "text": "Votre chef d'expédition choisit le site le long de votre route et vous dit où vous allez plonger.",
       "photo": {
         "image": "/assets/proposals/familia/lagoon-450-vista-aerea-fondeado.webp",
         "imageAlt": "Vue aérienne d'un catamaran à voile au mouillage dans une eau turquoise",
@@ -70,8 +80,8 @@
       }
     },
     {
-      "day": "Le matin.",
-      "text": "Votre chef d'expédition prépare votre matériel sur le bateau, et le capitaine vous emmène au meilleur site de la journée.",
+      "day": "Préparation.",
+      "text": "Vérification du matériel et briefing sur le pont, ou le long du bateau de plongée s'il nous rejoint.",
       "photo": {
         "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/WhatsApp_Image_2026-10-15_at_23.35.29_6_fkcump.jpg",
         "imageAlt": "Un groupe de plongeurs avec leurs bouteilles et leur matériel sur le pont d'un bateau, avec la personne qui encadre, souriante, au premier plan",
@@ -80,7 +90,7 @@
     },
     {
       "day": "Dans l'eau.",
-      "text": "Environ une heure sous l'eau par plongée, environ deux heures du début à la fin. Deux plongées prennent environ quatre heures.",
+      "text": "Environ une heure sous l'eau par plongée, environ deux heures du début à la fin.",
       "photo": {
         "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ERE_-_People_-_Expediton_Leader_-_Monik_Saab_-_Scuba_dxiktq.avif",
         "imageAlt": "Un plongeur sous l'eau au-dessus d'un récif rocheux, faisant un signe à la caméra",
@@ -89,7 +99,7 @@
     },
     {
       "day": "De retour à bord.",
-      "text": "Quand vous revenez, le déjeuner est servi.",
+      "text": "Déjeuner, baignade ou prochain mouillage. La journée continue.",
       "photo": {
         "image": "/assets/proposals/hotel-partners/dia-comida-ceviche.webp",
         "imageAlt": "Ceviche servi dans une assiette blanche à bord",
@@ -177,9 +187,10 @@
     "imageNote": ""
   },
   "firstTitle": "Première plongée ?",
-  "firstText": "Si vous n'avez jamais plongé, vous pouvez faire une session Discover Scuba Diving avec votre chef d'expédition, qui est certifié pour l'enseigner. Aucune formation préalable n'est nécessaire.",
+  "firstText": "Vous n'avez jamais plongé ? Vous pouvez faire une session Discover Scuba Diving avec votre chef d'expédition, qui est certifié pour l'enseigner. Aucun cours préalable n'est nécessaire. À partir de 10 ans, quatre personnes maximum par instructeur et un court formulaire médical avant de vous mettre à l'eau.",
   "gearTitle": "Matériel",
-  "gearText": "Tout le matériel est fourni avec le bateau de plongée. Si vous préférez plonger avec le vôtre, apportez-le.",
+  "gearText": "Tout le matériel est fourni. Si vous préférez plonger avec le vôtre, apportez-le.",
+  "gearNote": "Lors d'une excursion d'une journée, la plongée est réservée aux plongeurs certifiés et doit être réservée à l'avance.",
   "beforeTitle": "Avant de prendre la mer",
   "beforeText": "Après votre réservation, nous vous envoyons un court formulaire : votre certification, la date de votre dernière plongée et si vous apportez votre matériel. Nous en avons besoin 7 jours avant le départ.",
   "beforeSteps": [
