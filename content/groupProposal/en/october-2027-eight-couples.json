@@ -1,6 +1,5 @@
 {
   "compact": true,
-  "title": "Two boats, one expedition",
   "order": [
     "brief",
     "family",
@@ -14,8 +13,10 @@
     "closing",
     "footer"
   ],
+  "title": "Two boats, one expedition",
+  "partner": {},
   "hero": {
-    "image": "/assets/proposals/october-2027-eight-couples/dia3-laguna.webp",
+    "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ERE_-_Atardecer_desde_barco_n9i4on.jpg",
     "imageAlt": "Turquoise shallows and white sand seen from above, in the Sea of Cortez",
     "title": "Two boats, one expedition",
     "subtitle": "Eight couples, two private catamarans, three nights in the Sea of Cortez. October 2027.",
@@ -55,9 +56,74 @@
       "If some of the group want to dive while others kayak, both plans happen the same day."
     ]
   },
+  "days": {
+    "title": "Days on board",
+    "text": "### Day 1 · Welcome aboard\nYour Expedition Leader meets you at La Paz airport and takes you to the marina. First swim off the stern and dinner at anchor.\n\n### Day 2 · Espíritu Santo\nSnorkel, kayak and paddleboard in the coves of Espíritu Santo, a protected national park. In October the water is still warm.\n\n### Day 3 · Your day\nSome go diving, some stay on deck with a book. Whale sharks start feeding in the Bay of La Paz in October. The last dinner at anchor, with both crews at one table.\n\n### Day 4 · Back to La Paz\nBreakfast at anchor, a last swim and the sail back to La Paz.",
+    "note": "Your captain sets the route each day according to the wind. No unbreakable agenda.",
+    "photos": [
+      {
+        "image": "/assets/proposals/october-2027-eight-couples/paz-costa.webp",
+        "alt": "A cove of red rock and sand on Espíritu Santo"
+      },
+      {
+        "image": "/assets/proposals/october-2027-eight-couples/paz-lobos.webp",
+        "alt": "Sea lions resting"
+      }
+    ]
+  },
+  "dive": {
+    "title": "Activities",
+    "text": "Each guest picks how to spend the day. Snorkel, kayak and paddleboard are on board. Scuba diving with an instructor can be added, with all equipment provided. Kite and wing foil are available on request. Before the trip, every guest fills in a short form with what they want to try, so the days are planned before you arrive.",
+    "activities": [],
+    "cards": [
+      {
+        "name": "Snorkel",
+        "text": "Easy access to reefs and marine life, with a guide who knows where to go.",
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/snorkeling_in_baja_a6twaz.jpg",
+        "imageAlt": "Snorkeling",
+        "priceNote": "On board"
+      },
+      {
+        "name": "Kayak",
+        "text": "Explore the coastline at water level, at your own pace.",
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/kayak_edha4e.jpg",
+        "imageAlt": "Kayak",
+        "priceNote": "On board"
+      },
+      {
+        "name": "Paddleboard",
+        "text": "Paddle from the boat, in calm conditions and at your own pace.",
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/paddelsurf_aojuxl.jpg",
+        "imageAlt": "Paddle surf",
+        "priceNote": "On board"
+      },
+      {
+        "name": "Scuba diving",
+        "text": "Dive with an instructor who guides the group, with all equipment provided.",
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ERE_-_People_-_Expedition_Leader_-_Monik_Saab_-_diving_dupn3e.jpg",
+        "imageAlt": "Scuba diving",
+        "priceNote": "Can be added"
+      },
+      {
+        "name": "Kite",
+        "text": "Kite sessions in the right conditions, with an experienced guide.",
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Kitesurf_prwle6.jpg",
+        "imageAlt": "Kite",
+        "priceNote": "On request"
+      },
+      {
+        "name": "Wing foil",
+        "text": "Wing foil sessions in the right conditions, with an experienced guide.",
+        "image": "",
+        "imageAlt": "",
+        "priceNote": "On request"
+      }
+    ]
+  },
   "boats": {
     "title": "Your boats",
-    "note": "Once you decide which couples sail together, we'll send a cabin plan for each boat.",
+    "pricingTitle": "Price and booking",
+    "pricingText": "[PRECIO] per person for 3 nights, both boats included.",
     "options": [
       {
         "name": "Lagoon 52F",
@@ -197,8 +263,14 @@
         ]
       }
     ],
-    "pricingTitle": "Price and booking",
-    "pricingText": "[PRECIO] per person for 3 nights, both boats included."
+    "note": "Once you decide which couples sail together, we'll send a cabin plan for each boat."
+  },
+  "book": {
+    "title": "How to book",
+    "terms": [
+      "Booking: 40% deposit to confirm, 60% balance 30 days before departure.",
+      "Cancellations within 30 days of departure are not refundable."
+    ]
   },
   "food": {
     "title": "What's cooking on board",
@@ -274,80 +346,5 @@
     "title": "Ready when you are",
     "text": "To confirm the dates and reserve both boats, get in touch with:",
     "agentLine": "[NOMBRE Y CONTACTO DE LA AGENCIA]"
-  },
-  "partner": {
-    "whiteLabel": true
-  },
-  "days": {
-    "title": "Days on board",
-    "text": "### Day 1 · Welcome aboard\nYour Expedition Leader meets you at La Paz airport and takes you to the marina. First swim off the stern and dinner at anchor.\n\n### Day 2 · Espíritu Santo\nSnorkel, kayak and paddleboard in the coves of Espíritu Santo, a protected national park. In October the water is still warm.\n\n### Day 3 · Your day\nSome go diving, some stay on deck with a book. Whale sharks start feeding in the Bay of La Paz in October. The last dinner at anchor, with both crews at one table.\n\n### Day 4 · Back to La Paz\nBreakfast at anchor, a last swim and the sail back to La Paz.",
-    "note": "Your captain sets the route each day according to the wind. No unbreakable agenda.",
-    "photos": [
-      {
-        "image": "/assets/proposals/october-2027-eight-couples/paz-costa.webp",
-        "alt": "A cove of red rock and sand on Espíritu Santo"
-      },
-      {
-        "image": "/assets/proposals/october-2027-eight-couples/paz-lobos.webp",
-        "alt": "Sea lions resting"
-      }
-    ]
-  },
-  "dive": {
-    "title": "Activities",
-    "text": "Each guest picks how to spend the day. Snorkel, kayak and paddleboard are on board. Scuba diving with an instructor can be added, with all equipment provided. Kite and wing foil are available on request. Before the trip, every guest fills in a short form with what they want to try, so the days are planned before you arrive.",
-    "activities": [],
-    "cardsLabel": "Choose how to spend the day",
-    "cards": [
-      {
-        "name": "Snorkel",
-        "text": "Easy access to reefs and marine life, with a guide who knows where to go.",
-        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/snorkeling_in_baja_a6twaz.jpg",
-        "imageAlt": "Snorkeling",
-        "priceNote": "On board"
-      },
-      {
-        "name": "Kayak",
-        "text": "Explore the coastline at water level, at your own pace.",
-        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/kayak_edha4e.jpg",
-        "imageAlt": "Kayak",
-        "priceNote": "On board"
-      },
-      {
-        "name": "Paddleboard",
-        "text": "Paddle from the boat, in calm conditions and at your own pace.",
-        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/paddelsurf_aojuxl.jpg",
-        "imageAlt": "Paddle surf",
-        "priceNote": "On board"
-      },
-      {
-        "name": "Scuba diving",
-        "text": "Dive with an instructor who guides the group, with all equipment provided.",
-        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ERE_-_People_-_Expedition_Leader_-_Monik_Saab_-_diving_dupn3e.jpg",
-        "imageAlt": "Scuba diving",
-        "priceNote": "Can be added"
-      },
-      {
-        "name": "Kite",
-        "text": "Kite sessions in the right conditions, with an experienced guide.",
-        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Kitesurf_prwle6.jpg",
-        "imageAlt": "Kite",
-        "priceNote": "On request"
-      },
-      {
-        "name": "Wing foil",
-        "text": "Wing foil sessions in the right conditions, with an experienced guide.",
-        "image": "",
-        "imageAlt": "",
-        "priceNote": "On request"
-      }
-    ]
-  },
-  "book": {
-    "title": "How to book",
-    "terms": [
-      "Booking: 40% deposit to confirm, 60% balance 30 days before departure.",
-      "Cancellations within 30 days of departure are not refundable."
-    ]
   }
 }
