@@ -1,0 +1,207 @@
+{
+  "hideFromSearch": true,
+  "title": "Agua · Buceo con tanque",
+  "subtitle": "Dinos qué días quieres bucear y cuántos son. Nosotros nos encargamos del resto.",
+  "heroImage": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/WhatsApp_Image_2026-10-15_at_23.35.41_1_mpim1h.jpg",
+  "heroImageAlt": "Dos buzos bajo el agua en aguas azules y claras, uno haciéndole una seña al otro",
+  "facts": [
+    {
+      "label": "Instructor a bordo",
+      "icon": "instructor"
+    },
+    {
+      "label": "Todo el equipo incluido",
+      "icon": "bag"
+    },
+    {
+      "label": "Primera inmersión bienvenida",
+      "icon": "dive"
+    },
+    {
+      "label": "Tú eliges los días",
+      "icon": "calendar"
+    }
+  ],
+  "anchors": {
+    "ways": "Dos formas de bucear",
+    "day": "Un día de buceo",
+    "where": "Dónde buceamos",
+    "first": "Primera inmersión",
+    "gear": "Equipo"
+  },
+  "introPhoto": {
+    "image": "/assets/img/crew/alexis-01.webp",
+    "imageAlt": "Un líder de expedición de Eagle Ray buceando en aguas azules abiertas, haciendo una seña con la mano",
+    "imageNote": ""
+  },
+  "intro": "Tu líder de expedición es instructor de buceo y navega contigo. El buceo encaja en tu viaje de dos maneras: unas cuantas inmersiones por el camino, o un viaje pensado en torno al buceo.",
+  "waysTitle": "Dos formas de bucear",
+  "waysCards": [
+    {
+      "label": "Un día de buceo en tu viaje",
+      "text": "Conservas el viaje que viniste a vivir: playas, snorkel, fondeaderos tranquilos. Los días que elijas, una lancha de buceo nos encuentra donde estemos fondeados. Una inmersión al día, en un día o en varios.",
+      "photo": {
+        "image": "/assets/img/crew/alexis-04.webp",
+        "imageAlt": "Tres buzos con traje de neopreno sentados en la cubierta techada de una lancha de buceo, con las aletas a sus pies",
+        "imageNote": ""
+      }
+    },
+    {
+      "label": "Un viaje de buceo",
+      "text": "Si el buceo es la razón de tu viaje, el barco lleva un compresor y llenamos los tanques a bordo. Hasta cuatro inmersiones al día, varios días seguidos, desde un catamarán de vela con solo tu grupo a bordo.",
+      "photo": {
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ERE_-_Crew_-_Captain_-_Expedition_Leader_-_Juan_Carlos_-_Scuba_whqadz.jpg",
+        "imageAlt": "Un buzo con traje de neopreno y chaleco ajustándose la máscara en la cubierta de un barco",
+        "imageNote": ""
+      },
+      "hidden": true
+    }
+  ],
+  "waysDraftNote": "[PENDIENTE: Thibault confirma qué barcos pueden llevar compresor. Mostrar esta nota solo en staging. La tarjeta 2 no se publica hasta que yo lo confirme]",
+  "dayTitle": "Cómo funciona un día de buceo",
+  "dayItems": [
+    {
+      "day": "El día anterior.",
+      "text": "Tu líder de expedición elige el sitio y acuerda con la lancha de buceo la hora y el punto de encuentro.",
+      "photo": {
+        "image": "/assets/proposals/familia/lagoon-450-vista-aerea-fondeado.webp",
+        "imageAlt": "Vista aérea de un catamarán de vela fondeado en aguas turquesa",
+        "imageNote": ""
+      }
+    },
+    {
+      "day": "Por la mañana.",
+      "text": "La lancha de buceo llega con su propio capitán, los tanques, todo el equipo y el equipo de seguridad.",
+      "photo": {
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/WhatsApp_Image_2026-10-15_at_23.35.29_6_fkcump.jpg",
+        "imageAlt": "Un grupo de buzos con sus tanques y equipo en la cubierta de una lancha de buceo, con una persona instructora sonriendo al frente",
+        "imageNote": ""
+      }
+    },
+    {
+      "day": "En el agua.",
+      "text": "Alrededor de una hora bajo el agua por inmersión, unas dos horas de principio a fin. Dos inmersiones llevan unas cuatro horas.",
+      "photo": {
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ERE_-_People_-_Expediton_Leader_-_Monik_Saab_-_Scuba_dxiktq.avif",
+        "imageAlt": "Un buzo bajo el agua sobre un arrecife rocoso, haciendo una seña a la cámara",
+        "imageNote": ""
+      }
+    },
+    {
+      "day": "De vuelta a bordo.",
+      "text": "La lancha de buceo se va y el día sigue.",
+      "photo": {
+        "image": "/assets/img/boats/lagoon-450-2018-03.webp",
+        "imageAlt": "Vista aérea de un catamarán de vela fondeado sobre agua verde y clara",
+        "imageNote": ""
+      }
+    }
+  ],
+  "whereTitle": "Dónde buceamos",
+  "whereText": "Tu líder de expedición elige cada sitio según tu ruta y te dice dónde vas a bucear antes de salir. En un viaje de La Paz a Espíritu Santo y hasta Isla San José, elige el mejor sitio por el camino.",
+  "wherePhoto": {
+    "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ERE_-_People_-_Expedition_Leader_-_Monik_Saab_-_diving_dupn3e.jpg",
+    "imageAlt": "Un buzo flotando en aguas turquesa y claras sobre un fondo arenoso",
+    "imageNote": ""
+  },
+  "whereGridHidden": true,
+  "whereGridText": "[PENDIENTE: lista de Monik y Alexis]",
+  "whereGrid": [
+    {
+      "name": "",
+      "line": "",
+      "duration": "",
+      "photo": {
+        "imageAlt": "",
+        "imageNote": "[FOTO PENDIENTE: sitio de buceo]"
+      }
+    },
+    {
+      "name": "",
+      "line": "",
+      "duration": "",
+      "photo": {
+        "imageAlt": "",
+        "imageNote": "[FOTO PENDIENTE: sitio de buceo]"
+      }
+    },
+    {
+      "name": "",
+      "line": "",
+      "duration": "",
+      "photo": {
+        "imageAlt": "",
+        "imageNote": "[FOTO PENDIENTE: sitio de buceo]"
+      }
+    },
+    {
+      "name": "",
+      "line": "",
+      "duration": "",
+      "photo": {
+        "imageAlt": "",
+        "imageNote": "[FOTO PENDIENTE: sitio de buceo]"
+      }
+    },
+    {
+      "name": "",
+      "line": "",
+      "duration": "",
+      "photo": {
+        "imageAlt": "",
+        "imageNote": "[FOTO PENDIENTE: sitio de buceo]"
+      }
+    },
+    {
+      "name": "",
+      "line": "",
+      "duration": "",
+      "photo": {
+        "imageAlt": "",
+        "imageNote": "[FOTO PENDIENTE: sitio de buceo]"
+      }
+    },
+    {
+      "name": "",
+      "line": "",
+      "duration": "",
+      "photo": {
+        "imageAlt": "",
+        "imageNote": "[FOTO PENDIENTE: sitio de buceo]"
+      }
+    }
+  ],
+  "firstPhoto": {
+    "image": "/assets/img/crew/alexis-09.webp",
+    "imageAlt": "Un líder de expedición con equipo completo de buceo en un muelle, haciendo la señal de OK, con un barco detrás",
+    "imageNote": ""
+  },
+  "firstTitle": "¿Primera inmersión?",
+  "firstText": "Si nunca has buceado, puedes hacer una sesión de Discover Scuba Diving con tu líder de expedición, que está certificado para enseñarla. No necesitas ningún curso previo.",
+  "gearTitle": "Equipo",
+  "gearText": "Todo el equipo viene con la lancha de buceo. Si prefieres bucear con el tuyo, tráelo.",
+  "beforeTitle": "Antes de zarpar",
+  "beforeText": "Después de reservar, te enviamos un breve formulario: tu certificación, cuándo buceaste por última vez y si traes equipo. Lo necesitamos de vuelta 7 días antes de la salida.",
+  "beforeSteps": [
+    "1 · Reserva",
+    "2 · Envíanos el formulario",
+    "3 · Equipo listo el día de buceo"
+  ],
+  "priceTitle": "Precio",
+  "priceHighlight": "El buceo se cotiza por número de inmersiones.",
+  "priceText": "Dinos cuántas y las incluiremos en tu cotización.",
+  "ctaPhoto": {
+    "image": "/assets/proposals/despedida-anapau/espiritu-santo-agua-turquesa.webp",
+    "imageAlt": "Aguas turquesa en calma frente a Espíritu Santo bajo un cielo azul",
+    "imageNote": ""
+  },
+  "ctaTitle": "Cuéntanos quién bucea",
+  "ctaText": "Qué días, cuántos son y tu certificación si tienes una. Nosotros nos encargamos del resto.",
+  "whatsappLabel": "WhatsApp",
+  "contactLabel": "Contacto",
+  "contactHref": "/en/contact/",
+  "seo": {
+    "title": "Agua · Buceo con tanque | Eagle Ray Expeditions",
+    "description": "Buceo con tanque en un viaje en velero desde La Paz: un día de buceo en tu viaje o un viaje de buceo, con un líder de expedición que es instructor de buceo a bordo."
+  }
+}

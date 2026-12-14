@@ -1,0 +1,483 @@
+{
+  "title": "Votre bateau privé dans la mer de Cortez",
+  "validUntil": "30 avr. 2027",
+  "showPartnerTerms": false,
+  "topBar": {
+    "whatsappLabel": "Réserver sur WhatsApp",
+    "whatsappMessage": "Bonjour, je souhaite réserver une expérience en bateau privé."
+  },
+  "cover": {
+    "image": "/assets/proposals/hotel-partners/espiritu-santo-aerea-playa.webp",
+    "alt": "Vue aérienne d'une plage de sable blanc et d'une eau turquoise sur l'île Espíritu Santo",
+    "title": "Votre bateau privé dans la mer de Cortez",
+    "subtitle": "Des expériences privées au départ de La Paz pour vos invités. Un seul groupe à bord, jamais partagé.",
+    "badges": [
+      "Bateau privé avec capitaine",
+      "Chef d'expédition à l'eau",
+      "Repas, vin et snorkeling inclus"
+    ],
+    "button": "Réserver sur WhatsApp"
+  },
+  "video": {
+    "title": "Voici Eagle Ray Expeditions.",
+    "url": "https://www.youtube.com/watch?v=Zk1YfnQ9WE4",
+    "videoTitle": "Voici Eagle Ray Expeditions"
+  },
+  "mainSection": {
+    "title": "Les deux expériences pour vos invités",
+    "priceNote": "Prix final par bateau pour votre groupe, et non par personne. Même prix toute l'année.",
+    "perPersonLabel": "Pour 8 invités : {price} par personne",
+    "perBoatLabel": "par bateau",
+    "bookButton": "Réserver",
+    "bookMessage": "Bonjour, je souhaite réserver : {experience}, {boat}. Date : ___ Invités : ___",
+    "helpTitle": "Comment choisir",
+    "help": [
+      "Couple ou petite famille : voilier classique.",
+      "Groupe qui souhaite un chef à bord et plus d'espace : voilier de 55 pieds.",
+      "Budget plus serré : voilier classique, la même île et le même chef d'expédition."
+    ]
+  },
+  "main": [
+    {
+      "id": "sunset",
+      "name": "Sunset & Wine",
+      "duration": "3 heures",
+      "description": "3 heures dans la baie de La Paz. Vin et tapas à bord, coucher de soleil au mouillage.",
+      "image": "/assets/proposals/hotel-partners/sunset-atardecer-01.webp",
+      "alt": "Silhouette sur un paddle au coucher du soleil, sous un ciel doré",
+      "gallery": [
+        {
+          "image": "/assets/proposals/hotel-partners/velero-clasico-06.webp",
+          "alt": "Bouteilles de vin et seau à glace au bar du voilier"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/velero-55-05.webp",
+          "alt": "Un verre de vin et un gril à bord, de nuit"
+        }
+      ],
+      "classic": {
+        "range": "Gamme Classique · Voilier classique",
+        "boat": "voilier classique",
+        "boatId": "velero-clasico",
+        "prices": [
+          {
+            "guests": "de 2 à 4 invités",
+            "price": 1050
+          },
+          {
+            "guests": "de 5 à 8 invités",
+            "price": 1250
+          }
+        ],
+        "perPerson": 156
+      },
+      "eagleRay": {
+        "range": "Gamme Eagle Ray · Voilier de 55 pieds",
+        "boat": "voilier de 55 pieds",
+        "boatId": "velero-55",
+        "price": 1950,
+        "guests": "jusqu'à 8 invités",
+        "perPerson": 244
+      }
+    },
+    {
+      "id": "dia",
+      "name": "Journée à Espíritu Santo",
+      "duration": "8 heures",
+      "description": "8 heures. Balandra et les baies du sud de l'île. Déjeuner à bord, snorkeling, kayak, paddle. Vous prenez la barre.",
+      "image": "/assets/proposals/hotel-partners/espiritu-santo-aerea-playa.webp",
+      "alt": "Vue aérienne d'une plage de sable blanc et d'une eau turquoise à Espíritu Santo",
+      "gallery": [
+        {
+          "image": "/assets/proposals/hotel-partners/snorkel.webp",
+          "alt": "Deux personnes qui font du snorkeling dans une eau claire"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/paddle.webp",
+          "alt": "Deux personnes en paddle au crépuscule"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/balandra.webp",
+          "alt": "Baie turquoise et falaise à Balandra"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/espiritu-santo-agua-turquesa.webp",
+          "alt": "Eau cristalline et côte d'Espíritu Santo"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/dia-nadadores-01.webp",
+          "alt": "Nageurs près du voilier dans une eau claire"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/dia-comida-ceviche.webp",
+          "alt": "Ceviche servi dans une assiette blanche"
+        }
+      ],
+      "classic": {
+        "range": "Gamme Classique · Voilier classique",
+        "boat": "voilier classique",
+        "boatId": "velero-clasico",
+        "prices": [
+          {
+            "guests": "de 2 à 4 invités",
+            "price": 1700
+          },
+          {
+            "guests": "de 5 à 8 invités",
+            "price": 1950
+          }
+        ],
+        "perPerson": 244
+      },
+      "eagleRay": {
+        "range": "Gamme Eagle Ray · Voilier de 55 pieds",
+        "boat": "voilier de 55 pieds",
+        "boatId": "velero-55",
+        "price": 3100,
+        "guests": "jusqu'à 8 invités",
+        "perPerson": 388
+      }
+    }
+  ],
+  "boatsSection": {
+    "title": "Nos bateaux",
+    "viewPhotos": "Voir les photos ({n})",
+    "carouselLabel": "Photos : {boat}"
+  },
+  "boats": [
+    {
+      "id": "velero-clasico",
+      "name": "Voilier classique",
+      "range": "Gamme Classique",
+      "description": "Jusqu'à 8 invités pour une journée. Déjeuner de ceviche servi à bord.",
+      "photos": [
+        {
+          "image": "/assets/proposals/hotel-partners/velero-clasico-01.webp",
+          "alt": "Voilier classique en route en pleine mer, vu depuis la proue"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/velero-clasico-02.webp",
+          "alt": "Voilier classique amarré à la marina, vu de côté"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/velero-clasico-03.webp",
+          "alt": "Cockpit du voilier classique avec la barre, des coussins et des serviettes"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/velero-clasico-04.webp",
+          "alt": "Proue du voilier avec des coussins et des serviettes rayées"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/velero-clasico-05.webp",
+          "alt": "Barre en bois et coussin avec une rose des vents"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/velero-clasico-06.webp",
+          "alt": "Bouteilles de vin et seau à glace au bar du voilier"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/velero-clasico-07.webp",
+          "alt": "Pont du voilier classique sous le mât, pleine mer devant"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/velero-clasico-08.webp",
+          "alt": "Grand-voile et mât sur un ciel bleu"
+        }
+      ]
+    },
+    {
+      "id": "velero-55",
+      "name": "Voilier de 55 pieds",
+      "range": "Gamme Eagle Ray",
+      "description": "Jusqu'à 8 invités pour une journée. Chef à bord.",
+      "photos": [
+        {
+          "image": "/assets/proposals/hotel-partners/velero-55-01.webp",
+          "alt": "Voilier de 55 pieds au mouillage devant une côte rocheuse claire"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/velero-55-02.webp",
+          "alt": "Carré du voilier de 55 pieds avec la table dressée"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/velero-55-03.webp",
+          "alt": "Cockpit du voilier de 55 pieds sous la capote"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/velero-55-04.webp",
+          "alt": "Assiette de fruits frais servie à bord"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/velero-55-05.webp",
+          "alt": "Un verre de vin et un gril à bord, de nuit"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/velero-55-06.webp",
+          "alt": "Cabine double du voilier de 55 pieds"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/velero-55-07.webp",
+          "alt": "Cabine éclairée par la lumière du jour, avec le carré au fond"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/velero-55-08.webp",
+          "alt": "Coin dressing avec un bureau dans la cabine"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/velero-55-09.webp",
+          "alt": "Salle de bain avec lavabo et miroir"
+        }
+      ]
+    },
+    {
+      "id": "catamaran",
+      "name": "Catamaran de 45 pieds",
+      "range": "Gamme Eagle Ray",
+      "description": "Jusqu'à 8 invités pour une journée. Chef à bord.",
+      "photos": [
+        {
+          "image": "/assets/proposals/hotel-partners/catamaran-01.webp",
+          "alt": "Catamaran vu du ciel sur une eau turquoise, étrave vers l'horizon"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/catamaran-02.webp",
+          "alt": "Cockpit du catamaran avec une table en teck et vue sur la mer"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/catamaran-03.webp",
+          "alt": "Salon extérieur avec canapé et coussins, face à la baie"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/catamaran-04.webp",
+          "alt": "Barre et table en teck sous le toit du catamaran"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/catamaran-05.webp",
+          "alt": "Pont du catamaran vu depuis la poupe, avec le carré et la cuisine au fond"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/catamaran-06.webp",
+          "alt": "Canapé à coussins orange et chapeau de paille sur le pont"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/catamaran-07.webp",
+          "alt": "Cabine double avec lumière naturelle et fenêtre sur la mer"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/catamaran-08.webp",
+          "alt": "Cabine avec un lit double et des couvertures pliées"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/catamaran-09.webp",
+          "alt": "Étrave du catamaran avec la pleine mer"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/catamaran-10.webp",
+          "alt": "Salle de bain avec lavabo, douche et serviettes"
+        }
+      ]
+    }
+  ],
+  "lightbox": {
+    "open": "Agrandir la photo",
+    "close": "Fermer",
+    "prev": "Photo précédente",
+    "next": "Photo suivante",
+    "dialog": "Galerie photos"
+  },
+  "nightsSection": {
+    "title": "Nuits à bord et expéditions",
+    "fromLabel": "à partir de",
+    "fleetText": "Pour les voyages avec nuits à bord, nous vous proposons le bateau qui convient le mieux à vos invités. Nous travaillons avec une flotte de 30 catamarans et voiliers à La Paz, de 3 à 6 cabines, pour des groupes de 2 à 12 invités. Nous vous envoyons une proposition sous 24 heures.",
+    "button": "Demander une proposition",
+    "message": "Bonjour, je souhaiterais une proposition pour un voyage avec des nuits à bord",
+    "foundingSeason": "Saison fondatrice : les expéditions réservées avant le 31 janv. 2027, avec départ avant le 30 avr. 2027, incluent une journée en hors-bord (plongée, pêche ou Los Islotes)."
+  },
+  "nights": [
+    {
+      "name": "Une nuit sur l'île",
+      "subtitle": "2 jours, 1 nuit",
+      "description": "Départ à 9 h, retour à 15 h le lendemain. Dîner au mouillage, Los Islotes au lever du soleil.",
+      "from": 4500,
+      "fromNote": "voilier de 55 pieds, jusqu'à 4 invités",
+      "boatId": "velero-55",
+      "photoIndex": 6
+    },
+    {
+      "name": "Expédition de 3 jours",
+      "subtitle": "tout compris",
+      "description": "2 nuits à Espíritu Santo et Isla Partida. Une journée d'activité par invité, transferts depuis l'aéroport et vin de la maison.",
+      "from": 9400,
+      "fromNote": "voilier de 55 pieds, jusqu'à 4 invités",
+      "boatId": "velero-55",
+      "photoIndex": 2
+    },
+    {
+      "name": "Expédition de 4 jours",
+      "subtitle": "tout compris",
+      "description": "3 nuits entre Espíritu Santo, Isla Partida et Los Islotes. Une journée d'activité par invité, transferts depuis l'aéroport et vin de la maison.",
+      "from": 12600,
+      "fromNote": "voilier de 55 pieds, jusqu'à 4 invités",
+      "boatId": "velero-55",
+      "photoIndex": 1
+    }
+  ],
+  "includedSection": {
+    "title": "Toujours inclus",
+    "items": [
+      "Bateau privé avec capitaine. Voilier de 55 pieds et catamaran : chef à bord. Voilier classique : déjeuner de ceviche servi à bord.",
+      "Votre chef d'expédition dans l'eau avec vous, en espagnol, en anglais ou en français.",
+      "Repas, eau et sodas ; vin et bière de la maison ; fromages français au coucher du soleil.",
+      "Snorkeling, kayak, paddle, combinaisons, bracelet du Parc national. À partir de la Journée, une découverte de l'apnée ou de la chasse sous-marine."
+    ]
+  },
+  "modulesSection": {
+    "title": "Options",
+    "items": [
+      {
+        "name": "Plongée découverte, sans certification",
+        "price": "220 $ par personne"
+      },
+      {
+        "name": "Plongée avancée, 2 plongées",
+        "price": "180 $ par personne"
+      },
+      {
+        "name": "Kite avancé, déc.–fév., à partir d'une nuit",
+        "price": "320 $ par personne · 120 $ avec votre propre matériel"
+      },
+      {
+        "name": "Hors-bord : pêche, plongée, Los Islotes",
+        "price": "1 000 $ par jour"
+      },
+      {
+        "name": "Panga d'appui plongée, plus de 4 plongeurs",
+        "price": "900 $ par groupe"
+      },
+      {
+        "name": "Transfert privé depuis Todos Santos ou La Ventana",
+        "price": "Sur demande"
+      }
+    ]
+  },
+  "seaPeople": {
+    "title": "Vos Sea People",
+    "people": [
+      {
+        "name": "Alexis",
+        "role": "plongée, instructeur PADI",
+        "image": "/assets/proposals/hotel-partners/alexis-hotel.webp",
+        "alt": "Alexis, chef d'expédition"
+      },
+      {
+        "name": "Lou",
+        "role": "capitaine, kite et apnée",
+        "image": "/assets/proposals/hotel-partners/sea-people-lou.webp",
+        "alt": "Lou, capitaine et chef d'expédition"
+      },
+      {
+        "name": "Monique",
+        "role": "plongée",
+        "image": "/assets/proposals/hotel-partners/sea-people-monique.webp",
+        "alt": "Monique, chef d'expédition"
+      },
+      {
+        "name": "Sergio",
+        "role": "chasse sous-marine",
+        "image": "/assets/proposals/hotel-partners/sea-people-sergio.webp",
+        "alt": "Sergio, chef d'expédition, plongeant parmi les poissons"
+      }
+    ],
+    "note": "Nous choisissons le chef d'expédition selon ce que votre groupe souhaite vivre."
+  },
+  "fullTable": {
+    "title": "Voir tous les tarifs",
+    "firstColumn": "Expérience",
+    "columns": [
+      "Voilier classique",
+      "Voilier de 55 pieds",
+      "Catamaran de 45 pieds"
+    ],
+    "rows": [
+      {
+        "name": "Sunset & Wine (3 heures)",
+        "cells": [
+          "1 050 $ pour 2 à 4 invités · 1 250 $ pour 5 à 8 invités",
+          "1 950 $ jusqu'à 8 invités",
+          "2 450 $ jusqu'à 8 invités"
+        ]
+      },
+      {
+        "name": "Journée à Espíritu Santo (8 heures)",
+        "cells": [
+          "1 700 $ pour 2 à 4 invités · 1 950 $ pour 5 à 8 invités",
+          "3 100 $ jusqu'à 8 invités",
+          "4 000 $ jusqu'à 8 invités"
+        ]
+      },
+      {
+        "name": "Journée Los Islotes (8 heures, en hors-bord)",
+        "cells": [
+          "—",
+          "4 000 $ jusqu'à 8 invités",
+          "4 900 $ jusqu'à 8 invités"
+        ]
+      },
+      {
+        "name": "Une nuit sur l'île (2 jours)",
+        "cells": [
+          "—",
+          "4 500 $ jusqu'à 4 invités",
+          "8 700 $ jusqu'à 6 invités"
+        ]
+      },
+      {
+        "name": "Expédition de 3 jours · tout compris",
+        "cells": [
+          "—",
+          "9 400 $ jusqu'à 4 invités",
+          "14 400 $ jusqu'à 6 invités"
+        ]
+      },
+      {
+        "name": "Expédition de 4 jours · tout compris",
+        "cells": [
+          "—",
+          "12 600 $ jusqu'à 4 invités",
+          "18 400 $ jusqu'à 6 invités"
+        ]
+      }
+    ],
+    "note": "Prix par bateau pour votre groupe. Groupes plus importants ou bateaux de 5 et 6 cabines : proposition sous 24 heures."
+  },
+  "booking": {
+    "title": "Comment réserver",
+    "steps": [
+      "Appuyez sur Réserver.",
+      "Nous confirmons le bateau en moins de 30 minutes (8 h–21 h).",
+      "Payez avec le lien sécurisé et c'est réglé."
+    ],
+    "conditionsTitle": "Conditions",
+    "conditions": [
+      "Prix final par bateau, sans frais supplémentaires. Même prix toute l'année.",
+      "Paiement de 100 % à la réservation, par lien de paiement sécurisé. Expéditions : 40 % à la réservation et le solde 30 jours avant, par virement bancaire.",
+      "Annulation gratuite jusqu'à 72 heures avant (expéditions : 30 jours). Météo : report ou remboursement intégral.",
+      "L'itinéraire dépend du vent ; le capitaine décide."
+    ],
+    "button": "Réserver sur WhatsApp"
+  },
+  "partnerTerms": {
+    "title": "Pour l'hôtel",
+    "items": [
+      "Commission sur le prix publié : 10 % sur Sunset, Journée et Los Islotes ; 15 % sur Une nuit et les expéditions.",
+      "Paiement : l'invité paie via un lien de paiement sécurisé.",
+      "Relevé et virement des commissions avant le 5 de chaque mois.",
+      "Le code de votre hôtel figure dans le lien (?ref=...) afin que nous puissions identifier vos réservations."
+    ]
+  },
+  "footer": {
+    "text": "Eagle Ray Expeditions · eaglerayexpeditions.com · Modèle de bateau sous réserve de disponibilité ; bateau équivalent de la même catégorie. Tarifs valables jusqu'au {validUntil}.",
+    "askHotelLabel": "Hôtel où je séjourne : ___",
+    "refLabel": "Code de l'hôtel : {code}"
+  }
+}
