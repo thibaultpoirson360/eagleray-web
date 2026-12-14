@@ -151,7 +151,7 @@ const eyebrow = "font-mono text-[.64rem] tracking-[.12em] uppercase md:text-[.7r
           <h2 class={h2} data-reveal data-tina-field={tinaField(page, "dayTitle")}>{page.dayTitle}</h2>
 
           <div
-            class="-mx-5 mt-12 flex snap-x snap-mandatory scroll-px-5 gap-5 overflow-x-auto px-5 pb-4 [scrollbar-width:none] md:mx-0 md:grid md:grid-cols-4 md:gap-6 md:overflow-visible md:px-0 md:pb-0 [&::-webkit-scrollbar]:hidden"
+            class="-mx-5 mt-12 flex snap-x snap-mandatory scroll-px-5 gap-5 overflow-x-auto px-5 pb-4 [scrollbar-width:none] md:mx-0 md:grid md:grid-cols-2 md:gap-6 lg:grid-cols-4 md:overflow-visible md:px-0 md:pb-0 [&::-webkit-scrollbar]:hidden"
             tabindex="0"
             role="group"
             aria-label={page.dayTitle}
@@ -228,7 +228,7 @@ const eyebrow = "font-mono text-[.64rem] tracking-[.12em] uppercase md:text-[.7r
           <WindIcons name="bag" class="mx-auto size-9 text-ink/80" />
           <h2 class="mt-6 text-[1.8rem] leading-[1.2] font-normal" data-tina-field={tinaField(page, "gearTitle")}>{page.gearTitle}</h2>
           {page.gearText && <p class="mt-5 text-lede leading-[1.7] text-ink/80" data-tina-field={tinaField(page, "gearText")}>{page.gearText}</p>}
-          {page.gearNote && <p class="mt-4 text-lede leading-[1.7] text-ink/80" data-tina-field={tinaField(page, "gearNote")}>{page.gearNote}</p>}
+          {page.gearNote && <p class="mx-auto mt-8 max-w-lg border-t border-ink/14 pt-6 text-[.95rem] leading-[1.65] text-ink/70" data-tina-field={tinaField(page, "gearNote")}>{page.gearNote}</p>}
         </div>
       </section>
     )
