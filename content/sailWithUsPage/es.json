@@ -98,7 +98,8 @@
       "imageAlt": "Buceo",
       "imageNote": "",
       "priceNote": "desde 360 USD por persona y día",
-      "contactMessage": "Me gustaría recibir más información sobre cómo incluir el buceo en mi expedición."
+      "contactMessage": "Me gustaría recibir más información sobre cómo incluir el buceo en mi expedición.",
+      "moreInfoHref": "https://wa.me/525527419922"
     },
     {
       "name": "Kitesurf",

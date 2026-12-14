@@ -1,0 +1,207 @@
+{
+  "hideFromSearch": true,
+  "title": "Eau · Plongée bouteille",
+  "subtitle": "Dites-nous quels jours vous souhaitez plonger et combien vous êtes. Nous nous occupons du reste.",
+  "heroImage": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/WhatsApp_Image_2026-10-15_at_23.35.41_1_mpim1h.jpg",
+  "heroImageAlt": "Deux plongeurs sous l'eau dans une eau bleue et claire, l'un faisant un signe à l'autre",
+  "facts": [
+    {
+      "label": "Moniteur à bord",
+      "icon": "instructor"
+    },
+    {
+      "label": "Tout le matériel fourni",
+      "icon": "bag"
+    },
+    {
+      "label": "Première plongée bienvenue",
+      "icon": "dive"
+    },
+    {
+      "label": "Vous choisissez les jours",
+      "icon": "calendar"
+    }
+  ],
+  "anchors": {
+    "ways": "Deux façons de plonger",
+    "day": "Une journée de plongée",
+    "where": "Où nous plongeons",
+    "first": "Première plongée",
+    "gear": "Matériel"
+  },
+  "introPhoto": {
+    "image": "/assets/img/crew/alexis-01.webp",
+    "imageAlt": "Un chef d'expédition Eagle Ray en plongée dans une eau bleue ouverte, faisant un signe de la main",
+    "imageNote": ""
+  },
+  "intro": "Votre chef d'expédition est moniteur de plongée et navigue avec vous. La plongée s'intègre à votre voyage de deux façons : quelques plongées en chemin, ou un voyage construit autour de la plongée.",
+  "waysTitle": "Deux façons de plonger",
+  "waysCards": [
+    {
+      "label": "Une journée de plongée pendant votre voyage",
+      "text": "Vous gardez le voyage pour lequel vous êtes venu : plages, snorkeling, mouillages tranquilles. Les jours que vous choisissez, un bateau de plongée nous rejoint là où nous sommes au mouillage. Une plongée par jour, sur un jour ou plusieurs.",
+      "photo": {
+        "image": "/assets/img/crew/alexis-04.webp",
+        "imageAlt": "Trois plongeurs en combinaison assis sur le pont couvert d'un bateau de plongée, les palmes à leurs pieds",
+        "imageNote": ""
+      }
+    },
+    {
+      "label": "Un voyage de plongée",
+      "text": "Si la plongée est la raison de votre venue, le bateau embarque un compresseur et nous gonflons les bouteilles à bord. Jusqu'à quatre plongées par jour, plusieurs jours de suite, depuis un catamaran à voile avec uniquement votre groupe à bord.",
+      "photo": {
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ERE_-_Crew_-_Captain_-_Expedition_Leader_-_Juan_Carlos_-_Scuba_whqadz.jpg",
+        "imageAlt": "Un plongeur en combinaison et gilet de plongée ajustant son masque sur le pont d'un bateau",
+        "imageNote": ""
+      },
+      "hidden": true
+    }
+  ],
+  "waysDraftNote": "[PENDIENTE: Thibault confirma qué barcos pueden llevar compresor. Mostrar esta nota solo en staging. La tarjeta 2 no se publica hasta que yo lo confirme]",
+  "dayTitle": "Comment se déroule une journée de plongée",
+  "dayItems": [
+    {
+      "day": "La veille.",
+      "text": "Votre chef d'expédition choisit le site et convient de l'heure et du point de rendez-vous avec le bateau de plongée.",
+      "photo": {
+        "image": "/assets/proposals/familia/lagoon-450-vista-aerea-fondeado.webp",
+        "imageAlt": "Vue aérienne d'un catamaran à voile au mouillage dans une eau turquoise",
+        "imageNote": ""
+      }
+    },
+    {
+      "day": "Le matin.",
+      "text": "Le bateau de plongée arrive avec son propre capitaine, les bouteilles, tout le matériel et l'équipement de sécurité.",
+      "photo": {
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/WhatsApp_Image_2026-10-15_at_23.35.29_6_fkcump.jpg",
+        "imageAlt": "Un groupe de plongeurs avec leurs bouteilles et leur matériel sur le pont d'un bateau de plongée, avec la personne qui encadre, souriante, au premier plan",
+        "imageNote": ""
+      }
+    },
+    {
+      "day": "Dans l'eau.",
+      "text": "Environ une heure sous l'eau par plongée, environ deux heures du début à la fin. Deux plongées prennent environ quatre heures.",
+      "photo": {
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ERE_-_People_-_Expediton_Leader_-_Monik_Saab_-_Scuba_dxiktq.avif",
+        "imageAlt": "Un plongeur sous l'eau au-dessus d'un récif rocheux, faisant un signe à la caméra",
+        "imageNote": ""
+      }
+    },
+    {
+      "day": "De retour à bord.",
+      "text": "Le bateau de plongée repart, et la journée continue.",
+      "photo": {
+        "image": "/assets/img/boats/lagoon-450-2018-03.webp",
+        "imageAlt": "Vue aérienne d'un catamaran à voile au mouillage sur une eau verte et claire",
+        "imageNote": ""
+      }
+    }
+  ],
+  "whereTitle": "Où nous plongeons",
+  "whereText": "Votre chef d'expédition choisit chaque site en fonction de votre itinéraire et vous dit où vous plongerez avant le départ. Lors d'un voyage de La Paz à Espíritu Santo, puis jusqu'à Isla San José, le meilleur site est choisi en chemin.",
+  "wherePhoto": {
+    "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ERE_-_People_-_Expedition_Leader_-_Monik_Saab_-_diving_dupn3e.jpg",
+    "imageAlt": "Un plongeur flottant dans une eau turquoise et claire au-dessus d'un fond sableux",
+    "imageNote": ""
+  },
+  "whereGridHidden": true,
+  "whereGridText": "[PENDIENTE: lista de Monik y Alexis]",
+  "whereGrid": [
+    {
+      "name": "",
+      "line": "",
+      "duration": "",
+      "photo": {
+        "imageAlt": "",
+        "imageNote": "[FOTO PENDIENTE: sitio de buceo]"
+      }
+    },
+    {
+      "name": "",
+      "line": "",
+      "duration": "",
+      "photo": {
+        "imageAlt": "",
+        "imageNote": "[FOTO PENDIENTE: sitio de buceo]"
+      }
+    },
+    {
+      "name": "",
+      "line": "",
+      "duration": "",
+      "photo": {
+        "imageAlt": "",
+        "imageNote": "[FOTO PENDIENTE: sitio de buceo]"
+      }
+    },
+    {
+      "name": "",
+      "line": "",
+      "duration": "",
+      "photo": {
+        "imageAlt": "",
+        "imageNote": "[FOTO PENDIENTE: sitio de buceo]"
+      }
+    },
+    {
+      "name": "",
+      "line": "",
+      "duration": "",
+      "photo": {
+        "imageAlt": "",
+        "imageNote": "[FOTO PENDIENTE: sitio de buceo]"
+      }
+    },
+    {
+      "name": "",
+      "line": "",
+      "duration": "",
+      "photo": {
+        "imageAlt": "",
+        "imageNote": "[FOTO PENDIENTE: sitio de buceo]"
+      }
+    },
+    {
+      "name": "",
+      "line": "",
+      "duration": "",
+      "photo": {
+        "imageAlt": "",
+        "imageNote": "[FOTO PENDIENTE: sitio de buceo]"
+      }
+    }
+  ],
+  "firstPhoto": {
+    "image": "/assets/img/crew/alexis-09.webp",
+    "imageAlt": "Un chef d'expédition en tenue de plongée complète sur un ponton, faisant le signe OK, avec un bateau derrière lui",
+    "imageNote": ""
+  },
+  "firstTitle": "Première plongée ?",
+  "firstText": "Si vous n'avez jamais plongé, vous pouvez faire une session Discover Scuba Diving avec votre chef d'expédition, qui est certifié pour l'enseigner. Aucune formation préalable n'est nécessaire.",
+  "gearTitle": "Matériel",
+  "gearText": "Tout le matériel est fourni avec le bateau de plongée. Si vous préférez plonger avec le vôtre, apportez-le.",
+  "beforeTitle": "Avant de prendre la mer",
+  "beforeText": "Après votre réservation, nous vous envoyons un court formulaire : votre certification, la date de votre dernière plongée et si vous apportez votre matériel. Nous en avons besoin 7 jours avant le départ.",
+  "beforeSteps": [
+    "1 · Réservez",
+    "2 · Envoyez-nous le formulaire",
+    "3 · Matériel prêt le jour de la plongée"
+  ],
+  "priceTitle": "Tarifs",
+  "priceHighlight": "La plongée est facturée selon le nombre de plongées.",
+  "priceText": "Dites-nous combien et nous les inclurons dans votre devis.",
+  "ctaPhoto": {
+    "image": "/assets/proposals/despedida-anapau/espiritu-santo-agua-turquesa.webp",
+    "imageAlt": "Eau turquoise calme au large d'Espíritu Santo sous un ciel bleu",
+    "imageNote": ""
+  },
+  "ctaTitle": "Dites-nous qui plonge",
+  "ctaText": "Quels jours, combien vous êtes, et votre certification si vous en avez une. Nous nous occupons du reste.",
+  "whatsappLabel": "WhatsApp",
+  "contactLabel": "Contact",
+  "contactHref": "/en/contact/",
+  "seo": {
+    "title": "Eau · Plongée bouteille | Eagle Ray Expeditions",
+    "description": "Plongée bouteille lors d'un voyage en voilier au départ de La Paz : une journée de plongée pendant votre voyage ou un voyage de plongée, avec à bord un chef d'expédition moniteur de plongée."
+  }
+}
