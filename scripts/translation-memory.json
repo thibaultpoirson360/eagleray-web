@@ -115,7 +115,10 @@
     "Freediving": "Buceo libre",
     "I want to become a partner": "Quiero ser partner",
     "Your role": "Cargo",
-    "Which position?": "Posición"
+    "Which position?": "Posición",
+    "Book a multi-day expedition by December 31 and we'll add a selection of wines to your trip.": "Reserva una expedición de varios días antes del 31 de diciembre y añadimos una selección de vinos a tu viaje.",
+    "Book by Dec 31: wines on us.": "Reserva antes del 31 dic: vinos de regalo.",
+    "Gift: if you book with a deposit before December 31, 2026, we add a selection of wines.": "Regalo: si reservas con un depósito antes del 31 de diciembre de 2026, añadimos una selección de vinos."
   },
   "fr": {
     "Wildlife": "Faune",
@@ -226,6 +229,9 @@
     "Anchorage": "Mouillage",
     "Go to crew member": "Aller au membre d'équipage",
     "Go to boat": "Aller au bateau",
-    "Skip to main content": "Aller au contenu principal"
+    "Skip to main content": "Aller au contenu principal",
+    "Book a multi-day expedition by December 31 and we'll add a selection of wines to your trip.": "Réservez une expédition de plusieurs jours avant le 31 décembre et nous ajoutons une sélection de vins à votre voyage.",
+    "Book by Dec 31: wines on us.": "Réservez avant le 31 déc. : vins offerts.",
+    "Gift: if you book with a deposit before December 31, 2026, we add a selection of wines.": "Cadeau : si vous réservez avec un acompte avant le 31 décembre 2026, nous ajoutons une sélection de vins."
   }
 }
