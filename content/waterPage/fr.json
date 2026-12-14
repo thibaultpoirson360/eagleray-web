@@ -1,5 +1,5 @@
 {
-  "hideFromSearch": true,
+  "hideFromSearch": false,
   "title": "Eau · Plongée bouteille",
   "subtitle": "Dites-nous quels jours vous souhaitez plonger et combien vous êtes. Nous nous occupons du reste.",
   "heroImage": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/WhatsApp_Image_2026-10-15_at_23.35.41_1_mpim1h.jpg",
@@ -71,10 +71,10 @@
     },
     {
       "day": "Le matin.",
-      "text": "Le bateau de plongée arrive avec son propre capitaine, les bouteilles, tout le matériel et l'équipement de sécurité.",
+      "text": "Votre chef d'expédition prépare votre matériel sur le bateau, et le capitaine vous emmène au meilleur site de la journée.",
       "photo": {
         "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/WhatsApp_Image_2026-10-15_at_23.35.29_6_fkcump.jpg",
-        "imageAlt": "Un groupe de plongeurs avec leurs bouteilles et leur matériel sur le pont d'un bateau de plongée, avec la personne qui encadre, souriante, au premier plan",
+        "imageAlt": "Un groupe de plongeurs avec leurs bouteilles et leur matériel sur le pont d'un bateau, avec la personne qui encadre, souriante, au premier plan",
         "imageNote": ""
       }
     },
@@ -89,10 +89,10 @@
     },
     {
       "day": "De retour à bord.",
-      "text": "Le bateau de plongée repart, et la journée continue.",
+      "text": "Quand vous revenez, le déjeuner est servi.",
       "photo": {
-        "image": "/assets/img/boats/lagoon-450-2018-03.webp",
-        "imageAlt": "Vue aérienne d'un catamaran à voile au mouillage sur une eau verte et claire",
+        "image": "/assets/proposals/hotel-partners/dia-comida-ceviche.webp",
+        "imageAlt": "Ceviche servi dans une assiette blanche à bord",
         "imageNote": ""
       }
     }
@@ -203,5 +203,6 @@
   "seo": {
     "title": "Eau · Plongée bouteille | Eagle Ray Expeditions",
     "description": "Plongée bouteille lors d'un voyage en voilier au départ de La Paz : une journée de plongée pendant votre voyage ou un voyage de plongée, avec à bord un chef d'expédition moniteur de plongée."
-  }
+  },
+  "dayNote": "Parfois, nous ajoutons un panga supplémentaire si la plongée le demande."
 }
