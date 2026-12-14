@@ -36,6 +36,7 @@ import PromoBanner from "../../components/PromoBanner.astro";
 import ActivitiesPageView from "../../components/ActivitiesPageView.astro";
 import WindPageView from "../../components/WindPageView.astro";
 import WaterPageView from "../../components/WaterPageView.astro";
+import DayTripsPageView from "../../components/DayTripsPageView.astro";
 import Funnel from "../../components/Funnel.astro";
 import ContactPage from "../../components/ContactPage.astro";
 import GuestStoriesPage from "../../components/GuestStoriesPage.astro";
@@ -64,6 +65,7 @@ import {
   loadActivitiesPage,
   loadWindPage,
   loadWaterPage,
+  loadDayTripsPage,
   loadSiteSettings,
   loadFunnel,
   loadContactPage,
@@ -285,6 +287,26 @@ const route = createIslandRoute({
       };
       return {
         page: waterPage.data.waterPage,
+        siteSettings: siteSettings.data.siteSettings,
+        locale: localeFromParams(params),
+      };
+    },
+  },
+  dayTripsPage: {
+    fetch: async (_request: Request, params: URLSearchParams) => {
+      const locale = localeFromParams(params);
+      const [dayTripsPage, siteSettings] = await Promise.all([loadDayTripsPage(locale), loadSiteSettings()]);
+      return { dayTripsPage, siteSettings };
+    },
+    component: DayTripsPageView,
+    wrapper: { tag: "div" },
+    propsFromData: (result: unknown, params: URLSearchParams) => {
+      const { dayTripsPage, siteSettings } = result as {
+        dayTripsPage: Awaited<ReturnType<typeof loadDayTripsPage>>;
+        siteSettings: Awaited<ReturnType<typeof loadSiteSettings>>;
+      };
+      return {
+        page: dayTripsPage.data.dayTripsPage,
         siteSettings: siteSettings.data.siteSettings,
         locale: localeFromParams(params),
       };
