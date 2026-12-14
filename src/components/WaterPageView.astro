@@ -166,6 +166,7 @@ const eyebrow = "font-mono text-[.64rem] tracking-[.12em] uppercase md:text-[.7r
               </article>
             ))}
           </div>
+          {page.dayNote && <p class="mt-8 max-w-[62ch] text-[.9rem] leading-[1.6] text-surface/70" data-reveal data-tina-field={tinaField(page, "dayNote")}>{page.dayNote}</p>}
         </div>
       </section>
     )

@@ -71,10 +71,10 @@
     },
     {
       "day": "Morning.",
-      "text": "The dive boat arrives with its own captain, the tanks, all the gear and the safety equipment.",
+      "text": "Your Expedition Leader gets your gear ready on the boat, and the captain takes you to the best spot of the day.",
       "photo": {
         "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/WhatsApp_Image_2026-10-15_at_23.35.29_6_fkcump.jpg",
-        "imageAlt": "A group of divers with their tanks and gear on the deck of a dive boat, with a smiling instructor in front",
+        "imageAlt": "A group of divers with their tanks and gear on the deck of a boat, with a smiling instructor in front",
         "imageNote": ""
       }
     },
@@ -89,10 +89,10 @@
     },
     {
       "day": "Back on board.",
-      "text": "The dive boat leaves, and the day carries on.",
+      "text": "When you're back, lunch is served.",
       "photo": {
-        "image": "/assets/img/boats/lagoon-450-2018-03.webp",
-        "imageAlt": "Aerial view of a sailing catamaran anchored over clear green water",
+        "image": "/assets/proposals/hotel-partners/dia-comida-ceviche.webp",
+        "imageAlt": "Ceviche served on a white plate on board",
         "imageNote": ""
       }
     }
@@ -203,5 +203,6 @@
   "seo": {
     "title": "Water · Scuba | Eagle Ray Expeditions",
     "description": "Scuba diving on a sailing trip from La Paz: a dive day on your trip or a dive trip, with an Expedition Leader who is a diving instructor on board."
-  }
+  },
+  "dayNote": "Sometimes we bring in an extra panga if the dive needs one."
 }

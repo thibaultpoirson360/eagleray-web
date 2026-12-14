@@ -126,6 +126,7 @@ const waterPage: Collection = {
         { ...photo("photo", "Photo") },
       ],
     },
+    { type: "string", name: "dayNote", label: "Dive day: small note under the steps", ui: textarea },
     { type: "string", name: "whereTitle", label: "Where we dive: heading" },
     { type: "string", name: "whereText", label: "Where we dive: text", ui: textarea },
     { ...photo("wherePhoto", "Where we dive: wide photo") },
