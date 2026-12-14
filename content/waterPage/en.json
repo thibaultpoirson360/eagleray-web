@@ -35,11 +35,21 @@
     "imageNote": ""
   },
   "intro": "Your Expedition Leader is a diving instructor and sails with you. Diving fits into your trip in one of two ways: a few dives along the way, or a trip built around diving.",
-  "waysTitle": "Two ways to dive",
+  "waysTitle": "How we set up your dives",
+  "waysText": "You tell us which days and how many of you. We choose the setup that fits your group and your boat.",
   "waysCards": [
     {
-      "label": "A dive day on your trip",
-      "text": "You keep the trip you came for: beaches, snorkel, quiet anchorages. On the days you choose, a dive boat meets us wherever we're anchored. One dive a day, on one day or several.",
+      "label": "Dive from the boat",
+      "text": "For smaller groups. The tanks and gear come aboard with us from the marina, and your Expedition Leader dives with you straight from the stern.",
+      "photo": {
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ERE_-_Crew_-_Captain_-_Expedition_Leader_-_Juan_Carlos_-_Scuba_whqadz.jpg",
+        "imageAlt": "A diver in a wetsuit and scuba vest adjusting his mask on a boat deck",
+        "imageNote": ""
+      }
+    },
+    {
+      "label": "With a dive boat",
+      "text": "For larger groups or sites further out. A dive boat meets us at anchor with its own captain, the tanks and all the gear.",
       "photo": {
         "image": "/assets/img/crew/alexis-04.webp",
         "imageAlt": "Three scuba divers in wetsuits sitting on the covered deck of a dive boat, fins at their feet",
@@ -62,7 +72,7 @@
   "dayItems": [
     {
       "day": "The day before.",
-      "text": "Your Expedition Leader picks the site and agrees the time and meeting point with the dive boat.",
+      "text": "Your Expedition Leader picks the site along your route and tells you where you'll be diving.",
       "photo": {
         "image": "/assets/proposals/familia/lagoon-450-vista-aerea-fondeado.webp",
         "imageAlt": "Aerial view of a sailing catamaran at anchor in turquoise water",
@@ -70,8 +80,8 @@
       }
     },
     {
-      "day": "Morning.",
-      "text": "Your Expedition Leader gets your gear ready on the boat, and the captain takes you to the best spot of the day.",
+      "day": "Getting ready.",
+      "text": "Gear check and briefing on deck, or alongside the dive boat if one is joining us.",
       "photo": {
         "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/WhatsApp_Image_2026-10-15_at_23.35.29_6_fkcump.jpg",
         "imageAlt": "A group of divers with their tanks and gear on the deck of a boat, with a smiling instructor in front",
@@ -80,7 +90,7 @@
     },
     {
       "day": "In the water.",
-      "text": "Around an hour underwater per dive, about two hours from start to finish. Two dives take around four hours.",
+      "text": "Around an hour underwater per dive, about two hours from start to finish.",
       "photo": {
         "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ERE_-_People_-_Expediton_Leader_-_Monik_Saab_-_Scuba_dxiktq.avif",
         "imageAlt": "A diver underwater over a rocky reef, making a hand signal to the camera",
@@ -89,7 +99,7 @@
     },
     {
       "day": "Back on board.",
-      "text": "When you're back, lunch is served.",
+      "text": "Lunch, a swim, or the next anchorage. The day carries on.",
       "photo": {
         "image": "/assets/proposals/hotel-partners/dia-comida-ceviche.webp",
         "imageAlt": "Ceviche served on a white plate on board",
@@ -177,9 +187,10 @@
     "imageNote": ""
   },
   "firstTitle": "First dive?",
-  "firstText": "If you've never dived, you can do a Discover Scuba Diving session with your Expedition Leader, who is certified to teach it. You don't need a previous course.",
+  "firstText": "Never dived? You can do a Discover Scuba Diving session with your Expedition Leader, who is certified to teach it. No previous course needed. From 10 years old, up to four people per instructor, and a short medical form before you go in.",
   "gearTitle": "Gear",
-  "gearText": "All the gear comes with the dive boat. If you'd rather dive with your own, bring it.",
+  "gearText": "All the gear is provided. If you'd rather dive with your own, bring it.",
+  "gearNote": "On a day trip, diving is for certified divers and needs to be booked ahead.",
   "beforeTitle": "Before you sail",
   "beforeText": "After you book, we send you a short form: your certification, when you last dived and whether you're bringing gear. We need it back 7 days before departure.",
   "beforeSteps": [

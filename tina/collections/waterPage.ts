@@ -87,6 +87,7 @@ const waterPage: Collection = {
     { ...photo("introPhoto", "Intro: tall photo next to the text") },
     { type: "string", name: "intro", label: "Intro", ui: textarea },
     { type: "string", name: "waysTitle", label: "Two ways: heading" },
+    { type: "string", name: "waysText", label: "Two ways: text under the heading", ui: textarea },
     {
       type: "object",
       name: "waysCards",
@@ -156,6 +157,7 @@ const waterPage: Collection = {
     { type: "string", name: "firstText", label: "First dive: text", ui: textarea },
     { type: "string", name: "gearTitle", label: "Gear: heading" },
     { type: "string", name: "gearText", label: "Gear: text", ui: textarea },
+    { type: "string", name: "gearNote", label: "Gear: extra line (own paragraph)", ui: textarea },
     { type: "string", name: "beforeTitle", label: "Before you sail: heading" },
     { type: "string", name: "beforeText", label: "Before you sail: text", ui: textarea },
     {

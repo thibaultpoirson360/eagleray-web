@@ -115,6 +115,7 @@ const eyebrow = "font-mono text-[.64rem] tracking-[.12em] uppercase md:text-[.7r
       <section id="two-ways" class={`scroll-mt-32 border-t border-ink/8 bg-white ${sectionY}`}>
         <div class={wrap}>
           <h2 class={h2} data-reveal data-tina-field={tinaField(page, "waysTitle")}>{page.waysTitle}</h2>
+          {page.waysText && <p class="mt-5 max-w-[62ch] text-lede leading-[1.7] text-ink/80" data-reveal data-tina-field={tinaField(page, "waysText")}>{page.waysText}</p>}
           <div class={`mt-10 grid gap-8 ${ways.length > 1 ? "md:grid-cols-2" : "mx-auto max-w-xl"}`} data-reveal>
             {ways.map(({ c, i }) => (
               <article class="flex flex-col overflow-hidden rounded-lg border border-ink/14 bg-surface" data-tina-field={tinaField(page, "waysCards", i)}>
@@ -227,6 +228,7 @@ const eyebrow = "font-mono text-[.64rem] tracking-[.12em] uppercase md:text-[.7r
           <WindIcons name="bag" class="mx-auto size-9 text-ink/80" />
           <h2 class="mt-6 text-[1.8rem] leading-[1.2] font-normal" data-tina-field={tinaField(page, "gearTitle")}>{page.gearTitle}</h2>
           {page.gearText && <p class="mt-5 text-lede leading-[1.7] text-ink/80" data-tina-field={tinaField(page, "gearText")}>{page.gearText}</p>}
+          {page.gearNote && <p class="mt-4 text-lede leading-[1.7] text-ink/80" data-tina-field={tinaField(page, "gearNote")}>{page.gearNote}</p>}
         </div>
       </section>
     )
