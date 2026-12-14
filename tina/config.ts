@@ -25,6 +25,7 @@ import promoBanner from "./collections/promoBanner";
 import activitiesPage from "./collections/activitiesPage";
 import windPage from "./collections/windPage";
 import waterPage from "./collections/waterPage";
+import dayTripsPage from "./collections/dayTripsPage";
 import groupProposal from "./collections/groupProposal";
 import hotelPartner from "./collections/hotelPartner";
 import partnershipsPage from "./collections/partnershipsPage";
@@ -108,6 +109,7 @@ export default defineConfig({
       activitiesPage,
       windPage,
       waterPage,
+      dayTripsPage,
       navPages,
       navigation,
       footer,
