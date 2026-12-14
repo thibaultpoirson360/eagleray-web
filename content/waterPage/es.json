@@ -1,5 +1,5 @@
 {
-  "hideFromSearch": true,
+  "hideFromSearch": false,
   "title": "Agua · Buceo con tanque",
   "subtitle": "Dinos qué días quieres bucear y cuántos son. Nosotros nos encargamos del resto.",
   "heroImage": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/WhatsApp_Image_2026-10-15_at_23.35.41_1_mpim1h.jpg",
@@ -71,10 +71,10 @@
     },
     {
       "day": "Por la mañana.",
-      "text": "La lancha de buceo llega con su propio capitán, los tanques, todo el equipo y el equipo de seguridad.",
+      "text": "Tu líder de expedición te prepara el equipo en el barco, y el capitán te lleva al mejor sitio del día.",
       "photo": {
         "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/WhatsApp_Image_2026-10-15_at_23.35.29_6_fkcump.jpg",
-        "imageAlt": "Un grupo de buzos con sus tanques y equipo en la cubierta de una lancha de buceo, con una persona instructora sonriendo al frente",
+        "imageAlt": "Un grupo de buzos con sus tanques y equipo en la cubierta de un barco, con una persona instructora sonriendo al frente",
         "imageNote": ""
       }
     },
@@ -89,10 +89,10 @@
     },
     {
       "day": "De vuelta a bordo.",
-      "text": "La lancha de buceo se va y el día sigue.",
+      "text": "Cuando vuelves, el almuerzo está servido.",
       "photo": {
-        "image": "/assets/img/boats/lagoon-450-2018-03.webp",
-        "imageAlt": "Vista aérea de un catamarán de vela fondeado sobre agua verde y clara",
+        "image": "/assets/proposals/hotel-partners/dia-comida-ceviche.webp",
+        "imageAlt": "Ceviche servido en un plato blanco a bordo",
         "imageNote": ""
       }
     }
@@ -203,5 +203,6 @@
   "seo": {
     "title": "Agua · Buceo con tanque | Eagle Ray Expeditions",
     "description": "Buceo con tanque en un viaje en velero desde La Paz: un día de buceo en tu viaje o un viaje de buceo, con un líder de expedición que es instructor de buceo a bordo."
-  }
+  },
+  "dayNote": "A veces sumamos una panga extra si la inmersión lo necesita."
 }
