@@ -23,7 +23,7 @@
     }
   ],
   "anchors": {
-    "ways": "Dos formas de bucear",
+    "ways": "Cómo buceamos",
     "day": "Un día de buceo",
     "where": "Dónde buceamos",
     "first": "Primera inmersión",
@@ -35,11 +35,21 @@
     "imageNote": ""
   },
   "intro": "Tu líder de expedición es instructor de buceo y navega contigo. El buceo encaja en tu viaje de dos maneras: unas cuantas inmersiones por el camino, o un viaje pensado en torno al buceo.",
-  "waysTitle": "Dos formas de bucear",
+  "waysTitle": "Cómo organizamos tus inmersiones",
+  "waysText": "Tú nos dices qué días y cuántos son. Nosotros elegimos la organización que mejor se adapta a tu grupo y a tu barco.",
   "waysCards": [
     {
-      "label": "Un día de buceo en tu viaje",
-      "text": "Conservas el viaje que viniste a vivir: playas, snorkel, fondeaderos tranquilos. Los días que elijas, una lancha de buceo nos encuentra donde estemos fondeados. Una inmersión al día, en un día o en varios.",
+      "label": "Buceo desde el barco",
+      "text": "Para grupos pequeños. Los tanques y el equipo suben a bordo con nosotros desde la marina, y tu líder de expedición bucea contigo directamente desde la popa.",
+      "photo": {
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ERE_-_Crew_-_Captain_-_Expedition_Leader_-_Juan_Carlos_-_Scuba_whqadz.jpg",
+        "imageAlt": "Un buzo con traje de neopreno y chaleco ajustándose la máscara en la cubierta de un barco",
+        "imageNote": ""
+      }
+    },
+    {
+      "label": "Con lancha de buceo",
+      "text": "Para grupos más grandes o sitios más lejanos. Una lancha de buceo nos espera fondeada, con su propio capitán, los tanques y todo el equipo.",
       "photo": {
         "image": "/assets/img/crew/alexis-04.webp",
         "imageAlt": "Tres buzos con traje de neopreno sentados en la cubierta techada de una lancha de buceo, con las aletas a sus pies",
@@ -62,7 +72,7 @@
   "dayItems": [
     {
       "day": "El día anterior.",
-      "text": "Tu líder de expedición elige el sitio y acuerda con la lancha de buceo la hora y el punto de encuentro.",
+      "text": "Tu líder de expedición elige el sitio a lo largo de tu ruta y te dice dónde vas a bucear.",
       "photo": {
         "image": "/assets/proposals/familia/lagoon-450-vista-aerea-fondeado.webp",
         "imageAlt": "Vista aérea de un catamarán de vela fondeado en aguas turquesa",
@@ -70,8 +80,8 @@
       }
     },
     {
-      "day": "Por la mañana.",
-      "text": "Tu líder de expedición te prepara el equipo en el barco, y el capitán te lleva al mejor sitio del día.",
+      "day": "Preparación.",
+      "text": "Revisión del equipo y briefing en cubierta, o junto a la lancha de buceo si se une a nosotros.",
       "photo": {
         "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/WhatsApp_Image_2026-10-15_at_23.35.29_6_fkcump.jpg",
         "imageAlt": "Un grupo de buzos con sus tanques y equipo en la cubierta de un barco, con una persona instructora sonriendo al frente",
@@ -80,7 +90,7 @@
     },
     {
       "day": "En el agua.",
-      "text": "Alrededor de una hora bajo el agua por inmersión, unas dos horas de principio a fin. Dos inmersiones llevan unas cuatro horas.",
+      "text": "Alrededor de una hora bajo el agua por inmersión, unas dos horas de principio a fin.",
       "photo": {
         "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ERE_-_People_-_Expediton_Leader_-_Monik_Saab_-_Scuba_dxiktq.avif",
         "imageAlt": "Un buzo bajo el agua sobre un arrecife rocoso, haciendo una seña a la cámara",
@@ -89,7 +99,7 @@
     },
     {
       "day": "De vuelta a bordo.",
-      "text": "Cuando vuelves, el almuerzo está servido.",
+      "text": "Almuerzo, un chapuzón o el siguiente fondeadero. El día sigue.",
       "photo": {
         "image": "/assets/proposals/hotel-partners/dia-comida-ceviche.webp",
         "imageAlt": "Ceviche servido en un plato blanco a bordo",
@@ -177,9 +187,10 @@
     "imageNote": ""
   },
   "firstTitle": "¿Primera inmersión?",
-  "firstText": "Si nunca has buceado, puedes hacer una sesión de Discover Scuba Diving con tu líder de expedición, que está certificado para enseñarla. No necesitas ningún curso previo.",
+  "firstText": "¿Nunca has buceado? Puedes hacer una sesión de Discover Scuba Diving con tu líder de expedición, que está certificado para enseñarla. No necesitas ningún curso previo. A partir de 10 años, hasta cuatro personas por instructor y un breve formulario médico antes de entrar al agua.",
   "gearTitle": "Equipo",
-  "gearText": "Todo el equipo viene con la lancha de buceo. Si prefieres bucear con el tuyo, tráelo.",
+  "gearText": "Todo el equipo está incluido. Si prefieres bucear con el tuyo, tráelo.",
+  "gearNote": "En una excursión de un día, el buceo es solo para buceadores certificados y hay que reservarlo con antelación.",
   "beforeTitle": "Antes de zarpar",
   "beforeText": "Después de reservar, te enviamos un breve formulario: tu certificación, cuándo buceaste por última vez y si traes equipo. Lo necesitamos de vuelta 7 días antes de la salida.",
   "beforeSteps": [
