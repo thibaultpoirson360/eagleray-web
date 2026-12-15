@@ -4,7 +4,7 @@
   "hideLinks": true,
   "blocks": [
     {
-      "kicker": "Private invitation for La Paz hotels",
+      "kicker": "Private invitation x Partners in La Paz",
       "title": "Sunset & Wine on board",
       "lede": "Friday, December 18. 55-foot sailboat, Marina Palmira. One spot per hotel.",
       "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ERE_-_Atardecer_desde_barco_n9i4on.jpg",
@@ -18,7 +18,6 @@
       "_template": "hero"
     },
     {
-      "_template": "eventPairs",
       "pairCards": [
         {
           "image": "/assets/proposals/hotel-partners/sunset-atardecer-01.webp",
@@ -32,10 +31,10 @@
           "heading": "On board",
           "text": "Mexican and French wines, beer, water and soft drinks. French cheeses and tapas."
         }
-      ]
+      ],
+      "_template": "eventPairs"
     },
     {
-      "_template": "eventPairs",
       "sectionTitle": "Who you'll meet",
       "pairCards": [
         {
@@ -50,7 +49,8 @@
           "heading": "Alexis, Head of Expeditions",
           "text": "What a guest remembers from a day at sea, beyond the wine and the boat."
         }
-      ]
+      ],
+      "_template": "eventPairs"
     },
     {
       "groups": [
