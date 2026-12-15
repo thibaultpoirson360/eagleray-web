@@ -1,0 +1,86 @@
+{
+  "title": "Sunset & Wine on board",
+  "hideFromSearch": true,
+  "hideLinks": true,
+  "blocks": [
+    {
+      "kicker": "Private invitation for La Paz hotels",
+      "title": "Sunset & Wine on board",
+      "lede": "Friday, December 18. 55-foot sailboat, Marina Palmira. One spot per hotel.",
+      "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ERE_-_Atardecer_desde_barco_n9i4on.jpg",
+      "imageAlt": "Two sailboats at anchor in calm water at sunset, under a pink and orange sky",
+      "cta": {
+        "label": "Confirm attendance",
+        "href": "https://tally.so/r/REEMPLAZAR_LINK_TALLY"
+      },
+      "calm": true,
+      "ctaNewTab": true,
+      "_template": "hero"
+    },
+    {
+      "groups": [
+        {
+          "title": "The afternoon",
+          "text": "We sail the Bay of La Paz until sunset. It is the same Sunset & Wine outing you will be able to offer your guests, and we want you to try it on board before you recommend it."
+        },
+        {
+          "title": "On board",
+          "text": "Mexican and French wines, beer, water and soft drinks. French cheeses and tapas."
+        },
+        {
+          "title": "Who you'll meet",
+          "items": [
+            {
+              "label": "Thibault Poirson, founder.",
+              "text": "How sailing across the Atlantic led him to start Eagle Ray Expeditions."
+            },
+            {
+              "label": "Alexis, Head of Expeditions.",
+              "text": "What a guest remembers from a day at sea, beyond the wine and the boat."
+            }
+          ]
+        },
+        {
+          "title": "Details",
+          "items": [
+            {
+              "label": "Meeting point:",
+              "text": "Marina Palmira, Dock 3, 3:00 pm."
+            },
+            {
+              "label": "Departure:",
+              "text": "3:30 pm sharp. Back at the marina: [CONFIRM]."
+            },
+            {
+              "label": "What to bring:",
+              "text": "comfortable clothes, sandals or light-soled sneakers, a light jacket for when it cools down at sunset, sunglasses and a cap. No swimsuit needed."
+            },
+            {
+              "text": "If there is wind or bad weather, we will let you know on WhatsApp before 9:00 am on Friday and set a new date."
+            }
+          ]
+        }
+      ],
+      "_template": "eventDetails"
+    },
+    {
+      "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Eagle_Ray_Expeditions_Sailing_boat_zovfvr.jpg",
+      "alt": "Sailboat at sunset in front of the mountains of the bay",
+      "_template": "eventPlace"
+    },
+    {
+      "closing": "Please confirm by Thursday the 17th at 5:00 pm. We will message you on WhatsApp on Thursday evening to confirm your spot.",
+      "primaryLabel": "Confirm attendance",
+      "primaryHref": "https://tally.so/r/REEMPLAZAR_LINK_TALLY",
+      "whatsappLabel": "Questions? Message us on WhatsApp",
+      "whatsappHref": "https://wa.me/525527419922?text=Hi%2C%20I%20have%20a%20question%20about%20the%20Sunset%20%26%20Wine%20on%20Friday%20the%2018th.",
+      "_template": "eventActions"
+    }
+  ],
+  "seo": {
+    "title": "Sunset & Wine on board | Eagle Ray Expeditions",
+    "description": "Friday, December 18. 55-foot sailboat, Marina Palmira. One spot per hotel.",
+    "ogTitle": "Sunset & Wine on board",
+    "ogDescription": "Friday, December 18. 55-foot sailboat, Marina Palmira. One spot per hotel."
+  }
+}

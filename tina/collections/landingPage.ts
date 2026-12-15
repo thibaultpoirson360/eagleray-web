@@ -71,6 +71,12 @@ const landingPage: Collection = {
       label: "Hide from Google and the sitemap",
       description: "Turn on for private pages (invitations, events). The page still opens for anyone who has the link.",
     },
+    {
+      type: "boolean",
+      name: "hideLinks",
+      label: "Also ask Google not to follow the links on this page",
+      description: "For private pages that go to invited people only. Use together with the switch above.",
+    },
     landingBlocksField(),
     seoField(),
   ],

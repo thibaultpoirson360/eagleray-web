@@ -1,0 +1,86 @@
+{
+  "title": "Sunset & Wine a bordo",
+  "hideFromSearch": true,
+  "hideLinks": true,
+  "blocks": [
+    {
+      "kicker": "Invitación privada para hoteles de La Paz",
+      "title": "Sunset & Wine a bordo",
+      "lede": "Viernes 18 de diciembre. Velero de 55 pies, Marina Palmira. Un lugar por hotel.",
+      "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ERE_-_Atardecer_desde_barco_n9i4on.jpg",
+      "imageAlt": "Dos veleros fondeados en calma al atardecer, con cielo rosa y naranja",
+      "cta": {
+        "label": "Confirmar asistencia",
+        "href": "https://tally.so/r/REEMPLAZAR_LINK_TALLY"
+      },
+      "calm": true,
+      "ctaNewTab": true,
+      "_template": "hero"
+    },
+    {
+      "groups": [
+        {
+          "title": "La tarde",
+          "text": "Navegamos por la bahía de La Paz hasta la puesta de sol. Es la misma salida Sunset & Wine que vas a poder ofrecer a tus huéspedes, y queremos que la conozcas a bordo antes de recomendarla."
+        },
+        {
+          "title": "A bordo",
+          "text": "Vinos mexicanos y franceses, cerveza, agua y refrescos. Quesos franceses y tapas."
+        },
+        {
+          "title": "Quién te recibe",
+          "items": [
+            {
+              "label": "Thibault Poirson, fundador.",
+              "text": "Cuenta cómo cruzar el Atlántico a vela lo llevó a crear Eagle Ray Expeditions."
+            },
+            {
+              "label": "Alexis, Head of Expeditions.",
+              "text": "Habla de lo que un huésped recuerda de un día en el mar, más allá del vino y del barco."
+            }
+          ]
+        },
+        {
+          "title": "Detalles",
+          "items": [
+            {
+              "label": "Punto de encuentro:",
+              "text": "Marina Palmira, Muelle 3, 15:00."
+            },
+            {
+              "label": "Salida:",
+              "text": "15:30 en punto. Regreso a la marina: [CONFIRMAR]."
+            },
+            {
+              "label": "Qué traer:",
+              "text": "ropa cómoda, sandalias o tenis de suela clara, una chamarra ligera porque refresca al atardecer, lentes y gorra. No hace falta traje de baño."
+            },
+            {
+              "text": "Si hay viento o mal tiempo, te avisamos por WhatsApp antes del viernes a las 9:00 y buscamos otra fecha."
+            }
+          ]
+        }
+      ],
+      "_template": "eventDetails"
+    },
+    {
+      "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Eagle_Ray_Expeditions_Sailing_boat_zovfvr.jpg",
+      "alt": "Velero al atardecer frente a las montañas de la bahía",
+      "_template": "eventPlace"
+    },
+    {
+      "closing": "Confirma antes del jueves 17 a las 17:00. Te escribimos por WhatsApp el jueves por la noche para confirmar tu lugar.",
+      "primaryLabel": "Confirmar asistencia",
+      "primaryHref": "https://tally.so/r/REEMPLAZAR_LINK_TALLY",
+      "whatsappLabel": "¿Dudas? Escríbenos por WhatsApp",
+      "whatsappHref": "https://wa.me/525527419922?text=Hola%2C%20tengo%20una%20pregunta%20sobre%20el%20Sunset%20%26%20Wine%20del%20viernes%2018.",
+      "_template": "eventActions"
+    }
+  ],
+  "seo": {
+    "title": "Sunset & Wine a bordo | Eagle Ray Expeditions",
+    "description": "Viernes 18 de diciembre. Velero de 55 pies, Marina Palmira. Un lugar por hotel.",
+    "ogTitle": "Sunset & Wine a bordo",
+    "ogDescription": "Viernes 18 de diciembre. Velero de 55 pies, Marina Palmira. Un lugar por hotel."
+  }
+}

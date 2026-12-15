@@ -35,6 +35,8 @@ import LandingEventEvening from "./LandingEventEvening.astro";
 import LandingEventPhotoStrip from "./LandingEventPhotoStrip.astro";
 import LandingEventPeople from "./LandingEventPeople.astro";
 import LandingEventCards from "./LandingEventCards.astro";
+import LandingEventDetails from "./LandingEventDetails.astro";
+import LandingEventActions from "./LandingEventActions.astro";
 import LandingEventRsvp from "./LandingEventRsvp.astro";
 import LandingEventPlace from "./LandingEventPlace.astro";
 import MoguProposalHero from "../MoguProposalHero.astro";
@@ -82,6 +84,8 @@ const { landingPage, locale } = Astro.props;
         {kind === "EventPhotoStrip" && <LandingEventPhotoStrip block={block} landingPage={landingPage} index={index} />}
         {kind === "EventPeople" && <LandingEventPeople block={block} landingPage={landingPage} index={index} />}
         {kind === "EventCards" && <LandingEventCards block={block} landingPage={landingPage} index={index} />}
+        {kind === "EventDetails" && <LandingEventDetails block={block} landingPage={landingPage} index={index} />}
+        {kind === "EventActions" && <LandingEventActions block={block} landingPage={landingPage} index={index} />}
         {kind === "EventRsvp" && <LandingEventRsvp block={block} landingPage={landingPage} index={index} />}
         {kind === "EventPlace" && <LandingEventPlace block={block} landingPage={landingPage} index={index} />}
         {kind === "MoguProposal" && <LandingMoguProposal block={block} landingPage={landingPage} index={index} locale={locale} />}
