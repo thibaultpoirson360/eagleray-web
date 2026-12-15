@@ -30,7 +30,6 @@
   },
   "tripsEyebrow": "Paseos de un día",
   "tripsTitle": "Elige tu experiencia",
-  "pricesLabel": "Precios por barco",
   "trips": [
     {
       "name": "Atardecer y vino",
@@ -41,22 +40,30 @@
         "imageAlt": "La silueta de una persona en una tabla de paddle al atardecer, con el cielo dorado",
         "imageNote": ""
       },
-      "options": [
+      "prices": [
         {
-          "label": "Velero clásico · de 2 a 4 invitados",
-          "price": "$1,050"
+          "boat": "classic",
+          "guestsFrom": 1,
+          "guestsTo": 4,
+          "price": 1050
         },
         {
-          "label": "Velero clásico · de 5 a 8 invitados",
-          "price": "$1,250"
+          "boat": "classic",
+          "guestsFrom": 5,
+          "guestsTo": 8,
+          "price": 1250
         },
         {
-          "label": "Yate de vela · hasta 8 invitados",
-          "price": "$1,950"
+          "boat": "yacht",
+          "guestsFrom": 1,
+          "guestsTo": 8,
+          "price": 1950
         },
         {
-          "label": "Catamarán · hasta 8 invitados",
-          "price": "$2,450"
+          "boat": "catamaran",
+          "guestsFrom": 1,
+          "guestsTo": 8,
+          "price": 2450
         }
       ]
     },
@@ -69,22 +76,30 @@
         "imageAlt": "Vista aérea de una playa de arena blanca y agua turquesa en la isla Espíritu Santo",
         "imageNote": ""
       },
-      "options": [
+      "prices": [
         {
-          "label": "Velero clásico · de 2 a 4 invitados",
-          "price": "$1,700"
+          "boat": "classic",
+          "guestsFrom": 1,
+          "guestsTo": 4,
+          "price": 1700
         },
         {
-          "label": "Velero clásico · de 5 a 8 invitados",
-          "price": "$1,950"
+          "boat": "classic",
+          "guestsFrom": 5,
+          "guestsTo": 8,
+          "price": 1950
         },
         {
-          "label": "Yate de vela · hasta 8 invitados",
-          "price": "$3,100"
+          "boat": "yacht",
+          "guestsFrom": 1,
+          "guestsTo": 8,
+          "price": 3100
         },
         {
-          "label": "Catamarán · hasta 8 invitados",
-          "price": "$4,000"
+          "boat": "catamaran",
+          "guestsFrom": 1,
+          "guestsTo": 8,
+          "price": 4000
         }
       ]
     },
@@ -97,14 +112,18 @@
         "imageAlt": "Un lobo marino descansando en una playa de arena",
         "imageNote": ""
       },
-      "options": [
+      "prices": [
         {
-          "label": "Yate de vela · hasta 8 invitados",
-          "price": "$4,000"
+          "boat": "yacht",
+          "guestsFrom": 1,
+          "guestsTo": 8,
+          "price": 4000
         },
         {
-          "label": "Catamarán · hasta 8 invitados",
-          "price": "$4,900"
+          "boat": "catamaran",
+          "guestsFrom": 1,
+          "guestsTo": 8,
+          "price": 4900
         }
       ]
     }
@@ -126,6 +145,7 @@
     "Propina para la tripulación (se recomienda 15 %)"
   ],
   "boatsTitle": "Elige tu barco",
+  "boatsDotsLabel": "Ir al barco",
   "boats": [
     {
       "name": "Velero clásico",
@@ -135,7 +155,8 @@
         "image": "/assets/proposals/hotel-partners/velero-clasico-07.webp",
         "imageAlt": "Invitados relajándose en la cubierta de un velero en marcha, con la costa detrás",
         "imageNote": ""
-      }
+      },
+      "id": "classic"
     },
     {
       "name": "Yate de vela",
@@ -145,7 +166,8 @@
         "image": "/assets/proposals/hotel-partners/velero-55-01.webp",
         "imageAlt": "Un yate de vela fondeado frente a una costa rocosa clara, bajo un cielo azul",
         "imageNote": ""
-      }
+      },
+      "id": "yacht"
     },
     {
       "name": "Catamarán",
@@ -155,7 +177,8 @@
         "image": "/assets/proposals/hotel-partners/catamaran-02.webp",
         "imageAlt": "El cockpit de un catamarán con una mesa de teca y sillones, frente al mar",
         "imageNote": ""
-      }
+      },
+      "id": "catamaran"
     }
   ],
   "boatsNote": "Hasta 8 invitados en cada barco. Confirmamos el barco exacto al reservar.",
@@ -168,7 +191,9 @@
         "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ERE_-_People_-_Expediton_Leader_-_Monik_Saab_-_Scuba_dxiktq.avif",
         "imageAlt": "Un buzo bajo el agua sobre un arrecife rocoso, haciendo una señal con la mano a la cámara",
         "imageNote": ""
-      }
+      },
+      "extraPrice": 180,
+      "extraPriceText": "$180-$220"
     },
     {
       "label": "Kitesurf y wing foil para riders avanzados",
@@ -177,7 +202,8 @@
         "image": "/assets/proposals/kite/hero-kite.webp",
         "imageAlt": "Un kitesurfista deslizándose sobre el agua",
         "imageNote": ""
-      }
+      },
+      "extraPrice": 320
     },
     {
       "label": "Pregúntanos por la selección de vinos",
@@ -190,6 +216,21 @@
     }
   ],
   "addNote": "El buceo y el kite en un paseo de un día se reservan con anticipación.",
+  "quoteTitle": "Pide tu cotización",
+  "quoteExperienceLabel": "Experiencia",
+  "quoteBoatLabel": "Barco",
+  "quoteGuestsLabel": "Invitados",
+  "quoteDateLabel": "Fecha",
+  "quoteExtrasLabel": "Actividades extra",
+  "quotePerBoat": "por barco",
+  "quotePerPerson": "por persona",
+  "quoteTbc": "Por confirmar",
+  "quoteNote": "Es un costo aproximado.",
+  "quoteExtrasNote": "Se paga aparte",
+  "quoteExtrasTotalLabel": "Extras",
+  "quoteTotalLabel": "Total estimado",
+  "quoteButton": "Pedir este día por WhatsApp",
+  "quoteMessage": "¡Hola! Quisiera una cotización para un paseo de un día. Experiencia: {experience}. Barco: {boat}. Personas: {guests}. Fecha: {date}. Actividades extra: {extras}.",
   "nightPhoto": {
     "image": "/assets/proposals/hotel-partners/velero-55-05.webp",
     "imageAlt": "Una copa de vino blanco sobre una parrilla con comida asándose, a bordo de noche",

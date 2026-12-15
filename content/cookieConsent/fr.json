@@ -21,7 +21,7 @@
   },
   "embeds": {
     "label": "Contenu intégré",
-    "description": "Affiche des propositions de voyage de Mogu et des formulaires de Tally dans nos pages. Ces services peuvent déposer leurs propres cookies."
+    "description": "Affiche des propositions de voyage de Mogu, des formulaires de Tally et des vidéos de YouTube dans nos pages. Ces services peuvent déposer leurs propres cookies."
   },
   "embedPlaceholder": {
     "text": "Ce contenu est fourni par {provider}, qui peut déposer des cookies.",

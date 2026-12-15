@@ -21,7 +21,7 @@
   },
   "embeds": {
     "label": "Contenido integrado",
-    "description": "Muestra propuestas de viaje de Mogu y formularios de Tally dentro de nuestras páginas. Estos servicios pueden usar sus propias cookies."
+    "description": "Muestra propuestas de viaje de Mogu, formularios de Tally y videos de YouTube dentro de nuestras páginas. Estos servicios pueden usar sus propias cookies."
   },
   "embedPlaceholder": {
     "text": "Este contenido lo proporciona {provider}, que puede usar cookies.",
