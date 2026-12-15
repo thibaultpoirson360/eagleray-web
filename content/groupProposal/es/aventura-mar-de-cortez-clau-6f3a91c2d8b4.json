@@ -11,9 +11,9 @@
   "breaks": {
     "items": [
       {
-        "image": "/assets/proposals/clau/atardecer-orilla.webp",
-        "alt": "Cielo naranja y rosa al atardecer sobre el mar, con una panga en la orilla",
-        "caption": "Un atardecer en el mar, a bordo."
+        "image": "/assets/proposals/hotel-partners/catamaran-09.webp",
+        "alt": "Proa del catamarán con el mar abierto y agua turquesa",
+        "caption": "Mar abierto, a bordo."
       },
       {
         "image": "/assets/proposals/clau/agua-turquesa.webp",
@@ -39,8 +39,8 @@
   ],
   "title": "Aventura en el Mar de Cortez, para Clau +3 con Eagle Ray Expeditions",
   "hero": {
-    "image": "/assets/proposals/clau/portada-velas-atardecer.webp",
-    "imageAlt": "Un catamarán navega con las velas desplegadas al atardecer, con el cielo dorado sobre el mar",
+    "image": "/assets/proposals/clau/portada-bay-dreamer.webp",
+    "imageAlt": "Un catamarán fondeado en agua turquesa frente a un acantilado rojo de Espíritu Santo",
     "note": "Preparado para Clau y su grupo",
     "title": "Aventura en el Mar de Cortez, para Clau +3 con Eagle Ray Expeditions",
     "subtitle": "Febrero–marzo 2027 · 2 o 3 días a bordo, desde La Paz",
@@ -135,8 +135,7 @@
         }
       ],
       "notes": [
-        "Catamarán: un solo precio por barco, para 4 o para 6 personas. No hay suplemento por persona; los dos «por persona» son una referencia.",
-        "Precio público del velero: $90,000 MXN (2 días / 1 noche) y $188,000 MXN (3 días / 2 noches). Del catamarán: $174,000 MXN y $288,000 MXN."
+        "Catamarán: un solo precio por barco, para 4 o para 6 personas. No hay suplemento por persona; los dos «por persona» son una referencia."
       ]
     },
     "options": [
@@ -146,8 +145,13 @@
         "intro": "Un monocasco de 55 pies con salón interior, cockpit cubierto con capota, parrilla y mesa en cubierta. Dos cabinas dobles para huéspedes: una por pareja. Capitán y chef a bordo.\n\nAl navegar, el casco se inclina con el viento, así que se siente que se navega a vela. Es la opción más accesible para 4 personas.",
         "gallery": [
           {
-            "image": "/assets/proposals/hotel-partners/velero-55-01.webp",
-            "alt": "Velero de 55 pies fondeado frente a una costa de roca clara",
+            "image": "/assets/proposals/clau/velero-principal-dron.webp",
+            "alt": "Velero fondeado en agua turquesa frente a una costa de roca clara, visto desde el aire",
+            "caption": ""
+          },
+          {
+            "image": "/assets/proposals/clau/velero-cockpit-012.webp",
+            "alt": "Cockpit del velero con sofás, mesa de madera y capota",
             "caption": ""
           },
           {
@@ -204,6 +208,11 @@
         "name": "Catamarán de 45 pies",
         "intro": "Un catamarán de 45 pies con cuatro cabinas dobles, salón exterior con mesa de teca y una red central sobre el agua. Capitán y chef a bordo.\n\nDos cascos lo mantienen casi plano al navegar, así que hay más estabilidad y más espacio para moverse y tomar el sol. Con 6 personas es la opción de mejor precio por persona.",
         "gallery": [
+          {
+            "image": "/assets/proposals/clau/catamaran-principal-c2.webp",
+            "alt": "Catamarán fondeado frente a un acantilado rojo, sobre agua turquesa",
+            "caption": ""
+          },
           {
             "image": "/assets/proposals/hotel-partners/catamaran-01.webp",
             "alt": "Catamarán visto desde arriba sobre agua turquesa",

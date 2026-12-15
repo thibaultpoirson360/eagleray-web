@@ -59,7 +59,7 @@ if (hotel?.topBar?.whatsappLabel) {
     </main>
   </BaseLayout>
 ) : (
-<BaseLayout title={`${proposal.title} | Eagle Ray Expeditions`} ogImage={preview ?? undefined} locale={locale} path={`proposals/${slug}/`} transparentNav={true} noindex={true} hideWhatsApp={!!proposal.partner?.noDirectContact} topBar={topBar}>
+<BaseLayout title={`${proposal.title} | Eagle Ray Expeditions`} ogImage={preview ?? undefined} locale={locale} path={`proposals/${slug}/`} transparentNav={true} noindex={true} hideWhatsApp={!!proposal.partner?.noDirectContact} hidePromo={true} topBar={topBar}>
   <main id="main">
     <TinaIsland name="groupProposal" wrapper={{ tag: "div" }} params={{ locale, slug }}>
       <GroupProposalView proposal={proposal} locale={locale} />
