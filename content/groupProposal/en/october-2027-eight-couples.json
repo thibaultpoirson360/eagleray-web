@@ -5,6 +5,7 @@
     "family",
     "boats",
     "itinerary",
+    "route",
     "food",
     "dive",
     "expedition",
@@ -472,8 +473,17 @@
   "itinerary": {
     "eyebrow": "The expedition",
     "title": "Days on board",
-    "intro": "Your captain sets the route each day according to the wind. No unbreakable agenda.",
+    "outro": "Your captain sets the route each day according to the wind. No unbreakable agenda.",
     "days": [
+      {
+        "label": "Day 1",
+        "title": "Welcome aboard",
+        "moments": [
+          {
+            "text": "We meet you at La Paz airport and take you to the marina. First swim off the stern and dinner at anchor."
+          }
+        ]
+      },
       {
         "label": "Day 2",
         "title": "Espíritu Santo",
@@ -489,8 +499,8 @@
             "caption": ""
           },
           {
-            "image": "",
-            "alt": "",
+            "image": "/assets/proposals/october-2027-eight-couples/paz-costa.webp",
+            "alt": "A cove of red rock and sand on Espíritu Santo",
             "caption": ""
           }
         ]
@@ -502,17 +512,14 @@
           {
             "text": "A day with nothing scheduled. Breakfast on one boat, sunset on the other, and the last dinner at anchor with both crews at one table."
           }
-        ],
-        "photos": [
+        ]
+      },
+      {
+        "label": "Day 4",
+        "title": "Back to La Paz",
+        "moments": [
           {
-            "image": "",
-            "alt": "",
-            "caption": ""
-          },
-          {
-            "image": "",
-            "alt": "",
-            "caption": ""
+            "text": "Breakfast at anchor, a last swim and the sail back to La Paz."
           }
         ]
       }
@@ -533,5 +540,27 @@
       "Cancellations within 30 days of departure are not refundable.",
       "Boats are confirmed within 30 days of booking: the recommended models or a higher category."
     ]
+  },
+  "route": {
+    "eyebrow": "The route",
+    "title": "La Paz and Espíritu Santo",
+    "hideLine": true,
+    "stops": [
+      {
+        "name": "La Paz",
+        "sub": "Marina, departure and return",
+        "lat": 24.158,
+        "lon": -110.3245
+      },
+      {
+        "name": "Espíritu Santo",
+        "sub": "Protected national park",
+        "lat": 24.493,
+        "lon": -110.351,
+        "zone": true
+      }
+    ],
+    "mapLabel": "Map of La Paz and the island of Espíritu Santo",
+    "credit": "Map data © OpenStreetMap contributors."
   }
 }

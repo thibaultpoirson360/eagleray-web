@@ -364,6 +364,7 @@ const groupProposal: Collection = {
         { type: "string", name: "eyebrow", label: "Small label" },
         { type: "string", name: "title", label: "Title", required: true },
         { type: "string", name: "intro", label: "Text under the title", ui: textarea },
+        { type: "string", name: "outro", label: "Text under the days (optional)", ui: textarea },
         {
           type: "object",
           name: "tabs",
@@ -432,6 +433,7 @@ const groupProposal: Collection = {
         { type: "string", name: "eyebrow", label: "Small label" },
         { type: "string", name: "title", label: "Title", required: true },
         { type: "string", name: "dates", label: "Dates line" },
+        { type: "boolean", name: "hideLine", label: "Markers only, no sailing line", description: "Shows each stop where it really is on the map, without the line between them." },
         {
           type: "object",
           name: "stops",
@@ -444,6 +446,7 @@ const groupProposal: Collection = {
             { type: "string", name: "sub", label: "Detail" },
             { type: "number", name: "lat", label: "Latitude", description: "e.g. 24.296. Fill in latitude and longitude for every stop to draw the map of La Paz and Espíritu Santo. Leave both empty for a trip outside that area: the stops show as a list and you add the map as a photo." },
             { type: "number", name: "lon", label: "Longitude", description: "e.g. -110.335" },
+            { type: "boolean", name: "zone", label: "Mark an area, not a point", description: "Draws a soft circle around the marker (e.g. a whole island). Used with 'Markers only'." },
           ],
         },
         { type: "string", name: "facts", label: "Highlights", list: true },
