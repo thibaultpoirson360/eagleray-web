@@ -24,7 +24,7 @@
   },
   "order": [
     "brief",
-    "break1",
+    "video",
     "boats",
     "itinerary",
     "route",
@@ -37,6 +37,11 @@
     "pricing",
     "closing"
   ],
+  "video": {
+    "title": "Así es Eagle Ray Expeditions",
+    "url": "https://www.youtube.com/watch?v=Zk1YfnQ9WE4",
+    "videoTitle": "Así es Eagle Ray Expeditions"
+  },
   "title": "Aventura en el Mar de Cortez, para Clau +3 con Eagle Ray Expeditions",
   "hero": {
     "image": "/assets/proposals/clau/portada-bay-dreamer.webp",
