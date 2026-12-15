@@ -333,34 +333,70 @@
         "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/paddelsurf_aojuxl.jpg",
         "imageAlt": "Paddle surf",
         "priceNote": "On board"
-      },
+      }
+    ],
+    "feature": {
+      "title": "Wine pack",
+      "text": "A selection of wines for the group, chosen before the trip and ready on board. Pick one of four packs.",
+      "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Wine_Selection_Eagle_Ray_Expeditions_p8721d.jpg",
+      "imageAlt": "A selection of international wines",
+      "toggleLabel": "See the packs",
+      "items": [
+        {
+          "name": "Bronze",
+          "text": "[CONTENIDO PENDIENTE]",
+          "priceNote": "[PRECIO]"
+        },
+        {
+          "name": "Silver",
+          "text": "[CONTENIDO PENDIENTE]",
+          "priceNote": "[PRECIO]"
+        },
+        {
+          "name": "Gold",
+          "text": "[CONTENIDO PENDIENTE]",
+          "priceNote": "[PRECIO]"
+        },
+        {
+          "name": "Platinum",
+          "text": "[CONTENIDO PENDIENTE]",
+          "priceNote": "[PRECIO]"
+        }
+      ]
+    },
+    "groups": [
       {
-        "name": "Scuba diving",
-        "text": "Dive with an instructor who guides the group, with all equipment provided.",
-        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ERE_-_People_-_Expedition_Leader_-_Monik_Saab_-_diving_dupn3e.jpg",
-        "imageAlt": "Scuba diving",
-        "priceNote": "Can be added"
-      },
-      {
-        "name": "Kite",
-        "text": "Kite sessions in the right conditions, with an experienced guide.",
-        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Kitesurf_prwle6.jpg",
-        "imageAlt": "Kite",
-        "priceNote": "On request"
-      },
-      {
-        "name": "Wing foil",
-        "text": "Wing foil sessions in the right conditions, with an experienced guide.",
-        "image": "",
-        "imageAlt": "",
-        "priceNote": "On request"
-      },
-      {
-        "name": "Wine pack",
-        "text": "A selection of wines for the group, chosen before the trip and ready on board.",
-        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Wine_Selection_Eagle_Ray_Expeditions_p8721d.jpg",
-        "imageAlt": "A selection of international wines",
-        "priceNote": "Can be added"
+        "title": "Wind and water",
+        "cards": [
+          {
+            "name": "Kite",
+            "text": "Kite sessions in the right conditions, with an experienced guide.",
+            "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Kitesurf_prwle6.jpg",
+            "imageAlt": "Kite",
+            "priceNote": "On request"
+          },
+          {
+            "name": "Wing foil",
+            "text": "Wing foil sessions in the right conditions, with an experienced guide.",
+            "image": "",
+            "imageAlt": "",
+            "priceNote": "On request"
+          },
+          {
+            "name": "Scuba diving",
+            "text": "Dive with an instructor who guides the group, with all equipment provided.",
+            "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ERE_-_People_-_Expedition_Leader_-_Monik_Saab_-_diving_dupn3e.jpg",
+            "imageAlt": "Scuba diving",
+            "priceNote": "Can be added"
+          },
+          {
+            "name": "Freediving and spearfishing",
+            "text": "Breath-hold dives and spearfishing in open water, led by a qualified instructor.",
+            "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/freediving_lvjlai.jpg",
+            "imageAlt": "Freediving",
+            "priceNote": "On request"
+          }
+        ]
       }
     ]
   },
