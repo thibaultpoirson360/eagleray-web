@@ -1,0 +1,520 @@
+{
+  "title": "Deux bateaux, une expédition",
+  "order": [
+    "brief",
+    "family",
+    "boats",
+    "itinerary",
+    "route",
+    "food",
+    "dive",
+    "expedition",
+    "aboard",
+    "crew",
+    "closing",
+    "footer"
+  ],
+  "hero": {
+    "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ERE_-_Atardecer_desde_barco_n9i4on.jpg",
+    "imageAlt": "Coucher de soleil sur la mer vu depuis un bateau",
+    "title": "Deux bateaux, une expédition",
+    "subtitle": "Huit couples, deux catamarans privés, trois nuits en mer de Cortez. Octobre 2027.",
+    "button": {
+      "label": "Découvrir vos bateaux",
+      "href": "#boat"
+    }
+  },
+  "brief": {
+    "title": "Votre voyage en un coup d'œil",
+    "facts": [
+      {
+        "icon": "calendar",
+        "text": "Octobre 2027 · dates à choisir ensemble"
+      },
+      {
+        "icon": "people",
+        "text": "16 invités · 8 couples"
+      },
+      {
+        "icon": "wind",
+        "text": "Deux catamarans de quatre cabines"
+      },
+      {
+        "icon": "pin",
+        "text": "3 nuits / 4 jours · depuis La Paz"
+      }
+    ]
+  },
+  "family": {
+    "title": "Comment fonctionnent deux bateaux",
+    "items": [
+      "Les deux bateaux suivent le même itinéraire et mouillent côte à côte.",
+      "Chaque bateau a son propre capitaine et son propre chef cuisinier. Les repas peuvent être partagés sur un même pont ou servis sur chaque bateau.",
+      "Votre chef d'expédition planifie les journées avec le groupe et passe d'un bateau à l'autre.",
+      "Rien n'est obligatoire. Si quelqu'un veut plonger, cela s'organise autour du reste du groupe."
+    ]
+  },
+  "boats": {
+    "title": "Notre sélection de bateaux pour vous",
+    "note": "Quand vous aurez décidé quels couples naviguent ensemble, nous vous enverrons un plan des cabines de chaque bateau.",
+    "options": [
+      {
+        "name": "Lagoon 450F",
+        "gallery": [
+          {
+            "image": "/assets/img/boats/lagoon-450-2018-03.webp",
+            "alt": "Catamaran Lagoon 450",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/lagoon-450-2018-09.webp",
+            "alt": "Catamaran Lagoon 450",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/lagoon-450-2018-06.webp",
+            "alt": "Catamaran Lagoon 450",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/lagoon-450-2018-08.webp",
+            "alt": "Catamaran Lagoon 450",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/lagoon-450-2018-10.webp",
+            "alt": "Catamaran Lagoon 450",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/lagoon-450-2018-11.webp",
+            "alt": "Catamaran Lagoon 450",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/lagoon-450-2018-12.webp",
+            "alt": "Catamaran Lagoon 450",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/lagoon-450-2018-13.webp",
+            "alt": "Catamaran Lagoon 450",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/lagoon-450-2018-14.webp",
+            "alt": "Catamaran Lagoon 450",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/lagoon-450-2018-15.webp",
+            "alt": "Catamaran Lagoon 450",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/lagoon-450-2018-04.webp",
+            "alt": "Catamaran Lagoon 450",
+            "caption": ""
+          }
+        ],
+        "specs": "Catamaran · 4 cabines · 4 salles de bain"
+      },
+      {
+        "name": "Lagoon 450",
+        "gallery": [
+          {
+            "image": "/assets/img/boats/lagoon-450-2014-02.webp",
+            "alt": "Catamaran Lagoon 450",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/lagoon-450-2014-09.webp",
+            "alt": "Catamaran Lagoon 450",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/lagoon-450-2014-01.webp",
+            "alt": "Catamaran Lagoon 450",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/lagoon-450-2014-10.webp",
+            "alt": "Catamaran Lagoon 450",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/lagoon-450-2014-06.webp",
+            "alt": "Catamaran Lagoon 450",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/lagoon-450-2014-05.webp",
+            "alt": "Catamaran Lagoon 450",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/lagoon-450-2014-07.webp",
+            "alt": "Catamaran Lagoon 450",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/lagoon-450-2014-08.webp",
+            "alt": "Catamaran Lagoon 450",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/lagoon-450-2014-11.webp",
+            "alt": "Catamaran Lagoon 450",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/lagoon-450-2014-12.webp",
+            "alt": "Catamaran Lagoon 450",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/lagoon-450-2014-13.webp",
+            "alt": "Catamaran Lagoon 450",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/lagoon-450-2014-03.webp",
+            "alt": "Catamaran Lagoon 450",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/lagoon-450-2014-04.webp",
+            "alt": "Catamaran Lagoon 450",
+            "caption": ""
+          }
+        ],
+        "specs": "Catamaran · 4 cabines · 4 salles de bain"
+      }
+    ],
+    "intro": "Voici les bateaux que nous recommandons pour votre groupe : deux catamarans de quatre cabines d'environ 45 pieds, avec quatre couples sur chaque bateau, et une cabine et une salle de bain privées pour chaque couple. Les modèles définitifs sont confirmés dans les 30 jours suivant la réservation : ceux ci-dessous, ou un bateau de catégorie supérieure."
+  },
+  "food": {
+    "title": "Ce qui se prépare à bord",
+    "text": "Chaque chef fait ses courses à La Paz la veille de l'embarquement et prépare trois repas par jour à bord : petit-déjeuner sur le pont, déjeuner au mouillage, dîner au coucher du soleil. Prévenez l'équipage de vos allergies ou préférences avant le voyage et le menu sera construit autour d'elles.",
+    "photos": [
+      {
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Sashimi_2_xzj8ih.jpg",
+        "alt": "Sashimi",
+        "caption": ""
+      },
+      {
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Torre_de_atun_s1h0kk.jpg",
+        "alt": "Tour de thon",
+        "caption": ""
+      },
+      {
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Ceviche_y0mwb9.jpg",
+        "alt": "Ceviche",
+        "caption": ""
+      },
+      {
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Lunch_en_el_cat_rvigvo.jpg",
+        "alt": "Sélection de fruits et de fromages",
+        "caption": ""
+      },
+      {
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Pan_frances_qb1pqk.jpg",
+        "alt": "Pain perdu",
+        "caption": ""
+      },
+      {
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Fruta_desayuno_k3nllj.jpg",
+        "alt": "Petit-déjeuner",
+        "caption": ""
+      }
+    ]
+  },
+  "aboard": {
+    "title": "Ce qu'il y a à bord",
+    "onTitle": "À bord",
+    "onBoard": [
+      "Catamarans privés avec capitaine et équipage",
+      "Tous les repas et boissons non alcoolisées, préparés à bord",
+      "Leader d'expédition",
+      "Accueil à l'aéroport et transfert privé jusqu'à la marina de La Paz",
+      "Internet Starlink",
+      "Matériel de snorkeling, kayaks et paddles"
+    ],
+    "offTitle": "Non inclus à bord",
+    "notOnBoard": [
+      "Vols",
+      "Vin et boissons alcoolisées (des sélections de vin sont disponibles, voir ci-dessus)",
+      "Plongée bouteille (en option, voir ci-dessus)",
+      "Pourboires pour l'équipage (15 % recommandé)",
+      "Assurance voyage"
+    ],
+    "photos": [
+      {
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/incluye-snorkel_jry4pr.webp",
+        "alt": "Snorkeling depuis le bateau",
+        "caption": ""
+      }
+    ]
+  },
+  "crew": {
+    "title": "Les personnes qui mènent le bateau",
+    "text": "Les capitaines lisent la mer. Les chefs cuisinent avec ce que Baja offre cette semaine-là. Et votre chef d'expédition lit le groupe : quand nager, quand naviguer, quand laisser chacun tranquille avec un café sur la proue.\n\nVous apportez les gens. L'équipage s'occupe du reste.",
+    "photos": [
+      {
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ERE_-_People_-_Expedition_Leader_-_Andrea_Gutie%CC%81rrez_-_underwater_2_phmnnn.jpg",
+        "alt": ""
+      },
+      {
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/crew-lou_mnja7l.jpg",
+        "alt": ""
+      }
+    ]
+  },
+  "closing": {
+    "title": "Quand vous voulez",
+    "text": "Pour confirmer les dates et réserver les deux bateaux, contactez :",
+    "agentLine": "Patricia Gonzalez Garza · Loom Travel",
+    "contacts": [
+      {
+        "label": "Téléphone",
+        "value": "+52 1 722 585 8064",
+        "href": "tel:+5217225858064"
+      }
+    ]
+  },
+  "partner": {
+    "whiteLabel": true,
+    "logo": "/assets/proposals/october-2027-eight-couples/loom-travel-logo.png",
+    "logoAlt": "Loom Travel"
+  },
+  "dive": {
+    "title": "À bord, si vous le souhaitez",
+    "text": "Le matériel de snorkeling, les kayaks et les paddles sont sur chaque bateau. Pour ceux qui en veulent plus, on peut ajouter du vin et des activités nautiques ou de vent. Ouvrez chaque option pour voir ce qu'elle comprend et son prix.",
+    "activities": [],
+    "cardsLabel": "Choisissez comment passer la journée",
+    "cards": [
+      {
+        "name": "Snorkeling",
+        "text": "Un accès facile aux récifs et à la vie marine, avec un guide qui sait où aller.",
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/snorkeling_in_baja_a6twaz.jpg",
+        "imageAlt": "Snorkeling",
+        "priceNote": "À bord"
+      },
+      {
+        "name": "Kayak",
+        "text": "Longez la côte au ras de l'eau, à votre rythme.",
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/kayak_edha4e.jpg",
+        "imageAlt": "Kayak",
+        "priceNote": "À bord"
+      },
+      {
+        "name": "Paddle",
+        "text": "Pagayez depuis le bateau, par mer calme et à votre rythme.",
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/paddelsurf_aojuxl.jpg",
+        "imageAlt": "Paddle surf",
+        "priceNote": "À bord"
+      }
+    ],
+    "groups": [
+      {
+        "title": "Eau",
+        "cards": [
+          {
+            "name": "Plongée bouteille",
+            "text": "Plongez avec un moniteur qui guide le groupe, tout le matériel étant fourni.",
+            "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ERE_-_People_-_Expedition_Leader_-_Monik_Saab_-_diving_dupn3e.jpg",
+            "imageAlt": "Plongée bouteille",
+            "priceNote": "Peut être ajouté"
+          },
+          {
+            "name": "Apnée et pêche sous-marine",
+            "text": "Plongées en apnée et pêche sous-marine en pleine mer, avec un moniteur qualifié.",
+            "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/freediving_lvjlai.jpg",
+            "imageAlt": "Apnée",
+            "priceNote": "Sur demande"
+          }
+        ],
+        "summary": "Plongée bouteille avec moniteur, ainsi que plongée en apnée et pêche sous-marine.",
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ERE_-_People_-_Expedition_Leader_-_Monik_Saab_-_diving_dupn3e.jpg",
+        "imageAlt": "Plongée bouteille",
+        "text": "Baptême de plongée, aucune certification requise (à partir de 10 ans) : USD 220 par personne, par jour\n\nDeux plongées pour plongeurs certifiés, matériel inclus : USD 180 par personne, par jour\n\nDites-le-nous avant le voyage et nous l'organiserons autour du groupe."
+      },
+      {
+        "title": "Vent",
+        "summary": "Kitesurf et wing foil, avec un guide expérimenté.",
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Kitesurf_prwle6.jpg",
+        "imageAlt": "Kitesurf",
+        "text": "Le kitesurf et le wing foil sont disponibles sur demande. Dites-le-nous avant le voyage et nous l'organiserons autour du groupe.",
+        "cards": [
+          {
+            "name": "Kitesurf",
+            "text": "Des sessions de kitesurf quand les conditions s'y prêtent, avec un guide expérimenté.",
+            "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Kitesurf_prwle6.jpg",
+            "imageAlt": "Kitesurf",
+            "priceNote": "Sur demande"
+          },
+          {
+            "name": "Wing foil",
+            "text": "Des sessions de wing foil quand les conditions s'y prêtent, avec un guide expérimenté.",
+            "image": "",
+            "imageAlt": "",
+            "priceNote": "Sur demande"
+          }
+        ]
+      }
+    ],
+    "feature": {
+      "title": "Du vin à bord",
+      "text": "Deux sélections pensées pour trois nuits au mouillage. Chacune arrive sur votre bateau avec un rosé, un blanc et deux rouges par nuit.",
+      "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Wine_Selection_Eagle_Ray_Expeditions_p8721d.jpg",
+      "imageAlt": "Sélection de vins à bord",
+      "toggleLabel": "Choisissez une sélection",
+      "items": [
+        {
+          "name": "Sélection Europe",
+          "text": "Rosé Côtes de Provence, Albariño de Rías Baixas, d'Espagne, et un Merlot de Bordeaux.",
+          "priceNote": "USD 435 par bateau, pour les trois nuits."
+        },
+        {
+          "name": "Sélection Provence, Baja et Californie",
+          "text": "Rosé Côtes de Provence, un Sauvignon Blanc de la vallée de Guadalupe, en Basse-Californie, et un Merlot de Californie.",
+          "priceNote": "USD 655 par bateau, pour les trois nuits."
+        },
+        {
+          "name": "Bulles, à la bouteille",
+          "text": "Prosecco rosé USD 45 · Champagne USD 125",
+          "priceNote": ""
+        }
+      ]
+    }
+  },
+  "itinerary": {
+    "eyebrow": "L'expédition",
+    "title": "Les jours à bord",
+    "days": [
+      {
+        "label": "Jour 1",
+        "title": "Bienvenue à bord",
+        "moments": [
+          {
+            "text": "Nous vous accueillons à l'aéroport de La Paz et vous conduisons à la marina. Première baignade depuis la poupe et dîner au mouillage."
+          }
+        ],
+        "photos": [
+          {
+            "image": "/assets/proposals/october-2027-eight-couples/dia3-laguna.webp",
+            "alt": "Eaux turquoise peu profondes et sable blanc vus d'en haut, en mer de Cortez",
+            "caption": ""
+          },
+          {
+            "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Torre_de_atun_s1h0kk.jpg",
+            "alt": "Dîner à bord",
+            "caption": ""
+          }
+        ]
+      },
+      {
+        "label": "Jour 2",
+        "title": "Espíritu Santo",
+        "moments": [
+          {
+            "text": "Les criques d'Espíritu Santo, un parc national protégé. En octobre, l'eau est encore chaude. Nager, faire du snorkeling ou du paddle, ou rester sur le pont. Le déjeuner s'étire."
+          }
+        ],
+        "photos": [
+          {
+            "image": "/assets/proposals/october-2027-eight-couples/paz-costa.webp",
+            "alt": "Une crique de roche rouge et de sable à Espíritu Santo",
+            "caption": ""
+          },
+          {
+            "image": "/assets/proposals/october-2027-eight-couples/paz-lobos.webp",
+            "alt": "Des otaries qui se reposent",
+            "caption": ""
+          }
+        ]
+      },
+      {
+        "label": "Jour 3",
+        "title": "Une journée sans hâte",
+        "moments": [
+          {
+            "text": "Une journée sans rien de prévu. Petit-déjeuner sur un bateau, coucher de soleil sur l'autre, et dernier dîner au mouillage avec les deux équipages à la même table."
+          }
+        ],
+        "photos": [
+          {
+            "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ERE_-_Atardecer_desde_barco_n9i4on.jpg",
+            "alt": "Coucher de soleil sur la mer vu depuis un bateau",
+            "caption": ""
+          },
+          {
+            "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Fruta_desayuno_k3nllj.jpg",
+            "alt": "Petit-déjeuner sur le pont",
+            "caption": ""
+          }
+        ]
+      },
+      {
+        "label": "Jour 4",
+        "title": "Retour à La Paz",
+        "moments": [
+          {
+            "text": "Petit-déjeuner au mouillage, une dernière baignade et la navigation de retour vers La Paz."
+          }
+        ],
+        "photos": [
+          {
+            "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Pan_frances_qb1pqk.jpg",
+            "alt": "Petit-déjeuner au mouillage",
+            "caption": ""
+          },
+          {
+            "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/incluye-snorkel_jry4pr.webp",
+            "alt": "Snorkeling depuis le bateau",
+            "caption": ""
+          }
+        ]
+      }
+    ]
+  },
+  "photoDownload": true,
+  "photoDownloadBoatName": "catamaran-4-cabins",
+  "expedition": {
+    "title": "Votre expédition",
+    "price": "USD 40,200",
+    "priceNote": "pour le groupe de 16, les deux bateaux inclus",
+    "perPerson": "USD 2,513 par personne",
+    "facts": "3 nuits / 4 jours · deux catamarans de quatre cabines · 8 couples",
+    "conditionsTitle": "Réservation",
+    "conditions": [
+      "40 % d'acompte pour confirmer vos dates.",
+      "60 % de solde 30 jours avant le départ.",
+      "Les annulations à moins de 30 jours du départ ne sont pas remboursables.",
+      "Les bateaux sont confirmés dans les 30 jours suivant la réservation : les modèles recommandés ou une catégorie supérieure."
+    ]
+  },
+  "route": {
+    "eyebrow": "L'itinéraire",
+    "title": "La Paz y Espíritu Santo",
+    "hideLine": true,
+    "stops": [
+      {
+        "name": "La Paz",
+        "sub": "Marina, départ et retour",
+        "lat": 24.158,
+        "lon": -110.3245
+      },
+      {
+        "name": "Espíritu Santo",
+        "sub": "Parc national protégé",
+        "lat": 24.493,
+        "lon": -110.351,
+        "zone": true
+      }
+    ],
+    "mapLabel": "Carte de La Paz et de l'île d'Espíritu Santo",
+    "credit": "Données cartographiques © contributeurs d'OpenStreetMap.",
+    "note": "Le capitaine définit l'itinéraire chaque jour selon le vent. Pas de programme figé."
+  }
+}
