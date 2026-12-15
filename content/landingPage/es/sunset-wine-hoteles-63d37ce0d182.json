@@ -38,7 +38,7 @@
       "sectionTitle": "Quién te recibe",
       "pairCards": [
         {
-          "image": "/assets/img/founder-thibault.webp",
+          "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ERE_PEOPLE_Thibault_03_ueafc9.jpg",
           "alt": "Thibault Poirson a bordo de un velero al atardecer",
           "heading": "Thibault Poirson, fundador",
           "text": "Cuenta cómo cruzar el Atlántico a vela lo llevó a crear Eagle Ray Expeditions."
