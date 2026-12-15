@@ -77,7 +77,7 @@
     "options": [
       {
         "name": "Lagoon 450F",
-        "intro": "Two four-cabin catamarans of around 45 feet. Each couple has a private cabin with its own bathroom. The final models are confirmed when you book, according to availability for your dates.",
+        "intro": "These are the boats we recommend for your group: two four-cabin catamarans of around 45 feet, four couples on each boat, with a private cabin and bathroom for each couple. The final models are confirmed within 30 days of booking: the ones below, or a boat of a higher category.",
         "gallery": [
           {
             "image": "/assets/img/boats/lagoon-450-2018-01.webp",
@@ -164,7 +164,7 @@
       },
       {
         "name": "Lagoon 450",
-        "intro": "Two four-cabin catamarans of around 45 feet. Each couple has a private cabin with its own bathroom. The final models are confirmed when you book, according to availability for your dates.",
+        "intro": "These are the boats we recommend for your group: two four-cabin catamarans of around 45 feet, four couples on each boat, with a private cabin and bathroom for each couple. The final models are confirmed within 30 days of booking: the ones below, or a boat of a higher category.",
         "gallery": [
           {
             "image": "/assets/img/boats/lagoon-450-2014-01.webp",
@@ -241,7 +241,7 @@
       },
       {
         "name": "Leopard 45",
-        "intro": "Two four-cabin catamarans of around 45 feet. Each couple has a private cabin with its own bathroom. The final models are confirmed when you book, according to availability for your dates.",
+        "intro": "These are the boats we recommend for your group: two four-cabin catamarans of around 45 feet, four couples on each boat, with a private cabin and bathroom for each couple. The final models are confirmed within 30 days of booking: the ones below, or a boat of a higher category.",
         "gallery": [
           {
             "image": "",
@@ -268,7 +268,7 @@
       }
     ],
     "pricingTitle": "Price and booking",
-    "pricingText": "[PRECIO] per person for 3 nights, both boats included."
+    "pricingText": "USD 40,200 for the group of 16, both boats included.\n\nUSD 2,513 per person, 3 nights.\n\nUSD 20,100 per boat, four couples on each."
   },
   "food": {
     "title": "What's cooking on board",
@@ -355,8 +355,15 @@
   "closing": {
     "title": "Ready when you are",
     "text": "To confirm the dates and reserve both boats, get in touch with:",
-    "agentLine": "[NOMBRE Y CONTACTO DE LA AGENCIA]",
-    "image": "/assets/proposals/october-2027-eight-couples/paz-costa.webp"
+    "agentLine": "Patricia Gonzalez Garza · Loom Travel",
+    "image": "/assets/proposals/october-2027-eight-couples/paz-costa.webp",
+    "contacts": [
+      {
+        "label": "Phone",
+        "value": "+52 1 722 585 8064",
+        "href": "tel:+5217225858064"
+      }
+    ]
   },
   "partner": {
     "whiteLabel": true,
