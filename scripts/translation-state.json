@@ -24,7 +24,7 @@
     "content/landingPage/en/meet-eagle-ray-at-niv.json": "5c522658776728d53fb7ac658d9d6f868fd9a428",
     "content/landingPage/en/sergio-torres-thanksgiving.json": "b0f34aea36540d0429de83149012a77bb7e481ed",
     "content/navPages/en/ad-hoc-expedition.json": "5c522658776728d53fb7ac658d9d6f868fd9a428",
-    "content/navigation/en.json": "f4dabcd9b7514149911dab1f7defcec9a0b1d360",
+    "content/navigation/en.json": "132d57a3b09b9bd74d6513eb62f8afa2852b3bde",
     "content/sailWithUsPage/en.json": "a87aae613badd49048a853fbcc31551353855f3c",
     "content/boats/en/beneteau-sense-55.json": "5c522658776728d53fb7ac658d9d6f868fd9a428",
     "content/boats/en/sun-odyssey-44i-jeanneau.json": "5c522658776728d53fb7ac658d9d6f868fd9a428",
@@ -43,6 +43,9 @@
     "content/promoBanner/en.json": "f4dabcd9b7514149911dab1f7defcec9a0b1d360",
     "content/windPage/en.json": "1d773a1ee1519feb0b9f36a45d48f0ecb40b79ac",
     "content/hotelPartner/en/hoteles-la-paz-eagle-ray-f76359d29fbb.json": "a87aae613badd49048a853fbcc31551353855f3c",
-    "content/waterPage/en.json": "e2b3d42ff8ad323722e98ed563f4d2915575f8bb"
+    "content/waterPage/en.json": "e2b3d42ff8ad323722e98ed563f4d2915575f8bb",
+    "content/dayTripsPage/en.json": "132d57a3b09b9bd74d6513eb62f8afa2852b3bde",
+    "content/difference/en.json": "132d57a3b09b9bd74d6513eb62f8afa2852b3bde",
+    "content/groupProposal/en/october-2027-eight-couples.json": "132d57a3b09b9bd74d6513eb62f8afa2852b3bde"
   }
 }
