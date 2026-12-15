@@ -7,9 +7,9 @@
     "itinerary",
     "food",
     "dive",
+    "expedition",
     "aboard",
     "crew",
-    "pricing",
     "closing",
     "footer"
   ],
@@ -266,9 +266,7 @@
         ],
         "specs": "Catamaran · 4 cabins · 4 bathrooms"
       }
-    ],
-    "pricingTitle": "Price and booking",
-    "pricingText": "USD 40,200 for the group of 16, both boats included.\n\nUSD 2,513 per person, 3 nights.\n\nUSD 20,100 per boat, four couples on each."
+    ]
   },
   "food": {
     "title": "What's cooking on board",
@@ -310,20 +308,20 @@
     "title": "What's aboard",
     "onTitle": "On board",
     "onBoard": [
-      "Captain and chef on each boat",
+      "Private catamarans with captain and crew",
+      "All meals and soft drinks, cooked on board",
       "Expedition Leader",
-      "All meals on board",
-      "Airport pickup and private transfer",
+      "Airport pickup and private transfer to the marina in La Paz",
       "Starlink internet",
       "Snorkel gear, kayaks and paddleboards"
     ],
     "offTitle": "Not on board",
     "notOnBoard": [
       "Flights",
-      "Wine selections and bubbles (optional, see above)",
-      "Scuba diving, Kite, Wingfoil (optional, see above)",
+      "Wine and alcoholic drinks (wine selections available, see above)",
+      "Scuba diving (optional, see above)",
       "Crew tips (15% recommended)",
-      "Travel insurance (recommended)"
+      "Travel insurance"
     ],
     "photos": [
       {
@@ -471,13 +469,6 @@
       ]
     }
   },
-  "book": {
-    "title": "How to book",
-    "terms": [
-      "Booking: 40% deposit to confirm, 60% balance 30 days before departure.",
-      "Cancellations within 30 days of departure are not refundable."
-    ]
-  },
   "itinerary": {
     "eyebrow": "The expedition",
     "title": "Days on board",
@@ -528,5 +519,19 @@
     ]
   },
   "photoDownload": true,
-  "photoDownloadBoatName": "catamaran-4-cabins"
+  "photoDownloadBoatName": "catamaran-4-cabins",
+  "expedition": {
+    "title": "Your expedition",
+    "price": "USD 40,200",
+    "priceNote": "for the group of 16, both boats included",
+    "perPerson": "USD 2,513 per person",
+    "facts": "3 nights / 4 days · two four-cabin catamarans · 8 couples",
+    "conditionsTitle": "Booking",
+    "conditions": [
+      "40% deposit to confirm your dates.",
+      "60% balance 30 days before departure.",
+      "Cancellations within 30 days of departure are not refundable.",
+      "Boats are confirmed within 30 days of booking: the recommended models or a higher category."
+    ]
+  }
 }
