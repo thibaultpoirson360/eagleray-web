@@ -749,7 +749,8 @@ const icons: Record<string, string> = {
             </div>
           )}
           {((boats.groupTable?.rows ?? []) as any[]).filter(Boolean).length > 0 && (() => {
-            const gtCols = Math.max(0, ...((boats.groupTable.rows ?? []) as any[]).filter(Boolean).map((r) => list(r.amounts).length)) > 2 ? "md:grid-cols-[minmax(0,.7fr)_repeat(4,minmax(0,1fr))]" : "md:grid-cols-[minmax(0,1.3fr)_1fr_1fr]";
+            const gtAmounts = Math.max(0, ...((boats.groupTable.rows ?? []) as any[]).filter(Boolean).map((r) => list(r.amounts).length));
+            const gtCols = gtAmounts > 4 ? "md:grid-cols-[minmax(0,1.3fr)_repeat(6,minmax(0,1fr))]" : gtAmounts > 2 ? "md:grid-cols-[minmax(0,.7fr)_repeat(4,minmax(0,1fr))]" : "md:grid-cols-[minmax(0,1.3fr)_1fr_1fr]";
             return (
             <div class="mt-24" data-tina-field={tinaField(boats, "groupTable")}>
               {boats.groupTable.title && <h3 class="text-[clamp(1.3rem,4vw,1.8rem)] leading-tight font-semibold" data-tina-field={tinaField(boats.groupTable, "title")}>{boats.groupTable.title}</h3>}
