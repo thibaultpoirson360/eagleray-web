@@ -16,8 +16,10 @@ const { block, landingPage, index } = Astro.props;
 ---
 
 <section class="relative" data-tina-field={tinaField(landingPage, "blocks", index)}>
-  <div class="aspect-[4/3] overflow-hidden bg-surface md:aspect-[21/9]">
-    {block.image && <img src={block.image} alt={block.alt ?? ""} loading="lazy" decoding="async" class="h-full w-full object-cover" data-tina-field={tinaField(block, "image")} />}
+  <div class:list={[block.fullPhoto && "mx-auto max-w-4xl px-pad pt-4"]}>
+    <div class:list={["overflow-hidden bg-surface", block.fullPhoto ? "aspect-[4/3] rounded-sm md:aspect-[3/2]" : "aspect-[4/3] md:aspect-[21/9]"]}>
+      {block.image && <img src={block.image} alt={block.alt ?? ""} loading="lazy" decoding="async" class="h-full w-full object-cover" data-tina-field={tinaField(block, "image")} />}
+    </div>
   </div>
   <div class="mx-auto max-w-[44rem] px-pad py-[calc(var(--spacing-section)*1.4)] text-center">
     {block.label && <p class="font-mono text-[.76rem] tracking-[.14em] text-ink/64 uppercase" data-tina-field={tinaField(block, "label")}>{block.label}</p>}

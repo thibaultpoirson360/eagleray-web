@@ -78,6 +78,12 @@
       "_template": "eventDetails"
     },
     {
+      "image": "/assets/proposals/hotel-partners/sunset-copa-atardecer-01.webp",
+      "alt": "Una copa de vino blanco sobre una mesa al atardecer, con el sol en el horizonte sobre el mar",
+      "fullPhoto": true,
+      "_template": "eventPlace"
+    },
+    {
       "closing": "Confirma antes del jueves 17 a las 17:00. Te escribimos por WhatsApp el jueves por la noche para confirmar tu lugar.",
       "primaryLabel": "Confirmar asistencia",
       "primaryHref": "https://tally.so/r/J1RKBr",

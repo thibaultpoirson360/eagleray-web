@@ -614,6 +614,7 @@ export const landingBlocksField = (): TinaField => (
         fields: [
           { type: "image", name: "image", label: "Photo" },
           { type: "string", name: "alt", label: "Alt text (describe the photo)" },
+          { type: "boolean", name: "fullPhoto", label: "Show the photo inside the page width, not edge to edge", description: "Turn on for a photo that must not be cropped much (a glass, a face). Leave off for a wide photo of a place." },
           { type: "string", name: "label", label: "Small label" },
           { type: "string", name: "name", label: "Name of the place" },
           { type: "string", name: "address", label: "Address", ui: textarea },
