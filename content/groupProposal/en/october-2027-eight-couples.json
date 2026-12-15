@@ -26,40 +26,22 @@
   },
   "brief": {
     "title": "Your trip at a glance",
-    "text": "Two catamarans leave La Paz together and spend each night anchored in the same bay. Four couples on each boat, every couple in its own cabin. Each boat has its own captain and chef, and the days belong to the whole group: breakfast on one boat, sunset on the other, the dinghy going back and forth in between.",
     "facts": [
       {
         "icon": "calendar",
-        "text": "October 2027, dates to choose together"
+        "text": "October 2027 · dates to choose together"
       },
       {
         "icon": "people",
-        "text": "16 guests · 8 couples · 4 couples per boat"
+        "text": "16 guests · 8 couples"
       },
       {
-        "icon": "clock",
-        "text": "3 nights on board"
+        "icon": "wind",
+        "text": "Two four-cabin catamarans"
       },
       {
         "icon": "pin",
-        "text": "La Paz, Baja California Sur"
-      }
-    ],
-    "photos": [
-      {
-        "image": "/assets/proposals/october-2027-eight-couples/paz-costa.webp",
-        "alt": "A cove of red rock and sand on Espíritu Santo",
-        "caption": ""
-      },
-      {
-        "image": "",
-        "alt": "",
-        "caption": ""
-      },
-      {
-        "image": "",
-        "alt": "",
-        "caption": ""
+        "text": "3 nights / 4 days · from La Paz"
       }
     ]
   },
@@ -271,11 +253,6 @@
         "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/incluye-snorkel_jry4pr.webp",
         "alt": "Snorkelling from the boat",
         "caption": ""
-      },
-      {
-        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ERE_-_People_-_Expediton_Leader_-_Monik_Saab_-_Scuba_oawyzg.avif",
-        "alt": "Scuba diving",
-        "caption": ""
       }
     ]
   },
@@ -297,7 +274,6 @@
     "title": "Ready when you are",
     "text": "To confirm the dates and reserve both boats, get in touch with:",
     "agentLine": "Patricia Gonzalez Garza · Loom Travel",
-    "image": "/assets/proposals/october-2027-eight-couples/paz-costa.webp",
     "contacts": [
       {
         "label": "Phone",
@@ -415,7 +391,6 @@
   "itinerary": {
     "eyebrow": "The expedition",
     "title": "Days on board",
-    "outro": "Your captain sets the route each day according to the wind. No unbreakable agenda.",
     "days": [
       {
         "label": "Day 1",
@@ -539,6 +514,7 @@
       }
     ],
     "mapLabel": "Map of La Paz and the island of Espíritu Santo",
-    "credit": "Map data © OpenStreetMap contributors."
+    "credit": "Map data © OpenStreetMap contributors.",
+    "note": "Your captain sets the route each day according to the wind. No unbreakable agenda."
   }
 }
