@@ -73,40 +73,19 @@
     ]
   },
   "boats": {
-    "title": "Your boats",
+    "title": "Our boat selection for you",
     "note": "Once you decide which couples sail together, we'll send a cabin plan for each boat.",
     "options": [
       {
         "name": "Lagoon 450F",
-        "intro": "These are the boats we recommend for your group: two four-cabin catamarans of around 45 feet, four couples on each boat, with a private cabin and bathroom for each couple. The final models are confirmed within 30 days of booking: the ones below, or a boat of a higher category.",
         "gallery": [
-          {
-            "image": "/assets/img/boats/lagoon-450-2018-01.webp",
-            "alt": "Lagoon 450 catamaran",
-            "caption": ""
-          },
-          {
-            "image": "/assets/img/boats/lagoon-450-2018-02.webp",
-            "alt": "Lagoon 450 catamaran",
-            "caption": ""
-          },
           {
             "image": "/assets/img/boats/lagoon-450-2018-03.webp",
             "alt": "Lagoon 450 catamaran",
             "caption": ""
           },
           {
-            "image": "/assets/img/boats/lagoon-450-2018-video-01.webp",
-            "alt": "Lagoon 450 catamaran",
-            "caption": ""
-          },
-          {
-            "image": "/assets/img/boats/lagoon-450-2018-04.webp",
-            "alt": "Lagoon 450 catamaran",
-            "caption": ""
-          },
-          {
-            "image": "/assets/img/boats/lagoon-450-2018-05.webp",
+            "image": "/assets/img/boats/lagoon-450-2018-09.webp",
             "alt": "Lagoon 450 catamaran",
             "caption": ""
           },
@@ -116,17 +95,7 @@
             "caption": ""
           },
           {
-            "image": "/assets/img/boats/lagoon-450-2018-07.webp",
-            "alt": "Lagoon 450 catamaran",
-            "caption": ""
-          },
-          {
             "image": "/assets/img/boats/lagoon-450-2018-08.webp",
-            "alt": "Lagoon 450 catamaran",
-            "caption": ""
-          },
-          {
-            "image": "/assets/img/boats/lagoon-450-2018-09.webp",
             "alt": "Lagoon 450 catamaran",
             "caption": ""
           },
@@ -159,46 +128,45 @@
             "image": "/assets/img/boats/lagoon-450-2018-15.webp",
             "alt": "Lagoon 450 catamaran",
             "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/lagoon-450-2018-04.webp",
+            "alt": "Lagoon 450 catamaran",
+            "caption": ""
           }
         ],
         "specs": "Catamaran · 4 cabins · 4 bathrooms"
       },
       {
         "name": "Lagoon 450",
-        "intro": "These are the boats we recommend for your group: two four-cabin catamarans of around 45 feet, four couples on each boat, with a private cabin and bathroom for each couple. The final models are confirmed within 30 days of booking: the ones below, or a boat of a higher category.",
         "gallery": [
-          {
-            "image": "/assets/img/boats/lagoon-450-2014-01.webp",
-            "alt": "Lagoon 450 catamaran",
-            "caption": ""
-          },
           {
             "image": "/assets/img/boats/lagoon-450-2014-02.webp",
             "alt": "Lagoon 450 catamaran",
             "caption": ""
           },
           {
-            "image": "/assets/img/boats/lagoon-450-2014-03.webp",
+            "image": "/assets/img/boats/lagoon-450-2014-09.webp",
             "alt": "Lagoon 450 catamaran",
             "caption": ""
           },
           {
-            "image": "/assets/img/boats/lagoon-450-2014-video-01.webp",
+            "image": "/assets/img/boats/lagoon-450-2014-01.webp",
             "alt": "Lagoon 450 catamaran",
             "caption": ""
           },
           {
-            "image": "/assets/img/boats/lagoon-450-2014-04.webp",
-            "alt": "Lagoon 450 catamaran",
-            "caption": ""
-          },
-          {
-            "image": "/assets/img/boats/lagoon-450-2014-05.webp",
+            "image": "/assets/img/boats/lagoon-450-2014-10.webp",
             "alt": "Lagoon 450 catamaran",
             "caption": ""
           },
           {
             "image": "/assets/img/boats/lagoon-450-2014-06.webp",
+            "alt": "Lagoon 450 catamaran",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/lagoon-450-2014-05.webp",
             "alt": "Lagoon 450 catamaran",
             "caption": ""
           },
@@ -209,16 +177,6 @@
           },
           {
             "image": "/assets/img/boats/lagoon-450-2014-08.webp",
-            "alt": "Lagoon 450 catamaran",
-            "caption": ""
-          },
-          {
-            "image": "/assets/img/boats/lagoon-450-2014-09.webp",
-            "alt": "Lagoon 450 catamaran",
-            "caption": ""
-          },
-          {
-            "image": "/assets/img/boats/lagoon-450-2014-10.webp",
             "alt": "Lagoon 450 catamaran",
             "caption": ""
           },
@@ -236,38 +194,22 @@
             "image": "/assets/img/boats/lagoon-450-2014-13.webp",
             "alt": "Lagoon 450 catamaran",
             "caption": ""
-          }
-        ],
-        "specs": "Catamaran · 4 cabins · 4 bathrooms"
-      },
-      {
-        "name": "Leopard 45",
-        "intro": "These are the boats we recommend for your group: two four-cabin catamarans of around 45 feet, four couples on each boat, with a private cabin and bathroom for each couple. The final models are confirmed within 30 days of booking: the ones below, or a boat of a higher category.",
-        "gallery": [
+          },
           {
-            "image": "",
-            "alt": "",
+            "image": "/assets/img/boats/lagoon-450-2014-03.webp",
+            "alt": "Lagoon 450 catamaran",
             "caption": ""
           },
           {
-            "image": "",
-            "alt": "",
-            "caption": ""
-          },
-          {
-            "image": "",
-            "alt": "",
-            "caption": ""
-          },
-          {
-            "image": "",
-            "alt": "",
+            "image": "/assets/img/boats/lagoon-450-2014-04.webp",
+            "alt": "Lagoon 450 catamaran",
             "caption": ""
           }
         ],
         "specs": "Catamaran · 4 cabins · 4 bathrooms"
       }
-    ]
+    ],
+    "intro": "These are the boats we recommend for your group: two four-cabin catamarans of around 45 feet, four couples on each boat, with a private cabin and bathroom for each couple. The final models are confirmed within 30 days of booking: the ones below, or a boat of a higher category."
   },
   "food": {
     "title": "What's cooking on board",

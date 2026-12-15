@@ -571,6 +571,7 @@ const groupProposal: Collection = {
       description: "One boat shows as a single panel. Two or more show as tabs, the first one first.",
       fields: [
         { type: "string", name: "title", label: "Title above the tabs", description: "Only shown when there are two or more boats." },
+        { type: "string", name: "intro", label: "Short text under the title", ui: textarea, description: "Only shown when there are two or more boats. It comes before the tabs." },
         { type: "string", name: "choose", label: "Label above the tabs" },
         { type: "string", name: "pricingTitle", label: "Price section: title", description: "Only when 'Price and how to pay' is added to the order of the sections." },
         { type: "string", name: "pricingText", label: "Price section: text", ui: textarea },

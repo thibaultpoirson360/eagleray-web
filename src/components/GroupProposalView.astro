@@ -616,6 +616,7 @@ const icons: Record<string, string> = {
           {options.length > 1 && (
             <>
               {boats.title && <h2 class={h2} data-tina-field={tinaField(boats, "title")}>{boats.title}</h2>}
+              {boats.intro && <div class={`mt-8 max-w-[56ch] space-y-5 ${body} text-ink/80`} data-tina-field={tinaField(boats, "intro")}>{paragraphs(boats.intro).map((p) => <p>{p}</p>)}</div>}
               <fieldset class={boats.title ? "mt-12" : ""}>
                 {boats.choose && <legend class={`${small} mb-5 text-ink/64`} data-tina-field={tinaField(boats, "choose")}>{boats.choose}</legend>}
                 <div class="flex flex-wrap gap-4">
