@@ -9,6 +9,8 @@
  */
 import { tinaField } from "@tinacms/astro/tina-field";
 import Button from "./ui/Button.astro";
+import PhotoDownloadButton from "./PhotoDownloadButton.astro";
+import { downloadSlug } from "../lib/photo-download";
 
 interface Activity {
   name: string;
@@ -27,9 +29,11 @@ interface Props {
   label?: string | null;
   /** Cards per row on a laptop: 3 (the usual) or 2 (when the cards sit beside a block of text). */
   cols?: 2 | 3;
+  /** Download button on each card's photo (named after the activity, e.g. "scuba-diving-01"). */
+  download?: boolean;
 }
 
-const { items, page, whatsapp, label, cols = 3 } = Astro.props;
+const { items, page, whatsapp, label, cols = 3, download = false } = Astro.props;
 const href = (message?: string | null) => (whatsapp ? `${whatsapp}${message ? `?text=${encodeURIComponent(message)}` : ""}` : "");
 ---
 
@@ -46,6 +50,7 @@ const href = (message?: string | null) => (whatsapp ? `${whatsapp}${message ? `?
         {items.map(({ activity, index, field }) => (
           <li class="group relative flex w-[82%] flex-none snap-start flex-col overflow-hidden rounded-lg border border-ink/14 bg-white md:w-auto" data-tina-field={field ?? tinaField(page, "activities", index)}>
             <div class="relative aspect-[4/5] w-full overflow-hidden bg-ink">
+              {activity.image && download && <PhotoDownloadButton src={activity.image} name={`${downloadSlug(activity.name)}-01`} corner="top-left" />}
               {activity.image && <img src={activity.image} alt={activity.imageAlt ?? ""} loading="lazy" decoding="async" class="h-full w-full object-cover" />}
               <div class="pointer-events-none absolute inset-0 bg-linear-to-t from-ink/65 via-transparent to-transparent [@media(hover:none)]:hidden"></div>
               <span aria-hidden="true" class="pointer-events-none absolute top-4 right-4 flex size-8 items-center justify-center rounded-full bg-white/90 text-ink transition-opacity duration-500 group-focus-within:opacity-0 group-hover:opacity-0 [@media(hover:none)]:hidden">+</span>

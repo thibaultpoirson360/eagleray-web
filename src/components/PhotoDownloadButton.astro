@@ -1,0 +1,22 @@
+---
+/**
+ * A small round "download" button (arrow down) that sits in a corner of a photo (the photo's wrapper must be `relative`).
+ * It is a plain link: nothing is downloaded until it is pressed. See src/lib/photo-download.ts for the file names.
+ */
+import { photoDownload } from "../lib/photo-download";
+
+interface Props {
+  src: string;
+  /** File name without extension, e.g. "catamaran-4-cabins-01". */
+  name: string;
+  /** Where it sits on the photo. */
+  corner?: "top-right" | "top-left" | "bottom-right";
+}
+const { src, name, corner = "top-right" } = Astro.props;
+const { href, download } = photoDownload(src, name);
+const place = { "top-right": "top-3 right-3", "top-left": "top-3 left-3", "bottom-right": "right-4 bottom-4" }[corner];
+---
+
+<a href={href} download={download} aria-label="Download photo" title="Download photo" class:list={["absolute z-10 flex size-9 items-center justify-center rounded-full bg-white/90 text-ink shadow-sm transition-colors duration-300 hover:bg-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink", place]}>
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-4"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"></path></svg>
+</a>

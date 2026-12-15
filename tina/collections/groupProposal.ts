@@ -147,7 +147,7 @@ const groupProposal: Collection = {
         { value: "about", label: "Who we are" },
         { value: "trips", label: "Trip options (e.g. 3 or 5 nights, or two destinations)" },
         { value: "regionMap", label: "Map of Baja California Sur with pins" },
-        { value: "kite", label: "Kite and wing (information section 1)" },
+        { value: "kite", label: "Information section 1, dark background (e.g. wine, or kite and wing)" },
         { value: "season", label: "The wind in season (information section 2)" },
         { value: "family", label: "Information section 3 (e.g. travelling with children)" },
         { value: "whales", label: "Whales and wildlife" },
@@ -162,6 +162,8 @@ const groupProposal: Collection = {
       ],
     },
     { type: "string", name: "title", label: "Proposal name (for the team)", required: true, isTitle: true, description: "Browser tab title. Visitors do not see it as a heading." },
+    { type: "boolean", name: "photoDownload", label: "Download button on each photo", description: "A small arrow on every photo downloads the original, only when pressed. Files are named by topic and number (e.g. food-01), never with a boat or company name." },
+    { type: "string", name: "photoDownloadBoatName", label: "File name for the boat photos", description: "Used with the download buttons, e.g. 'catamaran-4-cabins' gives catamaran-4-cabins-01. Leave empty for 'boat'." },
     {
       type: "object",
       name: "partner",
@@ -273,7 +275,7 @@ const groupProposal: Collection = {
         { type: "string", name: "note", label: "Line under the cards" },
       ],
     },
-    infoSection("kite", "Information section 1: kite and wing (optional)", "A title, text, a list and photos. Add 'Kite and wing' to the order of the sections to show it. Dark background."),
+    infoSection("kite", "Information section 1: dark background, e.g. wine or kite and wing (optional)", "A title, text, a list and photos. Add 'Information section 1' to the order of the sections to show it. Dark background."),
     {
       type: "object",
       name: "regionMap",
@@ -485,13 +487,13 @@ const groupProposal: Collection = {
           type: "object",
           name: "feature",
           label: "Featured add-on, wide card with a dropdown (optional)",
-          description: "A card as wide as three activity cards, above them, with a dropdown listing options (e.g. wine packs).",
+          description: "A card as wide as three activity cards, above them: photo, title, text and one small dropdown per option (e.g. each wine pack, with what it includes and its price).",
           fields: [
             { type: "string", name: "title", label: "Title" },
             { type: "string", name: "text", label: "Text", ui: textarea },
             { type: "image", name: "image", label: "Photo" },
             { type: "string", name: "imageAlt", label: "Photo description (alt text)" },
-            { type: "string", name: "toggleLabel", label: "Dropdown button text", description: "e.g. 'See the packs'." },
+            { type: "string", name: "toggleLabel", label: "Small label above the options (optional)", description: "e.g. 'Choose a selection'." },
             {
               type: "object",
               name: "items",
@@ -515,6 +517,10 @@ const groupProposal: Collection = {
           ui: { itemProps: (item: Record<string, string>) => ({ label: item?.title }) },
           fields: [
             { type: "string", name: "title", label: "Dropdown title", required: true },
+            { type: "string", name: "summary", label: "Short line under the title (optional)" },
+            { type: "image", name: "image", label: "Photo beside the title" },
+            { type: "string", name: "imageAlt", label: "Photo description (alt text)" },
+            { type: "string", name: "text", label: "Text inside the dropdown, above the cards (e.g. prices)", ui: textarea, description: "Separate paragraphs with a blank line. Shown only when the dropdown is open." },
             {
               type: "object",
               name: "cards",

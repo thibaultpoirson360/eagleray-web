@@ -5,8 +5,8 @@
     "family",
     "boats",
     "itinerary",
-    "dive",
     "food",
+    "dive",
     "aboard",
     "crew",
     "pricing",
@@ -68,7 +68,7 @@
       "Both boats follow the same route and anchor side by side.",
       "Each boat has its own captain and chef. Meals can be shared on one deck or served on each boat.",
       "Your Expedition Leader plans the days with the group and moves between both boats.",
-      "If some of the group want to dive while others kayak, both plans happen the same day."
+      "Nothing is mandatory. If someone wants to dive, it fits around the rest of the group."
     ]
   },
   "boats": {
@@ -76,112 +76,172 @@
     "note": "Once you decide which couples sail together, we'll send a cabin plan for each boat.",
     "options": [
       {
-        "name": "Lagoon 52F",
-        "intro": "Two six-cabin catamarans of 50 to 54 feet, with air conditioning, a generator and a watermaker on board. Each couple has a private cabin. The final models are confirmed when you book, according to availability for your dates.",
+        "name": "Lagoon 450F",
+        "intro": "Two four-cabin catamarans of around 45 feet. Each couple has a private cabin with its own bathroom. The final models are confirmed when you book, according to availability for your dates.",
         "gallery": [
           {
-            "image": "/assets/img/boats/lagoon-52-11.webp",
-            "alt": "Lagoon 52F catamaran",
+            "image": "/assets/img/boats/lagoon-450-2018-01.webp",
+            "alt": "Lagoon 450 catamaran",
             "caption": ""
           },
           {
-            "image": "/assets/img/boats/lagoon-52-01.webp",
-            "alt": "Lagoon 52F catamaran",
+            "image": "/assets/img/boats/lagoon-450-2018-02.webp",
+            "alt": "Lagoon 450 catamaran",
             "caption": ""
           },
           {
-            "image": "/assets/img/boats/lagoon-52-02.webp",
-            "alt": "Lagoon 52F catamaran",
+            "image": "/assets/img/boats/lagoon-450-2018-03.webp",
+            "alt": "Lagoon 450 catamaran",
             "caption": ""
           },
           {
-            "image": "/assets/img/boats/lagoon-52-03.webp",
-            "alt": "Lagoon 52F catamaran",
+            "image": "/assets/img/boats/lagoon-450-2018-video-01.webp",
+            "alt": "Lagoon 450 catamaran",
             "caption": ""
           },
           {
-            "image": "/assets/img/boats/lagoon-52-04.webp",
-            "alt": "Lagoon 52F catamaran",
+            "image": "/assets/img/boats/lagoon-450-2018-04.webp",
+            "alt": "Lagoon 450 catamaran",
             "caption": ""
           },
           {
-            "image": "/assets/img/boats/lagoon-52-05.webp",
-            "alt": "Lagoon 52F catamaran",
+            "image": "/assets/img/boats/lagoon-450-2018-05.webp",
+            "alt": "Lagoon 450 catamaran",
             "caption": ""
           },
           {
-            "image": "/assets/img/boats/lagoon-52-06.webp",
-            "alt": "Lagoon 52F catamaran",
+            "image": "/assets/img/boats/lagoon-450-2018-06.webp",
+            "alt": "Lagoon 450 catamaran",
             "caption": ""
           },
           {
-            "image": "/assets/img/boats/lagoon-52-07.webp",
-            "alt": "Lagoon 52F catamaran",
+            "image": "/assets/img/boats/lagoon-450-2018-07.webp",
+            "alt": "Lagoon 450 catamaran",
             "caption": ""
           },
           {
-            "image": "/assets/img/boats/lagoon-52-08.webp",
-            "alt": "Lagoon 52F catamaran",
+            "image": "/assets/img/boats/lagoon-450-2018-08.webp",
+            "alt": "Lagoon 450 catamaran",
             "caption": ""
           },
           {
-            "image": "/assets/img/boats/lagoon-52-09.webp",
-            "alt": "Lagoon 52F catamaran",
+            "image": "/assets/img/boats/lagoon-450-2018-09.webp",
+            "alt": "Lagoon 450 catamaran",
             "caption": ""
           },
           {
-            "image": "/assets/img/boats/lagoon-52-10.webp",
-            "alt": "Lagoon 52F catamaran",
+            "image": "/assets/img/boats/lagoon-450-2018-10.webp",
+            "alt": "Lagoon 450 catamaran",
             "caption": ""
           },
           {
-            "image": "/assets/img/boats/lagoon-52-12.webp",
-            "alt": "Lagoon 52F catamaran",
+            "image": "/assets/img/boats/lagoon-450-2018-11.webp",
+            "alt": "Lagoon 450 catamaran",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/lagoon-450-2018-12.webp",
+            "alt": "Lagoon 450 catamaran",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/lagoon-450-2018-13.webp",
+            "alt": "Lagoon 450 catamaran",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/lagoon-450-2018-14.webp",
+            "alt": "Lagoon 450 catamaran",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/lagoon-450-2018-15.webp",
+            "alt": "Lagoon 450 catamaran",
             "caption": ""
           }
         ],
-        "features": [
-          "Generator",
-          "Air conditioning",
-          "Watermaker",
-          "Flybridge"
-        ]
+        "specs": "Catamaran · 4 cabins · 4 bathrooms"
       },
       {
-        "name": "Lagoon 51",
-        "intro": "Two six-cabin catamarans of 50 to 54 feet, with air conditioning, a generator and a watermaker on board. Each couple has a private cabin. The final models are confirmed when you book, according to availability for your dates.",
+        "name": "Lagoon 450",
+        "intro": "Two four-cabin catamarans of around 45 feet. Each couple has a private cabin with its own bathroom. The final models are confirmed when you book, according to availability for your dates.",
         "gallery": [
           {
-            "image": "",
-            "alt": "",
+            "image": "/assets/img/boats/lagoon-450-2014-01.webp",
+            "alt": "Lagoon 450 catamaran",
             "caption": ""
           },
           {
-            "image": "",
-            "alt": "",
+            "image": "/assets/img/boats/lagoon-450-2014-02.webp",
+            "alt": "Lagoon 450 catamaran",
             "caption": ""
           },
           {
-            "image": "",
-            "alt": "",
+            "image": "/assets/img/boats/lagoon-450-2014-03.webp",
+            "alt": "Lagoon 450 catamaran",
             "caption": ""
           },
           {
-            "image": "",
-            "alt": "",
+            "image": "/assets/img/boats/lagoon-450-2014-video-01.webp",
+            "alt": "Lagoon 450 catamaran",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/lagoon-450-2014-04.webp",
+            "alt": "Lagoon 450 catamaran",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/lagoon-450-2014-05.webp",
+            "alt": "Lagoon 450 catamaran",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/lagoon-450-2014-06.webp",
+            "alt": "Lagoon 450 catamaran",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/lagoon-450-2014-07.webp",
+            "alt": "Lagoon 450 catamaran",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/lagoon-450-2014-08.webp",
+            "alt": "Lagoon 450 catamaran",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/lagoon-450-2014-09.webp",
+            "alt": "Lagoon 450 catamaran",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/lagoon-450-2014-10.webp",
+            "alt": "Lagoon 450 catamaran",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/lagoon-450-2014-11.webp",
+            "alt": "Lagoon 450 catamaran",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/lagoon-450-2014-12.webp",
+            "alt": "Lagoon 450 catamaran",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/lagoon-450-2014-13.webp",
+            "alt": "Lagoon 450 catamaran",
             "caption": ""
           }
         ],
-        "features": [
-          "Generator",
-          "Air conditioning",
-          "Watermaker",
-          "Flybridge"
-        ]
+        "specs": "Catamaran · 4 cabins · 4 bathrooms"
       },
       {
-        "name": "Bali 5.4",
-        "intro": "Two six-cabin catamarans of 50 to 54 feet, with air conditioning, a generator and a watermaker on board. Each couple has a private cabin. The final models are confirmed when you book, according to availability for your dates.",
+        "name": "Leopard 45",
+        "intro": "Two four-cabin catamarans of around 45 feet. Each couple has a private cabin with its own bathroom. The final models are confirmed when you book, according to availability for your dates.",
         "gallery": [
           {
             "image": "",
@@ -204,13 +264,7 @@
             "caption": ""
           }
         ],
-        "features": [
-          "Generator",
-          "Air conditioning",
-          "Watermaker",
-          "Flybridge",
-          "Ice maker"
-        ]
+        "specs": "Catamaran · 4 cabins · 4 bathrooms"
       }
     ],
     "pricingTitle": "Price and booking",
@@ -266,10 +320,10 @@
     "offTitle": "Not on board",
     "notOnBoard": [
       "Flights",
-      "Alcoholic drinks (a wine pack can be added)",
-      "Scuba diving (priced per dive)",
-      "Travel insurance (recommended)",
-      "[PROPINAS: pendiente de decidir]"
+      "Wine selections and bubbles (optional, see above)",
+      "Scuba diving, Kite, Wingfoil (optional, see above)",
+      "Crew tips (15% recommended)",
+      "Travel insurance (recommended)"
     ],
     "photos": [
       {
@@ -305,11 +359,13 @@
     "image": "/assets/proposals/october-2027-eight-couples/paz-costa.webp"
   },
   "partner": {
-    "whiteLabel": true
+    "whiteLabel": true,
+    "logo": "/assets/proposals/october-2027-eight-couples/loom-travel-logo.png",
+    "logoAlt": "Loom Travel"
   },
   "dive": {
-    "title": "Activities",
-    "text": "Each guest picks how to spend the day. Snorkel, kayak and paddleboard are on board. Scuba diving with an instructor can be added, with all equipment provided. Kite and wing foil are available on request. Before the trip, every guest fills in a short form with what they want to try, so the days are planned before you arrive.",
+    "title": "On board, if you want it",
+    "text": "Snorkel gear, kayaks and paddleboards are on every boat. For those who want more, wine and water or wind activities can be added. Open each one to see what it includes and its price.",
     "activities": [],
     "cardsLabel": "Choose how to spend the day",
     "cards": [
@@ -335,53 +391,10 @@
         "priceNote": "On board"
       }
     ],
-    "feature": {
-      "title": "Wine pack",
-      "text": "A selection of wines for the group, chosen before the trip and ready on board. Pick one of four packs.",
-      "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Wine_Selection_Eagle_Ray_Expeditions_p8721d.jpg",
-      "imageAlt": "A selection of international wines",
-      "toggleLabel": "See the packs",
-      "items": [
-        {
-          "name": "Bronze",
-          "text": "[CONTENIDO PENDIENTE]",
-          "priceNote": "[PRECIO]"
-        },
-        {
-          "name": "Silver",
-          "text": "[CONTENIDO PENDIENTE]",
-          "priceNote": "[PRECIO]"
-        },
-        {
-          "name": "Gold",
-          "text": "[CONTENIDO PENDIENTE]",
-          "priceNote": "[PRECIO]"
-        },
-        {
-          "name": "Platinum",
-          "text": "[CONTENIDO PENDIENTE]",
-          "priceNote": "[PRECIO]"
-        }
-      ]
-    },
     "groups": [
       {
-        "title": "Wind and water",
+        "title": "Water",
         "cards": [
-          {
-            "name": "Kite",
-            "text": "Kite sessions in the right conditions, with an experienced guide.",
-            "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Kitesurf_prwle6.jpg",
-            "imageAlt": "Kite",
-            "priceNote": "On request"
-          },
-          {
-            "name": "Wing foil",
-            "text": "Wing foil sessions in the right conditions, with an experienced guide.",
-            "image": "",
-            "imageAlt": "",
-            "priceNote": "On request"
-          },
           {
             "name": "Scuba diving",
             "text": "Dive with an instructor who guides the group, with all equipment provided.",
@@ -396,9 +409,60 @@
             "imageAlt": "Freediving",
             "priceNote": "On request"
           }
+        ],
+        "summary": "Scuba diving with an instructor, plus freediving and spearfishing.",
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ERE_-_People_-_Expedition_Leader_-_Monik_Saab_-_diving_dupn3e.jpg",
+        "imageAlt": "Scuba diving",
+        "text": "Discovery dive, no certification needed (10 years and older): USD 220 per person, per day\n\nTwo dives for certified divers, equipment included: USD 180 per person, per day\n\nTell us before the trip and we'll plan it around the group."
+      },
+      {
+        "title": "Wind",
+        "summary": "Kite and wing foil, with an experienced guide.",
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Kitesurf_prwle6.jpg",
+        "imageAlt": "Kite",
+        "text": "Kite and wing foil are available on request. Tell us before the trip and we'll plan it around the group.",
+        "cards": [
+          {
+            "name": "Kite",
+            "text": "Kite sessions in the right conditions, with an experienced guide.",
+            "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Kitesurf_prwle6.jpg",
+            "imageAlt": "Kite",
+            "priceNote": "On request"
+          },
+          {
+            "name": "Wing foil",
+            "text": "Wing foil sessions in the right conditions, with an experienced guide.",
+            "image": "",
+            "imageAlt": "",
+            "priceNote": "On request"
+          }
         ]
       }
-    ]
+    ],
+    "feature": {
+      "title": "Wine on board",
+      "text": "Two selections chosen for three nights at anchor. Each one comes to your boat as one rosé, one white and two reds per night.",
+      "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Wine_Selection_Eagle_Ray_Expeditions_p8721d.jpg",
+      "imageAlt": "Wine selection on board",
+      "toggleLabel": "Choose a selection",
+      "items": [
+        {
+          "name": "Europe selection",
+          "text": "Côtes de Provence rosé, Rías Baixas Albariño from Spain and a Merlot from Bordeaux.",
+          "priceNote": "USD 435 per boat, for the three nights."
+        },
+        {
+          "name": "Provence, Baja & California selection",
+          "text": "Côtes de Provence rosé, a Sauvignon Blanc from Valle de Guadalupe in Baja California and a Merlot from California.",
+          "priceNote": "USD 655 per boat, for the three nights."
+        },
+        {
+          "name": "Bubbles, per bottle",
+          "text": "Prosecco rosé USD 45 · Champagne USD 125",
+          "priceNote": ""
+        }
+      ]
+    }
   },
   "book": {
     "title": "How to book",
@@ -413,32 +477,11 @@
     "intro": "Your captain sets the route each day according to the wind. No unbreakable agenda.",
     "days": [
       {
-        "label": "Day 1",
-        "title": "Welcome aboard",
-        "moments": [
-          {
-            "text": "Your Expedition Leader meets you at La Paz airport and takes you to the marina. First swim off the stern and dinner at anchor."
-          }
-        ],
-        "photos": [
-          {
-            "image": "",
-            "alt": "",
-            "caption": ""
-          },
-          {
-            "image": "",
-            "alt": "",
-            "caption": ""
-          }
-        ]
-      },
-      {
         "label": "Day 2",
         "title": "Espíritu Santo",
         "moments": [
           {
-            "text": "Snorkel, kayak and paddleboard in the coves of Espíritu Santo, a protected national park. In October the water is still warm."
+            "text": "Coves of Espíritu Santo, a protected national park. In October the water is still warm. Swim, snorkel or paddle, or stay on deck. Lunch is long."
           }
         ],
         "photos": [
@@ -456,31 +499,10 @@
       },
       {
         "label": "Day 3",
-        "title": "Your day",
+        "title": "Slow day",
         "moments": [
           {
-            "text": "Some go diving, some stay on deck with a book. Whale sharks start feeding in the Bay of La Paz in October. The last dinner at anchor, with both crews at one table."
-          }
-        ],
-        "photos": [
-          {
-            "image": "",
-            "alt": "",
-            "caption": ""
-          },
-          {
-            "image": "",
-            "alt": "",
-            "caption": ""
-          }
-        ]
-      },
-      {
-        "label": "Day 4",
-        "title": "Back to La Paz",
-        "moments": [
-          {
-            "text": "Breakfast at anchor, a last swim and the sail back to La Paz."
+            "text": "A day with nothing scheduled. Breakfast on one boat, sunset on the other, and the last dinner at anchor with both crews at one table."
           }
         ],
         "photos": [
@@ -497,5 +519,7 @@
         ]
       }
     ]
-  }
+  },
+  "photoDownload": true,
+  "photoDownloadBoatName": "catamaran-4-cabins"
 }
