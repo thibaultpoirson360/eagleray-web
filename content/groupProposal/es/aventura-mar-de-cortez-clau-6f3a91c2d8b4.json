@@ -13,7 +13,7 @@
       {
         "image": "/assets/proposals/clau/atardecer-orilla.webp",
         "alt": "Cielo naranja y rosa al atardecer sobre el mar, con una panga en la orilla",
-        "caption": "Un atardecer en el mar, con vino y quesos."
+        "caption": "Un atardecer en el mar, a bordo."
       },
       {
         "image": "/assets/proposals/clau/agua-turquesa.webp",
@@ -56,7 +56,7 @@
   "brief": {
     "title": "Lo que entendimos",
     "sideFacts": true,
-    "text": "Dos parejas, un ritmo tranquilo y nada extremo: relajarse, comer bien, nadar y hacer snorkel con lobos marinos.\n\nEl chef y todas las comidas van incluidos, junto con una selección de vinos y quesos para el aperitivo. Si es su primera vez en velero, el Expedition Leader les explica todo a bordo, sin prisa.\n\nEl buceo queda como opción, cotizada aparte, para quien del grupo quiera hacerlo.",
+    "text": "Dos parejas, un ritmo tranquilo y nada extremo: relajarse, comer bien, nadar y hacer snorkel con lobos marinos.\n\nEl chef y todas las comidas van incluidos. Si es su primera vez en velero, el Expedition Leader les explica todo a bordo, sin prisa.\n\nEl buceo queda como opción, cotizada aparte, para quien del grupo quiera hacerlo.",
     "facts": [
       {
         "icon": "people",
@@ -72,7 +72,7 @@
       },
       {
         "icon": "meals",
-        "text": "Chef, comidas, vino y quesos a bordo"
+        "text": "Chef y todas las comidas a bordo"
       }
     ]
   },
@@ -80,11 +80,11 @@
     "title": "Dos barcos, un mismo viaje",
     "choose": "Elijan barco y duración",
     "pricingTitle": "Precio, anticipo y saldo",
-    "pricingText": "Un precio por barco y por duración, en pesos mexicanos y sin IVA. Cada barco es privado: solo su grupo a bordo.",
+    "pricingText": "Un precio por barco y por duración, en pesos mexicanos y sin IVA, solo por transferencia. Cada barco es privado: solo su grupo a bordo.",
     "priceButtonLabel": "Reservar esta opción por WhatsApp",
     "groupTable": {
       "title": "Anticipo y saldo",
-      "text": "Precio final por barco para su grupo, en pesos mexicanos y sin IVA. Se paga solo por transferencia: 40 % al reservar y 60 % a 30 días de la salida.",
+      "text": "Precio final por barco para su grupo, en pesos mexicanos y sin IVA. Se paga solo por transferencia: 40 % al reservar y 60 % a 30 días de la salida. Si prefieren pagar con tarjeta, el precio cambia: pregúntennos.",
       "firstColumn": "Barco, noches y personas",
       "columns": [
         "Total del barco",
@@ -94,69 +94,49 @@
       ],
       "rows": [
         {
-          "label": "Velero de 55 pies · 1 noche · 4 personas",
+          "label": "Velero de 55 pies · 2 días / 1 noche · 4 personas",
           "highlight": false,
           "amounts": [
-            "$81,000 MXN",
-            "$20,250 MXN",
-            "$32,400 MXN",
-            "$48,600 MXN"
+            "$76,500 MXN",
+            "$19,125 por persona",
+            "$30,600 MXN",
+            "$45,900 MXN"
           ]
         },
         {
-          "label": "Velero de 55 pies · 2 noches · 4 personas",
+          "label": "Velero de 55 pies · 3 días / 2 noches · 4 personas",
           "highlight": false,
           "amounts": [
-            "$137,000 MXN",
-            "$34,250 MXN",
-            "$54,800 MXN",
-            "$82,200 MXN"
+            "$160,000 MXN",
+            "$40,000 por persona",
+            "$64,000 MXN",
+            "$96,000 MXN"
           ]
         },
         {
-          "label": "Catamarán de 45 pies · 1 noche · 4 personas",
-          "highlight": false,
-          "amounts": [
-            "$157,000 MXN",
-            "$39,250 MXN",
-            "$62,800 MXN",
-            "$94,200 MXN"
-          ]
-        },
-        {
-          "label": "Catamarán de 45 pies · 1 noche · 6 personas",
+          "label": "Catamarán de 45 pies · 2 días / 1 noche · hasta 6 personas",
           "highlight": true,
           "amounts": [
-            "$165,000 MXN",
-            "$27,500 MXN",
-            "$66,000 MXN",
-            "$99,000 MXN"
+            "$148,000 MXN",
+            "$37,000 con 4 · $24,667 con 6",
+            "$59,200 MXN",
+            "$88,800 MXN"
           ]
         },
         {
-          "label": "Catamarán de 45 pies · 2 noches · 4 personas",
-          "highlight": false,
-          "amounts": [
-            "$224,000 MXN",
-            "$56,000 MXN",
-            "$89,600 MXN",
-            "$134,400 MXN"
-          ]
-        },
-        {
-          "label": "Catamarán de 45 pies · 2 noches · 6 personas",
+          "label": "Catamarán de 45 pies · 3 días / 2 noches · hasta 6 personas",
           "highlight": true,
           "amounts": [
-            "$233,000 MXN",
-            "$38,833 MXN",
-            "$93,200 MXN",
-            "$139,800 MXN"
+            "$245,000 MXN",
+            "$61,250 con 4 · $40,833 con 6",
+            "$98,000 MXN",
+            "$147,000 MXN"
           ]
         }
       ],
       "notes": [
-        "Catamarán: cada persona adicional, hasta 6, suma $4,000 MXN en 1 noche y $4,500 MXN en 2 noches.",
-        "El traslado del aeropuerto a la marina y de regreso está incluido para quien lo necesite."
+        "Catamarán: un solo precio por barco, para 4 o para 6 personas. No hay suplemento por persona; los dos «por persona» son una referencia.",
+        "Precio público del velero: $90,000 MXN (2 días / 1 noche) y $188,000 MXN (3 días / 2 noches). Del catamarán: $174,000 MXN y $288,000 MXN."
       ]
     },
     "options": [
@@ -204,19 +184,19 @@
         "specs": "Velero de 55 pies · 2 cabinas dobles para huéspedes · hasta 4 personas a bordo de noche",
         "prices": [
           {
-            "label": "1 noche · 4 personas",
-            "total": "$81,000 MXN",
-            "perPerson": "$20,250 MXN por persona",
-            "message": "Hola, soy Clau. Vi la propuesta «Aventura en el Mar de Cortez». Quiero reservar el velero de 55 pies, 1 noche, 4 personas. Fechas: ___"
+            "label": "2 días / 1 noche · 4 personas",
+            "total": "$76,500 MXN",
+            "perPerson": "$19,125 por persona",
+            "message": "Hola, soy Clau. Vi la propuesta «Aventura en el Mar de Cortez». Quiero reservar el velero de 55 pies, 2 días / 1 noche, 4 personas. Fechas: ___"
           },
           {
-            "label": "2 noches · 4 personas",
-            "total": "$137,000 MXN",
-            "perPerson": "$34,250 MXN por persona",
-            "message": "Hola, soy Clau. Vi la propuesta «Aventura en el Mar de Cortez». Quiero reservar el velero de 55 pies, 2 noches, 4 personas. Fechas: ___"
+            "label": "3 días / 2 noches · 4 personas",
+            "total": "$160,000 MXN",
+            "perPerson": "$40,000 por persona",
+            "message": "Hola, soy Clau. Vi la propuesta «Aventura en el Mar de Cortez». Quiero reservar el velero de 55 pies, 3 días / 2 noches, 4 personas. Fechas: ___"
           }
         ],
-        "priceNote": "Precio final del barco para su grupo. No se ofrece para 6 personas.",
+        "priceNote": "Precio público: $90,000 MXN (1 noche) y $188,000 MXN (2 noches). Para ustedes: $76,500 y $160,000 MXN. No se ofrece para 6 personas.",
         "note": "Barco sujeto a disponibilidad; el modelo exacto se confirma después del anticipo."
       },
       {
@@ -263,31 +243,19 @@
         "specs": "Catamarán de 45 pies · 4 cabinas dobles · hasta 6 personas en esta propuesta",
         "prices": [
           {
-            "label": "1 noche · 4 personas",
-            "total": "$157,000 MXN",
-            "perPerson": "$39,250 MXN por persona",
-            "message": "Hola, soy Clau. Vi la propuesta «Aventura en el Mar de Cortez». Quiero reservar el catamarán de 45 pies, 1 noche, 4 personas. Fechas: ___"
+            "label": "2 días / 1 noche · hasta 6 personas",
+            "total": "$148,000 MXN",
+            "perPerson": "$37,000 por persona con 4 · $24,667 con 6",
+            "message": "Hola, soy Clau. Vi la propuesta «Aventura en el Mar de Cortez». Quiero reservar el catamarán de 45 pies, 2 días / 1 noche, ___ personas. Fechas: ___"
           },
           {
-            "label": "1 noche · 6 personas",
-            "total": "$165,000 MXN",
-            "perPerson": "desde $27,500 MXN por persona",
-            "message": "Hola, soy Clau. Vi la propuesta «Aventura en el Mar de Cortez». Quiero reservar el catamarán de 45 pies, 1 noche, 6 personas. Fechas: ___"
-          },
-          {
-            "label": "2 noches · 4 personas",
-            "total": "$224,000 MXN",
-            "perPerson": "$56,000 MXN por persona",
-            "message": "Hola, soy Clau. Vi la propuesta «Aventura en el Mar de Cortez». Quiero reservar el catamarán de 45 pies, 2 noches, 4 personas. Fechas: ___"
-          },
-          {
-            "label": "2 noches · 6 personas",
-            "total": "$233,000 MXN",
-            "perPerson": "desde $38,833 MXN por persona",
-            "message": "Hola, soy Clau. Vi la propuesta «Aventura en el Mar de Cortez». Quiero reservar el catamarán de 45 pies, 2 noches, 6 personas. Fechas: ___"
+            "label": "3 días / 2 noches · hasta 6 personas",
+            "total": "$245,000 MXN",
+            "perPerson": "$61,250 por persona con 4 · $40,833 con 6",
+            "message": "Hola, soy Clau. Vi la propuesta «Aventura en el Mar de Cortez». Quiero reservar el catamarán de 45 pies, 3 días / 2 noches, ___ personas. Fechas: ___"
           }
         ],
-        "priceNote": "Precio final del barco para su grupo. Cada persona adicional, hasta 6, suma $4,000 MXN en 1 noche y $4,500 MXN en 2 noches.",
+        "priceNote": "Un solo precio por barco, para 4 o para 6 personas. Precio público: $174,000 MXN (1 noche) y $288,000 MXN (2 noches). Para ustedes: $148,000 y $245,000 MXN.",
         "note": "Barco sujeto a disponibilidad; el modelo exacto se confirma después del anticipo."
       }
     ],
@@ -311,7 +279,7 @@
             "moments": [
               {
                 "time": "Mañana",
-                "text": "Salida de la marina de La Paz. Rumbo a Balandra o a la costa oeste de Espíritu Santo."
+                "text": "Salida a las 9:00 de la marina de La Paz. Rumbo a Balandra o a la costa oeste de Espíritu Santo."
               },
               {
                 "time": "Mediodía",
@@ -319,7 +287,7 @@
               },
               {
                 "time": "Tarde y noche",
-                "text": "Fondeo para la noche en Ensenada Grande o Caleta Partida. Atardecer con vino y quesos, y cena del chef."
+                "text": "Fondeo para la noche en Ensenada Grande o Caleta Partida. Atardecer a bordo y cena del chef."
               }
             ]
           },
@@ -333,7 +301,7 @@
               },
               {
                 "time": "Tarde",
-                "text": "Regreso hacia La Paz, con llegada alrededor de las 15:00."
+                "text": "Regreso hacia La Paz, con llegada a las 15:00."
               }
             ]
           }
@@ -349,11 +317,11 @@
             "moments": [
               {
                 "time": "Mañana",
-                "text": "Salida de La Paz, Balandra o costa oeste de Espíritu Santo. Comida a bordo."
+                "text": "Salida a las 9:00 de La Paz. Balandra o costa oeste de Espíritu Santo. Comida a bordo."
               },
               {
                 "time": "Tarde y noche",
-                "text": "Fondeo en Ensenada Grande o Caleta Partida. Atardecer con vino y quesos."
+                "text": "Fondeo en Ensenada Grande o Caleta Partida. Atardecer a bordo."
               }
             ]
           },
@@ -381,7 +349,7 @@
               },
               {
                 "time": "Tarde",
-                "text": "Regreso a La Paz, con llegada alrededor de las 15:00."
+                "text": "Regreso a La Paz, con llegada a las 15:00."
               }
             ]
           }
@@ -440,14 +408,9 @@
     ]
   },
   "food": {
-    "title": "Mesa y vino a bordo",
-    "text": "El chef cocina a bordo y todas las comidas van incluidas. Para el aperitivo, Alexis selecciona los vinos y los quesos de Pirate F&B, que se sirven al atardecer.",
+    "title": "Mesa a bordo",
+    "text": "El chef cocina a bordo y todas las comidas van incluidas, junto con bebidas sin alcohol, agua y hielo. Si quieren vinos o bebidas con alcohol, se cotizan aparte según lo que elijan.",
     "photos": [
-      {
-        "image": "/assets/proposals/hotel-partners/velero-55-05.webp",
-        "alt": "Copa de vino y parrilla a bordo, de noche",
-        "caption": ""
-      },
       {
         "image": "/assets/proposals/hotel-partners/dia-comida-ceviche.webp",
         "alt": "Ceviche servido en un plato blanco",
@@ -463,7 +426,7 @@
   "crew": {
     "title": "Su Expedition Leader, a elegir entre dos",
     "sideBySide": false,
-    "text": "Alexis, «el Pirata». Si el foco es relajarse, el vino y la buena mesa. Es el Expedition Leader central de Eagle Ray y se adapta a cualquier grupo, idioma o actividad: invisible cuando ustedes quieren estar entre ustedes, listo cuando quieren ambiente, actividades o una clase sobre los vinos a bordo o sobre las ballenas del Mar de Cortez. Trabajó 5 años en hoteles como Mandarin Oriental, Ritz-Carlton, W Barcelona y Grand Hyatt Santiago, ha recorrido 60 países, habla francés, inglés y español, es instructor PADI con más de 1,200 inmersiones y se encarga de la selección de vinos y quesos.\n\nMonik. Si el foco es bucear. Es instructora de buceo PADI y vive en Baja California Sur desde hace seis años, uno de ellos en La Paz. Habla español, inglés, alemán y portugués, y tiene licencia de guía de turistas SECTUR.",
+    "text": "Alexis, «el Pirata». Si el foco es relajarse y la buena mesa. Es el Expedition Leader central de Eagle Ray y se adapta a cualquier grupo, idioma o actividad: invisible cuando ustedes quieren estar entre ustedes, listo cuando quieren ambiente, actividades o una clase sobre las ballenas del Mar de Cortez. Trabajó 5 años en hoteles como Mandarin Oriental, Ritz-Carlton, W Barcelona y Grand Hyatt Santiago, ha recorrido 60 países, habla francés, inglés y español, es instructor PADI con más de 1,200 inmersiones.\n\nMonik. Si el foco es bucear. Es instructora de buceo PADI y vive en Baja California Sur desde hace seis años, uno de ellos en La Paz. Habla español, inglés, alemán y portugués, y tiene licencia de guía de turistas SECTUR.",
     "members": [
       "alexis",
       "monique"
@@ -471,25 +434,25 @@
     "note": "Eligen a su Expedition Leader al reservar, según disponibilidad."
   },
   "dive": {
-    "title": "Buceo, opcional y cotizado aparte",
+    "title": "Buceo, opcional",
     "sideBySide": true,
-    "text": "Si alguien del grupo quiere bucear, hay dos formas de organizarlo. Eagle Ray elige la más conveniente según cuántas personas buceen y cuántas inmersiones quieran.",
+    "text": "Si alguien del grupo quiere bucear, hay dos formas de organizarlo. Precios por persona y por día; Eagle Ray propone la más conveniente según cuántas personas buceen.",
     "cards": [
       {
         "name": "Equipo a bordo",
-        "text": "Conviene si bucean una o dos personas. El Expedition Leader lleva el equipo y dos tanques por persona y día. Para quien nunca ha buceado, hay una sesión Discovery, con un suplemento por alumno.",
+        "text": "El Expedition Leader lleva el equipo. Buceo Discovery, sin certificación: $4,400 MXN por persona y por día. Buceo para certificados, con 2 inmersiones y equipo: $3,600 MXN por persona y por día.",
         "image": "/assets/img/crew/monique-03.webp",
         "imageAlt": "Una buceadora desciende por la línea de una embarcación en aguas azules",
-        "priceNote": "Se cotiza aparte",
+        "priceNote": "Desde $3,600 MXN por persona y día",
         "contactMessage": "Hola, soy Clau. Vi la propuesta «Aventura en el Mar de Cortez». Quiero saber más sobre el buceo con equipo a bordo. Quiere bucear: ___ Certificación: ___"
       },
       {
-        "name": "Panga de un centro de buceo aliado",
-        "text": "Llega el día elegido con su capitán y su equipo. Conviene si bucean varias personas o quieren varias inmersiones.",
+        "name": "Panga de apoyo",
+        "text": "Conviene si bucean más de 4 personas o si quieren sitios lejanos. Una panga con su capitán y equipo acompaña al grupo.",
         "image": "/assets/img/crew/alexis-04.webp",
         "imageAlt": "Una panga con tres buceadores sentados a bordo y aletas en el piso",
-        "priceNote": "Se cotiza aparte",
-        "contactMessage": "Hola, soy Clau. Vi la propuesta «Aventura en el Mar de Cortez». Quiero saber más sobre el buceo con panga de un centro aliado. Quiere bucear: ___ Certificación: ___"
+        "priceNote": "$18,000 MXN por grupo",
+        "contactMessage": "Hola, soy Clau. Vi la propuesta «Aventura en el Mar de Cortez». Quiero saber más sobre la panga de apoyo para buceo. Quiere bucear: ___ Certificación: ___"
       }
     ],
     "tellTitle": "Cuéntennos",
@@ -499,22 +462,23 @@
   },
   "aboard": {
     "title": "Qué incluye",
-    "text": "",
+    "text": "Opciones, cotizadas aparte: buceo (ver arriba) y selección de vinos y bebidas con alcohol, según lo que elijan.",
     "onTitle": "Incluido",
     "onBoard": [
-      "Barco privado con capitán",
+      "Barco privado con capitán y tripulación",
       "Chef a bordo y todas las comidas",
-      "Expedition Leader, Alexis o Monik",
-      "Selección de vinos y quesos de Pirate F&B",
-      "Kayak, paddle y equipo de snorkel",
+      "Bebidas sin alcohol, agua y hielo",
+      "Expedition Leader de Eagle Ray (Alexis o Monik)",
+      "Kayak, paddle, snorkel y neopreno",
       "Una sesión Discovery de apnea",
-      "Traslado del aeropuerto a la marina y de regreso, para quien lo necesite"
+      "Salida a las 9:00 y regreso a las 15:00 del último día",
+      "Brazaletes del parque nacional"
     ],
     "offTitle": "No incluido",
     "notOnBoard": [
-      "Buceo (se cotiza aparte)",
-      "Alcohol fuera de la selección Pirate F&B",
-      "Propinas"
+      "Alcohol",
+      "Buceo con tanque",
+      "Propinas de la tripulación"
     ]
   },
   "closing": {
