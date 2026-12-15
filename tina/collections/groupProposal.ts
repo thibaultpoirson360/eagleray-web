@@ -553,7 +553,7 @@ const groupProposal: Collection = {
       type: "object",
       name: "expedition",
       label: "Price and booking, two columns (optional)",
-      description: "Price on the left, booking conditions on the right. Add 'Price and booking, in two columns' to the order of the sections to show it. Put 'What is aboard' right after it for the lists to sit below, full width.",
+      description: "Big price on the left, booking conditions in a dropdown on the right. Add 'Price and booking, in two columns' to the order of the sections to show it. Put 'What is aboard' right after it for the lists to sit below, full width.",
       fields: [
         { type: "string", name: "title", label: "Left title", required: true },
         { type: "string", name: "price", label: "Main price", description: "e.g. 'USD 40,200'." },

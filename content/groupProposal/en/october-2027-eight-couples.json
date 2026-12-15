@@ -482,6 +482,18 @@
           {
             "text": "We meet you at La Paz airport and take you to the marina. First swim off the stern and dinner at anchor."
           }
+        ],
+        "photos": [
+          {
+            "image": "/assets/proposals/october-2027-eight-couples/dia3-laguna.webp",
+            "alt": "Turquoise shallows and white sand seen from above, in the Sea of Cortez",
+            "caption": ""
+          },
+          {
+            "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Torre_de_atun_s1h0kk.jpg",
+            "alt": "Dinner on board",
+            "caption": ""
+          }
         ]
       },
       {
@@ -494,13 +506,13 @@
         ],
         "photos": [
           {
-            "image": "/assets/proposals/october-2027-eight-couples/paz-lobos.webp",
-            "alt": "Sea lions resting",
+            "image": "/assets/proposals/october-2027-eight-couples/paz-costa.webp",
+            "alt": "A cove of red rock and sand on Espíritu Santo",
             "caption": ""
           },
           {
-            "image": "/assets/proposals/october-2027-eight-couples/paz-costa.webp",
-            "alt": "A cove of red rock and sand on Espíritu Santo",
+            "image": "/assets/proposals/october-2027-eight-couples/paz-lobos.webp",
+            "alt": "Sea lions resting",
             "caption": ""
           }
         ]
@@ -512,6 +524,18 @@
           {
             "text": "A day with nothing scheduled. Breakfast on one boat, sunset on the other, and the last dinner at anchor with both crews at one table."
           }
+        ],
+        "photos": [
+          {
+            "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ERE_-_Atardecer_desde_barco_n9i4on.jpg",
+            "alt": "Sunset over the sea seen from a boat",
+            "caption": ""
+          },
+          {
+            "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Fruta_desayuno_k3nllj.jpg",
+            "alt": "Breakfast on deck",
+            "caption": ""
+          }
         ]
       },
       {
@@ -520,6 +544,18 @@
         "moments": [
           {
             "text": "Breakfast at anchor, a last swim and the sail back to La Paz."
+          }
+        ],
+        "photos": [
+          {
+            "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Pan_frances_qb1pqk.jpg",
+            "alt": "Breakfast at anchor",
+            "caption": ""
+          },
+          {
+            "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/incluye-snorkel_jry4pr.webp",
+            "alt": "Snorkelling from the boat",
+            "caption": ""
           }
         ]
       }
