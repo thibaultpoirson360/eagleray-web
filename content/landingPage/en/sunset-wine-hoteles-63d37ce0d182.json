@@ -20,8 +20,8 @@
     {
       "pairCards": [
         {
-          "image": "/assets/proposals/hotel-partners/sunset-atardecer-01.webp",
-          "alt": "Silhouette of a person on a paddleboard against the sunset over calm water",
+          "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Atardecer_en_la_paz_desde_catamarán_gfmtmp.jpg",
+          "alt": "eagle ray expeditions sunset over calm water",
           "heading": "The afternoon",
           "text": "We sail the Bay of La Paz until sunset. It is the same Sunset & Wine outing you will be able to offer your guests, and we want you to try it on board before you recommend it."
         },
