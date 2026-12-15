@@ -87,7 +87,9 @@
       "text": "Precio final por barco para su grupo, en pesos mexicanos y sin IVA. Se paga solo por transferencia: 40 % al reservar y 60 % a 30 días de la salida. Si prefieren pagar con tarjeta, el precio cambia: pregúntennos.",
       "firstColumn": "Barco, noches y personas",
       "columns": [
-        "Total del barco",
+        "Precio público",
+        "−20 % Amigos y Familia",
+        "Para ustedes",
         "Por persona",
         "Anticipo 40 %",
         "Saldo 60 %"
@@ -97,40 +99,48 @@
           "label": "Velero de 55 pies · 2 días / 1 noche · 4 personas",
           "highlight": false,
           "amounts": [
-            "$72,000 MXN",
-            "$18,000 por persona",
-            "$28,800 MXN",
-            "$43,200 MXN"
+            "$81,000 MXN",
+            "−$16,200 MXN",
+            "$64,800 MXN",
+            "$16,200 por persona",
+            "$25,920 MXN",
+            "$38,880 MXN"
           ]
         },
         {
-          "label": "Velero de 55 pies · 3 días / 2 noches · 4 personas",
+          "label": "Velero de 55 pies · 2 noches en las islas · 4 personas",
           "highlight": false,
           "amounts": [
-            "$150,400 MXN",
-            "$37,600 por persona",
-            "$60,160 MXN",
-            "$90,240 MXN"
+            "$146,000 MXN",
+            "−$29,200 MXN",
+            "$116,800 MXN",
+            "$29,200 por persona",
+            "$46,720 MXN",
+            "$70,080 MXN"
           ]
         },
         {
           "label": "Catamarán de 45 pies · 2 días / 1 noche · hasta 6 personas",
           "highlight": true,
           "amounts": [
-            "$139,200 MXN",
-            "$34,800 con 4 · $23,200 con 6",
-            "$55,680 MXN",
-            "$83,520 MXN"
+            "$168,000 MXN",
+            "−$33,600 MXN",
+            "$134,400 MXN",
+            "$33,600 con 4 · $22,400 con 6",
+            "$53,760 MXN",
+            "$80,640 MXN"
           ]
         },
         {
-          "label": "Catamarán de 45 pies · 3 días / 2 noches · hasta 6 personas",
+          "label": "Catamarán de 45 pies · 2 noches en las islas · hasta 6 personas",
           "highlight": true,
           "amounts": [
-            "$230,400 MXN",
-            "$57,600 con 4 · $38,400 con 6",
-            "$92,160 MXN",
-            "$138,240 MXN"
+            "$248,000 MXN",
+            "−$49,600 MXN",
+            "$198,400 MXN",
+            "$49,600 con 4 · $33,067 con 6",
+            "$79,360 MXN",
+            "$119,040 MXN"
           ]
         }
       ],
@@ -189,18 +199,18 @@
         "prices": [
           {
             "label": "2 días / 1 noche · 4 personas",
-            "total": "$72,000 MXN",
-            "perPerson": "$18,000 por persona",
+            "total": "$64,800 MXN",
+            "perPerson": "$16,200 por persona",
             "message": "Hola, soy Clau. Vi la propuesta «Aventura en el Mar de Cortez». Quiero reservar el velero de 55 pies, 2 días / 1 noche, 4 personas. Fechas: ___"
           },
           {
-            "label": "3 días / 2 noches · 4 personas",
-            "total": "$150,400 MXN",
-            "perPerson": "$37,600 por persona",
-            "message": "Hola, soy Clau. Vi la propuesta «Aventura en el Mar de Cortez». Quiero reservar el velero de 55 pies, 3 días / 2 noches, 4 personas. Fechas: ___"
+            "label": "2 noches en las islas · 4 personas",
+            "total": "$116,800 MXN",
+            "perPerson": "$29,200 por persona",
+            "message": "Hola, soy Clau. Vi la propuesta «Aventura en el Mar de Cortez». Quiero reservar el velero de 55 pies, 2 noches en las islas, 4 personas. Fechas: ___"
           }
         ],
-        "priceNote": "Precio público: $90,000 MXN (1 noche) y $188,000 MXN (2 noches). Para ustedes, con 20 % de descuento: $72,000 y $150,400 MXN. No se ofrece para 6 personas.",
+        "priceNote": "1 noche: precio público $81,000 MXN → −20 % Amigos y Familia (−$16,200) → para ustedes $64,800 MXN. 2 noches en las islas: precio público $146,000 MXN → −20 % Amigos y Familia (−$29,200) → para ustedes $116,800 MXN. No se ofrece para 6 personas. El alcohol se cotiza aparte.",
         "note": "Barco sujeto a disponibilidad; el modelo exacto se confirma después del anticipo."
       },
       {
@@ -253,18 +263,18 @@
         "prices": [
           {
             "label": "2 días / 1 noche · hasta 6 personas",
-            "total": "$139,200 MXN",
-            "perPerson": "$34,800 por persona con 4 · $23,200 con 6",
+            "total": "$134,400 MXN",
+            "perPerson": "$33,600 por persona con 4 · $22,400 con 6",
             "message": "Hola, soy Clau. Vi la propuesta «Aventura en el Mar de Cortez». Quiero reservar el catamarán de 45 pies, 2 días / 1 noche, ___ personas. Fechas: ___"
           },
           {
-            "label": "3 días / 2 noches · hasta 6 personas",
-            "total": "$230,400 MXN",
-            "perPerson": "$57,600 por persona con 4 · $38,400 con 6",
-            "message": "Hola, soy Clau. Vi la propuesta «Aventura en el Mar de Cortez». Quiero reservar el catamarán de 45 pies, 3 días / 2 noches, ___ personas. Fechas: ___"
+            "label": "2 noches en las islas · hasta 6 personas",
+            "total": "$198,400 MXN",
+            "perPerson": "$49,600 por persona con 4 · $33,067 con 6",
+            "message": "Hola, soy Clau. Vi la propuesta «Aventura en el Mar de Cortez». Quiero reservar el catamarán de 45 pies, 2 noches en las islas, ___ personas. Fechas: ___"
           }
         ],
-        "priceNote": "Un solo precio por barco, para 4 o para 6 personas. Precio público: $174,000 MXN (1 noche) y $288,000 MXN (2 noches). Para ustedes, con 20 % de descuento: $139,200 y $230,400 MXN.",
+        "priceNote": "Un solo precio por barco, para 4 o para 6 personas. 1 noche: precio público $168,000 MXN → −20 % Amigos y Familia (−$33,600) → para ustedes $134,400 MXN. 2 noches en las islas: precio público $248,000 MXN → −20 % Amigos y Familia (−$49,600) → para ustedes $198,400 MXN. El alcohol se cotiza aparte.",
         "note": "Barco sujeto a disponibilidad; el modelo exacto se confirma después del anticipo."
       }
     ],
@@ -450,16 +460,16 @@
       {
         "name": "Equipo a bordo",
         "text": "El Expedition Leader lleva el equipo. Buceo Discovery, sin certificación: $4,400 MXN por persona y por día. Buceo para certificados, con 2 inmersiones y equipo: $3,600 MXN por persona y por día.",
-        "image": "/assets/img/crew/monique-03.webp",
-        "imageAlt": "Una buceadora desciende por la línea de una embarcación en aguas azules",
+        "image": "/assets/proposals/clau/apnea.webp",
+        "imageAlt": "Una persona nada hacia el fondo con aletas y snorkel, rodeada de peces",
         "priceNote": "Desde $3,600 MXN por persona y día",
         "contactMessage": "Hola, soy Clau. Vi la propuesta «Aventura en el Mar de Cortez». Quiero saber más sobre el buceo con equipo a bordo. Quiere bucear: ___ Certificación: ___"
       },
       {
         "name": "Panga de apoyo",
         "text": "Conviene si bucean más de 4 personas o si quieren sitios lejanos. Una panga con su capitán y equipo acompaña al grupo.",
-        "image": "/assets/img/crew/alexis-04.webp",
-        "imageAlt": "Una panga con tres buceadores sentados a bordo y aletas en el piso",
+        "image": "/assets/proposals/clau/mantarrayas.webp",
+        "imageAlt": "Dos mantarrayas moteadas nadando en agua azul abierta",
         "priceNote": "$18,000 MXN por grupo",
         "contactMessage": "Hola, soy Clau. Vi la propuesta «Aventura en el Mar de Cortez». Quiero saber más sobre la panga de apoyo para buceo. Quiere bucear: ___ Certificación: ___"
       }
