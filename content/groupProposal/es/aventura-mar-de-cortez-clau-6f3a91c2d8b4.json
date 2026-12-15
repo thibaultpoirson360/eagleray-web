@@ -97,40 +97,40 @@
           "label": "Velero de 55 pies · 2 días / 1 noche · 4 personas",
           "highlight": false,
           "amounts": [
-            "$76,500 MXN",
-            "$19,125 por persona",
-            "$30,600 MXN",
-            "$45,900 MXN"
+            "$72,000 MXN",
+            "$18,000 por persona",
+            "$28,800 MXN",
+            "$43,200 MXN"
           ]
         },
         {
           "label": "Velero de 55 pies · 3 días / 2 noches · 4 personas",
           "highlight": false,
           "amounts": [
-            "$160,000 MXN",
-            "$40,000 por persona",
-            "$64,000 MXN",
-            "$96,000 MXN"
+            "$150,400 MXN",
+            "$37,600 por persona",
+            "$60,160 MXN",
+            "$90,240 MXN"
           ]
         },
         {
           "label": "Catamarán de 45 pies · 2 días / 1 noche · hasta 6 personas",
           "highlight": true,
           "amounts": [
-            "$148,000 MXN",
-            "$37,000 con 4 · $24,667 con 6",
-            "$59,200 MXN",
-            "$88,800 MXN"
+            "$139,200 MXN",
+            "$34,800 con 4 · $23,200 con 6",
+            "$55,680 MXN",
+            "$83,520 MXN"
           ]
         },
         {
           "label": "Catamarán de 45 pies · 3 días / 2 noches · hasta 6 personas",
           "highlight": true,
           "amounts": [
-            "$245,000 MXN",
-            "$61,250 con 4 · $40,833 con 6",
-            "$98,000 MXN",
-            "$147,000 MXN"
+            "$230,400 MXN",
+            "$57,600 con 4 · $38,400 con 6",
+            "$92,160 MXN",
+            "$138,240 MXN"
           ]
         }
       ],
@@ -189,18 +189,18 @@
         "prices": [
           {
             "label": "2 días / 1 noche · 4 personas",
-            "total": "$76,500 MXN",
-            "perPerson": "$19,125 por persona",
+            "total": "$72,000 MXN",
+            "perPerson": "$18,000 por persona",
             "message": "Hola, soy Clau. Vi la propuesta «Aventura en el Mar de Cortez». Quiero reservar el velero de 55 pies, 2 días / 1 noche, 4 personas. Fechas: ___"
           },
           {
             "label": "3 días / 2 noches · 4 personas",
-            "total": "$160,000 MXN",
-            "perPerson": "$40,000 por persona",
+            "total": "$150,400 MXN",
+            "perPerson": "$37,600 por persona",
             "message": "Hola, soy Clau. Vi la propuesta «Aventura en el Mar de Cortez». Quiero reservar el velero de 55 pies, 3 días / 2 noches, 4 personas. Fechas: ___"
           }
         ],
-        "priceNote": "Precio público: $90,000 MXN (1 noche) y $188,000 MXN (2 noches). Para ustedes: $76,500 y $160,000 MXN. No se ofrece para 6 personas.",
+        "priceNote": "Precio público: $90,000 MXN (1 noche) y $188,000 MXN (2 noches). Para ustedes, con 20 % de descuento: $72,000 y $150,400 MXN. No se ofrece para 6 personas.",
         "note": "Barco sujeto a disponibilidad; el modelo exacto se confirma después del anticipo."
       },
       {
@@ -253,18 +253,18 @@
         "prices": [
           {
             "label": "2 días / 1 noche · hasta 6 personas",
-            "total": "$148,000 MXN",
-            "perPerson": "$37,000 por persona con 4 · $24,667 con 6",
+            "total": "$139,200 MXN",
+            "perPerson": "$34,800 por persona con 4 · $23,200 con 6",
             "message": "Hola, soy Clau. Vi la propuesta «Aventura en el Mar de Cortez». Quiero reservar el catamarán de 45 pies, 2 días / 1 noche, ___ personas. Fechas: ___"
           },
           {
             "label": "3 días / 2 noches · hasta 6 personas",
-            "total": "$245,000 MXN",
-            "perPerson": "$61,250 por persona con 4 · $40,833 con 6",
+            "total": "$230,400 MXN",
+            "perPerson": "$57,600 por persona con 4 · $38,400 con 6",
             "message": "Hola, soy Clau. Vi la propuesta «Aventura en el Mar de Cortez». Quiero reservar el catamarán de 45 pies, 3 días / 2 noches, ___ personas. Fechas: ___"
           }
         ],
-        "priceNote": "Un solo precio por barco, para 4 o para 6 personas. Precio público: $174,000 MXN (1 noche) y $288,000 MXN (2 noches). Para ustedes: $148,000 y $245,000 MXN.",
+        "priceNote": "Un solo precio por barco, para 4 o para 6 personas. Precio público: $174,000 MXN (1 noche) y $288,000 MXN (2 noches). Para ustedes, con 20 % de descuento: $139,200 y $230,400 MXN.",
         "note": "Barco sujeto a disponibilidad; el modelo exacto se confirma después del anticipo."
       }
     ],
