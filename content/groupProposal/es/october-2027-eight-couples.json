@@ -11,6 +11,7 @@
     "expedition",
     "aboard",
     "crew",
+    "video",
     "closing",
     "footer"
   ],
@@ -516,5 +517,11 @@
     "mapLabel": "Mapa de La Paz y la isla Espíritu Santo",
     "credit": "Datos del mapa © colaboradores de OpenStreetMap.",
     "note": "El capitán define la ruta cada día según el viento. Sin una agenda inamovible."
+  },
+  "video": {
+    "url": "https://youtube.com/shorts/RvL8pqjhwQs?feature=share",
+    "poster": "/assets/proposals/october-2027-eight-couples/video-poster.jpg",
+    "posterAlt": "Buzos y delfines bajo el agua",
+    "playLabel": "Reproducir el video"
   }
 }

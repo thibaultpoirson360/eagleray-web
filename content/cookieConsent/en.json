@@ -21,7 +21,7 @@
   },
   "embeds": {
     "label": "Embedded content",
-    "description": "Shows trip proposals from Mogu and forms from Tally inside our pages. These services may set their own cookies."
+    "description": "Shows trip proposals from Mogu, forms from Tally and videos from YouTube inside our pages. These services may set their own cookies."
   },
   "embedPlaceholder": {
     "text": "This content is provided by {provider}, which may set cookies.",

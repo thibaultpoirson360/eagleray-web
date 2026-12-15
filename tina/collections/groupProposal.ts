@@ -868,6 +868,9 @@ const groupProposal: Collection = {
       fields: [
         { type: "string", name: "title", label: "Title" },
         { type: "string", name: "url", label: "YouTube link", description: "The full link of the video or the playlist. It loads from youtube-nocookie.com, with no autoplay." },
+        { type: "image", name: "poster", label: "Cover photo (optional)", description: "Shown instead of the YouTube player until the visitor clicks play, so no channel name or YouTube branding is visible at first." },
+        { type: "string", name: "posterAlt", label: "Cover photo description (alt text)" },
+        { type: "string", name: "playLabel", label: "Play button label (for screen readers)" },
         { type: "string", name: "caption", label: "Text under the video" },
       ],
     },

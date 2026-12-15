@@ -11,6 +11,7 @@
     "expedition",
     "aboard",
     "crew",
+    "video",
     "closing",
     "footer"
   ],
@@ -516,5 +517,11 @@
     "mapLabel": "Map of La Paz and the island of Espíritu Santo",
     "credit": "Map data © OpenStreetMap contributors.",
     "note": "Your captain sets the route each day according to the wind. No unbreakable agenda."
+  },
+  "video": {
+    "url": "https://youtube.com/shorts/RvL8pqjhwQs?feature=share",
+    "poster": "/assets/proposals/october-2027-eight-couples/video-poster.jpg",
+    "posterAlt": "Divers and dolphins underwater",
+    "playLabel": "Play the video"
   }
 }

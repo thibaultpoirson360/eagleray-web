@@ -19,6 +19,7 @@
  */
 import { tinaField } from "@tinacms/astro/tina-field";
 import Button from "./ui/Button.astro";
+import ConsentEmbed from "./ConsentEmbed.astro";
 import ProposalPhotos from "./ProposalPhotos.astro";
 import PhotoDownloadButton from "./PhotoDownloadButton.astro";
 import { downloadSlug } from "../lib/photo-download";
@@ -100,13 +101,14 @@ const stops = placed.stops as any[];
 const drawn = placed.drawn;
 
 // A YouTube link (video or playlist) becomes a youtube-nocookie embed; anything else is ignored.
+const isShort = String(video?.url ?? "").includes("/shorts/");
 const embed = (() => {
   const raw = String(video?.url ?? "").trim();
   if (!raw) return "";
   try {
     const u = new URL(raw);
     const list = u.searchParams.get("list");
-    const id = u.searchParams.get("v") || (u.hostname === "youtu.be" ? u.pathname.slice(1) : u.pathname.startsWith("/embed/") ? u.pathname.split("/")[2] : "");
+    const id = u.searchParams.get("v") || (u.hostname === "youtu.be" ? u.pathname.slice(1) : u.pathname.startsWith("/embed/") || u.pathname.startsWith("/shorts/") ? u.pathname.split("/")[2] : "");
     if (id && /^[\w-]{6,}$/.test(id)) return `https://www.youtube-nocookie.com/embed/${id}${list ? `?list=${encodeURIComponent(list)}` : ""}`;
     if (list && /^[\w-]{6,}$/.test(list)) return `https://www.youtube-nocookie.com/embed/videoseries?list=${encodeURIComponent(list)}`;
   } catch {}
@@ -1218,8 +1220,18 @@ const icons: Record<string, string> = {
       <section class="bg-ink text-white">
         <div class={box}>
           {video.title && <h2 class={`${h2} text-white`} data-tina-field={tinaField(video, "title")}>{video.title}</h2>}
-          <div class:list={[video.title ? "mt-12" : "", "aspect-video w-full overflow-hidden rounded-lg bg-white/10"]}>
-            <iframe src={embed} title={video.title ?? "Video"} class="size-full border-0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+          <div class:list={[video.title ? "mt-12" : "", isShort ? "mx-auto max-w-[22rem]" : "", "overflow-hidden rounded-lg bg-white/10 text-ink"]} data-video-facade>
+            {video.poster && (
+              <button type="button" data-video-play class={`group relative block w-full ${isShort ? "aspect-[9/16]" : "aspect-video"}`} aria-label={video.playLabel ?? "Play video"}>
+                <img src={video.poster} alt={video.posterAlt ?? ""} class="size-full object-cover" loading="lazy" data-tina-field={tinaField(video, "poster")} />
+                <span class="absolute inset-0 grid place-items-center bg-ink/10 transition group-hover:bg-ink/20">
+                  <span class="grid size-16 place-items-center rounded-full bg-white/90 text-ink shadow-lg"><svg viewBox="0 0 24 24" class="ml-1 size-7" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z" /></svg></span>
+                </span>
+              </button>
+            )}
+            <div data-video-embed hidden={video.poster ? true : undefined}>
+              <ConsentEmbed src={embed} provider="YouTube" title={video.title ?? "Video"} class={`w-full border-0 ${isShort ? "aspect-[9/16]" : "aspect-video"}`} allow="encrypted-media; picture-in-picture; fullscreen" allowFullscreen={true} />
+            </div>
           </div>
           {video.caption && <p class="mt-6 max-w-[56ch] text-[.85rem] leading-relaxed text-white/70" data-tina-field={tinaField(video, "caption")}>{video.caption}</p>}
         </div>
@@ -1453,3 +1465,12 @@ const icons: Record<string, string> = {
   </>
   )}
 </div>
+
+<script>
+  document.querySelectorAll<HTMLElement>("[data-video-facade]").forEach((box) => {
+    box.querySelector("[data-video-play]")?.addEventListener("click", (e) => {
+      (e.currentTarget as HTMLElement).setAttribute("hidden", "");
+      box.querySelector("[data-video-embed]")?.removeAttribute("hidden");
+    });
+  });
+</script>
