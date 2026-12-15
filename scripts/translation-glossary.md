@@ -73,3 +73,4 @@ Warm, direct, calm. No exclamation marks unless the English has one. Keep headin
 - Confirm "Líder de expedición" vs "Jefe de expedición" (the live Sergio page uses "jefe de expedición").
 - Confirm French "Chef d'expédition" vs "Leader d'expédition" (both appear today).
 - Should "Go Sailing" stay in English in Spanish and French?
+| Partners (agencies and hotels, as in "Partners in La Paz") | Partners (keep in English) | Partners (keep in English) | decided by Angela |
