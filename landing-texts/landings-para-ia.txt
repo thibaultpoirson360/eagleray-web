@@ -1,0 +1,387 @@
+CONTEXT FOR THE AI
+These are the texts of two landing pages of Eagle Ray Expeditions: private sailing expeditions in La Paz, Baja California Sur (Mexico). The texts are in English.
+How to read them:
+- Each page is split in numbered blocks, in the order they appear on the page.
+- Text in [square brackets] is a button, a link or a label, not body text. [Button] means a button.
+- "[Keep reading]" and "[... +]" mark text that stays closed until the visitor opens it.
+- Prices and dates are real and can change; do not invent new ones.
+
+BRAND RULES (please respect them)
+- Write "Eagle Ray Expeditions" in full; never use the short form "ERE".
+- No long dashes (em dashes).
+- Do not mention the booking platform used behind the buttons.
+- Do not imply any certification of the fleet.
+- Avoid the words: premium, transformation, reconnection, fulfillment, luxury.
+- Do not rewrite facts (prices, dates, specs, safety, cancellation). Keep names of people and boats as they are.
+
+NOTE: this is the content currently PUBLISHED on the website (taken from the main branch), as of the latest published commit.
+
+PAGE 1 OF 2
+=============================================================
+
+LANDING: THANKSGIVING WITH SERGIO TORRES (ENGLISH)
+==================================================
+
+Page title: Thanksgiving Sailing Expedition with Sergio Torres "Canei"
+
+--- 1. hero ---
+Limited dates · November 2026
+November in the Sea of Cortez, with Sergio Torres.
+Spearfishing, freediving and days at sea with your own people. Two sailing departures in November, 3 nights each.
+[Button] Book now
+
+--- 2. memberProfile ---
+WHO IS SERGIO
+
+Survivor México 2025 champion, Ironman and personal trainer.
+
+He has guided groups in several countries and is now an Expedition Leader at Eagle Ray.
+
+On this trip, he shapes the day: when to get in the water, where to fish, and when to do nothing at all.
+[Inside "Keep reading"] More about Sergio:
+
+• Survivor México 2025 champion
+• Ironman
+• Personal trainer in Cancún: functional training and calisthenics
+• Zondela Travel ambassador
+• Expert in guided group trips for 5 to 15 people
+• Guide for freediving, spearfishing, snorkeling, open-water swimming, kayaking, meditation, and stretching
+• PADI Open Water certification
+
+Find more info about his adventures on his Instagram: @sergio\_torres\_canei
+
+[Crew card: Sergio "Canei"]
+Quote: "I love teaching and having fun at sea with people who share my passions."
+Roles: Expedition Leader
+About: "I'm Sergio, but you can call me Canei. You might know me from Survivor México, which I won in 2025. A few years earlier, I decided to take care of myself: training, eating well, learning how my body works. Today that's what I teach, as a personal trainer in Cancún and to the more than 100 people I've coached.
+
+I've led groups of 8 to 19 through Iceland, the Acatenango and Fuego volcanoes in Guatemala, Hawaii's Big Island, the Dolomites and the Camino de Santiago. On board, we start the day moving on deck. Before you go in the water, I teach you to breathe, and each day you hold your breath a little longer."
+[Keep reading] History: "On the Camino de Santiago, on the longest stage, part of my group woke up with blisters and no energy left. Before we set off, I ran an exercise on intention and reflection, and we walked that stage with a different attitude.
+
+I read a group in three steps: the welcome message, a longer call before the trip, and body language on day one."
+Why: "What draws me to the sea: its mystery, its animals, its colours and its size.
+
+Leaving something good in other people is what makes me feel whole. At sea, I take care of the group. The Eagle Ray crew takes care of the boat."
+Skills: Snorkeling, Freediving, Spearfishing, Fishing, Open water swimming, Kayaking, Wakeboard, Wakesurf, Survival, Functional training, Calisthenics, Meditation, Biking, Running
+Languages: Spanish, English, French
+Certificates: PADI Open Water
+
+--- 3. departures ---
+Two sailing departures in November
+Prices per full boat, for the November 2026 dates. If you divide the cost per person, you can see the price per person with the boat full (that is, at its maximum capacity).
+
+[Open Cabins]
+Sunday, November 22 → Wednesday, November 25 · 3 nights
+Lagoon 450F catamaran · 3 guest cabins · up to 6 guests
+Book a cabin with a partner or a friend, take one to yourself, or take the whole boat with your people.
+From 4,000 USD, solo cabin
+  Solo cabin: 4,000 USD
+  Cabin for two: 5,900 USD
+  Whole boat: POR
+Back on land Wednesday afternoon, in time for Thanksgiving at home.
+
+It’s confirmed once two cabins are booked, by October 31. If not, you get 100% of what you paid back, or a new date.
+[Buttons] Book now | Contact us for more info
+
+[Thanksgiving at Anchor]
+Thursday, November 26 → Sunday, November 29 · 3 nights
+Beneteau Sense 55 sailboat · 2 guest suites · up to 4 guests
+The whole boat for your family/friends: a suite for the parents, a second one for the kids.
+14,500 USD, whole boat
+  Whole boat (up to 4 guests): 14,500 USD (3,625 USD per person)
+Private boat only, for one group: your family or your friends.
+
+Special: Thanksgiving dinner menu at anchor on Thursday night.
+
+Book by November 4th. Your trip is confirmed once we lock the boat.
+[Buttons] Book now | Contact us for more info
+
+[Info on booking +]
+• 20% deposit to book.
+• The balance is due 30 days before departure: October 23 for Open Cabins, October 27 for Thanksgiving at Anchor. If you book after that date, you pay the full amount when you book.
+• If you cancel, the deposit is not refunded.
+• If we cancel, because the departure doesn’t fill or for safety, you get 100% back.
+
+Want the whole week on a private boat? Write to us.
+
+--- 4. includes ---
+What is included
+
+Included:
+Crew
+
+• Sergio Torres, Eagle Ray Expedition Leader
+• Eagle Ray captain
+• Eagle Ray chef
+
+Program
+
+• Sergio’s daily program, adapted to the group’s physical condition and mood
+• Spearfishing with Sergio in authorized areas
+
+Equipment
+
+• Snorkeling equipment
+• Fishing kit
+• 2 paddleboards
+• 1 kayak
+• 1 dinghy
+• Beach equipment (chairs, canopy, etc.)
+
+Meals and drinks
+
+• All meals on board
+• Non-alcoholic drinks
+
+Transfer
+
+• La Paz Airport ↔ marina, on arrival and departure
+
+Extras
+
+• Diesel
+• Sailing permits and entrance to national parks
+• Starlink wifi on board
+
+Not included:
+• Flights to La Paz
+• Alcoholic drinks, chosen from a menu before the trip
+• Scuba diving, depending on number of dives and certifications
+• Other guided activities, quoted separately
+• Crew tips (10 to 15% recommended)
+• Travel insurance
+
+--- 5. timeline ---
+The route
+Both departures follow the same route: three nights between La Paz and the south of Espíritu Santo.
+- La Paz → Caleta Lobos or Pichilingue: 
+- Caleta Lobos or Pichilingue → south of Espíritu Santo: 
+- South of Espíritu Santo → Bahía de La Paz: 
+- Bahía de La Paz → La Paz: 
+Indicative route. It depends on the sea, the wind, the permits and the captain’s call. In November, northerly winds can come in, and if they do we change the order of the coves or stay at the same anchorage.
+
+Open Cabins: back at the marina on Wednesday afternoon.
+
+Thanksgiving at Anchor: back at the marina around midday on Sunday, so you can fly home the same day. We recommend flights from 16:00.
+
+--- 6. timeline ---
+What is a day on board with Sergio like?
+Each day has a structure, not a schedule. Sergio and the crew adjust it according to the wind, the group’s energy, and what each person wants to do. No one has to do everything.
+- Sunrise Body: Mobility and functional training on deck, before coffee.
+- Morning Breath and fishing: The captain chooses the cove for the wind. Sergio works on breathing with the group on deck, then gets in the water with you: freediving first, then spearfishing, each at their own level. Anyone can stay with snorkeling or fish from the boat.
+- Midday Table: Lunch cooked on board with local produce.
+- Afternoon Free: Kayak, paddleboard, swim to shore. Or nothing at all.
+- Sunset Pause: Stretching and breathing at the bow while the light goes down over the desert.
+- Night Anchorage: Dinner on board. If there was a catch that day, it’s on the table.
+On Thanksgiving at Anchor, Thursday night is Thanksgiving dinner on board, Baja style.
+
+--- 7. actions ---
+[Buttons] Book now | Contact us for more info
+
+--- 8. feature ---
+Spearfishing with Sergio
+From the water to the table, the same day.
+Snorkeling is looking at the sea. Spearfishing while freediving is entering it.
+[More about spearfishing +]
+Spearfishing is done without a tank: one breath of air, a pair of fins, and a speargun.
+
+That is why with Sergio it starts on deck, not in the water. First you learn how to breathe and relax the body. Then, how to go down a few meters and stay still. Only then, the speargun.
+
+Level
+
+• No previous experience is needed.
+• Sergio adapts the progression to each person.
+• Anyone who prefers can stick to snorkeling or fish from the boat.
+
+Safety
+
+• Always in pairs, never alone in the water.
+• Sergio in the water with the group and the boat nearby.
+• With the captain, certified in AIDA II freediving, there are two people on board who know how to move underwater.
+
+Where
+
+• In the coves the captain chooses each day, according to the wind and water visibility.
+• Only in areas where it is allowed.
+
+What is caught
+
+• Only permitted species and only what will be eaten that night.
+
+Afterwards
+
+• The chef cleans it and cooks it on board.
+• If there is no luck that day, dinner is still served.
+
+--- 9. feature ---
+Scuba diving   [Price on request · approx. 360 USD per person per day]
+For those who want to go deeper than freediving. Around La Paz there are dive sites for different levels.
+[More about scuba diving +]
+• Salvatierra: a 75-meter ferry that sank in 1976 after hitting a nearby reef. Today it’s an artificial reef, with groupers, schools of fish and black coral on parts of the hull. About 18 meters deep, Open Water level.
+• El Bajo: three underwater seamounts where you may see pelagic sharks, such as hammerheads and silky sharks. Because of the depth and conditions, Advanced Open Water certification is required.
+
+Organized by number of dives and the group’s certifications. Price on request.
+[Button inside] More information
+
+--- 10. imageGallery ---
+(Photo gallery) Sergio Torres underwater | Sergio Torres Scubadiving La Paz  | Sergio Torres scusadiving in La paz
+
+--- 11. crewShowcase ---
+Sergio doesn’t sail alone, meet your Eagle Ray crew
+At Eagle Ray, each expedition is led by people who live the sea. Traveling with Sergio are a captain, who handles the boat, reads the sea, and chooses each anchorage according to the wind, and a chef who cooks with local products.
+[Link] Passionate Sea People
+Crew cards: benji, lou, roberto, javier, antoine, ana
+The team is assigned according to the boat and the dates; we confirm the Eagle Ray team when you make the final pre-booking. So you can start getting familiar, these are some of the captains and chefs we sail with.
+
+--- 12. actions ---
+[Buttons] Book now | Contact us for more info
+
+--- 13. faq ---
+Frequently asked questions
+
+Q: I’m traveling solo. Can I join Open Cabins?
+A: Yes. You get a cabin to yourself for 4,000 USD. You never share a cabin with someone you don’t know.
+
+Q: Who will I be sailing with on Open Cabins?
+A: A small group of up to 6 guests, plus Sergio, the captain and the chef.
+
+Q: What if Open Cabins doesn’t fill up?
+A: It’s confirmed once two cabins are booked, by October 31. If not, you get 100% of what you paid back, or a new date.
+
+Q: Can we come as friends on Thanksgiving at Anchor?
+A: Yes. The boat is private for one group, family or friends, up to 4 guests. You decide who takes the master suite.
+
+Q: Can we bring kids?
+A: Yes. Sergio adapts every activity to each age. Spearfishing starts at 12, always one to one with Sergio.
+
+Q: Do I need experience?
+A: No. Sergio adapts each session to your level, and no one has to do everything.
+
+Q: What happens if the weather turns?
+A: The captain decides the route each day with the wind and the sea. If a cove isn’t right, we go to another one or stay in a sheltered anchorage. The priority is the group’s safety and getting back to La Paz on time.
+
+Q: How much should I tip?
+A: We recommend 10 to 15% of the trip price. Open Cabins: about 300 to 450 USD per person for a cabin for two, or 400 to 600 USD for a solo cabin. Thanksgiving at Anchor: 1,450 to 2,175 USD in total.
+
+Q: How much do I pay to book, and what if I need to cancel?
+A: A 20% deposit books your place, and the balance is due 30 days before departure. If you book later than that, you pay in full. If you cancel, the deposit is not refunded. If we cancel, you get 100% back.
+
+Q: Do I need a fishing license?
+A: The Sea of Cortez requires one for every adult on board. It’s included.
+
+--- 14. faq ---
+Good to know before you come
+
+Q: Local currency
+A: Mexican peso (MXN). Bills from $20 to $1,000 MXN; the $500 and $1,000 bills can sometimes be difficult to change in small shops. Hotels and most tourism businesses in La Paz accept cards, but in smaller places you will need cash. There are ATMs all over the city.
+
+You won’t need it on board: meals and non-alcoholic drinks are included.
+
+Q: How to get there
+A: La Paz Airport (LAP) is 20 minutes from the marina, with domestic flights and some routes to the United States.
+
+The transfer from the airport to the marina is included.
+
+Los Cabos Airport is 2 hours away by road and is sometimes more convenient, depending on where you are flying from; if that is your case, write to us and we’ll look into it.
+
+Q: Food
+A: La Paz cuisine revolves around the sea: chocolate clams cooked over hot stones, ceviche with a touch of mayonnaise, marlin or octopus quesadillas, and machaca, dried beef or pork, the classic that does not come from the sea. Fish tacos are an icon of the peninsula (they were born farther north, in Ensenada), but here they are just as much at home.
+
+On board, the chef cooks with what these same waters provide, unless you ask for something else.
+
+Q: What to bring
+A: Tip: bring less than you think.
+
+On board you only need a dry swimsuit to change into; the crew takes care of the rest.
+
+For everything else, light clothing made from natural fabrics for the dry heat, something for the cooler evenings, and a hat, because the desert sun hits directly.
+
+Q: Weather
+A: Desert climate, dry almost all year round.
+
+November: northerly winds may come in, bringing short choppy seas. That is why the captain decides the route each day.
+
+Winter (December to February): mild, from 18 to 24 °C, the most pleasant season.
+
+Spring (April and May): the heat starts rising.
+
+Summer (June to August): hot and humid, from 28 to 31 °C.
+
+Hurricane season: from May 15 to November 30, with the risk concentrated in August and September.
+
+Q: Connection
+A: At sea, signal is limited, so expect to be disconnected for a good part of the day.
+
+In La Paz, wifi works well. Starlink on board.
+
+--- 15. cta ---
+Let’s talk about your expedition
+Find us directly on WhatsApp or by email: +52 55 6809 0942 · hello@eaglerayexpeditions.com
+[Button] Contact us for more info
+
+--- 16. cta ---
+See the full proposal
+Prefer everything in one place? Open the full proposal, with booking and a downloadable PDF.
+[Button] Open the full proposal
+
+--- 17. embedded proposal ---
+(Embedded full proposal)
+
+
+
+PAGE 2 OF 2
+=============================================================
+
+LANDING: DIVE THE SEA OF CORTEZ WITH MONIK SAAB (ENGLISH)
+=========================================================
+
+Page title: Dive the Sea of Cortez with Monik Saab
+
+--- 1. hero ---
+Limited dates · November 2026
+Dive the Sea of Cortez with Monik Saab
+For certified divers. Dive, sail and sleep at anchor off Espíritu Santo, with a small group of up to 8 guests on board. 3 or 5 days: November 20 to 22, or November 25 to 29.
+
+--- 2. memberProfile ---
+WHO IS MONIK
+
+She grew up on a beach in Brazil and spent sixteen years in large corporations and teaching English before she made the sea her work.
+
+Ask her what keeps her there and she sums it up in one line:
+"In the ocean, everybody helps everybody. I wish it were like that on land."
+
+Monik will take small groups of divers out on the Sea of Cortez with Eagle Ray. On board, she watches before she speaks: who is relaxed, who checks their gear twice, who wants to go deeper.
+Then she plans the dives around them. Which site, how deep, when to get in, and when the best thing is to stay on deck and watch the light go.
+
+Today she is a PADI dive instructor and a licensed expedition guide in Mexico.
+Six years diving Baja California Sur, one of them living in La Paz. A license to guide in the Revillagigedo Islands.
+Seasons on yachts with helicopter decks. Dive briefings in English, Spanish, Portuguese or German.
+
+Follow her dives at @nikdive
+
+[Crew card: Monik]
+Quote: "In the ocean, everybody helps everybody."
+Roles: Expedition Leader
+About: "I grew up by the beach in Brazil. After 16 years in large corporations and teaching English, I made the sea my work. Today I'm a PADI dive instructor and licensed expedition guide, based in Cabo San Lucas, with six years in Baja California Sur.
+
+From the start, I watch a group's energy, comfort and personalities, and I adjust the way I lead to match. I guide in English, Spanish, Portuguese and German."
+[Keep reading] History: "I hold licenses to guide in Mexico, including in the Revillagigedo Islands, and I've worked on yachts with helicopter decks.
+
+I've guided groups of every size, from all over the world. On a sailing boat, I prefer small ones."
+Why: "What keeps me at sea is the life underwater, and the harmony and connection you feel down there. Ocean people are like a family: everybody helps everybody. I wish it were like that on land.
+
+Leaving my corporate life wasn't about money. It was about having fun and making people as happy as the sea makes me."
+Skills: Scuba, Snorkeling, Kayaking, Stand-up paddle, Trekking, Biking, Land tours
+Languages: English, Spanish, Portuguese, German
+Certificates: PADI Instructor, STCW, Seaman's Book Type A, Helideck Operations, NOM-09 Tour Guide, SECTUR Tourist Guide, Revillagigedo Guide License, MBA in Marketing
+
+--- 3. imageGallery ---
+(Photo gallery) Monike Saab Eagle Ray Expedition Leader before a dive  | Monike Saab diving in La Paz | Monike getting clients ready before a dive in La Paz Eagle Ray Expeditions
+
+--- 4. cta ---
+See the full expedition
+
+[Button] See the full expedition
+
+--- 5. embedded proposal ---
+(Embedded full proposal)
