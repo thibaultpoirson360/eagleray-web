@@ -1,0 +1,533 @@
+{
+  "airy": true,
+  "night": true,
+  "lightSections": [
+    "pricing"
+  ],
+  "topBar": {
+    "label": "Responder con las fechas",
+    "message": "Hola, soy Clau. Vi la propuesta «Aventura en el Mar de Cortez». Quiero viajar en febrero o marzo de 2027. Fechas: ___ Personas: ___ Quién quiere bucear: ___"
+  },
+  "breaks": {
+    "items": [
+      {
+        "image": "/assets/proposals/hotel-partners/catamaran-09.webp",
+        "alt": "Proa del catamarán con el mar abierto y agua turquesa",
+        "caption": "Mar abierto, a bordo."
+      },
+      {
+        "image": "/assets/proposals/clau/agua-turquesa.webp",
+        "alt": "Agua turquesa transparente entre cerros rojos en Espíritu Santo",
+        "caption": "Espíritu Santo, a bordo y sin prisa."
+      }
+    ]
+  },
+  "order": [
+    "brief",
+    "video",
+    "boats",
+    "itinerary",
+    "route",
+    "whales",
+    "food",
+    "crew",
+    "dive",
+    "aboard",
+    "break2",
+    "pricing",
+    "closing"
+  ],
+  "video": {
+    "title": "Así es Eagle Ray Expeditions",
+    "url": "https://www.youtube.com/watch?v=Zk1YfnQ9WE4",
+    "videoTitle": "Así es Eagle Ray Expeditions"
+  },
+  "title": "Aventura en el Mar de Cortez, para Clau +3 con Eagle Ray Expeditions",
+  "hero": {
+    "image": "/assets/proposals/clau/portada-bay-dreamer.webp",
+    "imageAlt": "Un catamarán fondeado en agua turquesa frente a un acantilado rojo de Espíritu Santo",
+    "note": "Preparado para Clau y su grupo",
+    "title": "Aventura en el Mar de Cortez, para Clau +3 con Eagle Ray Expeditions",
+    "subtitle": "Febrero–marzo 2027 · 2 o 3 días a bordo, desde La Paz",
+    "button": {
+      "label": "Ver los dos barcos",
+      "href": "#boat"
+    }
+  },
+  "notice": {
+    "availability": "Barco sujeto a disponibilidad. Elegimos por categoría y confirmamos el modelo exacto después del anticipo.",
+    "expires": "Propuesta válida 14 días, hasta el 28 de diciembre de 2026."
+  },
+  "brief": {
+    "title": "Lo que entendimos",
+    "sideFacts": true,
+    "text": "Dos parejas, un ritmo tranquilo y nada extremo: relajarse, comer bien, nadar y hacer snorkel con lobos marinos.\n\nEl chef y todas las comidas van incluidos. Si es su primera vez en velero, el Expedition Leader les explica todo a bordo, sin prisa.\n\nEl buceo queda como opción, cotizada aparte, para quien del grupo quiera hacerlo.",
+    "facts": [
+      {
+        "icon": "people",
+        "text": "2 parejas · hasta 6 personas"
+      },
+      {
+        "icon": "calendar",
+        "text": "Febrero–marzo 2027 · sábado a domingo, o viernes a domingo"
+      },
+      {
+        "icon": "pin",
+        "text": "Salida desde la marina de La Paz"
+      },
+      {
+        "icon": "meals",
+        "text": "Chef y todas las comidas a bordo"
+      }
+    ]
+  },
+  "boats": {
+    "title": "Dos barcos, un mismo viaje",
+    "choose": "Elijan barco y duración",
+    "pricingTitle": "Precio, anticipo y saldo",
+    "pricingText": "Un precio por barco y por duración, en pesos mexicanos y sin IVA, solo por transferencia. Cada barco es privado: solo su grupo a bordo.",
+    "priceButtonLabel": "Reservar esta opción por WhatsApp",
+    "groupTable": {
+      "title": "Anticipo y saldo",
+      "text": "Precio final por barco para su grupo, en pesos mexicanos y sin IVA. Se paga solo por transferencia: 40 % al reservar y 60 % a 30 días de la salida. Si prefieren pagar con tarjeta, el precio cambia: pregúntennos.",
+      "firstColumn": "Barco, noches y personas",
+      "columns": [
+        "Precio público",
+        "−20 % Amigos y Familia",
+        "Para ustedes",
+        "Por persona",
+        "Anticipo 40 %",
+        "Saldo 60 %"
+      ],
+      "rows": [
+        {
+          "label": "Velero de 55 pies · 2 días / 1 noche · 4 personas",
+          "highlight": false,
+          "amounts": [
+            "$81,000 MXN",
+            "−$16,200 MXN",
+            "$64,800 MXN",
+            "$16,200 por persona",
+            "$25,920 MXN",
+            "$38,880 MXN"
+          ]
+        },
+        {
+          "label": "Velero de 55 pies · 2 noches en las islas · 4 personas",
+          "highlight": false,
+          "amounts": [
+            "$146,000 MXN",
+            "−$29,200 MXN",
+            "$116,800 MXN",
+            "$29,200 por persona",
+            "$46,720 MXN",
+            "$70,080 MXN"
+          ]
+        },
+        {
+          "label": "Catamarán de 45 pies · 2 días / 1 noche · hasta 6 personas",
+          "highlight": true,
+          "amounts": [
+            "$168,000 MXN",
+            "−$33,600 MXN",
+            "$134,400 MXN",
+            "$33,600 con 4 · $22,400 con 6",
+            "$53,760 MXN",
+            "$80,640 MXN"
+          ]
+        },
+        {
+          "label": "Catamarán de 45 pies · 2 noches en las islas · hasta 6 personas",
+          "highlight": true,
+          "amounts": [
+            "$248,000 MXN",
+            "−$49,600 MXN",
+            "$198,400 MXN",
+            "$49,600 con 4 · $33,067 con 6",
+            "$79,360 MXN",
+            "$119,040 MXN"
+          ]
+        }
+      ],
+      "notes": [
+        "Catamarán: un solo precio por barco, para 4 o para 6 personas. No hay suplemento por persona; los dos «por persona» son una referencia."
+      ]
+    },
+    "options": [
+      {
+        "tag": "Recomendado para 4 personas",
+        "name": "Velero de 55 pies",
+        "intro": "Un monocasco de 55 pies con salón interior, cockpit cubierto con capota, parrilla y mesa en cubierta. Dos cabinas dobles para huéspedes: una por pareja. Capitán y chef a bordo.\n\nAl navegar, el casco se inclina con el viento, así que se siente que se navega a vela. Es la opción más accesible para 4 personas.",
+        "gallery": [
+          {
+            "image": "/assets/proposals/clau/velero-principal-dron.webp",
+            "alt": "Velero fondeado en agua turquesa frente a una costa de roca clara, visto desde el aire",
+            "caption": ""
+          },
+          {
+            "image": "/assets/proposals/clau/velero-cockpit-012.webp",
+            "alt": "Cockpit del velero con sofás, mesa de madera y capota",
+            "caption": ""
+          },
+          {
+            "image": "/assets/proposals/hotel-partners/velero-55-02.webp",
+            "alt": "Salón del velero de 55 pies con la mesa puesta",
+            "caption": ""
+          },
+          {
+            "image": "/assets/proposals/hotel-partners/velero-55-03.webp",
+            "alt": "Bañera del velero de 55 pies bajo la capota",
+            "caption": ""
+          },
+          {
+            "image": "/assets/proposals/hotel-partners/velero-55-04.webp",
+            "alt": "Plato de fruta fresca servido a bordo",
+            "caption": ""
+          },
+          {
+            "image": "/assets/proposals/hotel-partners/velero-55-05.webp",
+            "alt": "Copa de vino y parrilla a bordo, de noche",
+            "caption": ""
+          },
+          {
+            "image": "/assets/proposals/hotel-partners/velero-55-06.webp",
+            "alt": "Cabina doble del velero de 55 pies",
+            "caption": ""
+          },
+          {
+            "image": "/assets/proposals/hotel-partners/velero-55-07.webp",
+            "alt": "Cabina con luz de día y salón al fondo",
+            "caption": ""
+          }
+        ],
+        "specs": "Velero de 55 pies · 2 cabinas dobles para huéspedes · hasta 4 personas a bordo de noche",
+        "prices": [
+          {
+            "label": "2 días / 1 noche · 4 personas",
+            "total": "$64,800 MXN",
+            "perPerson": "$16,200 por persona",
+            "message": "Hola, soy Clau. Vi la propuesta «Aventura en el Mar de Cortez». Quiero reservar el velero de 55 pies, 2 días / 1 noche, 4 personas. Fechas: ___"
+          },
+          {
+            "label": "2 noches en las islas · 4 personas",
+            "total": "$116,800 MXN",
+            "perPerson": "$29,200 por persona",
+            "message": "Hola, soy Clau. Vi la propuesta «Aventura en el Mar de Cortez». Quiero reservar el velero de 55 pies, 2 noches en las islas, 4 personas. Fechas: ___"
+          }
+        ],
+        "priceNote": "1 noche: precio público $81,000 MXN → −20 % Amigos y Familia (−$16,200) → para ustedes $64,800 MXN. 2 noches en las islas: precio público $146,000 MXN → −20 % Amigos y Familia (−$29,200) → para ustedes $116,800 MXN. No se ofrece para 6 personas. El alcohol se cotiza aparte.",
+        "note": "Barco sujeto a disponibilidad; el modelo exacto se confirma después del anticipo."
+      },
+      {
+        "tag": "La mejor opción si son 6",
+        "name": "Catamarán de 45 pies",
+        "intro": "Un catamarán de 45 pies con cuatro cabinas dobles, salón exterior con mesa de teca y una red central sobre el agua. Capitán y chef a bordo.\n\nDos cascos lo mantienen casi plano al navegar, así que hay más estabilidad y más espacio para moverse y tomar el sol. Con 6 personas es la opción de mejor precio por persona.",
+        "gallery": [
+          {
+            "image": "/assets/proposals/clau/catamaran-principal-c2.webp",
+            "alt": "Catamarán fondeado frente a un acantilado rojo, sobre agua turquesa",
+            "caption": ""
+          },
+          {
+            "image": "/assets/proposals/hotel-partners/catamaran-01.webp",
+            "alt": "Catamarán visto desde arriba sobre agua turquesa",
+            "caption": ""
+          },
+          {
+            "image": "/assets/proposals/hotel-partners/catamaran-02.webp",
+            "alt": "Cockpit del catamarán con mesa de teca y vista al mar",
+            "caption": ""
+          },
+          {
+            "image": "/assets/proposals/hotel-partners/catamaran-03.webp",
+            "alt": "Salón exterior con sofá y cojines, frente a la bahía",
+            "caption": ""
+          },
+          {
+            "image": "/assets/proposals/hotel-partners/catamaran-04.webp",
+            "alt": "Timón y mesa de teca bajo el techo del catamarán",
+            "caption": ""
+          },
+          {
+            "image": "/assets/proposals/hotel-partners/catamaran-05.webp",
+            "alt": "Cubierta del catamarán vista desde popa, con salón y cocina al fondo",
+            "caption": ""
+          },
+          {
+            "image": "/assets/proposals/hotel-partners/catamaran-07.webp",
+            "alt": "Cabina doble con luz natural y ventana al mar",
+            "caption": ""
+          },
+          {
+            "image": "/assets/proposals/hotel-partners/catamaran-09.webp",
+            "alt": "Proa del catamarán con el mar abierto",
+            "caption": ""
+          }
+        ],
+        "specs": "Catamarán de 45 pies · 4 cabinas dobles · hasta 6 personas en esta propuesta",
+        "prices": [
+          {
+            "label": "2 días / 1 noche · hasta 6 personas",
+            "total": "$134,400 MXN",
+            "perPerson": "$33,600 por persona con 4 · $22,400 con 6",
+            "message": "Hola, soy Clau. Vi la propuesta «Aventura en el Mar de Cortez». Quiero reservar el catamarán de 45 pies, 2 días / 1 noche, ___ personas. Fechas: ___"
+          },
+          {
+            "label": "2 noches en las islas · hasta 6 personas",
+            "total": "$198,400 MXN",
+            "perPerson": "$49,600 por persona con 4 · $33,067 con 6",
+            "message": "Hola, soy Clau. Vi la propuesta «Aventura en el Mar de Cortez». Quiero reservar el catamarán de 45 pies, 2 noches en las islas, ___ personas. Fechas: ___"
+          }
+        ],
+        "priceNote": "Un solo precio por barco, para 4 o para 6 personas. 1 noche: precio público $168,000 MXN → −20 % Amigos y Familia (−$33,600) → para ustedes $134,400 MXN. 2 noches en las islas: precio público $248,000 MXN → −20 % Amigos y Familia (−$49,600) → para ustedes $198,400 MXN. El alcohol se cotiza aparte.",
+        "note": "Barco sujeto a disponibilidad; el modelo exacto se confirma después del anticipo."
+      }
+    ],
+    "payment": {
+      "title": "Condiciones de pago y reserva",
+      "text": "- Pago solo por transferencia: 40 % al reservar y 60 % a 30 días de la salida.\n- Precios en MXN, sin IVA.\n- Barco sujeto a disponibilidad: el modelo se confirma tras el anticipo. Si no está disponible, ofrecemos una alternativa equivalente en 48 horas o devolvemos el anticipo.\n- El itinerario se adapta al viento y al clima. En febrero sopla el norte.\n- Propuesta válida 14 días."
+    }
+  },
+  "itinerary": {
+    "eyebrow": "Itinerarios",
+    "title": "Primero lo que viven, luego la logística",
+    "intro": "Dos formatos, siempre sujetos al viento y al clima. En febrero sopla el norte y el capitán ajusta la ruta cada día.",
+    "tabs": [
+      {
+        "label": "2 días · 1 noche (sábado a domingo)",
+        "intro": "Una noche al ancla y Los Islotes por la mañana.",
+        "days": [
+          {
+            "label": "Día 1",
+            "title": "Espíritu Santo, comida a bordo y atardecer",
+            "moments": [
+              {
+                "time": "Mañana",
+                "text": "Salida a las 9:00 de la marina de La Paz. Rumbo a Balandra o a la costa oeste de Espíritu Santo."
+              },
+              {
+                "time": "Mediodía",
+                "text": "Comida a bordo al ancla, con kayak y paddle para quien quiera."
+              },
+              {
+                "time": "Tarde y noche",
+                "text": "Fondeo para la noche en Ensenada Grande o Caleta Partida. Atardecer a bordo y cena del chef."
+              }
+            ]
+          },
+          {
+            "label": "Día 2",
+            "title": "Lobos marinos en Los Islotes",
+            "moments": [
+              {
+                "time": "Mañana",
+                "text": "Snorkel con los lobos marinos de Los Islotes, el momento que a todos les gusta."
+              },
+              {
+                "time": "Tarde",
+                "text": "Regreso hacia La Paz, con llegada a las 15:00."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "3 días · 2 noches (viernes a domingo)",
+        "intro": "Con 3 días, además de lo anterior: un segundo fondeo más remoto, una caminata a un mirador, Los Islotes a una hora más tranquila y más tiempo de kayak y paddle.",
+        "days": [
+          {
+            "label": "Día 1",
+            "title": "Salida y primera noche al ancla",
+            "moments": [
+              {
+                "time": "Mañana",
+                "text": "Salida a las 9:00 de La Paz. Balandra o costa oeste de Espíritu Santo. Comida a bordo."
+              },
+              {
+                "time": "Tarde y noche",
+                "text": "Fondeo en Ensenada Grande o Caleta Partida. Atardecer a bordo."
+              }
+            ]
+          },
+          {
+            "label": "Día 2",
+            "title": "Un fondeo más remoto, al norte de Isla Partida",
+            "moments": [
+              {
+                "time": "Mañana",
+                "text": "Caminata a un mirador y más tiempo de kayak y paddle."
+              },
+              {
+                "time": "Tarde y noche",
+                "text": "Segundo fondeo, más remoto, al norte de Isla Partida. Margen para una inmersión opcional, por ejemplo el pecio Salvatierra o El Bajo."
+              }
+            ]
+          },
+          {
+            "label": "Día 3",
+            "title": "Los Islotes, sin otros barcos",
+            "moments": [
+              {
+                "time": "Mañana",
+                "text": "Snorkel con los lobos marinos de Los Islotes a una hora tranquila, con menos barcos."
+              },
+              {
+                "time": "Tarde",
+                "text": "Regreso a La Paz, con llegada a las 15:00."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "route": {
+    "eyebrow": "La ruta",
+    "title": "Dónde dormiremos y qué veremos",
+    "dates": "Febrero–marzo 2027",
+    "stops": [
+      {
+        "name": "La Paz",
+        "sub": "Salida desde la marina",
+        "lat": 24.158,
+        "lon": -110.3245
+      },
+      {
+        "name": "Balandra",
+        "sub": "Mañana del día 1",
+        "lat": 24.322,
+        "lon": -110.324
+      },
+      {
+        "name": "Ensenada Grande",
+        "sub": "Noche al ancla",
+        "lat": 24.51,
+        "lon": -110.39
+      },
+      {
+        "name": "Los Islotes",
+        "sub": "Snorkel con lobos marinos",
+        "lat": 24.5917,
+        "lon": -110.3917
+      }
+    ],
+    "note": "Ruta propuesta; el capitán la ajusta según el viento.",
+    "mapLabel": "Ruta propuesta: de La Paz a Balandra, Ensenada Grande y Los Islotes",
+    "credit": "Datos del mapa © colaboradores de OpenStreetMap."
+  },
+  "whales": {
+    "title": "Fauna, con honestidad",
+    "text": "Lobos marinos en Los Islotes: prácticamente seguros, ahí viven todo el año.\n\nBallenas jorobadas en febrero y marzo: son posibles en las travesías, pero nunca están garantizadas.",
+    "photos": [
+      {
+        "image": "/assets/proposals/clau/lobos-marinos.webp",
+        "alt": "Lobos marinos descansando juntos",
+        "caption": "Lobos marinos"
+      },
+      {
+        "image": "/assets/proposals/clau/ballena-cola.webp",
+        "alt": "Cola de una ballena sobre el agua del Mar de Cortés",
+        "caption": "Una ballena en el Mar de Cortés"
+      }
+    ]
+  },
+  "food": {
+    "title": "Mesa a bordo",
+    "text": "El chef cocina a bordo y todas las comidas van incluidas, junto con bebidas sin alcohol, agua y hielo. Si quieren vinos o bebidas con alcohol, se cotizan aparte según lo que elijan.",
+    "photos": [
+      {
+        "image": "/assets/proposals/hotel-partners/dia-comida-ceviche.webp",
+        "alt": "Ceviche servido en un plato blanco",
+        "caption": ""
+      },
+      {
+        "image": "/assets/proposals/hotel-partners/velero-55-04.webp",
+        "alt": "Plato de fruta fresca servido a bordo",
+        "caption": ""
+      }
+    ]
+  },
+  "crew": {
+    "title": "Su Expedition Leader, a elegir entre dos",
+    "sideBySide": false,
+    "text": "Alexis, «el Pirata». Si el foco es relajarse y la buena mesa. Es el Expedition Leader central de Eagle Ray y se adapta a cualquier grupo, idioma o actividad: invisible cuando ustedes quieren estar entre ustedes, listo cuando quieren ambiente, actividades o una clase sobre las ballenas del Mar de Cortez. Trabajó 5 años en hoteles como Mandarin Oriental, Ritz-Carlton, W Barcelona y Grand Hyatt Santiago, ha recorrido 60 países, habla francés, inglés y español, es instructor PADI con más de 1,200 inmersiones.\n\nMonik. Si el foco es bucear. Es instructora de buceo PADI y vive en Baja California Sur desde hace seis años, uno de ellos en La Paz. Habla español, inglés, alemán y portugués, y tiene licencia de guía de turistas SECTUR.",
+    "members": [
+      "alexis",
+      "monique"
+    ],
+    "note": "Eligen a su Expedition Leader al reservar, según disponibilidad."
+  },
+  "dive": {
+    "title": "Buceo, opcional",
+    "sideBySide": true,
+    "text": "Si alguien del grupo quiere bucear, hay dos formas de organizarlo. Precios por persona y por día; Eagle Ray propone la más conveniente según cuántas personas buceen.",
+    "cards": [
+      {
+        "name": "Equipo a bordo",
+        "text": "El Expedition Leader lleva el equipo. Buceo Discovery, sin certificación: $4,400 MXN por persona y por día. Buceo para certificados, con 2 inmersiones y equipo: $3,600 MXN por persona y por día.",
+        "image": "/assets/proposals/clau/apnea.webp",
+        "imageAlt": "Una persona nada hacia el fondo con aletas y snorkel, rodeada de peces",
+        "priceNote": "Desde $3,600 MXN por persona y día",
+        "contactMessage": "Hola, soy Clau. Vi la propuesta «Aventura en el Mar de Cortez». Quiero saber más sobre el buceo con equipo a bordo. Quiere bucear: ___ Certificación: ___"
+      },
+      {
+        "name": "Panga de apoyo",
+        "text": "Conviene si bucean más de 4 personas o si quieren sitios lejanos. Una panga con su capitán y equipo acompaña al grupo.",
+        "image": "/assets/proposals/clau/mantarrayas.webp",
+        "imageAlt": "Dos mantarrayas moteadas nadando en agua azul abierta",
+        "priceNote": "$18,000 MXN por grupo",
+        "contactMessage": "Hola, soy Clau. Vi la propuesta «Aventura en el Mar de Cortez». Quiero saber más sobre la panga de apoyo para buceo. Quiere bucear: ___ Certificación: ___"
+      }
+    ],
+    "tellTitle": "Cuéntennos",
+    "tellText": "¿Quién del grupo quiere bucear, y con qué certificación?",
+    "buttonLabel": "Decirnos quién quiere bucear",
+    "buttonMessage": "Hola, soy Clau. Vi la propuesta «Aventura en el Mar de Cortez». Del grupo, quiere bucear: ___ Certificación: ___"
+  },
+  "aboard": {
+    "title": "Qué incluye",
+    "text": "Opciones, cotizadas aparte: buceo (ver arriba) y selección de vinos y bebidas con alcohol, según lo que elijan.",
+    "onTitle": "Incluido",
+    "onBoard": [
+      "Barco privado con capitán y tripulación",
+      "Chef a bordo y todas las comidas",
+      "Bebidas sin alcohol, agua y hielo",
+      "Expedition Leader de Eagle Ray (Alexis o Monik)",
+      "Kayak, paddle, snorkel y neopreno",
+      "Una sesión Discovery de apnea",
+      "Salida a las 9:00 y regreso a las 15:00 del último día",
+      "Brazaletes del parque nacional"
+    ],
+    "offTitle": "No incluido",
+    "notOnBoard": [
+      "Alcohol",
+      "Buceo con tanque",
+      "Propinas de la tripulación"
+    ]
+  },
+  "closing": {
+    "title": "Listos cuando ustedes lo estén",
+    "text": "Respondan con las fechas que prefieren y con quién del grupo quiere bucear. Les confirmamos disponibilidad de barco y Expedition Leader.",
+    "buttonLabel": "Responder por WhatsApp",
+    "message": "Hola, soy Clau. Vi la propuesta «Aventura en el Mar de Cortez». Quiero viajar en febrero o marzo de 2027. Fechas: ___ Personas: ___ Quién quiere bucear: ___",
+    "note": "Precios en MXN, sin IVA. Una solicitud por WhatsApp no es una reserva confirmada hasta recibir el anticipo.",
+    "agentLine": "Thibault, Eagle Ray Expeditions",
+    "contacts": [
+      {
+        "label": "WhatsApp",
+        "value": "+52 55 2741 9922",
+        "href": "https://wa.me/525527419922"
+      },
+      {
+        "label": "Email",
+        "value": "hello@eaglerayexpeditions.com",
+        "href": "mailto:hello@eaglerayexpeditions.com"
+      }
+    ]
+  },
+  "legal": "Los precios de esta propuesta están en pesos mexicanos (MXN), sin IVA. Eagle Ray Expeditions Inc. · Delaware corporation · 131 Continental Dr, Suite 305, Newark, DE 19713, United States",
+  "footer": {
+    "line1": "Eagle Ray Expeditions · Aventuras en el océano guiadas por gente apasionada del mar",
+    "line2": "hello@eaglerayexpeditions.com · @eaglerayexpeditions"
+  }
+}
