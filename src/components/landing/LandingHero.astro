@@ -83,7 +83,7 @@ const ctaHref = block.ctaOnThisPage ? (block.cta?.href ?? "") : moguForLocale(lo
     {
       block.cta && (
         <div class:list={["mt-[2.3rem]", calm && "mt-9"]}>
-          <Button href={ctaHref} variant="primary" context="hero" data-tina-field={tinaField(block, "cta")}>
+          <Button href={ctaHref} target={(block as any).ctaNewTab ? "_blank" : undefined} variant="primary" context="hero" data-tina-field={tinaField(block, "cta")}>
             {block.cta.label}
           </Button>
         </div>

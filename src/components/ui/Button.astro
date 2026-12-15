@@ -19,6 +19,8 @@ export interface Props {
   /** Adds data-magnetic for main.js's pointer-follow effect (fine-pointer only, page chrome). */
   magnetic?: boolean;
   type?: "button" | "submit" | "reset";
+  /** Set to "_blank" to open the link in a new tab (rel="noopener" is added automatically). */
+  target?: "_blank";
   disabled?: boolean;
   class?: string;
   /** Tina's click-to-edit marker — passed through since Astro doesn't auto-forward unlisted props. */
@@ -35,6 +37,7 @@ const {
   wide = false,
   magnetic = false,
   type = "button",
+  target,
   disabled = false,
   class: extraClass,
   "data-tina-field": tinaField,
@@ -81,7 +84,7 @@ const classes = [
 
 {
   href ? (
-    <a class={classes} href={href} data-magnetic={magnetic ? "" : undefined} data-tina-field={tinaField} data-action={action}>
+    <a class={classes} href={href} target={target} rel={target === "_blank" ? "noopener" : undefined} data-magnetic={magnetic ? "" : undefined} data-tina-field={tinaField} data-action={action}>
       <slot />
     </a>
   ) : (

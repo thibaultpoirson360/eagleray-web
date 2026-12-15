@@ -43,6 +43,12 @@ export const landingBlocksField = (): TinaField => (
             label: 'Button goes to a section of this page (link like "#confirm")',
             description: "Turn on when the button link starts with # and points to a section of this same page.",
           },
+          {
+            type: "boolean",
+            name: "ctaNewTab",
+            label: "Button opens in a new tab",
+            description: "Turn on when the button goes to another website (for example a Tally form). The page stays open behind it.",
+          },
         ],
       },
       {
@@ -508,6 +514,55 @@ export const landingBlocksField = (): TinaField => (
               { type: "string", name: "title", label: "Title", required: true },
               ctaField("cta", "Button"),
             ],
+          },
+        ],
+      },
+      {
+        name: "eventDetails",
+        label: "Event: sections with a title, a text and a short list (the afternoon, on board, who you will meet, details)",
+        fields: [
+          {
+            type: "object",
+            name: "groups",
+            label: "Sections (in order)",
+            list: true,
+            ui: { itemProps: (item: Record<string, any>) => ({ label: item?.title || "Section" }) },
+            fields: [
+              { type: "string", name: "title", label: "Section title", required: true },
+              { type: "string", name: "text", label: "Text (optional)", ui: textarea },
+              {
+                type: "object",
+                name: "items",
+                label: "List (optional)",
+                list: true,
+                ui: { itemProps: (item: Record<string, any>) => ({ label: item?.label || "Line" }) },
+                fields: [
+                  { type: "string", name: "label", label: "Bold start of the line (for example a name or \"Meeting point\")" },
+                  { type: "string", name: "text", label: "Rest of the line", ui: textarea },
+                ],
+              },
+            ],
+          },
+        ],
+      },
+      {
+        name: "eventActions",
+        label: "Event: closing line with two buttons that open in a new tab (confirm form and WhatsApp)",
+        fields: [
+          { type: "string", name: "closing", label: "Closing line above the buttons", ui: textarea },
+          { type: "string", name: "primaryLabel", label: "Main button text" },
+          {
+            type: "string",
+            name: "primaryHref",
+            label: "Main button link (the Tally form)",
+            description: "The full Tally link, https://tally.so/r/... It opens in a new tab and nothing from Tally is loaded on this page.",
+          },
+          { type: "string", name: "whatsappLabel", label: "WhatsApp button text" },
+          {
+            type: "string",
+            name: "whatsappHref",
+            label: "WhatsApp button link",
+            description: "https://wa.me/<number>?text=<message>. The message is written already, with spaces shown as %20.",
           },
         ],
       },

@@ -47,6 +47,8 @@ interface Props {
    * tags, which would otherwise declare the error page to be the home page.
    */
   noindex?: boolean;
+  /** With `noindex`: also emits `nofollow`, for private pages only invited people should reach. */
+  nofollow?: boolean;
   /** A private proposal the partner sends as its own: no site menu, footer, Eagle Ray icon or site name. */
   whiteLabel?: boolean;
 }
@@ -65,6 +67,7 @@ const {
   topBar,
   hidePromo = false,
   noindex = false,
+  nofollow = false,
   whiteLabel = false,
 } = Astro.props;
 const site = Astro.site ?? new URL(Astro.url.origin);
@@ -117,7 +120,7 @@ const promoActive = !hidePromo && !!promo.text && !(hideFromMs <= Date.now());
     <link rel="preload" href="/assets/fonts/inter-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/assets/fonts/tasa-explorer-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
     <slot name="head" />
-    {noindex && <meta name="robots" content="noindex" />}
+    {noindex && <meta name="robots" content={nofollow ? "noindex, nofollow" : "noindex"} />}
     {!noindex && <link rel="canonical" href={urlFor(locale)} />}
     {!noindex && liveLocales.map((l) => <link rel="alternate" hreflang={l} href={urlFor(l)} />)}
     {!noindex && <link rel="alternate" hreflang="x-default" href={urlFor(defaultLocale)} />}

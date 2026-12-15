@@ -1,0 +1,39 @@
+---
+/**
+ * `eventDetails` landing block: a narrow column of sections, each with a
+ * title (an h2), an optional text and an optional short list whose lines start
+ * with a bold start ("Meeting point:", a person's name), written with its own punctuation. Made for a private
+ * invitation read on a phone first: one column, generous line height.
+ */
+import { tinaField } from "@tinacms/astro/tina-field";
+import type { LandingPageBlocksParent } from "./blockTypes";
+
+interface Props {
+  block: any;
+  landingPage: LandingPageBlocksParent;
+  index: number;
+}
+
+const { block, landingPage, index } = Astro.props;
+const groups = ((block.groups ?? []) as any[]).filter(Boolean);
+---
+
+<section class="relative mx-auto max-w-[44rem] px-pad py-[calc(var(--spacing-section)*1.2)]" data-tina-field={tinaField(landingPage, "blocks", index)}>
+  {groups.map((group, i) => (
+    <div class:list={["py-10", i > 0 && "border-t border-ink/14"]} data-tina-field={tinaField(block, "groups", i)}>
+      <h2 class="font-display text-[clamp(1.35rem,2.4vw,1.9rem)] font-light text-ink" data-tina-field={tinaField(group, "title")}>{group.title}</h2>
+      {group.text && <p class="mt-5 text-[.95rem] leading-[1.8] text-ink/74" data-tina-field={tinaField(group, "text")}>{group.text}</p>}
+      {group.items?.length > 0 && (
+        <ul class="mt-5 flex flex-col gap-4" data-tina-field={tinaField(group, "items")}>
+          {group.items.filter(Boolean).map((item: any) => (
+            <li class="text-[.95rem] leading-[1.8] text-ink/74">
+              {item.label && <strong class="font-medium text-ink">{item.label}</strong>}
+              {item.label && item.text && " "}
+              {item.text}
+            </li>
+          ))}
+        </ul>
+      )}
+    </div>
+  ))}
+</section>

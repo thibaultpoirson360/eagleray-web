@@ -1,0 +1,31 @@
+---
+/**
+ * `eventActions` landing block: a closing line and two buttons, the main one
+ * (the confirm form) and a ghost one (WhatsApp). Both open in a new tab and
+ * nothing from another site is loaded here, so it works even when the visitor
+ * declined cookies.
+ */
+import { tinaField } from "@tinacms/astro/tina-field";
+import Button from "../ui/Button.astro";
+import type { LandingPageBlocksParent } from "./blockTypes";
+
+interface Props {
+  block: any;
+  landingPage: LandingPageBlocksParent;
+  index: number;
+}
+
+const { block, landingPage, index } = Astro.props;
+---
+
+<section class="relative mx-auto max-w-[44rem] border-t border-ink/14 px-pad py-[calc(var(--spacing-section)*1.2)] text-center" data-tina-field={tinaField(landingPage, "blocks", index)}>
+  {block.closing && <p class="mx-auto max-w-[36ch] font-display text-[clamp(1.2rem,2.2vw,1.6rem)] leading-[1.4] font-light text-ink" data-tina-field={tinaField(block, "closing")}>{block.closing}</p>}
+  <div class="mt-10 flex flex-col items-stretch gap-3 sm:flex-row sm:items-center sm:justify-center">
+    {block.primaryLabel && block.primaryHref && (
+      <Button href={block.primaryHref} target="_blank" variant="primary" context="default" data-tina-field={tinaField(block, "primaryLabel")}>{block.primaryLabel}</Button>
+    )}
+    {block.whatsappLabel && block.whatsappHref && (
+      <Button href={block.whatsappHref} target="_blank" variant="ghost" context="default" data-tina-field={tinaField(block, "whatsappLabel")}>{block.whatsappLabel}</Button>
+    )}
+  </div>
+</section>
