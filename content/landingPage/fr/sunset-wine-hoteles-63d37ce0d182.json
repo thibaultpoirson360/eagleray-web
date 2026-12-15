@@ -4,7 +4,7 @@
   "hideLinks": true,
   "blocks": [
     {
-      "kicker": "Invitation privée pour les hôtels de La Paz",
+      "kicker": "Invitation privée x Partners à La Paz",
       "title": "Sunset & Wine à bord",
       "lede": "Vendredi 18 décembre. Voilier de 55 pieds, Marina Palmira. Une place par hôtel.",
       "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ERE_-_Atardecer_desde_barco_n9i4on.jpg",
@@ -18,11 +18,10 @@
       "_template": "hero"
     },
     {
-      "_template": "eventPairs",
       "pairCards": [
         {
-          "image": "/assets/proposals/hotel-partners/sunset-atardecer-01.webp",
-          "alt": "Silhouette d'une personne sur un paddle face au coucher du soleil sur une eau calme",
+          "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Atardecer_en_la_paz_desde_catamarán_gfmtmp.jpg",
+          "alt": "Coucher de soleil d’Eagle Ray Expeditions sur une eau calme",
           "heading": "L'après-midi",
           "text": "Nous naviguons dans la baie de La Paz jusqu'au coucher du soleil. C'est la même sortie Sunset & Wine que vous pourrez proposer à vos clients, et nous voulons que vous la découvriez à bord avant de la recommander."
         },
@@ -32,14 +31,14 @@
           "heading": "À bord",
           "text": "Vins mexicains et français, bière, eau et boissons gazeuses. Fromages français et tapas."
         }
-      ]
+      ],
+      "_template": "eventPairs"
     },
     {
-      "_template": "eventPairs",
       "sectionTitle": "Qui vous accueille",
       "pairCards": [
         {
-          "image": "/assets/img/founder-thibault.webp",
+          "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ERE_PEOPLE_Thibault_03_ueafc9.jpg",
           "alt": "Thibault Poirson à bord d'un voilier au coucher du soleil",
           "heading": "Thibault Poirson, fondateur",
           "text": "Il raconte comment la traversée de l'Atlantique à la voile l'a conduit à créer Eagle Ray Expeditions."
@@ -50,7 +49,8 @@
           "heading": "Alexis, Head of Expeditions",
           "text": "Il parle de ce qu'un client retient d'une journée en mer, au-delà du vin et du bateau."
         }
-      ]
+      ],
+      "_template": "eventPairs"
     },
     {
       "groups": [
@@ -63,11 +63,11 @@
             },
             {
               "label": "Départ :",
-              "text": "15 h 30 précises. Retour à la marina : [À CONFIRMER]."
+              "text": "15 h 30 précises. Retour à la marina : 18 h 00"
             },
             {
               "label": "À apporter :",
-              "text": "des vêtements confortables, des sandales ou des baskets à semelle claire, une veste légère car il fait frais au coucher du soleil, des lunettes de soleil et une casquette. Pas besoin de maillot de bain."
+              "text": "des vêtements confortables, des sandales ou des baskets à semelle légère, une veste légère pour quand il fraîchit au coucher du soleil, des lunettes de soleil et une casquette. "
             },
             {
               "text": "En cas de vent ou de mauvais temps, nous vous préviendrons sur WhatsApp avant 9 h 00 le vendredi et fixerons une nouvelle date."
@@ -88,7 +88,7 @@
       "primaryLabel": "Confirmer votre présence",
       "primaryHref": "https://tally.so/r/J1RKBr",
       "whatsappLabel": "Des questions ? Écrivez-nous sur WhatsApp",
-      "whatsappHref": "https://wa.me/525527419922?text=Bonjour%2C%20j%27ai%20une%20question%20sur%20le%20Sunset%20%26%20Wine%20du%20vendredi%2018.",
+      "whatsappHref": "https://wa.me/525527419922?text=Hi%2C%20I%20have%20a%20question%20about%20the%20Sunset%20%26%20Wine%20on%20Friday%20the%2018th.",
       "_template": "eventActions"
     }
   ],
