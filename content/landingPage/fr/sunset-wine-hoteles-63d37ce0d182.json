@@ -35,6 +35,24 @@
       "_template": "eventPairs"
     },
     {
+      "photos": [
+        {
+          "image": "",
+          "alt": ""
+        },
+        {
+          "image": "",
+          "alt": ""
+        },
+        {
+          "image": "",
+          "alt": ""
+        }
+      ],
+      "_template": "eventPhotoStrip",
+      "title": ""
+    },
+    {
       "sectionTitle": "Qui vous accueille",
       "pairCards": [
         {

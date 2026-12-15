@@ -461,6 +461,7 @@ export const landingBlocksField = (): TinaField => (
             type: "object",
             name: "photos",
             label: "Photos (three, edge to edge)",
+            description: "The strip only shows on the page once at least one photo is set.",
             list: true,
             ui: { itemProps: (item: Record<string, any>) => ({ label: item?.alt || "Photo" }) },
             fields: [
@@ -521,6 +522,8 @@ export const landingBlocksField = (): TinaField => (
         name: "eventDetails",
         label: "Event: sections with a title, a text and a short list (the afternoon, on board, who you will meet, details)",
         fields: [
+          { type: "image", name: "image", label: "Photo next to the first section (optional)", description: "Shown beside the first section on a laptop and above it on a phone. Leave empty for text only." },
+          { type: "string", name: "imageAlt", label: "Photo description (alt text)" },
           {
             type: "object",
             name: "groups",
@@ -569,6 +572,8 @@ export const landingBlocksField = (): TinaField => (
         name: "eventActions",
         label: "Event: closing line with two buttons that open in a new tab (confirm form and WhatsApp)",
         fields: [
+          { type: "image", name: "image", label: "Background photo (optional)", description: "Shown behind the closing line and the buttons, with a dark veil so the text stays readable. Leave empty for a plain white block." },
+          { type: "string", name: "imageAlt", label: "Photo description (alt text)", description: "Leave empty if the photo is only decoration." },
           { type: "string", name: "closing", label: "Closing line above the buttons", ui: textarea },
           { type: "string", name: "primaryLabel", label: "Main button text" },
           {
