@@ -1,11 +1,10 @@
 {
-  "compact": true,
   "title": "Two boats, one expedition",
   "order": [
     "brief",
     "family",
     "boats",
-    "days",
+    "itinerary",
     "dive",
     "food",
     "aboard",
@@ -43,6 +42,23 @@
       {
         "icon": "pin",
         "text": "La Paz, Baja California Sur"
+      }
+    ],
+    "photos": [
+      {
+        "image": "/assets/proposals/october-2027-eight-couples/paz-costa.webp",
+        "alt": "A cove of red rock and sand on Espíritu Santo",
+        "caption": ""
+      },
+      {
+        "image": "",
+        "alt": "",
+        "caption": ""
+      },
+      {
+        "image": "",
+        "alt": "",
+        "caption": ""
       }
     ]
   },
@@ -250,10 +266,22 @@
     "offTitle": "Not on board",
     "notOnBoard": [
       "Flights",
-      "Alcoholic drinks",
+      "Alcoholic drinks (a wine pack can be added)",
       "Scuba diving (priced per dive)",
       "Travel insurance (recommended)",
       "[PROPINAS: pendiente de decidir]"
+    ],
+    "photos": [
+      {
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/incluye-snorkel_jry4pr.webp",
+        "alt": "Snorkelling from the boat",
+        "caption": ""
+      },
+      {
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ERE_-_People_-_Expediton_Leader_-_Monik_Saab_-_Scuba_oawyzg.avif",
+        "alt": "Scuba diving",
+        "caption": ""
+      }
     ]
   },
   "crew": {
@@ -273,25 +301,11 @@
   "closing": {
     "title": "Ready when you are",
     "text": "To confirm the dates and reserve both boats, get in touch with:",
-    "agentLine": "[NOMBRE Y CONTACTO DE LA AGENCIA]"
+    "agentLine": "[NOMBRE Y CONTACTO DE LA AGENCIA]",
+    "image": "/assets/proposals/october-2027-eight-couples/paz-costa.webp"
   },
   "partner": {
     "whiteLabel": true
-  },
-  "days": {
-    "title": "Days on board",
-    "text": "### Day 1 · Welcome aboard\nYour Expedition Leader meets you at La Paz airport and takes you to the marina. First swim off the stern and dinner at anchor.\n\n### Day 2 · Espíritu Santo\nSnorkel, kayak and paddleboard in the coves of Espíritu Santo, a protected national park. In October the water is still warm.\n\n### Day 3 · Your day\nSome go diving, some stay on deck with a book. Whale sharks start feeding in the Bay of La Paz in October. The last dinner at anchor, with both crews at one table.\n\n### Day 4 · Back to La Paz\nBreakfast at anchor, a last swim and the sail back to La Paz.",
-    "note": "Your captain sets the route each day according to the wind. No unbreakable agenda.",
-    "photos": [
-      {
-        "image": "/assets/proposals/october-2027-eight-couples/paz-costa.webp",
-        "alt": "A cove of red rock and sand on Espíritu Santo"
-      },
-      {
-        "image": "/assets/proposals/october-2027-eight-couples/paz-lobos.webp",
-        "alt": "Sea lions resting"
-      }
-    ]
   },
   "dive": {
     "title": "Activities",
@@ -340,6 +354,13 @@
         "image": "",
         "imageAlt": "",
         "priceNote": "On request"
+      },
+      {
+        "name": "Wine pack",
+        "text": "A selection of wines for the group, chosen before the trip and ready on board.",
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Wine_Selection_Eagle_Ray_Expeditions_p8721d.jpg",
+        "imageAlt": "A selection of international wines",
+        "priceNote": "Can be added"
       }
     ]
   },
@@ -348,6 +369,97 @@
     "terms": [
       "Booking: 40% deposit to confirm, 60% balance 30 days before departure.",
       "Cancellations within 30 days of departure are not refundable."
+    ]
+  },
+  "itinerary": {
+    "eyebrow": "The expedition",
+    "title": "Days on board",
+    "intro": "Your captain sets the route each day according to the wind. No unbreakable agenda.",
+    "days": [
+      {
+        "label": "Day 1",
+        "title": "Welcome aboard",
+        "moments": [
+          {
+            "text": "Your Expedition Leader meets you at La Paz airport and takes you to the marina. First swim off the stern and dinner at anchor."
+          }
+        ],
+        "photos": [
+          {
+            "image": "",
+            "alt": "",
+            "caption": ""
+          },
+          {
+            "image": "",
+            "alt": "",
+            "caption": ""
+          }
+        ]
+      },
+      {
+        "label": "Day 2",
+        "title": "Espíritu Santo",
+        "moments": [
+          {
+            "text": "Snorkel, kayak and paddleboard in the coves of Espíritu Santo, a protected national park. In October the water is still warm."
+          }
+        ],
+        "photos": [
+          {
+            "image": "/assets/proposals/october-2027-eight-couples/paz-lobos.webp",
+            "alt": "Sea lions resting",
+            "caption": ""
+          },
+          {
+            "image": "",
+            "alt": "",
+            "caption": ""
+          }
+        ]
+      },
+      {
+        "label": "Day 3",
+        "title": "Your day",
+        "moments": [
+          {
+            "text": "Some go diving, some stay on deck with a book. Whale sharks start feeding in the Bay of La Paz in October. The last dinner at anchor, with both crews at one table."
+          }
+        ],
+        "photos": [
+          {
+            "image": "",
+            "alt": "",
+            "caption": ""
+          },
+          {
+            "image": "",
+            "alt": "",
+            "caption": ""
+          }
+        ]
+      },
+      {
+        "label": "Day 4",
+        "title": "Back to La Paz",
+        "moments": [
+          {
+            "text": "Breakfast at anchor, a last swim and the sail back to La Paz."
+          }
+        ],
+        "photos": [
+          {
+            "image": "",
+            "alt": "",
+            "caption": ""
+          },
+          {
+            "image": "",
+            "alt": "",
+            "caption": ""
+          }
+        ]
+      }
     ]
   }
 }

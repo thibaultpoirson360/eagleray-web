@@ -411,7 +411,7 @@ const groupProposal: Collection = {
               list: true,
               ui: { itemProps: (item: Record<string, string>) => ({ label: item?.time }) },
               fields: [
-                { type: "string", name: "time", label: "Time of day", required: true },
+                { type: "string", name: "time", label: "Time of day", description: "Optional. Leave empty to show the text alone." },
                 { type: "string", name: "text", label: "Text", ui: textarea },
               ],
             },
