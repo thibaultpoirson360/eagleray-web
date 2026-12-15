@@ -61,6 +61,7 @@ if (hotel?.topBar?.whatsappLabel) {
   </BaseLayout>
 ) : (
 <BaseLayout title={whiteLabel ? proposal.title : `${proposal.title} | Eagle Ray Expeditions`} ogImage={preview ?? undefined} locale={locale} path={`proposals/${slug}/`} transparentNav={true} noindex={true} hideWhatsApp={!!proposal.partner?.noDirectContact || whiteLabel} hidePromo={true} whiteLabel={whiteLabel} topBar={topBar}>
+  <main id="main">
     <TinaIsland name="groupProposal" wrapper={{ tag: "div" }} params={{ locale, slug }}>
       <GroupProposalView proposal={proposal} locale={locale} />
     </TinaIsland>
