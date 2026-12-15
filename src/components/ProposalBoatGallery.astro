@@ -6,6 +6,7 @@
  */
 import { tinaField } from "@tinacms/astro/tina-field";
 import ProposalPhotos from "./ProposalPhotos.astro";
+import PhotoDownloadButton from "./PhotoDownloadButton.astro";
 
 interface Props {
   photos?: ({ image?: string | null; alt?: string | null; caption?: string | null } | null)[] | null;
@@ -15,9 +16,12 @@ interface Props {
   focus?: string;
   /** Shape of the big photo from tablet width up. Default is a wide strip; pass e.g. "md:aspect-[3/2]" to show more of the boat. */
   ratio?: string;
+  /** Download button on each photo: the file name topic; the photos are numbered from `dlStart`. */
+  dl?: string;
+  dlStart?: number;
 }
 
-const { photos, zoom = false, focus = "", ratio = "md:aspect-[21/9]" } = Astro.props;
+const { photos, zoom = false, focus = "", ratio = "md:aspect-[21/9]", dl, dlStart = 1 } = Astro.props;
 const [mainPhoto, ...restPhotos] = (photos ?? []).filter(Boolean) as { image?: string | null; alt?: string | null; caption?: string | null }[];
 const mainClass = `aspect-[4/3] w-full rounded-lg object-cover ${ratio} ${focus}`;
 ---
@@ -25,7 +29,9 @@ const mainClass = `aspect-[4/3] w-full rounded-lg object-cover ${ratio} ${focus}
 <div class="mt-16">
   {
     mainPhoto && (
-      mainPhoto.image ? (
+      <div class:list={[dl && "relative"]}>
+      {mainPhoto.image && dl && <PhotoDownloadButton src={mainPhoto.image} name={`${dl}-${String(dlStart).padStart(2, "0")}`} />}
+      {mainPhoto.image ? (
         zoom ? (
           <button type="button" data-lb-open class="block w-full cursor-zoom-in rounded-lg focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-current" aria-label={`Ampliar foto: ${mainPhoto.alt ?? ""}`}>
             <img src={mainPhoto.image} alt={mainPhoto.alt ?? ""} loading="lazy" decoding="async" class={mainClass} data-tina-field={tinaField(mainPhoto, "image")} />
@@ -35,8 +41,9 @@ const mainClass = `aspect-[4/3] w-full rounded-lg object-cover ${ratio} ${focus}
         )
       ) : (
         <div class="aspect-[4/3] w-full rounded-lg bg-ink/8 md:aspect-[21/9]" data-tina-field={tinaField(mainPhoto, "image")}></div>
-      )
+      )}
+      </div>
     )
   }
-  <ProposalPhotos photos={restPhotos} slots zoom={zoom} class="mt-3 md:mt-6" />
+  <ProposalPhotos photos={restPhotos} slots zoom={zoom} dl={dl} dlStart={dlStart + 1} class="mt-3 md:mt-6" />
 </div>

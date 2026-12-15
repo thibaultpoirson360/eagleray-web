@@ -10,6 +10,7 @@
  * keeps them.
  */
 import { tinaField } from "@tinacms/astro/tina-field";
+import PhotoDownloadButton from "./PhotoDownloadButton.astro";
 
 interface Props {
   photos?: ({ image?: string | null; alt?: string | null; caption?: string | null } | null)[] | null;
@@ -24,11 +25,16 @@ interface Props {
   strip?: boolean;
   /** Each photo opens enlarged (the lightbox lives once on the page, in GroupProposalView). */
   zoom?: boolean;
+  /** Show a download button on each photo. The value is the file name topic (e.g. "food"); the photos are numbered from `dlStart`. */
+  dl?: string;
+  dlStart?: number;
 }
 
-const { photos, class: extra, slots = false, natural = false, portrait = false, strip = false, zoom = false } = Astro.props;
+const { photos, class: extra, slots = false, natural = false, portrait = false, strip = false, zoom = false, dl, dlStart = 1 } = Astro.props;
 const list = (photos ?? []).filter((p): p is { image: string; alt?: string | null; caption?: string | null } => (slots ? !!p : !!p?.image));
 const n = list.length;
+// File numbers count only the slots that have a photo.
+const dlNames = list.map((p, i) => `${dl}-${String(dlStart + list.slice(0, i).filter((x) => x.image).length).padStart(2, "0")}`);
 
 // Sizes of the rows, biggest first: 4 -> 2+2, 5 -> 3+2, 7 -> 3+2+2, 8 -> 3+3+2.
 const rowCount = Math.ceil(n / 3);
@@ -43,8 +49,9 @@ const wide = { 1: "md:col-span-6", 2: "md:col-span-3", 3: "md:col-span-2" } as c
 {
   n > 0 && strip && (
     <div class:list={["grid grid-cols-2 gap-3 md:grid-cols-4 md:gap-6", extra]}>
-      {list.map((p) => (
-        <figure class="m-0">
+      {list.map((p, i) => (
+        <figure class:list={["m-0", dl && "relative"]}>
+          {p.image && dl && <PhotoDownloadButton src={p.image} name={dlNames[i]} />}
           {p.image ? (
             <img src={p.image} alt={p.alt ?? ""} loading="lazy" decoding="async" class="aspect-[4/5] w-full rounded-lg object-cover object-[50%_20%]" data-tina-field={tinaField(p, "image")} />
           ) : (
@@ -61,7 +68,8 @@ const wide = { 1: "md:col-span-6", 2: "md:col-span-3", 3: "md:col-span-2" } as c
   n > 0 && !strip && (
     <div class:list={["grid grid-cols-6 gap-3 md:gap-6", extra]}>
       {list.map((p, i) => (
-        <figure class:list={["m-0", i === n - 1 && n % 2 === 1 ? "col-span-6" : "col-span-3", wide[perPhoto[i] as 1 | 2 | 3]]}>
+        <figure class:list={["m-0", dl && "relative", i === n - 1 && n % 2 === 1 ? "col-span-6" : "col-span-3", wide[perPhoto[i] as 1 | 2 | 3]]}>
+          {p.image && dl && <PhotoDownloadButton src={p.image} name={dlNames[i]} />}
           {p.image ? (
             zoom ? (
               <button type="button" data-lb-open class="block w-full cursor-zoom-in rounded-lg focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-current" aria-label={`Ampliar foto: ${p.alt ?? ""}`}>
