@@ -1,0 +1,35 @@
+---
+/**
+ * `eventPairs` landing block: two cards side by side, each a tall photo with a
+ * heading and a short text under it. On a phone the cards stack in one
+ * centred column. With a block title, that title is the section's h2 and the
+ * card headings are h3; without one the card headings are the h2s.
+ */
+import { tinaField } from "@tinacms/astro/tina-field";
+import type { LandingPageBlocksParent } from "./blockTypes";
+
+interface Props {
+  block: any;
+  landingPage: LandingPageBlocksParent;
+  index: number;
+}
+
+const { block, landingPage, index } = Astro.props;
+const cards = ((block.pairCards ?? []) as any[]).filter(Boolean).slice(0, 2);
+const CardHeading = block.sectionTitle ? "h3" : "h2";
+---
+
+<section class="relative mx-auto max-w-4xl px-pad pt-[calc(var(--spacing-section)*1.2)] pb-4" data-tina-field={tinaField(landingPage, "blocks", index)}>
+  {block.sectionTitle && <h2 class="mb-12 text-center font-display text-[clamp(1.35rem,2.4vw,1.9rem)] font-light text-ink" data-tina-field={tinaField(block, "sectionTitle")}>{block.sectionTitle}</h2>}
+  <div class="grid gap-y-16 md:grid-cols-2 md:gap-x-14">
+    {cards.map((card, i) => (
+      <div class="mx-auto w-full max-w-[22rem] md:max-w-none" data-tina-field={tinaField(block, "pairCards", i)}>
+        <div class="aspect-[4/5] overflow-hidden rounded-sm bg-surface">
+          {card.image && <img src={card.image} alt={card.alt ?? ""} loading="lazy" decoding="async" class="h-full w-full object-cover" data-tina-field={tinaField(card, "image")} />}
+        </div>
+        <CardHeading class="mt-7 font-display text-[clamp(1.2rem,2.2vw,1.5rem)] leading-[1.3] font-light text-ink" data-tina-field={tinaField(card, "heading")}>{card.heading}</CardHeading>
+        {card.text && <p class="mt-4 text-[.95rem] leading-[1.8] text-ink/74" data-tina-field={tinaField(card, "text")}>{card.text}</p>}
+      </div>
+    ))}
+  </div>
+</section>

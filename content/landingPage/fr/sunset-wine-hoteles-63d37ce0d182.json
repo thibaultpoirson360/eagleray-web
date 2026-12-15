@@ -18,28 +18,42 @@
       "_template": "hero"
     },
     {
-      "groups": [
+      "_template": "eventPairs",
+      "pairCards": [
         {
-          "title": "L'après-midi",
+          "image": "/assets/proposals/hotel-partners/sunset-atardecer-01.webp",
+          "alt": "Silhouette d'une personne sur un paddle face au coucher du soleil sur une eau calme",
+          "heading": "L'après-midi",
           "text": "Nous naviguons dans la baie de La Paz jusqu'au coucher du soleil. C'est la même sortie Sunset & Wine que vous pourrez proposer à vos clients, et nous voulons que vous la découvriez à bord avant de la recommander."
         },
         {
-          "title": "À bord",
+          "image": "/assets/proposals/hotel-partners/sunset-a-bordo-01.webp",
+          "alt": "Trois amies avec un verre à bord, la baie de La Paz derrière elles",
+          "heading": "À bord",
           "text": "Vins mexicains et français, bière, eau et boissons gazeuses. Fromages français et tapas."
+        }
+      ]
+    },
+    {
+      "_template": "eventPairs",
+      "sectionTitle": "Qui vous accueille",
+      "pairCards": [
+        {
+          "image": "/assets/img/founder-thibault.webp",
+          "alt": "Thibault Poirson à bord d'un voilier au coucher du soleil",
+          "heading": "Thibault Poirson, fondateur",
+          "text": "Il raconte comment la traversée de l'Atlantique à la voile l'a conduit à créer Eagle Ray Expeditions."
         },
         {
-          "title": "Qui vous accueille",
-          "items": [
-            {
-              "label": "Thibault Poirson, fondateur.",
-              "text": "Il raconte comment la traversée de l'Atlantique à la voile l'a conduit à créer Eagle Ray Expeditions."
-            },
-            {
-              "label": "Alexis, Head of Expeditions.",
-              "text": "Il parle de ce qu'un client retient d'une journée en mer, au-delà du vin et du bateau."
-            }
-          ]
-        },
+          "image": "/assets/proposals/hotel-partners/alexis-hotel.webp",
+          "alt": "Alexis en blazer clair et casquette, souriant",
+          "heading": "Alexis, Head of Expeditions",
+          "text": "Il parle de ce qu'un client retient d'une journée en mer, au-delà du vin et du bateau."
+        }
+      ]
+    },
+    {
+      "groups": [
         {
           "title": "Détails",
           "items": [
@@ -62,11 +76,6 @@
         }
       ],
       "_template": "eventDetails"
-    },
-    {
-      "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Eagle_Ray_Expeditions_Sailing_boat_zovfvr.jpg",
-      "alt": "Voilier au coucher du soleil devant les montagnes de la baie",
-      "_template": "eventPlace"
     },
     {
       "closing": "Merci de confirmer avant le jeudi 17 à 17 h 00. Nous vous écrirons sur WhatsApp le jeudi soir pour confirmer votre place.",
