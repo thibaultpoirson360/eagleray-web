@@ -546,6 +546,26 @@ export const landingBlocksField = (): TinaField => (
         ],
       },
       {
+        name: "eventPairs",
+        label: "Event: two cards side by side, each with a tall photo, a heading and a text (stacked on a phone)",
+        fields: [
+          { type: "string", name: "sectionTitle", label: "Title above the two cards (optional)", description: "When set, it is the section heading and each card heading sits one level below." },
+          {
+            type: "object",
+            name: "pairCards",
+            label: "Cards (two)",
+            list: true,
+            ui: { itemProps: (item: Record<string, any>) => ({ label: item?.heading || "Card" }) },
+            fields: [
+              { type: "image", name: "image", label: "Photo (tall photos look best)" },
+              { type: "string", name: "alt", label: "Alt text (describe the photo)" },
+              { type: "string", name: "heading", label: "Heading", required: true },
+              { type: "string", name: "text", label: "Text", ui: textarea },
+            ],
+          },
+        ],
+      },
+      {
         name: "eventActions",
         label: "Event: closing line with two buttons that open in a new tab (confirm form and WhatsApp)",
         fields: [
