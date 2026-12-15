@@ -38,7 +38,7 @@
       "sectionTitle": "Who you'll meet",
       "pairCards": [
         {
-          "image": "/assets/img/founder-thibault.webp",
+          "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ERE_PEOPLE_Thibault_03_ueafc9.jpg",
           "alt": "Thibault Poirson at the helm of a sailboat at sunset",
           "heading": "Thibault Poirson, founder",
           "text": "How sailing across the Atlantic led him to start Eagle Ray Expeditions."
