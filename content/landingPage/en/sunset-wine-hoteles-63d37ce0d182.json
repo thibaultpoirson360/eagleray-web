@@ -11,7 +11,7 @@
       "imageAlt": "Two sailboats at anchor in calm water at sunset, under a pink and orange sky",
       "cta": {
         "label": "Confirm attendance",
-        "href": "https://tally.so/r/REEMPLAZAR_LINK_TALLY"
+        "href": "https://tally.so/r/J1RKBr"
       },
       "calm": true,
       "ctaNewTab": true,
@@ -71,7 +71,7 @@
     {
       "closing": "Please confirm by Thursday the 17th at 5:00 pm. We will message you on WhatsApp on Thursday evening to confirm your spot.",
       "primaryLabel": "Confirm attendance",
-      "primaryHref": "https://tally.so/r/REEMPLAZAR_LINK_TALLY",
+      "primaryHref": "https://tally.so/r/J1RKBr",
       "whatsappLabel": "Questions? Message us on WhatsApp",
       "whatsappHref": "https://wa.me/525527419922?text=Hi%2C%20I%20have%20a%20question%20about%20the%20Sunset%20%26%20Wine%20on%20Friday%20the%2018th.",
       "_template": "eventActions"
