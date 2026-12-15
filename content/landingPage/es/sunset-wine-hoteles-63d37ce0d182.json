@@ -4,9 +4,9 @@
   "hideLinks": true,
   "blocks": [
     {
-      "kicker": "Invitación privada para hoteles de La Paz",
+      "kicker": "Invitación privada para partners de La Paz",
       "title": "Sunset & Wine a bordo",
-      "lede": "Viernes 18 de diciembre. Velero de 55 pies, Marina Palmira. Un lugar por hotel.",
+      "lede": "Viernes 18 de diciembre. Velero de 55 pies, Marina Palmira. Un lugar por partner.",
       "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ERE_-_Atardecer_desde_barco_n9i4on.jpg",
       "imageAlt": "Dos veleros fondeados en calma al atardecer, con cielo rosa y naranja",
       "cta": {
@@ -18,7 +18,6 @@
       "_template": "hero"
     },
     {
-      "_template": "eventPairs",
       "pairCards": [
         {
           "image": "/assets/proposals/hotel-partners/sunset-atardecer-01.webp",
@@ -32,10 +31,10 @@
           "heading": "A bordo",
           "text": "Vinos mexicanos y franceses, cerveza, agua y refrescos. Quesos franceses y tapas."
         }
-      ]
+      ],
+      "_template": "eventPairs"
     },
     {
-      "_template": "eventPairs",
       "sectionTitle": "Quién te recibe",
       "pairCards": [
         {
@@ -50,7 +49,8 @@
           "heading": "Alexis, Head of Expeditions",
           "text": "Habla de lo que un huésped recuerda de un día en el mar, más allá del vino y del barco."
         }
-      ]
+      ],
+      "_template": "eventPairs"
     },
     {
       "groups": [
