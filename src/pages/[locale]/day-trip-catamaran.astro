@@ -1,0 +1,35 @@
+---
+/**
+ * `/<locale>/day-trip-catamaran/`: one private day on a catamaran. Content is
+ * content/dayTripCatamaranPage/<locale>.json (English until that language is
+ * translated). The page is always `noindex` and out of the sitemap and the menu.
+ */
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import TinaIsland from "@tinacms/astro/TinaIsland.astro";
+import DayTripCatamaranView from "../../components/DayTripCatamaranView.astro";
+import { loadSiteSettings, loadDayTripCatamaranPage, loadCatamaranDayPrice } from "../../lib/content";
+import { liveLocales, type Locale } from "../../i18n/config";
+
+export function getStaticPaths() {
+  return liveLocales.map((locale) => ({ params: { locale } }));
+}
+
+const locale = Astro.params.locale as Locale;
+const [pageResult, siteSettingsResult, price] = await Promise.all([loadDayTripCatamaranPage(locale), loadSiteSettings(), loadCatamaranDayPrice()]);
+const page = pageResult.data.dayTripCatamaranPage;
+---
+
+<BaseLayout
+  title={`${page.title} | Eagle Ray Expeditions`}
+  description={page.subtitle ?? undefined}
+  ogImage={page.heroImage ?? undefined}
+  locale={locale}
+  path="day-trip-catamaran/"
+  noindex={true}
+>
+  <main id="main">
+    <TinaIsland name="dayTripCatamaranPage" wrapper={{ tag: "div" }} params={{ locale }}>
+      <DayTripCatamaranView page={page} siteSettings={siteSettingsResult.data.siteSettings} price={price} locale={locale} />
+    </TinaIsland>
+  </main>
+</BaseLayout>

@@ -31,10 +31,12 @@ interface Props {
   tone?: "default" | "quiet";
   /** Fills the whole screen (the Wind page), instead of 60% of it. */
   full?: boolean;
+  /** Where the photo sits in the frame (a Tailwind object-position class), for a photo whose subject must stay clear of the text. */
+  imagePosition?: string;
   fields?: { title?: string; kicker?: string; lede?: string; supporting?: string; image?: string; cta?: string };
 }
 
-const { title, kicker, lede, image, imageAlt, supporting, cta, tone = "default", full = false, fields = {} } = Astro.props;
+const { title, kicker, lede, image, imageAlt, supporting, cta, tone = "default", full = false, imagePosition = "", fields = {} } = Astro.props;
 const quiet = tone === "quiet";
 ---
 
@@ -48,7 +50,7 @@ const quiet = tone === "quiet";
           loading="eager"
           decoding="async"
           fetchpriority="high"
-          class="h-full w-full object-cover"
+          class:list={["h-full w-full object-cover", imagePosition]}
           data-tina-field={fields.image}
         />
       )

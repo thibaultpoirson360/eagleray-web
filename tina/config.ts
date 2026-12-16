@@ -26,6 +26,7 @@ import activitiesPage from "./collections/activitiesPage";
 import windPage from "./collections/windPage";
 import waterPage from "./collections/waterPage";
 import dayTripsPage from "./collections/dayTripsPage";
+import dayTripCatamaranPage from "./collections/dayTripCatamaranPage";
 import groupProposal from "./collections/groupProposal";
 import hotelPartner from "./collections/hotelPartner";
 import partnershipsPage from "./collections/partnershipsPage";
@@ -110,6 +111,7 @@ export default defineConfig({
       windPage,
       waterPage,
       dayTripsPage,
+      dayTripCatamaranPage,
       navPages,
       navigation,
       footer,

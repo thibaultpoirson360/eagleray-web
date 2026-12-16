@@ -476,6 +476,42 @@ export async function dayTripsPageIsLive() {
   }
 }
 
+/**
+ * The Day Trip Catamaran page for `locale`, or the English one until that
+ * language has been translated.
+ */
+export async function loadDayTripCatamaranPage(locale: Locale, options?: RequestOptions) {
+  const load = (l: Locale) =>
+    requestWithMetadata(databaseClient.queries.dayTripCatamaranPage({ relativePath: `${l}.json` }), options);
+  try {
+    const result = await load(locale);
+    if (result.data?.dayTripCatamaranPage) return result;
+  } catch {
+    /* fall through to English */
+  }
+  return load(defaultLocale);
+}
+
+/**
+ * The catamaran price of "A day in Espíritu Santo", read from the Day Trips
+ * page so the number lives in one place. Returns the amount (e.g. 4000) and the
+ * text as typed there (e.g. "$4,000"), or null if that option is not found.
+ */
+export async function loadCatamaranDayPrice(): Promise<{ amount: number; text: string } | null> {
+  try {
+    const page = (await loadDayTripsPage(defaultLocale)).data.dayTripsPage;
+    const trip = (page.trips ?? []).find((t) => t?.name === "A day in Espíritu Santo");
+    const option = (trip?.options ?? []).find((o) => o?.label?.startsWith("Catamaran"));
+    const text = option?.price?.trim();
+    const amount = text ? Number(text.replace(/[^0-9.]/g, "")) : NaN;
+    if (!text || !Number.isFinite(amount) || amount <= 0) throw new Error("catamaran price not found");
+    return { amount, text };
+  } catch {
+    console.warn("[day-trip-catamaran] Could not read the catamaran price from the Day Trips page; the price card is left out.");
+    return null;
+  }
+}
+
 /** The Recalibration Expedition page (content/recalibrationPage/<locale>.json). */
 export function loadRecalibrationPage(locale: Locale, options?: RequestOptions) {
   return requestWithMetadata(databaseClient.queries.recalibrationPage({ relativePath: `${locale}.json` }), options);

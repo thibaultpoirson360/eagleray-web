@@ -1,0 +1,368 @@
+{
+  "title": "Day Trip Catamaran",
+  "subtitle": "A private day on a Lagoon 450F catamaran, from La Paz to Isla Espíritu Santo and Balandra.",
+  "heroImage": "/assets/proposals/day-trip-catamaran/catamaran-aerial-anchor-topdown-hero.webp",
+  "heroImageAlt": "A catamaran at anchor in turquoise water seen from straight above, with a person on a paddleboard beside it",
+  "facts": [
+    {
+      "label": "Private group, up to 8 guests",
+      "icon": "group"
+    },
+    {
+      "label": "Captain, chef and Expedition Leader",
+      "icon": "crew"
+    },
+    {
+      "label": "Lunch on board",
+      "icon": "lunch"
+    },
+    {
+      "label": "About 8 hours",
+      "icon": "clock"
+    }
+  ],
+  "boatTitle": "The boat",
+  "boatIntro": "One catamaran for your group, the whole day. Here it is, area by area. We confirm the exact boat when you book.",
+  "zones": [
+    {
+      "name": "The whole boat",
+      "caption": "At anchor and from above.",
+      "photos": [
+        {
+          "image": "/assets/proposals/day-trip-catamaran/catamaran-anchor-3q.webp",
+          "imageAlt": "A catamaran at anchor on turquoise water, in front of a red rock cliff"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/catamaran-01.webp",
+          "imageAlt": "The catamaran seen from straight above, at anchor"
+        }
+      ]
+    },
+    {
+      "name": "Bow and trampolines",
+      "caption": "Two trampolines and a sunbathing deck at the bow.",
+      "photos": [
+        {
+          "image": "/assets/proposals/day-trip-catamaran/catamaran-bow-trampolines-aerial.webp",
+          "imageAlt": "The bow of the catamaran from above, with guests having a picnic on the deck"
+        },
+        {
+          "image": "/assets/proposals/day-trip-catamaran/catamaran-bow-sunset.webp",
+          "imageAlt": "The bow of the catamaran at sunset, with the sun on the horizon"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/catamaran-09.webp",
+          "imageAlt": "The foredeck of the catamaran under way, with the sea ahead"
+        }
+      ]
+    },
+    {
+      "name": "Outdoor dining",
+      "caption": "The table is under cover, with sofas on both sides. Lunch is served here.",
+      "photos": [
+        {
+          "image": "/assets/proposals/hotel-partners/catamaran-02.webp",
+          "imageAlt": "The cockpit of the catamaran with a teak table and sofas, looking out to the sea"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/catamaran-03.webp",
+          "imageAlt": "The cockpit sofa with cushions, looking out to the bay"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/catamaran-04.webp",
+          "imageAlt": "The helm and the teak table seen from the cockpit"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/catamaran-06.webp",
+          "imageAlt": "A cockpit sofa with cushions and a straw hat"
+        }
+      ]
+    },
+    {
+      "name": "Stern and water toys",
+      "caption": "The swim platform, paddleboard and tender, ready at every anchorage.",
+      "photos": [
+        {
+          "image": "/assets/proposals/day-trip-catamaran/catamaran-stern-platform-aerial.webp",
+          "imageAlt": "The stern of the catamaran at anchor, with a tender, a paddleboard and a floating platform with a canopy on turquoise water"
+        },
+        {
+          "image": "/assets/proposals/day-trip-catamaran/catamaran-stern-toys-aerial.webp",
+          "imageAlt": "The catamaran seen from behind, with the stern steps, a round float, a paddleboard, the tender and a floating canopy platform"
+        }
+      ]
+    },
+    {
+      "name": "Saloon",
+      "caption": "The saloon is one step in from the cockpit, with windows all round.",
+      "photos": [
+        {
+          "image": "/assets/proposals/hotel-partners/catamaran-05.webp",
+          "imageAlt": "The saloon seen from the cockpit through the open doors"
+        },
+        {
+          "image": "/assets/proposals/day-trip-catamaran/catamaran-saloon.webp",
+          "imageAlt": "The saloon with a long sofa, a table and windows on three sides",
+          "small": true
+        }
+      ]
+    },
+    {
+      "name": "Galley",
+      "caption": "Where the chef cooks your lunch.",
+      "photos": [
+        {
+          "image": "/assets/proposals/day-trip-catamaran/catamaran-galley-01.webp",
+          "imageAlt": "The galley with a gas hob, an oven, a double sink and a window to the sea"
+        },
+        {
+          "image": "/assets/proposals/day-trip-catamaran/catamaran-galley-02.webp",
+          "imageAlt": "Part of the galley counter with a kettle, a toaster and a window to the sea"
+        }
+      ]
+    },
+    {
+      "name": "Cabins",
+      "caption": "Four cabins with queen beds, each with its own air conditioning. Two are shown.",
+      "photos": [
+        {
+          "image": "/assets/proposals/hotel-partners/catamaran-07.webp",
+          "imageAlt": "A double cabin with a window to the sea"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/catamaran-08.webp",
+          "imageAlt": "A double cabin with a hatch and a window"
+        }
+      ]
+    },
+    {
+      "name": "Bathrooms",
+      "caption": "Four private bathrooms, each with a shower.",
+      "photos": [
+        {
+          "image": "/assets/proposals/hotel-partners/catamaran-10.webp",
+          "imageAlt": "A bathroom with a washbasin and a toilet"
+        }
+      ]
+    }
+  ],
+  "specsTitle": "The boat in numbers",
+  "specs": [
+    "Lagoon 450F flybridge catamaran · 46 ft (13.96 m)",
+    "Built 2016, refit 2022 · has already sailed around the world",
+    "4 cabins with queen beds, each with its own A/C",
+    "4 private bathrooms with shower",
+    "Flybridge · watermaker · ice maker · outdoor shower",
+    "Bluetooth sound system · Starlink wifi",
+    "Tender with outboard for beach landings",
+    "Up to 8 guests for the day"
+  ],
+  "specsNote": "Exact boat confirmed at booking.",
+  "plan": {
+    "image": "/assets/proposals/day-trip-catamaran/catamaran-deck-plan.webp",
+    "imageAlt": "Deck plan of the catamaran: four cabins and four bathrooms in the two hulls, the saloon and the galley between them"
+  },
+  "planCaption": "Deck plan: 4 cabins, 4 bathrooms.",
+  "dayTitle": "Your day",
+  "dayNote": "A day to follow, not a timetable. The captain picks anchorages with the wind.",
+  "steps": [
+    {
+      "time": "About 9:00",
+      "title": "Boarding in La Paz",
+      "text": "Boarding at the marina in La Paz, then a briefing."
+    },
+    {
+      "time": "Morning",
+      "title": "Balandra",
+      "text": "Sail to Balandra: shallow turquoise water, swimming and paddle.",
+      "photos": [
+        {
+          "image": "/assets/proposals/day-trip-catamaran/balandra-aerial.webp",
+          "imageAlt": "Balandra bay from above, with a curve of white sand and turquoise shallows"
+        },
+        {
+          "image": "/assets/proposals/day-trip-catamaran/balandra-shallows-guest.webp",
+          "imageAlt": "A person walking in clear shallow water beside rocks, with a boat in the distance"
+        }
+      ]
+    },
+    {
+      "time": "Midday",
+      "title": "South of Isla Espíritu Santo",
+      "text": "Cross to the south side of Isla Espíritu Santo: Playa Bonanza or Ensenada de la Dispensa. The captain picks with the wind.",
+      "photos": [
+        {
+          "image": "/assets/proposals/day-trip-catamaran/espiritu-santo-aerial.webp",
+          "imageAlt": "Isla Espíritu Santo from above, with red rock ridges and bays of turquoise water"
+        }
+      ]
+    },
+    {
+      "time": "Lunch",
+      "title": "Lunch on board",
+      "text": "Lunch is cooked by the chef and served at the outdoor table."
+    },
+    {
+      "time": "Afternoon",
+      "title": "The beach",
+      "text": "The tender takes the group to the beach. The crew sets up the canopy tent, beach chairs and table on an uninhabited island: no road, no bar, just the group. Snorkel, double kayak, freediving introduction. There is an optional dive slot (see add-ons).",
+      "photos": [
+        {
+          "image": "/assets/proposals/day-trip-catamaran/catamaran-tender-beach.webp",
+          "imageAlt": "The tender moored at the stern of the catamaran, in a turquoise bay with red hills behind"
+        },
+        {
+          "image": "/assets/proposals/day-trip-catamaran/beach-canopy-tent-aerial.webp",
+          "imageAlt": "A white canopy tent on a small beach beside turquoise water, seen from above"
+        }
+      ]
+    },
+    {
+      "time": "Late afternoon",
+      "title": "Sail back to La Paz",
+      "text": "Sail back to La Paz, with the helm for whoever wants it. Back in time for dinner."
+    }
+  ],
+  "placesNote": "Espíritu Santo is a national marine park, and the park wristband is included. Balandra is a protected natural area.",
+  "lunchTitle": "Lunch",
+  "lunchText": "A full lunch cooked on board, and snacks through the day. Tell us about diets and allergies when you book.",
+  "lunchNote": "Alcohol is not included. A wine selection is available on request.",
+  "lunchPhotos": [
+    {
+      "image": "/assets/proposals/day-trip-catamaran/lunch-table-wine-deck.webp",
+      "imageAlt": "A table on deck with a plate of sliced fish, a glass of red wine and the sea behind"
+    },
+    {
+      "image": "/assets/proposals/day-trip-catamaran/grill-shrimp.webp",
+      "imageAlt": "Prawns on skewers cooking on a grill"
+    },
+    {
+      "image": "/assets/proposals/day-trip-catamaran/lunch-fish-tacos.webp",
+      "imageAlt": "A plate of three fish tacos with avocado and lime"
+    },
+    {
+      "image": "/assets/proposals/day-trip-catamaran/snack-bruschetta.webp",
+      "imageAlt": "A board of toasted bread with tomato, soft cheese and basil"
+    }
+  ],
+  "gearTitle": "On board",
+  "gearGroups": [
+    {
+      "title": "In the water",
+      "icon": "waves",
+      "items": [
+        "Snorkeling gear",
+        "Double kayak",
+        "Paddleboard",
+        "Inflatable swim platform",
+        "Outdoor shower"
+      ]
+    },
+    {
+      "title": "On the beach",
+      "icon": "sun",
+      "items": [
+        "Beach canopy tent",
+        "Beach chairs",
+        "Beach tables",
+        "Beach towels",
+        "Portable speaker"
+      ]
+    },
+    {
+      "title": "On board",
+      "icon": "crew",
+      "items": [
+        "Board games",
+        "Hammock",
+        "Bluetooth sound system",
+        "Ice maker",
+        "Starlink wifi"
+      ]
+    }
+  ],
+  "priceTitle": "Price",
+  "priceGuests": 8,
+  "priceBoatLabel": "per boat",
+  "priceGuestsLine": "up to {guests} guests",
+  "pricePerGuestLine": "from {price} per guest at {guests}",
+  "includedTitle": "Included",
+  "included": [
+    "Private boat with captain and chef",
+    "Eagle Ray Expedition Leader (English, Spanish or French)",
+    "Lunch, water, soft drinks and snacks",
+    "Snorkel, kayak and paddleboard",
+    "Freediving introduction",
+    "National Park wristband"
+  ],
+  "notIncludedTitle": "Not included",
+  "notIncluded": [
+    "Hotel pickup (available on request)",
+    "Alcohol (a wine selection is available on request)",
+    "Crew tip (15% suggested)"
+  ],
+  "addonsTitle": "Add to your day",
+  "addons": [
+    {
+      "name": "Discover Scuba",
+      "text": "For people who have never dived and have no certification. A briefing, then one dive with a PADI instructor from our team. About 1 h 30, in the afternoon while the boat is at anchor.",
+      "price": "Price on request",
+      "pending": "",
+      "photo": {
+        "image": "/assets/proposals/day-trip-catamaran/scuba-group-panga.webp",
+        "imageAlt": "A group of divers in wetsuits on a boat, with rock formations and the sea behind"
+      }
+    },
+    {
+      "name": "Scuba for certified divers",
+      "text": "One guided dive. About 1 h 30, in the afternoon. Bring your certification card.",
+      "price": "Price on request",
+      "pending": "",
+      "photo": {
+        "image": "/assets/proposals/day-trip-catamaran/scuba-entry-steps.webp",
+        "imageAlt": "A fin on a boat's swim platform, with divers in the water behind"
+      }
+    },
+    {
+      "name": "Freediving introduction",
+      "badge": "Included",
+      "text": "A first session of breath-hold diving with your Expedition Leader, already part of the day.",
+      "price": "",
+      "photo": {
+        "image": "/assets/proposals/day-trip-catamaran/snorkel-guest.webp",
+        "imageAlt": "A person floating at the surface in turquoise water, with a mask and snorkel"
+      }
+    }
+  ],
+  "addonsNote": "Tell us each diver's level and how many will dive when you book. Diving is booked in advance.",
+  "faqTitle": "Good to know",
+  "faq": [
+    {
+      "question": "How do I pay?",
+      "answer": "In full when you book, through a secure link."
+    },
+    {
+      "question": "What if the weather turns?",
+      "answer": "We move your day or refund it in full."
+    },
+    {
+      "question": "Can I cancel?",
+      "answer": "Free up to 72 hours before."
+    },
+    {
+      "question": "How fast do you reply?",
+      "answer": "The same day, guaranteed."
+    }
+  ],
+  "ctaPhoto": {
+    "image": "/assets/proposals/hotel-partners/espiritu-santo-agua-turquesa.webp",
+    "imageAlt": "Clear shallow turquoise water off Espíritu Santo, with the island rising behind"
+  },
+  "ctaTitle": "Pick your day",
+  "ctaText": "Tell us the date, how many of you, and which add-ons you want.",
+  "signature": "Led by passionate Sea People",
+  "whatsappLabel": "WhatsApp",
+  "whatsappMessage": "Hi Eagle Ray, I'd like to book the Day Trip Catamaran on [date] for [x] guests",
+  "contactLabel": "Contact",
+  "contactHref": "/en/contact/"
+}
