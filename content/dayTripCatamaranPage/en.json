@@ -340,7 +340,11 @@
       "text": "A first session with a specialist Expedition Leader. On request, subject to availability.",
       "price": "Price on request",
       "pending": "",
-      "contactMessage": "Hi Eagle Ray, I'd like to add a Spearfishing introduction to my Day Trip Catamaran."
+      "contactMessage": "Hi Eagle Ray, I'd like to add a Spearfishing introduction to my Day Trip Catamaran.",
+      "photo": {
+        "image": "/assets/proposals/day-trip-catamaran/spearfishing-catch.webp",
+        "imageAlt": "Two smiling men on the stern of a boat in a turquoise bay, one holding a fish and the other a speargun"
+      }
     },
     {
       "name": "Wine selection",
