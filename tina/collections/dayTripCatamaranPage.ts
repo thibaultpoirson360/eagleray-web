@@ -161,7 +161,7 @@ const dayTripCatamaranPage: Collection = {
       ui: { itemProps: (item: Record<string, any>) => ({ label: item?.name || "Wine" }) },
       fields: [
         { type: "string", name: "kind", label: "Type (Rosé, White, Red, Sparkling…)" },
-        { type: "string", name: "name", label: "Wine", ...doNotTranslate },
+        { type: "string", name: "name", label: "Wine", ui: doNotTranslate },
         { type: "string", name: "origin", label: "Country and region" },
         { type: "string", name: "text", label: "One line about it", ui: textarea },
       ],
@@ -196,6 +196,7 @@ const dayTripCatamaranPage: Collection = {
     // Price
     { type: "string", name: "priceTitle", label: "Price: heading" },
     { type: "number", name: "priceGuests", label: "Price: number of guests the boat takes", description: "Used for \"up to 8 guests\" and to work out the price per guest.", ui: doNotTranslate },
+    { type: "string", name: "priceCurrency", label: "Price: currency written before the amount", description: 'Leave empty for "$". The Spanish page uses "US$".', ui: doNotTranslate },
     { type: "string", name: "priceBoatLabel", label: "Price: words after the price", description: 'e.g. "per boat".' },
     { type: "string", name: "priceGuestsLine", label: "Price: guests line", description: 'Use {guests} for the number, e.g. "up to {guests} guests".' },
     { type: "string", name: "pricePerGuestLine", label: "Price: per guest line", description: 'Use {price} and {guests}, e.g. "from {price} per guest at {guests}".' },
@@ -214,7 +215,7 @@ const dayTripCatamaranPage: Collection = {
       ui: { itemProps: (item: Record<string, any>) => ({ label: item?.name || "Add-on" }) },
       fields: [
         { type: "string", name: "name", label: "Name" },
-        { type: "string", name: "group", label: "Group", description: "Paid separately, or Included in the day.", options: [{ value: "paid", label: "Paid separately" }, { value: "included", label: "Included" }] },
+        { type: "string", name: "group", label: "Group", description: "Paid separately, or Included in the day.", ui: doNotTranslate, options: [{ value: "paid", label: "Paid separately" }, { value: "included", label: "Included" }] },
         { type: "string", name: "badge", label: "Badge (not shown)", description: "No longer shown on the page." },
         { type: "string", name: "text", label: "Text", ui: textarea },
         { type: "string", name: "price", label: "Price line", description: 'e.g. "Price on request" or "Included".' },

@@ -1,0 +1,474 @@
+{
+  "title": "Day Trip Catamaran",
+  "subtitle": "Un día privado en un catamarán Lagoon 450F, de La Paz a la Isla Espíritu Santo y Balandra.",
+  "heroImage": "/assets/proposals/day-trip-catamaran/catamaran-aerial-anchor-topdown-hero.webp",
+  "heroImageAlt": "Un catamarán fondeado en agua turquesa, visto desde arriba, con una persona en una tabla de paddle a su lado",
+  "facts": [
+    {
+      "label": "Grupo privado, hasta 8 personas",
+      "icon": "group"
+    },
+    {
+      "label": "Capitán, chef y Expedition Leader",
+      "icon": "crew"
+    },
+    {
+      "label": "Comida a bordo",
+      "icon": "lunch"
+    },
+    {
+      "label": "Unas 8 horas",
+      "icon": "clock"
+    }
+  ],
+  "boatTitle": "El barco",
+  "boatIntro": "Un catamarán para su grupo, todo el día. Aquí está, zona por zona. Confirmamos el barco exacto al reservar.",
+  "zones": [
+    {
+      "name": "Todo el barco",
+      "caption": "Fondeado y visto desde arriba.",
+      "photos": [
+        {
+          "image": "/assets/proposals/day-trip-catamaran/catamaran-anchor-3q.webp",
+          "imageAlt": "Un catamarán fondeado en agua turquesa, frente a un acantilado de roca roja"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/catamaran-01.webp",
+          "imageAlt": "El catamarán visto desde directamente arriba, fondeado"
+        }
+      ]
+    },
+    {
+      "name": "Proa y trampolines",
+      "caption": "Dos trampolines y una cubierta para tomar el sol en la proa.",
+      "photos": [
+        {
+          "image": "/assets/proposals/day-trip-catamaran/catamaran-bow-trampolines-aerial.webp",
+          "imageAlt": "La proa del catamarán vista desde arriba, con invitados haciendo un picnic en la cubierta"
+        },
+        {
+          "image": "/assets/proposals/day-trip-catamaran/catamaran-bow-sunset.webp",
+          "imageAlt": "La proa del catamarán al atardecer, con el sol en el horizonte"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/catamaran-09.webp",
+          "imageAlt": "La cubierta de proa del catamarán navegando, con el mar al frente"
+        }
+      ]
+    },
+    {
+      "name": "Comedor al aire libre",
+      "caption": "La mesa está bajo techo, con sillones a ambos lados. Aquí se sirve la comida.",
+      "photos": [
+        {
+          "image": "/assets/proposals/hotel-partners/catamaran-02.webp",
+          "imageAlt": "La bañera del catamarán con una mesa de teca y sillones, con vista al mar"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/catamaran-03.webp",
+          "imageAlt": "El sillón de la bañera con cojines, con vista a la bahía"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/catamaran-04.webp",
+          "imageAlt": "El timón y la mesa de teca vistos desde la bañera"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/catamaran-06.webp",
+          "imageAlt": "Un sillón de la bañera con cojines y un sombrero de paja"
+        }
+      ]
+    },
+    {
+      "name": "Popa y juguetes de agua",
+      "caption": "La plataforma de baño, la tabla de paddle y la lancha auxiliar, listas en cada fondeadero.",
+      "photos": [
+        {
+          "image": "/assets/proposals/day-trip-catamaran/catamaran-stern-platform-aerial.webp",
+          "imageAlt": "La popa del catamarán fondeado, con una lancha auxiliar, una tabla de paddle y una plataforma flotante con toldo sobre agua turquesa"
+        },
+        {
+          "image": "/assets/proposals/day-trip-catamaran/catamaran-stern-toys-aerial.webp",
+          "imageAlt": "El catamarán visto desde atrás, con los escalones de popa, un flotador redondo, una tabla de paddle, la lancha auxiliar y una plataforma flotante con toldo"
+        }
+      ]
+    },
+    {
+      "name": "Salón",
+      "caption": "El salón está un paso adentro desde la bañera, con ventanas por todos lados.",
+      "photos": [
+        {
+          "image": "/assets/proposals/hotel-partners/catamaran-05.webp",
+          "imageAlt": "El salón visto desde la bañera a través de las puertas abiertas"
+        },
+        {
+          "image": "/assets/proposals/day-trip-catamaran/catamaran-saloon.webp",
+          "imageAlt": "El salón con un sillón largo, una mesa y ventanas en tres lados",
+          "small": true
+        }
+      ]
+    },
+    {
+      "name": "Cocina",
+      "caption": "Donde el chef prepara su comida.",
+      "photos": [
+        {
+          "image": "/assets/proposals/day-trip-catamaran/catamaran-galley-01.webp",
+          "imageAlt": "La cocina con parrilla de gas, horno, doble tarja y una ventana hacia el mar"
+        },
+        {
+          "image": "/assets/proposals/day-trip-catamaran/catamaran-galley-02.webp",
+          "imageAlt": "Parte de la barra de la cocina con una tetera, un tostador y una ventana hacia el mar"
+        }
+      ]
+    },
+    {
+      "name": "Camarotes",
+      "caption": "Cuatro camarotes con cama queen, cada uno con su propio aire acondicionado.",
+      "photos": [
+        {
+          "image": "/assets/proposals/hotel-partners/catamaran-08.webp",
+          "imageAlt": "Un camarote doble con escotilla y ventana"
+        }
+      ]
+    },
+    {
+      "name": "Baños",
+      "caption": "Cuatro baños privados, cada uno con regadera.",
+      "photos": [
+        {
+          "image": "/assets/proposals/hotel-partners/catamaran-10.webp",
+          "imageAlt": "Un baño con lavabo e inodoro"
+        }
+      ]
+    }
+  ],
+  "specsTitle": "El barco en cifras",
+  "specs": [
+    "Catamarán Lagoon 450F con flybridge · 46 pies (13.96 m)",
+    "Construido en 2016, renovado en 2022 · ya ha dado la vuelta al mundo",
+    "4 camarotes con cama queen, cada uno con su propio aire acondicionado",
+    "4 baños privados con regadera",
+    "Flybridge · desalinizadora · máquina de hielo · regadera exterior",
+    "Sistema de sonido Bluetooth · wifi Starlink",
+    "Lancha auxiliar con motor fuera de borda para desembarcos en la playa",
+    "Hasta 8 personas por día"
+  ],
+  "specsNote": "El barco exacto se confirma al reservar.",
+  "plan": {
+    "image": "/assets/proposals/day-trip-catamaran/catamaran-deck-plan.webp",
+    "imageAlt": "Plano de cubiertas del catamarán: cuatro camarotes y cuatro baños en los dos cascos, con el salón y la cocina entre ellos"
+  },
+  "planCaption": "Plano de cubiertas: 4 camarotes, 4 baños.",
+  "dayTitle": "Tu día",
+  "dayNote": "Un día para seguir, no un horario. El capitán elige los fondeaderos según el viento.",
+  "steps": [
+    {
+      "time": "Hacia las 9:00",
+      "title": "Abordaje en La Paz",
+      "text": "Abordaje en la marina de La Paz y después una sesión informativa."
+    },
+    {
+      "time": "Mañana",
+      "title": "Balandra",
+      "text": "Navegación a Balandra: agua turquesa poco profunda, para nadar y remar.",
+      "photos": [
+        {
+          "image": "/assets/proposals/day-trip-catamaran/balandra-aerial.webp",
+          "imageAlt": "La bahía de Balandra vista desde arriba, con una curva de arena blanca y aguas someras turquesa"
+        },
+        {
+          "image": "/assets/proposals/day-trip-catamaran/balandra-shallows-guest.webp",
+          "imageAlt": "Una persona caminando en agua clara y poco profunda junto a unas rocas, con un barco a lo lejos"
+        }
+      ]
+    },
+    {
+      "time": "Mediodía",
+      "title": "Al sur de la Isla Espíritu Santo",
+      "text": "Cruce al lado sur de la Isla Espíritu Santo: Playa Bonanza o Ensenada de la Dispensa. El capitán elige según el viento.",
+      "photos": [
+        {
+          "image": "/assets/proposals/day-trip-catamaran/espiritu-santo-aerial.webp",
+          "imageAlt": "La Isla Espíritu Santo vista desde arriba, con crestas de roca roja y bahías de agua turquesa"
+        }
+      ]
+    },
+    {
+      "time": "Comida",
+      "title": "Comida a bordo",
+      "text": "El chef prepara la comida y se sirve en la mesa al aire libre."
+    },
+    {
+      "time": "Tarde",
+      "title": "La playa",
+      "text": "La lancha auxiliar lleva al grupo a la playa. La tripulación instala el toldo, las sillas y la mesa en una isla deshabitada: sin camino, sin bar, solo el grupo. Snorkel y kayak doble. Hay un horario opcional de buceo (vean los extras).",
+      "photos": [
+        {
+          "image": "/assets/proposals/day-trip-catamaran/catamaran-tender-beach.webp",
+          "imageAlt": "La lancha auxiliar amarrada en la popa del catamarán, en una bahía turquesa con cerros rojos al fondo"
+        },
+        {
+          "image": "/assets/proposals/day-trip-catamaran/beach-canopy-tent-aerial.webp",
+          "imageAlt": "Un toldo blanco en una pequeña playa junto a agua turquesa, visto desde arriba"
+        }
+      ]
+    },
+    {
+      "time": "Final de la tarde",
+      "title": "Regreso a La Paz",
+      "text": "Regreso a La Paz, con el timón para quien quiera tomarlo. De vuelta a tiempo para la cena."
+    }
+  ],
+  "placesNote": "La Isla Espíritu Santo es un parque nacional marino, y el brazalete del parque está incluido. Balandra es un área natural protegida.",
+  "lunchTitle": "Comida a bordo",
+  "lunchText": "Una comida completa preparada a bordo, y botanas durante el día. Avísennos de dietas y alergias al reservar.",
+  "lunchNote": "",
+  "lunchPhotos": [
+    {
+      "image": "/assets/proposals/day-trip-catamaran/lunch-table-wine-deck.webp",
+      "imageAlt": "Una mesa en cubierta con un plato de pescado en rebanadas, una copa de vino tinto y el mar de fondo"
+    },
+    {
+      "image": "/assets/proposals/day-trip-catamaran/grill-shrimp.webp",
+      "imageAlt": "Camarones en brochetas cocinándose en una parrilla"
+    },
+    {
+      "image": "/assets/proposals/day-trip-catamaran/lunch-fish-tacos.webp",
+      "imageAlt": "Un plato con tres tacos de pescado con aguacate y limón"
+    },
+    {
+      "image": "/assets/proposals/day-trip-catamaran/snack-bruschetta.webp",
+      "imageAlt": "Una tabla de pan tostado con jitomate, queso suave y albahaca"
+    }
+  ],
+  "gearTitle": "A bordo",
+  "gearGroups": [
+    {
+      "title": "En el agua",
+      "icon": "waves",
+      "items": [
+        "Equipo de snorkel",
+        "Kayak doble",
+        "Tabla de paddle",
+        "Plataforma de baño inflable",
+        "Regadera exterior"
+      ]
+    },
+    {
+      "title": "En la playa",
+      "icon": "sun",
+      "items": [
+        "Toldo de playa",
+        "Sillas de playa",
+        "Mesas de playa",
+        "Toallas de playa",
+        "Bocina portátil"
+      ]
+    },
+    {
+      "title": "A bordo",
+      "icon": "crew",
+      "items": [
+        "Juegos de mesa",
+        "Hamaca",
+        "Sistema de sonido Bluetooth",
+        "Máquina de hielo",
+        "Wifi Starlink"
+      ]
+    }
+  ],
+  "priceTitle": "Precio",
+  "priceGuests": 8,
+  "priceBoatLabel": "por barco",
+  "priceGuestsLine": "hasta {guests} personas",
+  "pricePerGuestLine": "desde {price} por persona ({guests} personas)",
+  "includedTitle": "Incluido",
+  "included": [
+    "Barco privado con capitán y chef",
+    "Expedition Leader de Eagle Ray (en inglés, español o francés)",
+    "Comida, agua, refrescos y botanas",
+    "Snorkel, kayak y tabla de paddle",
+    "Pulsera del Parque Nacional"
+  ],
+  "notIncludedTitle": "No incluido",
+  "notIncluded": [
+    "Traslado desde el hotel (disponible bajo solicitud)",
+    "Alcohol (vino por botella, bajo solicitud)",
+    "Propina para la tripulación (se sugiere 15 %)"
+  ],
+  "addonsTitle": "Agrega a tu día",
+  "addons": [
+    {
+      "name": "Discover Scuba",
+      "group": "paid",
+      "text": "Para quienes nunca han buceado y no tienen certificación. Una sesión informativa y después una inmersión con un instructor PADI de nuestro equipo. Cerca de 1 h 30, por la tarde, con el barco fondeado.",
+      "price": "Precio a consultar",
+      "pending": "",
+      "contactMessage": "Hola Eagle Ray, quisiera agregar Discover Scuba a mi Day Trip Catamaran.",
+      "photo": {
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ERE_-_People_-_Expedition_Leader_-_Monik_Saab_-_diving_dupn3e.jpg",
+        "imageAlt": "Un buzo con traje de neopreno y visor haciendo una seña con la mano bajo el agua, sobre un fondo de arena"
+      }
+    },
+    {
+      "name": "Buceo con tanque para buzos certificados",
+      "group": "paid",
+      "text": "Una inmersión guiada. Cerca de 1 h 30, por la tarde. Traigan su tarjeta de certificación.",
+      "price": "Precio a consultar",
+      "pending": "",
+      "contactMessage": "Hola Eagle Ray, quisiera agregar buceo con tanque para buzos certificados a mi Day Trip Catamaran.",
+      "photo": {
+        "image": "/assets/proposals/day-trip-catamaran/scuba-entry-steps.webp",
+        "imageAlt": "Una aleta sobre la plataforma de baño de un barco, con buzos en el agua al fondo"
+      }
+    },
+    {
+      "name": "Introducción al buceo libre",
+      "group": "paid",
+      "text": "Una primera sesión de buceo libre con un Expedition Leader especialista. Bajo solicitud, sujeta a disponibilidad.",
+      "price": "Precio a consultar",
+      "pending": "",
+      "contactMessage": "Hola Eagle Ray, quisiera agregar una introducción al buceo libre a mi Day Trip Catamaran.",
+      "photo": {
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/freediving_lvjlai.jpg",
+        "imageAlt": "Una persona haciendo buceo libre, descendiendo en agua azul, con un cardumen debajo"
+      }
+    },
+    {
+      "name": "Introducción a la pesca submarina",
+      "group": "paid",
+      "text": "Una primera sesión con un Expedition Leader especialista. Bajo solicitud, sujeta a disponibilidad.",
+      "price": "Precio a consultar",
+      "pending": "",
+      "contactMessage": "Hola Eagle Ray, quisiera agregar una introducción a la pesca submarina a mi Day Trip Catamaran.",
+      "photo": {
+        "image": "/assets/proposals/day-trip-catamaran/spearfishing-diver.webp",
+        "imageAlt": "Un pescador submarino con aletas y short en la superficie, con un arpón en la mano, en agua turquesa clara"
+      }
+    },
+    {
+      "name": "Selección de vinos",
+      "group": "paid",
+      "text": "Vinos internacionales, por botella.",
+      "price": "Precio a consultar",
+      "pending": "",
+      "contactMessage": "Hola Eagle Ray, quisiera agregar una selección de vinos a mi Day Trip Catamaran.",
+      "linkHref": "#wine",
+      "linkLabel": "Ver el vino a bordo",
+      "photo": {
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Wine_Selection_Eagle_Ray_Expeditions_p8721d.jpg",
+        "imageAlt": "Una selección de vinos internacionales"
+      }
+    },
+    {
+      "name": "Snorkel",
+      "group": "included",
+      "text": "Acceso fácil a arrecifes y vida marina, con un guía que sabe adónde ir.",
+      "price": "Incluido",
+      "pending": "",
+      "photo": {
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/snorkeling_in_baja_a6twaz.jpg",
+        "imageAlt": "Snorkel"
+      }
+    },
+    {
+      "name": "Kayak",
+      "group": "included",
+      "text": "Recorran la costa a ras del agua, a su propio ritmo.",
+      "price": "Incluido",
+      "pending": "",
+      "photo": {
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/kayak_edha4e.jpg",
+        "imageAlt": "Kayak"
+      }
+    },
+    {
+      "name": "Tabla de paddle",
+      "group": "included",
+      "text": "Tabla de paddle desde el barco, en condiciones tranquilas y a su propio ritmo.",
+      "price": "Incluido",
+      "pending": "",
+      "photo": {
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/paddelsurf_aojuxl.jpg",
+        "imageAlt": "Tabla de paddle"
+      }
+    }
+  ],
+  "addonsNote": "Cuéntennos el nivel de cada buzo y lo que les gustaría agregar al reservar.",
+  "faqTitle": "Bueno saber",
+  "faq": [
+    {
+      "question": "¿Cómo se paga?",
+      "answer": "Todo al reservar, mediante un enlace seguro."
+    },
+    {
+      "question": "¿Y si cambia el clima?",
+      "answer": "Movemos tu día o te lo reembolsamos por completo."
+    },
+    {
+      "question": "¿Puedo cancelar?",
+      "answer": "Gratis hasta 72 horas antes."
+    },
+    {
+      "question": "¿Qué tan rápido responden?",
+      "answer": "El mismo día, garantizado."
+    }
+  ],
+  "ctaPhoto": {
+    "image": "/assets/proposals/hotel-partners/espiritu-santo-agua-turquesa.webp",
+    "imageAlt": "Agua turquesa, clara y poco profunda frente a Espíritu Santo, con la isla elevándose detrás"
+  },
+  "ctaTitle": "Elige tu día",
+  "ctaText": "Cuéntennos la fecha, cuántos son y qué extras quieren.",
+  "signature": "Guiado por Passionate Sea People",
+  "whatsappLabel": "WhatsApp",
+  "whatsappMessage": "Hola Eagle Ray, quisiera reservar el Day Trip Catamaran el [fecha] para [x] personas",
+  "contactLabel": "Contacto",
+  "contactHref": "/en/contact/",
+  "videoTitle": "Así es Eagle Ray Expeditions",
+  "videoUrl": "https://www.youtube.com/watch?v=Zk1YfnQ9WE4",
+  "videoLoadLabel": "Cargar video",
+  "videoConsentNote": "Contenido de YouTube, que puede usar cookies.",
+  "wineTitle": "Vino a bordo",
+  "wineText": "Eagle Ray tiene una selección de vinos internacionales, elegidos por el sumiller de NIV, el bar de vinos de nuestro fundador en la Ciudad de México. Cuéntennos qué les gustaría al reservar y las botellas estarán frías y esperándolos a bordo.",
+  "winePriceLine": "El vino se cobra aparte, por botella. Pídannos la lista completa.",
+  "winePhoto": {
+    "image": "/assets/proposals/day-trip-catamaran/wine-founder.webp",
+    "imageAlt": "El fundador de Eagle Ray Expeditions riendo, con una copa de vino blanco en la mano, con luz de atardecer"
+  },
+  "winePhotoCaption": "Thibault, fundador de Eagle Ray Expeditions.",
+  "wines": [
+    {
+      "kind": "Rosado",
+      "name": "Côtes de Provence, Maison Castel",
+      "origin": "Francia",
+      "text": "Un rosado seco de Provenza para la tarde en el fondeadero."
+    },
+    {
+      "kind": "Blanco",
+      "name": "Albariño, Rías Baixas",
+      "origin": "España",
+      "text": "Un blanco fresco de la costa atlántica de Galicia, hecho para los mariscos."
+    },
+    {
+      "kind": "Tinto",
+      "name": "Merlot, Baron de Luz",
+      "origin": "Francia",
+      "text": "Un tinto francés suave para el final del día."
+    },
+    {
+      "kind": "Espumoso",
+      "name": "Prosecco Rosé",
+      "origin": "Italia",
+      "text": "Un espumoso rosado italiano para el regreso."
+    }
+  ],
+  "videoCover": {
+    "image": "/assets/proposals/day-trip-catamaran/catamaran-bow-sunset.webp",
+    "imageAlt": "La proa de un catamarán al atardecer, con el mar y el cielo en luz cálida"
+  },
+  "addonsPaidLabel": "Se paga aparte, con reservación anticipada",
+  "addonsIncludedLabel": "Incluido",
+  "addonsButtonLabel": "Contáctanos para más información",
+  "priceCurrency": "US$"
+}

@@ -52,7 +52,8 @@ const faq = clean(page.faq).filter(({ x }) => x.question);
 
 // "from $500 per guest at 8": worked out from the price, never typed.
 const guests = page.priceGuests ?? 0;
-const currency = price?.text.match(/^[^\d]*/)?.[0] ?? "$";
+const currency = page.priceCurrency || price?.text.match(/^[^\d]*/)?.[0] || "$";
+const priceText = price ? `${currency}${price.text.replace(/^[^\d]*/, "")}` : "";
 const perGuest = price && guests > 0 ? `${currency}${Math.round(price.amount / guests).toLocaleString("en-US")}` : null;
 const fill = (s?: string | null, vars: Record<string, string | number | null> = {}) =>
   (s ?? "").replace(/\{(\w+)\}/g, (_m, k) => String(vars[k] ?? ""));
@@ -74,6 +75,14 @@ const waHref = siteSettings.contact?.whatsapp
 const waBase = siteSettings.contact?.whatsapp ? `https://wa.me/${siteSettings.contact.whatsapp}` : "";
 const contactHref = localize(page.contactHref);
 
+// The few technical labels that are not page content (photo viewer and screen-reader labels), per language.
+const ui = (
+  {
+    es: { enlarge: "Ampliar foto", swipe: "fotos, deslicen hacia los lados", swipePlain: "Fotos, deslicen hacia los lados", wines: "Vinos de ejemplo, deslicen hacia los lados", close: "Cerrar ✕", prev: "Foto anterior", next: "Foto siguiente", viewer: "Fotos ampliadas", video: "Video" },
+    en: { enlarge: "Enlarge photo", swipe: "photos, swipe sideways", swipePlain: "Photos, swipe sideways", wines: "Example wines, swipe sideways", close: "Close ✕", prev: "Previous photo", next: "Next photo", viewer: "Enlarged photos", video: "Video" },
+  } as Record<string, Record<string, string>>
+)[locale] ?? {};
+const t = (k: string) => ui[k] ?? "";
 const wrap = "mx-auto max-w-site px-5 lg:px-[calc(var(--spacing-pad)+var(--rail))]";
 const sectionY = "py-20 md:py-28";
 const h2 = "text-[1.6rem] leading-[1.2] font-light tracking-[-.01em] md:text-[2rem]";
@@ -120,7 +129,7 @@ const srcset = (src: string) => `${smallOf(src)} 640w, ${src} 1600w`;
             <ConsentEmbed
               src={embed}
               provider="YouTube"
-              title={page.videoTitle ?? "Video"}
+              title={page.videoTitle ?? t("video")}
               text={page.videoConsentNote}
               loadLabel={page.videoLoadLabel}
               cover={page.videoCover?.image}
@@ -175,10 +184,10 @@ const srcset = (src: string) => `${smallOf(src)} 640w, ${src} 1600w`;
                     class="-mx-5 flex scroll-px-5 snap-x snap-mandatory gap-2 overflow-x-auto px-5 [-webkit-overflow-scrolling:touch] [scrollbar-width:none] md:mx-0 md:grid md:grid-cols-3 md:overflow-visible md:px-0 [&::-webkit-scrollbar]:hidden"
                     tabindex="0"
                     role="group"
-                    aria-label={z.name ? `${z.name}: photos, swipe sideways` : "Photos, swipe sideways"}
+                    aria-label={z.name ? `${z.name}: ${t("swipe")}` : t("swipePlain")}
                   >
                     {lead && (
-                      <button type="button" data-lb-open data-full={lead.x.image} class={`${tile} aspect-[2/1] w-[78%] shrink-0 snap-start cursor-zoom-in md:col-span-3 md:aspect-[3/2] md:w-full ${focus}`} aria-label={`Enlarge photo: ${lead.x.imageAlt ?? ""}`} data-tina-field={tinaField(z, "photos", lead.i)}>
+                      <button type="button" data-lb-open data-full={lead.x.image} class={`${tile} aspect-[2/1] w-[78%] shrink-0 snap-start cursor-zoom-in md:col-span-3 md:aspect-[3/2] md:w-full ${focus}`} aria-label={`${t("enlarge")}: ${lead.x.imageAlt ?? ""}`} data-tina-field={tinaField(z, "photos", lead.i)}>
                         <img src={smallOf(lead.x.image!)} srcset={srcset(lead.x.image!)} sizes="(min-width: 1024px) 40vw, (min-width: 768px) 92vw, 78vw" alt={lead.x.imageAlt ?? ""} loading="lazy" decoding="async" class="h-full w-full object-cover transition-transform duration-700 hover:scale-[1.02] motion-reduce:transition-none" />
                       </button>
                     )}
@@ -188,13 +197,13 @@ const srcset = (src: string) => `${smallOf(src)} 640w, ${src} 1600w`;
                           <img src={smallOf(p.image!)} alt={p.imageAlt ?? ""} loading="lazy" decoding="async" class="h-full w-full object-cover" />
                         </div>
                       ) : (
-                        <button type="button" data-lb-open data-full={p.image} class={`${tile} aspect-[2/1] w-[78%] shrink-0 snap-start cursor-zoom-in md:aspect-[3/2] md:w-full ${focus}`} aria-label={`Enlarge photo: ${p.imageAlt ?? ""}`} data-tina-field={tinaField(z, "photos", pi)}>
+                        <button type="button" data-lb-open data-full={p.image} class={`${tile} aspect-[2/1] w-[78%] shrink-0 snap-start cursor-zoom-in md:aspect-[3/2] md:w-full ${focus}`} aria-label={`${t("enlarge")}: ${p.imageAlt ?? ""}`} data-tina-field={tinaField(z, "photos", pi)}>
                           <img src={smallOf(p.image!)} srcset={srcset(p.image!)} sizes="(min-width: 1024px) 13vw, (min-width: 768px) 28vw, 78vw" alt={p.imageAlt ?? ""} loading="lazy" decoding="async" class="h-full w-full object-cover transition-transform duration-700 hover:scale-[1.04] motion-reduce:transition-none" />
                         </button>
                       ),
                     )}
                     {hidden.map(({ x: p, i: pi }) => (
-                      <button type="button" hidden data-lb-open data-full={p.image} aria-label={`Enlarge photo: ${p.imageAlt ?? ""}`} data-tina-field={tinaField(z, "photos", pi)}>
+                      <button type="button" hidden data-lb-open data-full={p.image} aria-label={`${t("enlarge")}: ${p.imageAlt ?? ""}`} data-tina-field={tinaField(z, "photos", pi)}>
                         <img src={smallOf(p.image!)} alt={p.imageAlt ?? ""} loading="lazy" decoding="async" />
                       </button>
                     ))}
@@ -290,7 +299,7 @@ const srcset = (src: string) => `${smallOf(src)} 640w, ${src} 1600w`;
               <ul
                 class="-mx-5 mt-10 flex scroll-px-5 snap-x snap-mandatory gap-2 overflow-x-auto px-5 [-webkit-overflow-scrolling:touch] [scrollbar-width:none] md:mx-0 md:grid md:grid-cols-2 md:gap-3 md:overflow-visible md:px-0 xl:grid-cols-4 [&::-webkit-scrollbar]:hidden"
                 tabindex="0"
-                aria-label="Example wines, swipe sideways"
+                aria-label={t("wines")}
                 data-tina-field={tinaField(page, "wines")}
               >
                 {wines.map(({ x: w, i }) => (
@@ -342,7 +351,7 @@ const srcset = (src: string) => `${smallOf(src)} 640w, ${src} 1600w`;
             {price && (
               <div class="mt-8 rounded-sm bg-ink p-8 text-surface md:p-10">
                 <p class="text-[clamp(2.2rem,8vw,3.2rem)] leading-none font-light tracking-[-.02em]">
-                  {price.text}
+                  {priceText}
                   {page.priceBoatLabel && <span class="ml-2 text-[1rem] tracking-normal text-surface/70" data-tina-field={tinaField(page, "priceBoatLabel")}>{page.priceBoatLabel}</span>}
                 </p>
                 {page.priceGuestsLine && <p class="mt-5 text-[.9rem] text-surface/85" data-tina-field={tinaField(page, "priceGuestsLine")}>{fill(page.priceGuestsLine, { guests })}</p>}
@@ -459,11 +468,11 @@ const srcset = (src: string) => `${smallOf(src)} 640w, ${src} 1600w`;
     )
   }
 
-  <dialog id="dtc-lightbox" class="fixed inset-0 m-0 hidden h-full max-h-none w-full max-w-none items-center justify-center border-0 bg-ink p-0 text-surface backdrop:bg-ink open:flex" aria-label="Enlarged photos">
-    <button type="button" data-lb-close class="absolute top-4 right-4 z-10 rounded-full px-4 py-2 font-mono text-xs tracking-widest uppercase hover:bg-surface/15 focus-visible:outline-2 focus-visible:outline-current">Close ✕</button>
-    <button type="button" data-lb-prev class="absolute left-2 z-10 rounded-full px-4 py-6 text-3xl hover:bg-surface/15 focus-visible:outline-2 focus-visible:outline-current md:left-6" aria-label="Previous photo">←</button>
+  <dialog id="dtc-lightbox" class="fixed inset-0 m-0 hidden h-full max-h-none w-full max-w-none items-center justify-center border-0 bg-ink p-0 text-surface backdrop:bg-ink open:flex" aria-label={t("viewer")}>
+    <button type="button" data-lb-close class="absolute top-4 right-4 z-10 rounded-full px-4 py-2 font-mono text-xs tracking-widest uppercase hover:bg-surface/15 focus-visible:outline-2 focus-visible:outline-current">{t("close")}</button>
+    <button type="button" data-lb-prev class="absolute left-2 z-10 rounded-full px-4 py-6 text-3xl hover:bg-surface/15 focus-visible:outline-2 focus-visible:outline-current md:left-6" aria-label={t("prev")}>←</button>
     <img data-lb-img src="" alt="" class="max-h-[90vh] max-w-[calc(100vw-7rem)] object-contain" />
-    <button type="button" data-lb-next class="absolute right-2 z-10 rounded-full px-4 py-6 text-3xl hover:bg-surface/15 focus-visible:outline-2 focus-visible:outline-current md:right-6" aria-label="Next photo">→</button>
+    <button type="button" data-lb-next class="absolute right-2 z-10 rounded-full px-4 py-6 text-3xl hover:bg-surface/15 focus-visible:outline-2 focus-visible:outline-current md:right-6" aria-label={t("next")}>→</button>
   </dialog>
   <script>
     const dlg = document.getElementById("dtc-lightbox") as HTMLDialogElement | null;
