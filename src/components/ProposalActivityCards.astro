@@ -19,6 +19,9 @@ interface Activity {
   imageAlt?: string | null;
   priceNote?: string | null;
   contactMessage?: string | null;
+  /** A card can send the visitor to a place on the page instead of WhatsApp (e.g. "#wine"), with its own button text. */
+  linkHref?: string | null;
+  linkLabel?: string | null;
 }
 interface Props {
   /** Pairs of the activity and its index in the Sail with Us list (for Tina's click-to-edit marker). A card written in the proposal itself passes its own `field` marker instead. */
@@ -31,9 +34,11 @@ interface Props {
   cols?: 2 | 3;
   /** Download button on each card's photo (named after the activity, e.g. "scuba-diving-01"). */
   download?: boolean;
+  /** Button text, when the page has no `activitiesButtonLabel` of its own (a page that is not Sail with Us). */
+  buttonLabel?: string | null;
 }
 
-const { items, page, whatsapp, label, cols = 3, download = false } = Astro.props;
+const { items, page, whatsapp, label, cols = 3, download = false, buttonLabel } = Astro.props;
 const href = (message?: string | null) => (whatsapp ? `${whatsapp}${message ? `?text=${encodeURIComponent(message)}` : ""}` : "");
 ---
 
@@ -60,10 +65,10 @@ const href = (message?: string | null) => (whatsapp ? `${whatsapp}${message ? `?
               <h3 class="text-[1.2rem] font-semibold">{activity.name}</h3>
               {activity.text && <p class="mt-3 text-[.92rem] leading-[1.65] text-ink/74">{activity.text}</p>}
               {activity.priceNote && <p class="mt-3 text-[.9rem] font-semibold text-ink/64">{activity.priceNote}</p>}
-              {page.activitiesButtonLabel && href(activity.contactMessage) && (
+              {(activity.linkHref ? activity.linkLabel : (buttonLabel ?? page.activitiesButtonLabel) && href(activity.contactMessage)) && (
                 <div class="pt-5">
-                  <Button href={href(activity.contactMessage)} variant="ghost" context="default" size="sm" class="border-ink! bg-transparent! text-ink transition-colors duration-500 group-focus-within:bg-ink! group-focus-within:text-white group-hover:bg-ink! group-hover:text-white hover:bg-ink-hover!">
-                    {page.activitiesButtonLabel}
+                  <Button href={activity.linkHref || href(activity.contactMessage)} variant="ghost" context="default" size="sm" class="border-ink! bg-transparent! text-ink transition-colors duration-500 group-focus-within:bg-ink! group-focus-within:text-white group-hover:bg-ink! group-hover:text-white hover:bg-ink-hover!">
+                    {activity.linkHref ? activity.linkLabel : (buttonLabel ?? page.activitiesButtonLabel)}
                   </Button>
                 </div>
               )}

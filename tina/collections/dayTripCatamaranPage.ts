@@ -214,13 +214,20 @@ const dayTripCatamaranPage: Collection = {
       ui: { itemProps: (item: Record<string, any>) => ({ label: item?.name || "Add-on" }) },
       fields: [
         { type: "string", name: "name", label: "Name" },
-        { type: "string", name: "badge", label: "Badge (optional)", description: 'e.g. "Included".' },
+        { type: "string", name: "group", label: "Group", description: "Paid separately, or Included in the day.", options: [{ value: "paid", label: "Paid separately" }, { value: "included", label: "Included" }] },
+        { type: "string", name: "badge", label: "Badge (not shown)", description: "No longer shown on the page." },
         { type: "string", name: "text", label: "Text", ui: textarea },
-        { type: "string", name: "price", label: "Price", description: 'e.g. "Price on request".' },
+        { type: "string", name: "price", label: "Price line", description: 'e.g. "Price on request" or "Included".' },
+        { type: "string", name: "contactMessage", label: "WhatsApp message", description: "The message the button writes for the visitor.", ui: textarea },
+        { type: "string", name: "linkHref", label: "Button goes to a place on this page (optional)", description: 'e.g. "#wine". Replaces the WhatsApp button for this card.' },
+        { type: "string", name: "linkLabel", label: "Text of that button" },
         { type: "string", name: "pending", label: "Reminder while the price is not final", description: "Shown on the page in small type. Leave empty once the price is confirmed.", ui: doNotTranslate },
         { ...photo("photo", "Photo") },
       ],
     },
+    { type: "string", name: "addonsPaidLabel", label: "Add-ons: label above the paid cards" },
+    { type: "string", name: "addonsIncludedLabel", label: "Add-ons: label above the included cards" },
+    { type: "string", name: "addonsButtonLabel", label: "Add-ons: button text on the cards" },
     { type: "string", name: "addonsNote", label: "Add-ons: note under the cards", ui: textarea },
 
     // FAQ

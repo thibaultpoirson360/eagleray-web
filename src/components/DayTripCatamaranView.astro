@@ -13,6 +13,7 @@ import PageHero from "./ui/PageHero.astro";
 import Button from "./ui/Button.astro";
 import WindIcons from "./WindIcons.astro";
 import ConsentEmbed from "./ConsentEmbed.astro";
+import ProposalActivityCards from "./ProposalActivityCards.astro";
 import type { Locale } from "../i18n/config";
 import type { DayTripCatamaranPageQuery, SiteSettingsQuery } from "../../tina/__generated__/types";
 
@@ -39,6 +40,13 @@ const gearGroups = clean(page.gearGroups).filter(({ x }) => x.title);
 const included = strings(page.included);
 const notIncluded = strings(page.notIncluded);
 const addons = clean(page.addons).filter(({ x }) => x.name);
+const toCard = ({ x, i }: { x: NonNullable<NonNullable<typeof page.addons>[number]>; i: number }) => ({
+  activity: { name: x.name ?? "", text: x.text, image: x.photo?.image, imageAlt: x.photo?.imageAlt, priceNote: x.price, contactMessage: x.contactMessage, linkHref: x.linkHref, linkLabel: x.linkLabel },
+  index: i,
+  field: tinaField(page, "addons", i),
+});
+const paidAddons = addons.filter(({ x }) => x.group !== "included").map(toCard);
+const includedAddons = addons.filter(({ x }) => x.group === "included").map(toCard);
 const wines = clean(page.wines).filter(({ x }) => x.name);
 const faq = clean(page.faq).filter(({ x }) => x.question);
 
@@ -63,6 +71,7 @@ const embed = (() => {
 const waHref = siteSettings.contact?.whatsapp
   ? `https://wa.me/${siteSettings.contact.whatsapp}${page.whatsappMessage ? `?text=${encodeURIComponent(page.whatsappMessage)}` : ""}`
   : undefined;
+const waBase = siteSettings.contact?.whatsapp ? `https://wa.me/${siteSettings.contact.whatsapp}` : "";
 const contactHref = localize(page.contactHref);
 
 const wrap = "mx-auto max-w-site px-5 lg:px-[calc(var(--spacing-pad)+var(--rail))]";
@@ -153,7 +162,7 @@ const srcset = (src: string) => `${smallOf(src)} 640w, ${src} 1600w`;
             </div>
           )}
 
-          <div class="mt-8 grid gap-x-10 gap-y-3 md:mt-16 md:gap-y-14 lg:grid-cols-2 lg:gap-y-16">
+          <div class="mt-8 grid gap-x-8 gap-y-6 md:mt-14 md:gap-y-8 lg:grid-cols-2">
             {zones.map(({ x: z, i }) => {
               const photos = clean(z.photos).filter(({ x }) => x.image);
               const [lead, ...rest] = photos;
@@ -161,11 +170,7 @@ const srcset = (src: string) => `${smallOf(src)} 640w, ${src} 1600w`;
               const hidden = rest.slice(3);
               const focus = "focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-current";
               return (
-                <div class="border-t border-ink/12 pt-3 md:pt-6" data-reveal data-tina-field={tinaField(page, "zones", i)}>
-                  <div class="mb-2 md:mb-5">
-                    {z.name && <h3 class="text-[1.15rem] leading-[1.3] font-normal" data-tina-field={tinaField(z, "name")}>{z.name}</h3>}
-                    {z.caption && <p class="mt-1 max-w-[52ch] text-[.85rem] leading-[1.5] text-ink/70 md:mt-2 md:text-[.9rem] md:leading-[1.7]" data-tina-field={tinaField(z, "caption")}>{z.caption}</p>}
-                  </div>
+                <div data-reveal data-tina-field={tinaField(page, "zones", i)}>
                   <div
                     class="-mx-5 flex scroll-px-5 snap-x snap-mandatory gap-2 overflow-x-auto px-5 [-webkit-overflow-scrolling:touch] [scrollbar-width:none] md:mx-0 md:grid md:grid-cols-3 md:overflow-visible md:px-0 [&::-webkit-scrollbar]:hidden"
                     tabindex="0"
@@ -268,7 +273,7 @@ const srcset = (src: string) => `${smallOf(src)} 640w, ${src} 1600w`;
           )}
         </div>
         {page.wineTitle && (
-          <div class={`${wrap} mt-16 border-t border-ink/12 pt-12`} data-reveal>
+          <div id="wine" class={`${wrap} mt-16 scroll-mt-28 border-t border-ink/12 pt-12`} data-reveal>
             <div class="flex flex-col gap-8 md:flex-row md:gap-12">
               {page.winePhoto?.image && (
                 <figure class="w-full max-w-[360px] shrink-0" data-tina-field={tinaField(page, "winePhoto")}>
@@ -379,25 +384,25 @@ const srcset = (src: string) => `${smallOf(src)} 640w, ${src} 1600w`;
       <section class={`bg-surface ${sectionY}`}>
         <div class={wrap}>
           <h2 class={h2} data-reveal data-tina-field={tinaField(page, "addonsTitle")}>{page.addonsTitle}</h2>
-          <div class="mt-12 grid gap-12 md:grid-cols-3 md:gap-8 lg:gap-12" data-reveal>
-            {addons.map(({ x: a, i }) => (
-              <article data-tina-field={tinaField(page, "addons", i)}>
-                <div class="relative aspect-[4/3] overflow-hidden rounded-sm bg-ink/10" data-tina-field={tinaField(a, "photo")}>
-                  {a.photo?.image && <img src={smallOf(a.photo.image)} srcset={srcset(a.photo.image)} sizes="(min-width: 768px) 30vw, 92vw" alt={a.photo.imageAlt ?? ""} loading="lazy" decoding="async" class="absolute inset-0 h-full w-full object-cover" />}
-                  {a.badge && <span class="absolute top-3 left-3 rounded-sm bg-ink px-2.5 py-1 font-mono text-[.62rem] tracking-[.12em] text-surface uppercase" data-tina-field={tinaField(a, "badge")}>{a.badge}</span>}
-                </div>
-                <div class="pt-5">
-                  <h3 class="text-[1.1rem] leading-[1.3] font-normal" data-tina-field={tinaField(a, "name")}>{a.name}</h3>
-                  {a.text && <p class="mt-3 text-[.9rem] leading-[1.7] text-ink/70" data-tina-field={tinaField(a, "text")}>{a.text}</p>}
-                  {(a.price || a.pending) && (
-                    <p class="mt-4 flex flex-wrap items-baseline gap-x-3 gap-y-1 border-t border-ink/15 pt-3 text-[.85rem] text-ink">
-                      {a.price && <span class="font-medium" data-tina-field={tinaField(a, "price")}>{a.price}</span>}
-                      {a.pending && <span class="font-mono text-[.68rem] tracking-[.1em] text-ink/60" data-tina-field={tinaField(a, "pending")}>{a.pending}</span>}
-                    </p>
-                  )}
-                </div>
-              </article>
-            ))}
+          <div class="mt-12 space-y-14" data-reveal>
+            {[
+              { items: paidAddons, label: page.addonsPaidLabel, field: "addonsPaidLabel" },
+              { items: includedAddons, label: page.addonsIncludedLabel, field: "addonsIncludedLabel" },
+            ].map(
+              (g) =>
+                g.items.length > 0 && (
+                  <div data-tina-field={tinaField(page, g.field as "addonsPaidLabel")}>
+                    <ProposalActivityCards
+                      items={g.items}
+                      page={page}
+                      whatsapp={waBase}
+                      label={g.label}
+                      buttonLabel={page.addonsButtonLabel}
+                      cols={3}
+                    />
+                  </div>
+                ),
+            )}
           </div>
           {page.addonsNote && <p class={`${body} mt-12 max-w-[60ch] text-ink/60`} data-reveal data-tina-field={tinaField(page, "addonsNote")}>{page.addonsNote}</p>}
         </div>

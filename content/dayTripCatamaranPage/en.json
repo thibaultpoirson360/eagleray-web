@@ -123,12 +123,8 @@
     },
     {
       "name": "Cabins",
-      "caption": "Four cabins with queen beds, each with its own air conditioning. Two are shown.",
+      "caption": "Four cabins with queen beds, each with its own air conditioning.",
       "photos": [
-        {
-          "image": "/assets/proposals/hotel-partners/catamaran-07.webp",
-          "imageAlt": "A double cabin with a window to the sea"
-        },
         {
           "image": "/assets/proposals/hotel-partners/catamaran-08.webp",
           "imageAlt": "A double cabin with a hatch and a window"
@@ -205,7 +201,7 @@
     {
       "time": "Afternoon",
       "title": "The beach",
-      "text": "The tender takes the group to the beach. The crew sets up the canopy tent, beach chairs and table on an uninhabited island: no road, no bar, just the group. Snorkel, double kayak, freediving introduction. There is an optional dive slot (see add-ons).",
+      "text": "The tender takes the group to the beach. The crew sets up the canopy tent, beach chairs and table on an uninhabited island: no road, no bar, just the group. Snorkel and double kayak. There is an optional dive slot (see add-ons).",
       "photos": [
         {
           "image": "/assets/proposals/day-trip-catamaran/catamaran-tender-beach.webp",
@@ -292,7 +288,6 @@
     "Eagle Ray Expedition Leader (English, Spanish or French)",
     "Lunch, water, soft drinks and snacks",
     "Snorkel, kayak and paddleboard",
-    "Freediving introduction",
     "National Park wristband"
   ],
   "notIncludedTitle": "Not included",
@@ -305,19 +300,23 @@
   "addons": [
     {
       "name": "Discover Scuba",
+      "group": "paid",
       "text": "For people who have never dived and have no certification. A briefing, then one dive with a PADI instructor from our team. About 1 h 30, in the afternoon while the boat is at anchor.",
       "price": "Price on request",
       "pending": "",
+      "contactMessage": "Hi Eagle Ray, I'd like to add Discover Scuba to my Day Trip Catamaran.",
       "photo": {
-        "image": "/assets/proposals/day-trip-catamaran/scuba-group-panga.webp",
-        "imageAlt": "A group of divers in wetsuits on a boat, with rock formations and the sea behind"
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ERE_-_People_-_Expedition_Leader_-_Monik_Saab_-_diving_dupn3e.jpg",
+        "imageAlt": "A diver in a wetsuit and mask, giving a hand sign underwater over a sandy seabed"
       }
     },
     {
       "name": "Scuba for certified divers",
+      "group": "paid",
       "text": "One guided dive. About 1 h 30, in the afternoon. Bring your certification card.",
       "price": "Price on request",
       "pending": "",
+      "contactMessage": "Hi Eagle Ray, I'd like to add Scuba for certified divers to my Day Trip Catamaran.",
       "photo": {
         "image": "/assets/proposals/day-trip-catamaran/scuba-entry-steps.webp",
         "imageAlt": "A fin on a boat's swim platform, with divers in the water behind"
@@ -325,16 +324,73 @@
     },
     {
       "name": "Freediving introduction",
-      "badge": "Included",
-      "text": "A first session of breath-hold diving with your Expedition Leader, already part of the day.",
-      "price": "",
+      "group": "paid",
+      "text": "A first breath-hold session with a specialist Expedition Leader. On request, subject to availability.",
+      "price": "Price on request",
+      "pending": "",
+      "contactMessage": "Hi Eagle Ray, I'd like to add a Freediving introduction to my Day Trip Catamaran.",
       "photo": {
-        "image": "/assets/proposals/day-trip-catamaran/snorkel-guest.webp",
-        "imageAlt": "A person floating at the surface in turquoise water, with a mask and snorkel"
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/freediving_lvjlai.jpg",
+        "imageAlt": "A freediver swimming down through blue water, with a school of fish below"
+      }
+    },
+    {
+      "name": "Spearfishing introduction",
+      "group": "paid",
+      "text": "A first session with a specialist Expedition Leader. On request, subject to availability.",
+      "price": "Price on request",
+      "pending": "",
+      "contactMessage": "Hi Eagle Ray, I'd like to add a Spearfishing introduction to my Day Trip Catamaran."
+    },
+    {
+      "name": "Wine selection",
+      "group": "paid",
+      "text": "International wines, by the bottle.",
+      "price": "Price on request",
+      "pending": "",
+      "contactMessage": "Hi Eagle Ray, I'd like to add a wine selection to my Day Trip Catamaran.",
+      "linkHref": "#wine",
+      "linkLabel": "See the wine on board",
+      "photo": {
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Wine_Selection_Eagle_Ray_Expeditions_p8721d.jpg",
+        "imageAlt": "A selection of international wines"
+      }
+    },
+    {
+      "name": "Snorkeling",
+      "group": "included",
+      "text": "Easy access to reefs and marine life, with a guide who knows where to go.",
+      "price": "Included",
+      "pending": "",
+      "photo": {
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/snorkeling_in_baja_a6twaz.jpg",
+        "imageAlt": "Snorkeling"
+      }
+    },
+    {
+      "name": "Kayak",
+      "group": "included",
+      "text": "Explore the coastline at water level, at your own pace.",
+      "price": "Included",
+      "pending": "",
+      "photo": {
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/kayak_edha4e.jpg",
+        "imageAlt": "Kayak"
+      }
+    },
+    {
+      "name": "Paddleboard",
+      "group": "included",
+      "text": "Paddleboard from the boat, in calm conditions and at your own pace.",
+      "price": "Included",
+      "pending": "",
+      "photo": {
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/paddelsurf_aojuxl.jpg",
+        "imageAlt": "Paddleboard"
       }
     }
   ],
-  "addonsNote": "Tell us each diver's level and how many will dive when you book. Diving is booked in advance.",
+  "addonsNote": "Tell us each diver's level and what you'd like to add when you book.",
   "faqTitle": "Good to know",
   "faq": [
     {
@@ -380,7 +436,7 @@
   "wines": [
     {
       "kind": "Rosé",
-      "name": "Côtes de Provence 2025, Maison Castel",
+      "name": "Côtes de Provence, Maison Castel",
       "origin": "France",
       "text": "A dry Provence rosé for the afternoon at anchor."
     },
@@ -406,5 +462,8 @@
   "videoCover": {
     "image": "/assets/proposals/day-trip-catamaran/catamaran-bow-sunset.webp",
     "imageAlt": "The bow of a catamaran at sunset, with the sea and the sky in warm light"
-  }
+  },
+  "addonsPaidLabel": "Paid separately, booked in advance",
+  "addonsIncludedLabel": "Included",
+  "addonsButtonLabel": "Contact us for more info"
 }
