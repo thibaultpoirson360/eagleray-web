@@ -26,7 +26,7 @@
           "text": "We sail the Bay of La Paz until sunset. It is the same Sunset & Wine outing you will be able to offer your guests, and we want you to try it on board before you recommend it."
         },
         {
-          "image": "/assets/proposals/hotel-partners/sunset-a-bordo-01.webp",
+          "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/1bb1ad7f-8bcf-4daa-be0a-650adc2fbfe6_y3zet4.jpg",
           "alt": "Three friends with drinks on board, the bay of La Paz behind them",
           "heading": "On board",
           "text": "Mexican and French wines, beer, water and soft drinks. French cheeses and tapas."
@@ -49,8 +49,8 @@
           "alt": ""
         }
       ],
-      "_template": "eventPhotoStrip",
-      "title": ""
+      "title": "",
+      "_template": "eventPhotoStrip"
     },
     {
       "sectionTitle": "Who you'll meet",
