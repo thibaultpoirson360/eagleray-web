@@ -34,3 +34,9 @@ dist/
 
 # /translate working files (scripts/translate-prepare.mjs)
 .translation-work/
+
+# Photos dropped in by hand before they are converted into public/assets
+_incoming/
+
+# Review screenshots
+_review/
