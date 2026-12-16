@@ -402,5 +402,9 @@
       "origin": "Italy",
       "text": "Italian sparkling rosé for the sail back."
     }
-  ]
+  ],
+  "videoCover": {
+    "image": "/assets/proposals/day-trip-catamaran/catamaran-bow-sunset.webp",
+    "imageAlt": "The bow of a catamaran at sunset, with the sea and the sky in warm light"
+  }
 }

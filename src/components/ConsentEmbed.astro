@@ -38,9 +38,12 @@ interface Props {
   /** Replaces the placeholder's button text and sentence for this one embed (default: the Cookie banner wording). */
   loadLabel?: string | null;
   text?: string | null;
+  /** A photo from our own site behind the placeholder (never one loaded from the provider), with a dark veil and white text. */
+  cover?: string | null;
+  coverAlt?: string | null;
 }
 
-const { src, provider, title, class: className = "", height, iframeId, allow, allowFullscreen = false, loadLabel, text } = Astro.props;
+const { src, provider, title, class: className = "", height, iframeId, allow, allowFullscreen = false, loadLabel, text, cover, coverAlt } = Astro.props;
 const locale = isLocale(Astro.params.locale) ? Astro.params.locale : defaultLocale;
 const consent = (await loadCookieConsent(locale)).data.cookieConsent;
 const placeholder = consent.embedPlaceholder;
@@ -50,16 +53,22 @@ const fill = (text?: string | null) => (text ?? "").replaceAll("{provider}", pro
 <div data-consent-embed class="contents">
   <div
     data-consent-placeholder
-    class={`flex flex-col items-center justify-center gap-4 border border-ink/14 bg-surface px-pad py-10 text-center ${className}`}
+    class:list={["flex flex-col items-center justify-center gap-4 px-pad py-10 text-center", cover ? "relative isolate overflow-hidden bg-ink text-white" : "border border-ink/14 bg-surface", className]}
     style={height ? `height:${height}px` : undefined}
   >
-    <p class="max-w-md text-sm leading-[1.6] text-ink/74" data-tina-field={placeholder ? tinaField(placeholder, "text") : undefined}>
+    {cover && (
+      <>
+        <img src={cover} alt={coverAlt ?? ""} loading="lazy" decoding="async" class="absolute inset-0 -z-10 h-full w-full object-cover" />
+        <div class="absolute inset-0 -z-10 bg-ink/58"></div>
+      </>
+    )}
+    <p class:list={["max-w-md text-sm leading-[1.6]", cover ? "text-white" : "text-ink/74"]} data-tina-field={placeholder ? tinaField(placeholder, "text") : undefined}>
       {text ? fill(text) : fill(placeholder?.text)}
     </p>
-    <Button size="sm" data-action="consent-embeds" data-tina-field={placeholder ? tinaField(placeholder, "loadLabel") : undefined}>
+    <Button size="sm" context={cover ? "hero" : "default"} data-action="consent-embeds" data-tina-field={placeholder ? tinaField(placeholder, "loadLabel") : undefined}>
       {loadLabel || placeholder?.loadLabel}
     </Button>
-    <a class="text-xs text-ink/64 underline hover:text-ink" href={src} target="_blank" rel="noopener" data-tina-field={placeholder ? tinaField(placeholder, "openLabel") : undefined}>
+    <a class:list={["text-xs underline", cover ? "text-white/80 hover:text-white" : "text-ink/64 hover:text-ink"]} href={src} target="_blank" rel="noopener" data-tina-field={placeholder ? tinaField(placeholder, "openLabel") : undefined}>
       {fill(placeholder?.openLabel)}
     </a>
   </div>

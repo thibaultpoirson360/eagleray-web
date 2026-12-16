@@ -61,6 +61,7 @@ const dayTripCatamaranPage: Collection = {
     // The video
     { type: "string", name: "videoTitle", label: "Video: heading" },
     { type: "string", name: "videoUrl", label: "Video: YouTube link", description: "A normal YouTube link. It loads only after the visitor allows it, and never starts by itself." },
+    photo("videoCover", "Video: cover photo (shown before it loads)"),
     { type: "string", name: "videoLoadLabel", label: "Video: button text before it loads" },
     { type: "string", name: "videoConsentNote", label: "Video: line about YouTube", ui: textarea },
 

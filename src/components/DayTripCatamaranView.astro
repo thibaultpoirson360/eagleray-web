@@ -107,13 +107,15 @@ const srcset = (src: string) => `${smallOf(src)} 640w, ${src} 1600w`;
       <section class={`bg-white ${sectionY}`}>
         <div class={wrap}>
           {page.videoTitle && <h2 class={h2} data-reveal data-tina-field={tinaField(page, "videoTitle")}>{page.videoTitle}</h2>}
-          <div class="mt-10 overflow-hidden rounded-sm bg-ink/10" data-reveal data-tina-field={tinaField(page, "videoUrl")}>
+          <div class="mt-10 overflow-hidden rounded-sm bg-ink/10" data-reveal data-tina-field={tinaField(page, "videoCover")}>
             <ConsentEmbed
               src={embed}
               provider="YouTube"
               title={page.videoTitle ?? "Video"}
               text={page.videoConsentNote}
               loadLabel={page.videoLoadLabel}
+              cover={page.videoCover?.image}
+              coverAlt={page.videoCover?.imageAlt}
               class="aspect-video w-full border-0"
               allow="encrypted-media; picture-in-picture; fullscreen"
               allowFullscreen={true}
