@@ -52,7 +52,8 @@ const faq = clean(page.faq).filter(({ x }) => x.question);
 
 // "from $500 per guest at 8": worked out from the price, never typed.
 const guests = page.priceGuests ?? 0;
-const currency = price?.text.match(/^[^\d]*/)?.[0] ?? "$";
+const currency = page.priceCurrency || price?.text.match(/^[^\d]*/)?.[0] || "$";
+const priceText = price ? `${currency}${price.text.replace(/^[^\d]*/, "")}` : "";
 const perGuest = price && guests > 0 ? `${currency}${Math.round(price.amount / guests).toLocaleString("en-US")}` : null;
 const fill = (s?: string | null, vars: Record<string, string | number | null> = {}) =>
   (s ?? "").replace(/\{(\w+)\}/g, (_m, k) => String(vars[k] ?? ""));
@@ -342,7 +343,7 @@ const srcset = (src: string) => `${smallOf(src)} 640w, ${src} 1600w`;
             {price && (
               <div class="mt-8 rounded-sm bg-ink p-8 text-surface md:p-10">
                 <p class="text-[clamp(2.2rem,8vw,3.2rem)] leading-none font-light tracking-[-.02em]">
-                  {price.text}
+                  {priceText}
                   {page.priceBoatLabel && <span class="ml-2 text-[1rem] tracking-normal text-surface/70" data-tina-field={tinaField(page, "priceBoatLabel")}>{page.priceBoatLabel}</span>}
                 </p>
                 {page.priceGuestsLine && <p class="mt-5 text-[.9rem] text-surface/85" data-tina-field={tinaField(page, "priceGuestsLine")}>{fill(page.priceGuestsLine, { guests })}</p>}
