@@ -226,7 +226,7 @@
   "placesNote": "Espíritu Santo is a national marine park, and the park wristband is included. Balandra is a protected natural area.",
   "lunchTitle": "Lunch",
   "lunchText": "A full lunch cooked on board, and snacks through the day. Tell us about diets and allergies when you book.",
-  "lunchNote": "Alcohol is not included. A wine selection is available on request.",
+  "lunchNote": "",
   "lunchPhotos": [
     {
       "image": "/assets/proposals/day-trip-catamaran/lunch-table-wine-deck.webp",
@@ -298,7 +298,7 @@
   "notIncludedTitle": "Not included",
   "notIncluded": [
     "Hotel pickup (available on request)",
-    "Alcohol (a wine selection is available on request)",
+    "Alcohol (wine by the bottle, on request)",
     "Crew tip (15% suggested)"
   ],
   "addonsTitle": "Add to your day",
@@ -364,5 +364,43 @@
   "whatsappLabel": "WhatsApp",
   "whatsappMessage": "Hi Eagle Ray, I'd like to book the Day Trip Catamaran on [date] for [x] guests",
   "contactLabel": "Contact",
-  "contactHref": "/en/contact/"
+  "contactHref": "/en/contact/",
+  "videoTitle": "This is Eagle Ray Expeditions",
+  "videoUrl": "https://www.youtube.com/watch?v=Zk1YfnQ9WE4",
+  "videoLoadLabel": "Load video",
+  "videoConsentNote": "Content provided by YouTube, which may use cookies.",
+  "wineTitle": "Wine on board",
+  "wineText": "Eagle Ray keeps a selection of international wines, chosen by the sommelier of NIV, our founder's wine bar in Mexico City. Tell us what you'd like when you book, and the bottles will be chilled and waiting on board.",
+  "winePriceLine": "Wine is charged separately, by the bottle. Ask us for the full list.",
+  "winePhoto": {
+    "image": "/assets/proposals/day-trip-catamaran/wine-founder.webp",
+    "imageAlt": "The founder of Eagle Ray Expeditions laughing, with a glass of white wine in his hand, in the evening light"
+  },
+  "winePhotoCaption": "Thibault, founder of Eagle Ray Expeditions.",
+  "wines": [
+    {
+      "kind": "Rosé",
+      "name": "Côtes de Provence 2025, Maison Castel",
+      "origin": "France",
+      "text": "A dry Provence rosé for the afternoon at anchor."
+    },
+    {
+      "kind": "White",
+      "name": "Albariño, Rías Baixas",
+      "origin": "Spain",
+      "text": "A crisp white from Galicia's Atlantic coast, made for seafood."
+    },
+    {
+      "kind": "Red",
+      "name": "Merlot, Baron de Luz",
+      "origin": "France",
+      "text": "A soft French red for the end of the day."
+    },
+    {
+      "kind": "Sparkling",
+      "name": "Prosecco Rosé",
+      "origin": "Italy",
+      "text": "Italian sparkling rosé for the sail back."
+    }
+  ]
 }

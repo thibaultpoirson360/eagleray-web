@@ -35,9 +35,12 @@ interface Props {
   allow?: string;
   /** Lets the embed go full screen. */
   allowFullscreen?: boolean;
+  /** Replaces the placeholder's button text and sentence for this one embed (default: the Cookie banner wording). */
+  loadLabel?: string | null;
+  text?: string | null;
 }
 
-const { src, provider, title, class: className = "", height, iframeId, allow, allowFullscreen = false } = Astro.props;
+const { src, provider, title, class: className = "", height, iframeId, allow, allowFullscreen = false, loadLabel, text } = Astro.props;
 const locale = isLocale(Astro.params.locale) ? Astro.params.locale : defaultLocale;
 const consent = (await loadCookieConsent(locale)).data.cookieConsent;
 const placeholder = consent.embedPlaceholder;
@@ -51,10 +54,10 @@ const fill = (text?: string | null) => (text ?? "").replaceAll("{provider}", pro
     style={height ? `height:${height}px` : undefined}
   >
     <p class="max-w-md text-sm leading-[1.6] text-ink/74" data-tina-field={placeholder ? tinaField(placeholder, "text") : undefined}>
-      {fill(placeholder?.text)}
+      {text ? fill(text) : fill(placeholder?.text)}
     </p>
     <Button size="sm" data-action="consent-embeds" data-tina-field={placeholder ? tinaField(placeholder, "loadLabel") : undefined}>
-      {placeholder?.loadLabel}
+      {loadLabel || placeholder?.loadLabel}
     </Button>
     <a class="text-xs text-ink/64 underline hover:text-ink" href={src} target="_blank" rel="noopener" data-tina-field={placeholder ? tinaField(placeholder, "openLabel") : undefined}>
       {fill(placeholder?.openLabel)}
