@@ -22,7 +22,7 @@
     }
   ],
   "boatTitle": "El barco",
-  "boatIntro": "Un catamarán para su grupo, todo el día. Aquí está, zona por zona. Confirmamos el barco exacto al reservar.",
+  "boatIntro": "Un catamarán para tu grupo, todo el día. Aquí está, zona por zona. Confirmamos el barco exacto al reservar.",
   "zones": [
     {
       "name": "Todo el barco",
@@ -201,7 +201,7 @@
     {
       "time": "Tarde",
       "title": "La playa",
-      "text": "La lancha auxiliar lleva al grupo a la playa. La tripulación instala el toldo, las sillas y la mesa en una isla deshabitada: sin camino, sin bar, solo el grupo. Snorkel y kayak doble. Hay un horario opcional de buceo (vean los extras).",
+      "text": "La lancha auxiliar lleva al grupo a la playa. La tripulación instala el toldo, las sillas y la mesa en una isla deshabitada: sin camino, sin bar, solo el grupo. Snorkel y kayak doble. Hay un horario opcional de buceo (consulta los extras).",
       "photos": [
         {
           "image": "/assets/proposals/day-trip-catamaran/catamaran-tender-beach.webp",
@@ -221,7 +221,7 @@
   ],
   "placesNote": "La Isla Espíritu Santo es un parque nacional marino, y el brazalete del parque está incluido. Balandra es un área natural protegida.",
   "lunchTitle": "Comida a bordo",
-  "lunchText": "Una comida completa preparada a bordo, y botanas durante el día. Avísennos de dietas y alergias al reservar.",
+  "lunchText": "Una comida completa preparada a bordo, y botanas durante el día. Avísanos de dietas y alergias al reservar.",
   "lunchNote": "",
   "lunchPhotos": [
     {
@@ -313,7 +313,7 @@
     {
       "name": "Buceo con tanque para buzos certificados",
       "group": "paid",
-      "text": "Una inmersión guiada. Cerca de 1 h 30, por la tarde. Traigan su tarjeta de certificación.",
+      "text": "Una inmersión guiada. Cerca de 1 h 30, por la tarde. Trae tu tarjeta de certificación.",
       "price": "Precio a consultar",
       "pending": "",
       "contactMessage": "Hola Eagle Ray, quisiera agregar buceo con tanque para buzos certificados a mi Day Trip Catamaran.",
@@ -374,7 +374,7 @@
     {
       "name": "Kayak",
       "group": "included",
-      "text": "Recorran la costa a ras del agua, a su propio ritmo.",
+      "text": "Recorre la costa a ras del agua, a tu propio ritmo.",
       "price": "Incluido",
       "pending": "",
       "photo": {
@@ -385,7 +385,7 @@
     {
       "name": "Tabla de paddle",
       "group": "included",
-      "text": "Tabla de paddle desde el barco, en condiciones tranquilas y a su propio ritmo.",
+      "text": "Tabla de paddle desde el barco, en condiciones tranquilas y a tu propio ritmo.",
       "price": "Incluido",
       "pending": "",
       "photo": {
@@ -394,7 +394,7 @@
       }
     }
   ],
-  "addonsNote": "Cuéntennos el nivel de cada buzo y lo que les gustaría agregar al reservar.",
+  "addonsNote": "Cuéntanos el nivel de cada buzo y lo que te gustaría agregar al reservar.",
   "faqTitle": "Bueno saber",
   "faq": [
     {
@@ -419,7 +419,7 @@
     "imageAlt": "Agua turquesa, clara y poco profunda frente a Espíritu Santo, con la isla elevándose detrás"
   },
   "ctaTitle": "Elige tu día",
-  "ctaText": "Cuéntennos la fecha, cuántos son y qué extras quieren.",
+  "ctaText": "Cuéntanos la fecha, cuántos son y qué extras quieres.",
   "signature": "Guiado por Passionate Sea People",
   "whatsappLabel": "WhatsApp",
   "whatsappMessage": "Hola Eagle Ray, quisiera reservar el Day Trip Catamaran el [fecha] para [x] personas",
@@ -430,8 +430,8 @@
   "videoLoadLabel": "Cargar video",
   "videoConsentNote": "Contenido de YouTube, que puede usar cookies.",
   "wineTitle": "Vino a bordo",
-  "wineText": "Eagle Ray tiene una selección de vinos internacionales, elegidos por el sumiller de NIV, el bar de vinos de nuestro fundador en la Ciudad de México. Cuéntennos qué les gustaría al reservar y las botellas estarán frías y esperándolos a bordo.",
-  "winePriceLine": "El vino se cobra aparte, por botella. Pídannos la lista completa.",
+  "wineText": "Eagle Ray tiene una selección de vinos internacionales, elegidos por el sumiller de NIV, el bar de vinos de nuestro fundador en la Ciudad de México. Cuéntanos qué te gustaría al reservar y las botellas estarán frías y esperándote a bordo.",
+  "winePriceLine": "El vino se cobra aparte, por botella. Pídenos la lista completa.",
   "winePhoto": {
     "image": "/assets/proposals/day-trip-catamaran/wine-founder.webp",
     "imageAlt": "El fundador de Eagle Ray Expeditions riendo, con una copa de vino blanco en la mano, con luz de atardecer"
