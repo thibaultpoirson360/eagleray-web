@@ -495,16 +495,18 @@ export async function loadDayTripCatamaranPage(locale: Locale, options?: Request
 /**
  * The catamaran price of "A day in Espíritu Santo", read from the Day Trips
  * page so the number lives in one place. Returns the amount (e.g. 4000) and the
- * text as typed there (e.g. "$4,000"), or null if that option is not found.
+ * text built from it (e.g. "$4,000"), or null if that option is not found.
  */
 export async function loadCatamaranDayPrice(): Promise<{ amount: number; text: string } | null> {
   try {
     const page = (await loadDayTripsPage(defaultLocale)).data.dayTripsPage;
     const trip = (page.trips ?? []).find((t) => t?.name === "A day in Espíritu Santo");
-    const option = (trip?.options ?? []).find((o) => o?.label?.startsWith("Catamaran"));
-    const text = option?.price?.trim();
-    const amount = text ? Number(text.replace(/[^0-9.]/g, "")) : NaN;
-    if (!text || !Number.isFinite(amount) || amount <= 0) throw new Error("catamaran price not found");
+    // The Day Trips page lists prices per boat and group size; the catamaran price is the one for the largest group.
+    const entries = (trip?.prices ?? []).filter((x) => x?.boat === "catamaran" && typeof x.price === "number");
+    const entry = [...entries].sort((x, y) => (y?.guestsTo ?? 0) - (x?.guestsTo ?? 0))[0];
+    const amount = entry?.price ?? NaN;
+    const text = Number.isFinite(amount) ? `$${amount.toLocaleString("en-US")}` : "";
+    if (!text || amount <= 0) throw new Error("catamaran price not found");
     return { amount, text };
   } catch {
     console.warn("[day-trip-catamaran] Could not read the catamaran price from the Day Trips page; the price card is left out.");

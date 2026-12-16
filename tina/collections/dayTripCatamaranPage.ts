@@ -58,6 +58,13 @@ const dayTripCatamaranPage: Collection = {
       ],
     },
 
+    // The video
+    { type: "string", name: "videoTitle", label: "Video: heading" },
+    { type: "string", name: "videoUrl", label: "Video: YouTube link", description: "A normal YouTube link. It loads only after the visitor allows it, and never starts by itself." },
+    photo("videoCover", "Video: cover photo (shown before it loads)"),
+    { type: "string", name: "videoLoadLabel", label: "Video: button text before it loads" },
+    { type: "string", name: "videoConsentNote", label: "Video: line about YouTube", ui: textarea },
+
     // The boat
     { type: "string", name: "boatTitle", label: "The boat: heading" },
     { type: "string", name: "boatIntro", label: "The boat: intro text", ui: textarea },
@@ -127,7 +134,7 @@ const dayTripCatamaranPage: Collection = {
     // Lunch
     { type: "string", name: "lunchTitle", label: "Lunch: heading" },
     { type: "string", name: "lunchText", label: "Lunch: text", ui: textarea },
-    { type: "string", name: "lunchNote", label: "Lunch: line about alcohol", ui: textarea },
+    { type: "string", name: "lunchNote", label: "Lunch: extra line (optional)", ui: textarea },
     {
       type: "object",
       name: "lunchPhotos",
@@ -137,6 +144,26 @@ const dayTripCatamaranPage: Collection = {
       fields: [
         { type: "image", name: "image", label: "Photo" },
         { type: "string", name: "imageAlt", label: "Photo alt text" },
+      ],
+    },
+
+    // Wine on board (inside the lunch section)
+    { type: "string", name: "wineTitle", label: "Wine on board: heading" },
+    { type: "string", name: "wineText", label: "Wine on board: text", ui: textarea },
+    { type: "string", name: "winePriceLine", label: "Wine on board: price line" },
+    photo("winePhoto", "Wine on board: photo"),
+    { type: "string", name: "winePhotoCaption", label: "Wine on board: photo caption" },
+    {
+      type: "object",
+      name: "wines",
+      label: "Wine on board: example wines",
+      list: true,
+      ui: { itemProps: (item: Record<string, any>) => ({ label: item?.name || "Wine" }) },
+      fields: [
+        { type: "string", name: "kind", label: "Type (Rosé, White, Red, Sparkling…)" },
+        { type: "string", name: "name", label: "Wine", ...doNotTranslate },
+        { type: "string", name: "origin", label: "Country and region" },
+        { type: "string", name: "text", label: "One line about it", ui: textarea },
       ],
     },
 

@@ -12,6 +12,7 @@ import { tinaField } from "@tinacms/astro/tina-field";
 import PageHero from "./ui/PageHero.astro";
 import Button from "./ui/Button.astro";
 import WindIcons from "./WindIcons.astro";
+import ConsentEmbed from "./ConsentEmbed.astro";
 import type { Locale } from "../i18n/config";
 import type { DayTripCatamaranPageQuery, SiteSettingsQuery } from "../../tina/__generated__/types";
 
@@ -38,6 +39,7 @@ const gearGroups = clean(page.gearGroups).filter(({ x }) => x.title);
 const included = strings(page.included);
 const notIncluded = strings(page.notIncluded);
 const addons = clean(page.addons).filter(({ x }) => x.name);
+const wines = clean(page.wines).filter(({ x }) => x.name);
 const faq = clean(page.faq).filter(({ x }) => x.question);
 
 // "from $500 per guest at 8": worked out from the price, never typed.
@@ -46,6 +48,17 @@ const currency = price?.text.match(/^[^\d]*/)?.[0] ?? "$";
 const perGuest = price && guests > 0 ? `${currency}${Math.round(price.amount / guests).toLocaleString("en-US")}` : null;
 const fill = (s?: string | null, vars: Record<string, string | number | null> = {}) =>
   (s ?? "").replace(/\{(\w+)\}/g, (_m, k) => String(vars[k] ?? ""));
+
+// A YouTube link becomes a youtube-nocookie embed (same rule as the trip proposals); anything else is ignored.
+const embed = (() => {
+  try {
+    const u = new URL(String(page.videoUrl ?? "").trim());
+    const id = u.searchParams.get("v") || (u.hostname === "youtu.be" ? u.pathname.slice(1) : u.pathname.startsWith("/embed/") ? u.pathname.split("/")[2] : "");
+    return id && /^[\w-]{6,}$/.test(id) ? `https://www.youtube-nocookie.com/embed/${id}` : "";
+  } catch {
+    return "";
+  }
+})();
 
 const waHref = siteSettings.contact?.whatsapp
   ? `https://wa.me/${siteSettings.contact.whatsapp}${page.whatsappMessage ? `?text=${encodeURIComponent(page.whatsappMessage)}` : ""}`
@@ -85,6 +98,30 @@ const srcset = (src: string) => `${smallOf(src)} 640w, ${src} 1600w`;
             </li>
           ))}
         </ul>
+      </section>
+    )
+  }
+
+  {
+    embed && (
+      <section class={`bg-white ${sectionY}`}>
+        <div class={wrap}>
+          {page.videoTitle && <h2 class={h2} data-reveal data-tina-field={tinaField(page, "videoTitle")}>{page.videoTitle}</h2>}
+          <div class="mt-10 overflow-hidden rounded-sm bg-ink/10" data-reveal data-tina-field={tinaField(page, "videoCover")}>
+            <ConsentEmbed
+              src={embed}
+              provider="YouTube"
+              title={page.videoTitle ?? "Video"}
+              text={page.videoConsentNote}
+              loadLabel={page.videoLoadLabel}
+              cover={page.videoCover?.image}
+              coverAlt={page.videoCover?.imageAlt}
+              class="aspect-video w-full border-0"
+              allow="encrypted-media; picture-in-picture; fullscreen"
+              allowFullscreen={true}
+            />
+          </div>
+        </div>
       </section>
     )
   }
@@ -230,6 +267,40 @@ const srcset = (src: string) => `${smallOf(src)} 640w, ${src} 1600w`;
             </div>
           )}
         </div>
+        {page.wineTitle && (
+          <div class={`${wrap} mt-16 border-t border-ink/12 pt-12`} data-reveal>
+            <div class="flex flex-col gap-8 md:flex-row md:gap-12">
+              {page.winePhoto?.image && (
+                <figure class="w-full max-w-[360px] shrink-0" data-tina-field={tinaField(page, "winePhoto")}>
+                  <img src={page.winePhoto.image} alt={page.winePhoto.imageAlt ?? ""} width="738" height="982" loading="lazy" decoding="async" class="h-auto w-full rounded-sm" />
+                  {page.winePhotoCaption && <figcaption class="mt-3 text-[.82rem] text-ink/60" data-tina-field={tinaField(page, "winePhotoCaption")}>{page.winePhotoCaption}</figcaption>}
+                </figure>
+              )}
+              <div class="max-w-[60ch]">
+                <h3 class="text-[1.4rem] leading-[1.25] font-light" data-tina-field={tinaField(page, "wineTitle")}>{page.wineTitle}</h3>
+                {page.wineText && <p class={`${body} mt-4 text-ink/75`} data-tina-field={tinaField(page, "wineText")}>{page.wineText}</p>}
+              </div>
+            </div>
+            {wines.length > 0 && (
+              <ul
+                class="-mx-5 mt-10 flex scroll-px-5 snap-x snap-mandatory gap-2 overflow-x-auto px-5 [-webkit-overflow-scrolling:touch] [scrollbar-width:none] md:mx-0 md:grid md:grid-cols-2 md:gap-3 md:overflow-visible md:px-0 xl:grid-cols-4 [&::-webkit-scrollbar]:hidden"
+                tabindex="0"
+                aria-label="Example wines, swipe sideways"
+                data-tina-field={tinaField(page, "wines")}
+              >
+                {wines.map(({ x: w, i }) => (
+                  <li class="w-[78%] shrink-0 snap-start rounded-sm border border-ink/14 bg-white p-5 md:w-auto" data-tina-field={tinaField(page, "wines", i)}>
+                    {w.kind && <p class="font-mono text-[.64rem] tracking-[.12em] text-ink/56 uppercase">{w.kind}</p>}
+                    <p class="mt-2 text-[.98rem] leading-[1.35] font-normal">{w.name}</p>
+                    {w.origin && <p class="mt-1 text-[.82rem] text-ink/60">{w.origin}</p>}
+                    {w.text && <p class="mt-3 text-[.85rem] leading-[1.55] text-ink/70">{w.text}</p>}
+                  </li>
+                ))}
+              </ul>
+            )}
+            {page.winePriceLine && <p class="mt-6 text-[.9rem] text-ink" data-tina-field={tinaField(page, "winePriceLine")}>{page.winePriceLine}</p>}
+          </div>
+        )}
       </section>
     )
   }
