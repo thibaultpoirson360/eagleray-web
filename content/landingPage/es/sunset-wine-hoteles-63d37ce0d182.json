@@ -18,21 +18,52 @@
       "_template": "hero"
     },
     {
-      "pairCards": [
+      "heading": "La tarde",
+      "text": "Navegamos en un velero de 55 pies por la bahía de La Paz hasta la puesta de sol. Es la misma salida Sunset & Wine que vas a poder ofrecer a tus huéspedes, y queremos que la conozcas a bordo antes de recomendarla. Un lugar por partner.",
+      "layout": "side",
+      "photos": [
         {
-          "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Atardecer_en_la_paz_desde_catamarán_gfmtmp.jpg",
-          "alt": "Atardecer de Eagle Ray Expeditions sobre el agua en calma",
-          "heading": "La tarde",
-          "text": "Navegamos en un velero de 55 pies por la bahía de La Paz hasta la puesta de sol. Es la misma salida Sunset & Wine que vas a poder ofrecer a tus huéspedes, y queremos que la conozcas a bordo antes de recomendarla. Un lugar por partner."
-        },
-        {
-          "image": "/assets/proposals/hotel-partners/sunset-a-bordo-01.webp",
-          "alt": "Alexis a bordo explicando vinos en comida",
-          "heading": "A bordo",
-          "text": "Vinos mexicanos y franceses, cerveza, agua y refrescos. Quesos franceses y tapas. Vinos seleccionados con nuestro socio de vinos."
+          "image": "/assets/proposals/hotel-partners/velero-55-navegando.webp",
+          "alt": "Velero de 55 pies navegando en el Mar de Cortés"
         }
       ],
-      "_template": "eventPairs"
+      "_template": "eventShowcase"
+    },
+    {
+      "heading": "A bordo",
+      "text": "Vinos mexicanos y franceses, cerveza, agua y refrescos. Quesos franceses y tapas. Vinos seleccionados con nuestro socio de vinos.",
+      "layout": "pair",
+      "photos": [
+        {
+          "image": "/assets/proposals/hotel-partners/velero-55-mesa-frutas.webp",
+          "alt": "Mesa puesta a bordo con fruta fresca"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/velero-55-vino-parrilla.webp",
+          "alt": "Copa de vino blanco junto a la parrilla a bordo"
+        }
+      ],
+      "_template": "eventShowcase"
+    },
+    {
+      "kicker": "El velero · 55 pies",
+      "text": "Cubierta amplia y a la sombra para el atardecer, un salón luminoso y cabinas para las salidas de una noche.",
+      "layout": "mosaic",
+      "photos": [
+        {
+          "image": "/assets/proposals/hotel-partners/velero-55-cockpit.webp",
+          "alt": "Cockpit a la sombra con salas a bordo del velero"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/velero-55-salon.webp",
+          "alt": "Salón interior del velero con la mesa puesta"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/velero-55-cabina.webp",
+          "alt": "Cabina doble del velero"
+        }
+      ],
+      "_template": "eventShowcase"
     },
     {
       "sectionTitle": "Lo que tus huéspedes podrán vivir",

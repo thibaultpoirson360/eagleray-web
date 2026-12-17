@@ -1,0 +1,66 @@
+---
+/**
+ * `eventShowcase` landing block: a short text with photos, in one of three
+ * layouts: `side` (one tall photo beside the text, stacked on a phone),
+ * `pair` (two photos of the same height under the text) or `mosaic` (one wide
+ * photo, then a wide and a tall one side by side, aligned in height). The
+ * small label above is the section heading when there is no title. Photos
+ * load lazily and are never stretched beyond their own size.
+ */
+import { tinaField } from "@tinacms/astro/tina-field";
+import type { LandingPageBlocksParent } from "./blockTypes";
+
+interface Props {
+  block: any;
+  landingPage: LandingPageBlocksParent;
+  index: number;
+}
+
+const { block, landingPage, index } = Astro.props;
+const photos = ((block.photos ?? []) as any[]).filter((p) => p?.image);
+const layout = block.layout ?? "side";
+const Label = block.heading ? "p" : "h2";
+const img = "h-full w-full rounded-sm object-cover";
+---
+
+<section class="relative mx-auto max-w-4xl px-pad pt-[calc(var(--spacing-section)*1.8)] pb-4" data-tina-field={tinaField(landingPage, "blocks", index)}>
+  <div class:list={[layout === "side" && photos.length > 0 && "grid items-center gap-y-10 md:grid-cols-[1fr_minmax(0,25rem)] md:gap-x-14"]}>
+    <div class:list={[layout !== "side" && "mx-auto text-center"]}>
+      {block.kicker && <Label class="font-mono text-[.72rem] font-normal tracking-[.3em] text-ink/64 uppercase" data-tina-field={tinaField(block, "kicker")}>{block.kicker}</Label>}
+      {block.heading && <h2 class:list={["font-display text-[clamp(1.35rem,2.4vw,1.9rem)] leading-[1.3] font-light text-ink", block.kicker && "mt-5"]} data-tina-field={tinaField(block, "heading")}>{block.heading}</h2>}
+      {block.text && <p class:list={["max-w-[65ch] text-[.95rem] leading-[1.8] text-ink/74", (block.kicker || block.heading) && "mt-5", layout !== "side" && "mx-auto"]} data-tina-field={tinaField(block, "text")}>{block.text}</p>}
+    </div>
+    {layout === "side" && photos[0] && (
+      <div class="mx-auto aspect-[9/16] w-full max-w-[22rem] overflow-hidden rounded-sm bg-surface md:max-w-none" data-tina-field={tinaField(block, "photos", 0)}>
+        <img src={photos[0].image} alt={photos[0].alt ?? ""} loading="lazy" decoding="async" class={img} />
+      </div>
+    )}
+  </div>
+
+  {layout === "pair" && photos.length > 0 && (
+    <div class="mx-auto mt-12 grid max-w-[40rem] gap-6 md:max-w-none md:grid-cols-2 md:gap-8">
+      {photos.slice(0, 2).map((p, i) => (
+        <div class="aspect-[4/5] overflow-hidden rounded-sm bg-surface" data-tina-field={tinaField(block, "photos", i)}>
+          <img src={p.image} alt={p.alt ?? ""} loading="lazy" decoding="async" class={img} />
+        </div>
+      ))}
+    </div>
+  )}
+
+  {layout === "mosaic" && photos.length > 0 && (
+    <div class="mt-12 grid gap-6 md:gap-8">
+      <div class="aspect-[3/2] overflow-hidden rounded-sm bg-surface" data-tina-field={tinaField(block, "photos", 0)}>
+        <img src={photos[0].image} alt={photos[0].alt ?? ""} loading="lazy" decoding="async" class={img} />
+      </div>
+      {photos.length > 1 && (
+        <div class="grid gap-6 md:grid-cols-[2.25fr_1fr] md:gap-8">
+          {photos.slice(1, 3).map((p, i) => (
+            <div class:list={["overflow-hidden rounded-sm bg-surface", i === 0 ? "aspect-[3/2]" : "aspect-[2/3] md:aspect-auto"]} data-tina-field={tinaField(block, "photos", i + 1)}>
+              <img src={p.image} alt={p.alt ?? ""} loading="lazy" decoding="async" class={img} />
+            </div>
+          ))}
+        </div>
+      )}
+    </div>
+  )}
+</section>

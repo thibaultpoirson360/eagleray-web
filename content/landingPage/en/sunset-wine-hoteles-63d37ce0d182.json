@@ -18,21 +18,52 @@
       "_template": "hero"
     },
     {
-      "pairCards": [
+      "heading": "The afternoon",
+      "text": "We sail a 55-foot sailboat around the Bay of La Paz until sunset. It is the same Sunset & Wine outing you will be able to offer your guests, and we want you to try it on board before you recommend it. One spot per hotel.",
+      "layout": "side",
+      "photos": [
         {
-          "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Atardecer_en_la_paz_desde_catamarán_gfmtmp.jpg",
-          "alt": "eagle ray expeditions sunset over calm water",
-          "heading": "The afternoon",
-          "text": "We sail a 55-foot sailboat around the Bay of La Paz until sunset. It is the same Sunset & Wine outing you will be able to offer your guests, and we want you to try it on board before you recommend it. One spot per hotel."
-        },
-        {
-          "image": "/assets/proposals/hotel-partners/sunset-a-bordo-01.webp",
-          "alt": "Three friends with drinks on board, the bay of La Paz behind them",
-          "heading": "On board",
-          "text": "Mexican and French wines, beer, water and soft drinks. French cheeses and tapas. Wines selected with our wine partner."
+          "image": "/assets/proposals/hotel-partners/velero-55-navegando.webp",
+          "alt": "55-foot sailboat sailing the Sea of Cortez"
         }
       ],
-      "_template": "eventPairs"
+      "_template": "eventShowcase"
+    },
+    {
+      "heading": "On board",
+      "text": "Mexican and French wines, beer, water and soft drinks. French cheeses and tapas. Wines selected with our wine partner.",
+      "layout": "pair",
+      "photos": [
+        {
+          "image": "/assets/proposals/hotel-partners/velero-55-mesa-frutas.webp",
+          "alt": "Table set on board with fresh fruit"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/velero-55-vino-parrilla.webp",
+          "alt": "Glass of white wine by the grill on board"
+        }
+      ],
+      "_template": "eventShowcase"
+    },
+    {
+      "kicker": "The sailboat · 55 ft",
+      "text": "A wide, shaded deck for sunset, a bright saloon, and cabins for overnight trips.",
+      "layout": "mosaic",
+      "photos": [
+        {
+          "image": "/assets/proposals/hotel-partners/velero-55-cockpit.webp",
+          "alt": "Shaded cockpit with lounge seating aboard the sailboat"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/velero-55-salon.webp",
+          "alt": "Sailboat saloon with the table set"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/velero-55-cabina.webp",
+          "alt": "Double cabin on the sailboat"
+        }
+      ],
+      "_template": "eventShowcase"
     },
     {
       "sectionTitle": "What your guests can experience",

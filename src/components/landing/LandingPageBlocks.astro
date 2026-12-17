@@ -37,6 +37,7 @@ import LandingEventPeople from "./LandingEventPeople.astro";
 import LandingEventCards from "./LandingEventCards.astro";
 import LandingEventDetails from "./LandingEventDetails.astro";
 import LandingEventPairs from "./LandingEventPairs.astro";
+import LandingEventShowcase from "./LandingEventShowcase.astro";
 import LandingEventActions from "./LandingEventActions.astro";
 import LandingEventRsvp from "./LandingEventRsvp.astro";
 import LandingEventPlace from "./LandingEventPlace.astro";
@@ -87,6 +88,7 @@ const { landingPage, locale } = Astro.props;
         {kind === "EventCards" && <LandingEventCards block={block} landingPage={landingPage} index={index} />}
         {kind === "EventDetails" && <LandingEventDetails block={block} landingPage={landingPage} index={index} />}
         {kind === "EventPairs" && <LandingEventPairs block={block} landingPage={landingPage} index={index} />}
+        {kind === "EventShowcase" && <LandingEventShowcase block={block} landingPage={landingPage} index={index} />}
         {kind === "EventActions" && <LandingEventActions block={block} landingPage={landingPage} index={index} />}
         {kind === "EventRsvp" && <LandingEventRsvp block={block} landingPage={landingPage} index={index} />}
         {kind === "EventPlace" && <LandingEventPlace block={block} landingPage={landingPage} index={index} />}
