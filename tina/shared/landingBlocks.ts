@@ -574,6 +574,8 @@ export const landingBlocksField = (): TinaField => (
         fields: [
           { type: "image", name: "image", label: "Background photo (optional)", description: "Shown behind the closing line and the buttons, with a dark veil so the text stays readable. Leave empty for a plain white block." },
           { type: "string", name: "imageAlt", label: "Photo description (alt text)", description: "Leave empty if the photo is only decoration." },
+          { type: "string", name: "thanks", label: "Thank-you line (optional)", description: "A short sentence shown just above the closing line.", ui: textarea },
+          { type: "string", name: "thanksSignature", label: "Thank-you signature (optional)", description: "For example the names of the people who sign it." },
           { type: "string", name: "closing", label: "Closing line above the buttons", ui: textarea },
           { type: "string", name: "primaryLabel", label: "Main button text" },
           {

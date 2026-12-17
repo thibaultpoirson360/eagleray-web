@@ -17,6 +17,7 @@ interface Props {
 }
 
 const { block, landingPage, index } = Astro.props;
+const refined = !!(landingPage as any).invitationStyle;
 const onPhoto = Boolean(block.image);
 const context = onPhoto ? "hero" : "default";
 ---
@@ -28,13 +29,22 @@ const context = onPhoto ? "hero" : "default";
       <div class="absolute inset-0 -z-10 bg-ink/60" aria-hidden="true"></div>
     </>
   )}
-  <div class:list={["mx-auto max-w-[44rem] px-pad py-[calc(var(--spacing-section)*1.2)] text-center", onPhoto && "py-[calc(var(--spacing-section)*1.8)]"]}>
+  <div class:list={["mx-auto max-w-[44rem] px-pad py-[calc(var(--spacing-section)*1.2)] text-center", refined && "py-[calc(var(--spacing-section)*1.8)]", onPhoto && "py-[calc(var(--spacing-section)*1.8)]"]}>
+    {block.thanks && (
+      <div class="mx-auto mb-14 max-w-[40ch]">
+        <p class:list={["text-[.95rem] leading-[1.8]", onPhoto ? "text-white/86" : "text-ink/74"]} data-tina-field={tinaField(block, "thanks")}>{block.thanks}</p>
+        {block.thanksSignature && <p class:list={["mt-4 font-mono text-[.72rem] tracking-[.22em] uppercase", onPhoto ? "text-white/70" : "text-ink/64"]} data-tina-field={tinaField(block, "thanksSignature")}>{block.thanksSignature}</p>}
+      </div>
+    )}
     {block.closing && <p class:list={["mx-auto max-w-[36ch] font-display text-[clamp(1.2rem,2.2vw,1.6rem)] leading-[1.4] font-light", onPhoto ? "text-white" : "text-ink"]} data-tina-field={tinaField(block, "closing")}>{block.closing}</p>}
-    <div class="mt-10 flex flex-col items-stretch gap-3 sm:flex-row sm:items-center sm:justify-center">
+    <div class:list={["mt-10 flex flex-col gap-3", refined ? "items-center gap-7" : "items-stretch sm:flex-row sm:items-center sm:justify-center"]}>
       {block.primaryLabel && block.primaryHref && (
         <Button href={block.primaryHref} target="_blank" variant="primary" context={context} data-tina-field={tinaField(block, "primaryLabel")}>{block.primaryLabel}</Button>
       )}
-      {block.whatsappLabel && block.whatsappHref && (
+      {block.whatsappLabel && block.whatsappHref && refined && (
+        <a href={block.whatsappHref} target="_blank" rel="noopener noreferrer" class="text-[.84rem] text-ink/74 underline underline-offset-4 hover:text-ink" data-tina-field={tinaField(block, "whatsappLabel")}>{block.whatsappLabel}</a>
+      )}
+      {block.whatsappLabel && block.whatsappHref && !refined && (
         <Button href={block.whatsappHref} target="_blank" variant="ghost" context={context} data-tina-field={tinaField(block, "whatsappLabel")}>{block.whatsappLabel}</Button>
       )}
     </div>

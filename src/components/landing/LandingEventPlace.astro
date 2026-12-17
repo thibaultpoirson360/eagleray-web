@@ -12,12 +12,13 @@ interface Props {
 }
 
 const { block, landingPage, index } = Astro.props;
+const refined = !!(landingPage as any).invitationStyle;
 
 ---
 
 <section class="relative" data-tina-field={tinaField(landingPage, "blocks", index)}>
-  <div class:list={[block.fullPhoto && "mx-auto max-w-4xl px-pad pt-4"]}>
-    <div class:list={["overflow-hidden bg-surface", block.fullPhoto ? "aspect-[4/3] rounded-sm md:aspect-[3/2]" : "aspect-[4/3] md:aspect-[21/9]"]}>
+  <div class:list={[block.fullPhoto && "mx-auto px-pad pt-4", block.fullPhoto && (refined ? "max-w-[35rem] pt-[calc(var(--spacing-section)*.6)]" : "max-w-4xl")]}>
+    <div class:list={["overflow-hidden bg-surface", block.fullPhoto ? "aspect-[4/3] rounded-sm md:aspect-[3/2]" : "aspect-[4/3] md:aspect-[21/9]", refined && "aspect-[3/2] md:aspect-[3/2]"]}>
       {block.image && <img src={block.image} alt={block.alt ?? ""} loading="lazy" decoding="async" class="h-full w-full object-cover" data-tina-field={tinaField(block, "image")} />}
     </div>
   </div>

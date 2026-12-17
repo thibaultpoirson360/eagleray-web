@@ -15,14 +15,31 @@ interface Props {
 }
 
 const { block, landingPage, index } = Astro.props;
+const refined = !!(landingPage as any).invitationStyle;
 const groups = ((block.groups ?? []) as any[]).filter(Boolean);
 ---
 
-<section class="relative mx-auto flow-root max-w-5xl px-pad py-[calc(var(--spacing-section)*1.2)]" data-tina-field={tinaField(landingPage, "blocks", index)}>
+<section class:list={["relative mx-auto flow-root max-w-5xl px-pad py-[calc(var(--spacing-section)*1.2)]", refined && "py-[calc(var(--spacing-section)*1.8)]"]} data-tina-field={tinaField(landingPage, "blocks", index)}>
   {block.image && (
     <img src={block.image} alt={block.imageAlt ?? ""} loading="lazy" decoding="async" class="mb-6 aspect-[4/5] w-full rounded-lg object-cover md:float-right md:mb-10 md:ml-14 md:mt-10 md:w-[20rem]" data-tina-field={tinaField(block, "image")} />
   )}
-  {groups.map((group, i) => (
+  {refined ? groups.map((group) => (
+    <div class="mx-auto max-w-[40rem] border border-ink/14 bg-surface px-7 py-12 md:px-14" data-tina-field={tinaField(block, "groups", groups.indexOf(group))}>
+      <h2 class="text-center font-mono text-[.76rem] font-normal tracking-[.3em] text-ink/64 uppercase" data-tina-field={tinaField(group, "title")}>{group.title}</h2>
+      <div class="mx-auto mt-6 h-px w-10 bg-ink/24" aria-hidden="true"></div>
+      {group.text && <p class="mx-auto mt-8 max-w-[65ch] text-center text-[.95rem] leading-[1.8] text-ink/74" data-tina-field={tinaField(group, "text")}>{group.text}</p>}
+      {group.items?.length > 0 && (
+        <dl class="mt-10 flex flex-col gap-7" data-tina-field={tinaField(group, "items")}>
+          {group.items.filter(Boolean).map((item: any) => (
+            <div class="grid gap-1 md:grid-cols-[10rem_1fr] md:gap-x-10">
+              <dt class="font-mono text-[.72rem] tracking-[.2em] text-ink/64 uppercase md:pt-[.3rem]">{String(item.label ?? "").replace(/:\s*$/, "")}</dt>
+              <dd class="text-[.95rem] leading-[1.8] text-ink/80">{item.text}</dd>
+            </div>
+          ))}
+        </dl>
+      )}
+    </div>
+  )) : groups.map((group, i) => (
     <div class:list={["max-w-[40rem] py-10", i > 0 && "border-t border-ink/14"]} data-tina-field={tinaField(block, "groups", i)}>
       <h2 class="font-display text-[clamp(1.35rem,2.4vw,1.9rem)] font-light text-ink" data-tina-field={tinaField(group, "title")}>{group.title}</h2>
       {group.text && <p class="mt-5 text-[.95rem] leading-[1.8] text-ink/74" data-tina-field={tinaField(group, "text")}>{group.text}</p>}

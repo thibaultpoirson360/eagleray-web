@@ -77,6 +77,12 @@ const landingPage: Collection = {
       label: "Also ask Google not to follow the links on this page",
       description: "For private pages that go to invited people only. Use together with the switch above.",
     },
+    {
+      type: "boolean",
+      name: "invitationStyle",
+      label: "Private invitation look",
+      description: "Calmer look for invitations: no promo banner, a header with only the logo and the first button, and more air around the text. Leave off for a normal page.",
+    },
     landingBlocksField(),
     seoField(),
   ],
