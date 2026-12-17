@@ -569,11 +569,44 @@ export const landingBlocksField = (): TinaField => (
         ],
       },
       {
+        name: "eventShowcase",
+        label: "Event: a section with a text and photos (photo beside the text, a pair of photos, or a mosaic)",
+        fields: [
+          { type: "string", name: "kicker", label: "Small label above the title (optional)", description: "Shown in small spaced capitals. With no title, the label is the section heading." },
+          { type: "string", name: "heading", label: "Title (optional)" },
+          { type: "string", name: "text", label: "Text", ui: textarea },
+          {
+            type: "string",
+            name: "layout",
+            label: "Photo layout",
+            description: "Beside the text: one tall photo next to the text. Pair: two photos under the text, same height. Mosaic: one wide photo, then two photos under it (a wide one and a tall one).",
+            options: [
+              { value: "side", label: "Beside the text (1 photo)" },
+              { value: "pair", label: "Pair under the text (2 photos)" },
+              { value: "mosaic", label: "Mosaic (3 photos: wide, then wide and tall)" },
+            ],
+          },
+          {
+            type: "object",
+            name: "photos",
+            label: "Photos",
+            list: true,
+            ui: { itemProps: (item: Record<string, any>) => ({ label: item?.alt || "Photo" }) },
+            fields: [
+              { type: "image", name: "image", label: "Photo" },
+              { type: "string", name: "alt", label: "Alt text (describe the photo)" },
+            ],
+          },
+        ],
+      },
+      {
         name: "eventActions",
         label: "Event: closing line with two buttons that open in a new tab (confirm form and WhatsApp)",
         fields: [
           { type: "image", name: "image", label: "Background photo (optional)", description: "Shown behind the closing line and the buttons, with a dark veil so the text stays readable. Leave empty for a plain white block." },
           { type: "string", name: "imageAlt", label: "Photo description (alt text)", description: "Leave empty if the photo is only decoration." },
+          { type: "string", name: "thanks", label: "Thank-you line (optional)", description: "A short sentence shown just above the closing line.", ui: textarea },
+          { type: "string", name: "thanksSignature", label: "Thank-you signature (optional)", description: "For example the names of the people who sign it." },
           { type: "string", name: "closing", label: "Closing line above the buttons", ui: textarea },
           { type: "string", name: "primaryLabel", label: "Main button text" },
           {

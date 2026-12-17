@@ -4,9 +4,9 @@
   "hideLinks": true,
   "blocks": [
     {
-      "kicker": "Invitación privada x Partners en La Paz",
+      "kicker": "Invitación privada · Socios hoteleros",
       "title": "Sunset & Wine a bordo",
-      "lede": "Viernes 18 de diciembre. Velero de 55 pies, Marina Palmira. Un lugar por partner.",
+      "lede": "Viernes 18 de diciembre · Marina Palmira, La Paz",
       "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ERE_-_Atardecer_desde_barco_n9i4on.jpg",
       "imageAlt": "Dos veleros fondeados en calma al atardecer, con cielo rosa y naranja",
       "cta": {
@@ -18,18 +18,67 @@
       "_template": "hero"
     },
     {
-      "pairCards": [
+      "heading": "La tarde",
+      "text": "Navegamos en un velero de 55 pies por la bahía de La Paz hasta la puesta de sol. Es la misma salida Sunset & Wine que vas a poder ofrecer a tus huéspedes, y queremos que la conozcas a bordo antes de recomendarla. Un lugar por partner.",
+      "layout": "side",
+      "photos": [
         {
-          "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Atardecer_en_la_paz_desde_catamarán_gfmtmp.jpg",
-          "alt": "Atardecer de Eagle Ray Expeditions sobre el agua en calma",
-          "heading": "La tarde",
-          "text": "Navegamos por la bahía de La Paz hasta la puesta de sol. Es la misma salida Sunset & Wine que vas a poder ofrecer a tus huéspedes, y queremos que la conozcas a bordo antes de recomendarla."
+          "image": "/assets/proposals/hotel-partners/velero-55-navegando.webp",
+          "alt": "Velero de 55 pies navegando en el Mar de Cortés"
+        }
+      ],
+      "_template": "eventShowcase"
+    },
+    {
+      "heading": "A bordo",
+      "text": "Vinos mexicanos y franceses, cerveza, agua y refrescos. Quesos franceses y tapas. Vinos seleccionados con nuestro socio de vinos.",
+      "layout": "pair",
+      "photos": [
+        {
+          "image": "/assets/proposals/hotel-partners/velero-55-mesa-frutas.webp",
+          "alt": "Mesa puesta a bordo con fruta fresca"
         },
         {
-          "image": "/assets/proposals/hotel-partners/sunset-a-bordo-01.webp",
-          "alt": "Alexis a bordo explicando vinos en comida",
-          "heading": "A bordo",
-          "text": "Vinos mexicanos y franceses, cerveza, agua y refrescos. Quesos franceses y tapas."
+          "image": "/assets/proposals/hotel-partners/velero-55-vino-parrilla.webp",
+          "alt": "Copa de vino blanco junto a la parrilla a bordo"
+        }
+      ],
+      "_template": "eventShowcase"
+    },
+    {
+      "kicker": "El velero · 55 pies",
+      "text": "Cubierta amplia y a la sombra para el atardecer, un salón luminoso y cabinas para las salidas de una noche.",
+      "layout": "mosaic",
+      "photos": [
+        {
+          "image": "/assets/proposals/hotel-partners/velero-55-cockpit.webp",
+          "alt": "Cockpit a la sombra con salas a bordo del velero"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/velero-55-salon.webp",
+          "alt": "Salón interior del velero con la mesa puesta"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/velero-55-cabina.webp",
+          "alt": "Cabina doble del velero"
+        }
+      ],
+      "_template": "eventShowcase"
+    },
+    {
+      "sectionTitle": "Lo que tus huéspedes podrán vivir",
+      "pairCards": [
+        {
+          "image": "/assets/proposals/hotel-partners/sunset-atardecer-01.webp",
+          "alt": "Silueta sobre una tabla de paddle al atardecer, con el cielo dorado",
+          "heading": "Sunset & Wine",
+          "text": "Una salida de tarde en velero por la bahía de La Paz, con vinos y tapas a bordo y el atardecer al fondeo."
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/espiritu-santo-aerea-playa.webp",
+          "alt": "Vista aérea de una playa de arena blanca y agua turquesa en Espíritu Santo",
+          "heading": "Día en Espíritu Santo",
+          "text": "Ocho horas entre Balandra y las bahías del sur de la isla, con comida a bordo, snorkel, kayak y paddle."
         }
       ],
       "_template": "eventPairs"
@@ -57,15 +106,15 @@
       "pairCards": [
         {
           "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ERE_PEOPLE_Thibault_03_ueafc9.jpg",
-          "alt": "Thibault Poirson a bordo de un velero al atardecer",
-          "heading": "Thibault Poirson, fundador",
+          "alt": "Thibault Poirson de Cardon a bordo de un velero al atardecer",
+          "heading": "Thibault Poirson de Cardon, fundador",
           "text": "Cuenta cómo cruzar el Atlántico a vela lo llevó a crear Eagle Ray Expeditions."
         },
         {
-          "image": "/assets/proposals/hotel-partners/alexis-hotel.webp",
-          "alt": "Alexis con blazer claro y gorra, sonriendo",
+          "image": "/assets/proposals/hotel-partners/alexis-pirate-buceo.webp",
+          "alt": "Alexis, Head of Expeditions de Eagle Ray, listo para bucear",
           "heading": "Alexis, Head of Expeditions",
-          "text": "Habla de lo que un huésped recuerda de un día en el mar, más allá del vino y del barco."
+          "text": "Explica lo que un huésped recuerda de un día en el mar, más allá del vino y del barco."
         }
       ],
       "_template": "eventPairs"
@@ -77,18 +126,23 @@
           "items": [
             {
               "label": "Punto de encuentro:",
-              "text": "Marina Palmira, Muelle 3, 15:00."
+              "text": "Marina Palmira, Muelle 3, 3:00 pm."
             },
             {
-              "label": "Salida:",
-              "text": "3:30 pm en punto. De regreso en la marina: 6:00 pm"
+              "label": "Zarpe:",
+              "text": "3:30 pm en punto."
+            },
+            {
+              "label": "Regreso:",
+              "text": "6:00 pm, en la marina."
             },
             {
               "label": "Qué traer:",
-              "text": "ropa cómoda, sandalias o tenis de suela ligera, una chamarra ligera para cuando refresque al atardecer, lentes de sol y una gorra. "
+              "text": "Ropa cómoda, sandalias o tenis de suela ligera, una chamarra ligera para cuando refresque al atardecer, lentes de sol y una gorra."
             },
             {
-              "text": "Si hay viento o mal tiempo, te avisamos por WhatsApp antes del viernes a las 9:00 y buscamos otra fecha."
+              "label": "Clima:",
+              "text": "Si hay viento o mal tiempo, te avisamos por WhatsApp antes del viernes a las 9:00 am y buscamos otra fecha."
             }
           ]
         }
@@ -96,24 +150,27 @@
       "_template": "eventDetails"
     },
     {
-      "image": "/assets/proposals/hotel-partners/sunset-copa-atardecer-01.webp",
-      "alt": "Una copa de vino blanco sobre una mesa al atardecer, con el sol en el horizonte sobre el mar",
+      "image": "/assets/proposals/hotel-partners/sunset-sailing-a-bordo.webp",
+      "alt": "Invitados a bordo de un velero al atardecer en la bahía de La Paz",
       "fullPhoto": true,
       "_template": "eventPlace"
     },
     {
-      "closing": "Confirma antes del jueves 17 a las 17:00. Te escribimos por WhatsApp el jueves por la noche para confirmar tu lugar.",
+      "closing": "Confirma antes del jueves 17 a las 5:00 pm. Te escribimos por WhatsApp el jueves por la noche para confirmar tu lugar.",
       "primaryLabel": "Confirmar asistencia",
       "primaryHref": "https://tally.so/r/J1RKBr",
       "whatsappLabel": "¿Dudas? Escríbenos por WhatsApp",
       "whatsappHref": "https://wa.me/525527419922?text=Hi%2C%20I%20have%20a%20question%20about%20the%20Sunset%20%26%20Wine%20on%20Friday%20the%2018th.",
-      "_template": "eventActions"
+      "_template": "eventActions",
+      "thanks": "Gracias por tu tiempo. Será un gusto recibirte a bordo.",
+      "thanksSignature": "Thibault y Alexis"
     }
   ],
   "seo": {
     "title": "Sunset & Wine a bordo | Eagle Ray Expeditions",
     "description": "Viernes 18 de diciembre. Velero de 55 pies, Marina Palmira. Un lugar por partner.",
-    "ogTitle": "Sunset & Wine a bordo",
-    "ogDescription": "Viernes 18 de diciembre. Velero de 55 pies, Marina Palmira. Un lugar por partner."
-  }
+    "ogTitle": "Sunset & Wine a bordo · Invitación privada",
+    "ogDescription": "Viernes 18 de diciembre, Marina Palmira, La Paz. Una salida al atardecer para conocer Sunset & Wine a bordo."
+  },
+  "invitationStyle": true
 }

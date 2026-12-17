@@ -4,9 +4,9 @@
   "hideLinks": true,
   "blocks": [
     {
-      "kicker": "Private invitation x Partners in La Paz",
+      "kicker": "Private invitation · Hotel partners",
       "title": "Sunset & Wine on board",
-      "lede": "Friday, December 18. 55-foot sailboat, Marina Palmira. One spot per hotel.",
+      "lede": "Friday, December 18 · Marina Palmira, La Paz",
       "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ERE_-_Atardecer_desde_barco_n9i4on.jpg",
       "imageAlt": "Two sailboats at anchor in calm water at sunset, under a pink and orange sky",
       "cta": {
@@ -18,18 +18,67 @@
       "_template": "hero"
     },
     {
-      "pairCards": [
+      "heading": "The afternoon",
+      "text": "We sail a 55-foot sailboat around the Bay of La Paz until sunset. It is the same Sunset & Wine outing you will be able to offer your guests, and we want you to try it on board before you recommend it. One spot per hotel.",
+      "layout": "side",
+      "photos": [
         {
-          "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Atardecer_en_la_paz_desde_catamarán_gfmtmp.jpg",
-          "alt": "eagle ray expeditions sunset over calm water",
-          "heading": "The afternoon",
-          "text": "We sail the Bay of La Paz until sunset. It is the same Sunset & Wine outing you will be able to offer your guests, and we want you to try it on board before you recommend it."
+          "image": "/assets/proposals/hotel-partners/velero-55-navegando.webp",
+          "alt": "55-foot sailboat sailing the Sea of Cortez"
+        }
+      ],
+      "_template": "eventShowcase"
+    },
+    {
+      "heading": "On board",
+      "text": "Mexican and French wines, beer, water and soft drinks. French cheeses and tapas. Wines selected with our wine partner.",
+      "layout": "pair",
+      "photos": [
+        {
+          "image": "/assets/proposals/hotel-partners/velero-55-mesa-frutas.webp",
+          "alt": "Table set on board with fresh fruit"
         },
         {
-          "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/1bb1ad7f-8bcf-4daa-be0a-650adc2fbfe6_y3zet4.jpg",
-          "alt": "Three friends with drinks on board, the bay of La Paz behind them",
-          "heading": "On board",
-          "text": "Mexican and French wines, beer, water and soft drinks. French cheeses and tapas."
+          "image": "/assets/proposals/hotel-partners/velero-55-vino-parrilla.webp",
+          "alt": "Glass of white wine by the grill on board"
+        }
+      ],
+      "_template": "eventShowcase"
+    },
+    {
+      "kicker": "The sailboat · 55 ft",
+      "text": "A wide, shaded deck for sunset, a bright saloon, and cabins for overnight trips.",
+      "layout": "mosaic",
+      "photos": [
+        {
+          "image": "/assets/proposals/hotel-partners/velero-55-cockpit.webp",
+          "alt": "Shaded cockpit with lounge seating aboard the sailboat"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/velero-55-salon.webp",
+          "alt": "Sailboat saloon with the table set"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/velero-55-cabina.webp",
+          "alt": "Double cabin on the sailboat"
+        }
+      ],
+      "_template": "eventShowcase"
+    },
+    {
+      "sectionTitle": "What your guests can experience",
+      "pairCards": [
+        {
+          "image": "/assets/proposals/hotel-partners/sunset-atardecer-01.webp",
+          "alt": "Silhouette on a paddleboard at sunset, with a golden sky",
+          "heading": "Sunset & Wine",
+          "text": "An afternoon outing on a sailboat in the Bay of La Paz, with wine and tapas on board and sunset at anchor."
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/espiritu-santo-aerea-playa.webp",
+          "alt": "Aerial view of a white-sand beach and turquoise water at Espíritu Santo",
+          "heading": "Day at Espíritu Santo",
+          "text": "Eight hours between Balandra and the bays of the south of the island, with lunch on board, snorkeling, kayak and paddle."
         }
       ],
       "_template": "eventPairs"
@@ -49,23 +98,23 @@
           "alt": ""
         }
       ],
-      "title": "",
-      "_template": "eventPhotoStrip"
+      "_template": "eventPhotoStrip",
+      "title": ""
     },
     {
       "sectionTitle": "Who you'll meet",
       "pairCards": [
         {
           "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ERE_PEOPLE_Thibault_03_ueafc9.jpg",
-          "alt": "Thibault Poirson at the helm of a sailboat at sunset",
-          "heading": "Thibault Poirson, founder",
+          "alt": "Thibault Poirson de Cardon at the helm of a sailboat at sunset",
+          "heading": "Thibault Poirson de Cardon, founder",
           "text": "How sailing across the Atlantic led him to start Eagle Ray Expeditions."
         },
         {
-          "image": "/assets/proposals/hotel-partners/alexis-hotel.webp",
-          "alt": "Alexis in a light blazer and a cap, smiling",
+          "image": "/assets/proposals/hotel-partners/alexis-pirate-buceo.webp",
+          "alt": "Alexis, Eagle Ray's Head of Expeditions, ready to dive",
           "heading": "Alexis, Head of Expeditions",
-          "text": "What a guest remembers from a day at sea, beyond the wine and the boat."
+          "text": "Explains what a guest remembers from a day at sea, beyond the wine and the boat."
         }
       ],
       "_template": "eventPairs"
@@ -81,13 +130,18 @@
             },
             {
               "label": "Departure:",
-              "text": "3:30 pm sharp. Back at the marina: 6:00 pm"
+              "text": "3:30 pm sharp."
+            },
+            {
+              "label": "Return:",
+              "text": "6:00 pm, at the marina."
             },
             {
               "label": "What to bring:",
-              "text": "comfortable clothes, sandals or light-soled sneakers, a light jacket for when it cools down at sunset, sunglasses and a cap. "
+              "text": "Comfortable clothes, sandals or light-soled sneakers, a light jacket for when it cools down at sunset, sunglasses and a cap."
             },
             {
+              "label": "Weather:",
               "text": "If there is wind or bad weather, we will let you know on WhatsApp before 9:00 am on Friday and set a new date."
             }
           ]
@@ -96,8 +150,8 @@
       "_template": "eventDetails"
     },
     {
-      "image": "/assets/proposals/hotel-partners/sunset-copa-atardecer-01.webp",
-      "alt": "A glass of white wine on a table at sunset, with the sun on the horizon over the sea",
+      "image": "/assets/proposals/hotel-partners/sunset-sailing-a-bordo.webp",
+      "alt": "Guests aboard a sailboat at sunset in La Paz bay",
       "fullPhoto": true,
       "_template": "eventPlace"
     },
@@ -107,13 +161,16 @@
       "primaryHref": "https://tally.so/r/J1RKBr",
       "whatsappLabel": "Questions? Message us on WhatsApp",
       "whatsappHref": "https://wa.me/525527419922?text=Hi%2C%20I%20have%20a%20question%20about%20the%20Sunset%20%26%20Wine%20on%20Friday%20the%2018th.",
-      "_template": "eventActions"
+      "_template": "eventActions",
+      "thanks": "Thank you for your time. It will be a pleasure to welcome you on board.",
+      "thanksSignature": "Thibault & Alexis"
     }
   ],
   "seo": {
     "title": "Sunset & Wine on board | Eagle Ray Expeditions",
     "description": "Friday, December 18. 55-foot sailboat, Marina Palmira. One spot per hotel.",
-    "ogTitle": "Sunset & Wine on board",
-    "ogDescription": "Friday, December 18. 55-foot sailboat, Marina Palmira. One spot per hotel."
-  }
+    "ogTitle": "Sunset & Wine on board · Private invitation",
+    "ogDescription": "Friday, December 18, Marina Palmira, La Paz. A sunset outing to get to know Sunset & Wine on board."
+  },
+  "invitationStyle": true
 }

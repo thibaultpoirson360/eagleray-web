@@ -43,6 +43,12 @@ const heroImage = heroPhoto?.replace("/upload/f_auto,q_auto/", "/upload/f_jpg,q_
 // rendered by the layout, outside the landing island, so it follows the
 // saved content — not a live edit of block order in the visual editor.
 const transparentNav = startsWithHero(landingPage.blocks);
+// "Private invitation look": no promo banner, no full menu, no floating
+// WhatsApp button; the header carries only the logo and the first hero's button.
+const invitation = !!(landingPage as any).invitationStyle;
+const topBar = invitation && firstHero?.__typename === "LandingPageBlocksHero" && firstHero.cta?.href && firstHero.cta?.label
+  ? { label: firstHero.cta.label, href: firstHero.cta.href }
+  : undefined;
 ---
 
 <BaseLayout
@@ -56,6 +62,9 @@ const transparentNav = startsWithHero(landingPage.blocks);
   transparentNav={transparentNav}
   noindex={landingPage.hideFromSearch ?? false}
   nofollow={(landingPage.hideFromSearch && (landingPage as any).hideLinks) ?? false}
+  hidePromo={invitation}
+  hideWhatsApp={invitation}
+  topBar={topBar}
 >
   <main id="main">
     <TinaIsland name="landingPage" wrapper={{ tag: "div" }} params={{ locale, slug }}>
