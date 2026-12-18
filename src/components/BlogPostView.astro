@@ -14,6 +14,8 @@ import { tinaField } from "@tinacms/astro/tina-field";
 import BodyParagraph from "./richtext/BodyParagraph.astro";
 import BodyQuote from "./richtext/BodyQuote.astro";
 import BodyImage from "./richtext/BodyImage.astro";
+import BodyHeading from "./richtext/BodyHeading.astro";
+import BodySplit from "./richtext/BodySplit.astro";
 import Button from "./ui/Button.astro";
 import { homeAnchor } from "../lib/links";
 import { localePath, type Locale } from "../i18n/config";
@@ -34,6 +36,20 @@ const { post, related, blogSection, locale } = Astro.props;
 function formatDate(iso: string): string {
   return new Date(iso).toLocaleDateString(locale, { month: "short", day: "numeric", year: "numeric" });
 }
+
+// The offer (banner + note under the button) is left out of the page once its
+// end date has passed; src/scripts/chrome.ts hides it on the day for pages
+// built earlier ([data-hide-from]).
+const offerHideFrom = post.offer?.hideFrom ?? null;
+const offerExpired = offerHideFrom ? Date.parse(offerHideFrom) <= Date.now() : false;
+const showOffer = !!post.offer?.text && !offerExpired;
+const showNote = !!post.ctaNote?.trim() && !offerExpired;
+// "In short: ..." -> a small label above, the sentence itself set large.
+const summaryMatch = post.summary?.match(/^([^:]{1,24}):\s*([\s\S]+)$/);
+const summaryLabel = summaryMatch?.[1] ?? "";
+const rawSummary = summaryMatch?.[2] ?? post.summary ?? "";
+const summaryText = rawSummary.charAt(0).toUpperCase() + rawSummary.slice(1);
+const faq = (post.faq ?? []).filter((q): q is NonNullable<typeof q> => !!q?.question && !!q?.answer);
 
 function postHref(p: { _sys: { filename: string } }): string {
   return localePath(locale, `blog/${p._sys.filename}/`);
@@ -60,7 +76,16 @@ function postHref(p: { _sys: { filename: string } }): string {
     )
   }
 
-  <div class="mb-11 flex items-center gap-[.9rem]">
+  {
+    post.summary && (
+      <div class="mb-14 max-w-[640px]" data-tina-field={tinaField(post, "summary")}>
+        {summaryLabel && <div class="mb-3 font-mono text-[.72rem] tracking-[.1em] text-ink/64 uppercase">{summaryLabel}</div>}
+        <p class="font-display text-lede leading-[1.55] text-ink md:text-[1.2rem]">{summaryText}</p>
+      </div>
+    )
+  }
+
+  <div class="mb-14 flex items-center gap-[.9rem]">
     {post.authorAvatar && (
       <img
         src={post.authorAvatar}
@@ -83,7 +108,7 @@ function postHref(p: { _sys: { filename: string } }): string {
 
   {
     post.coverImage && (
-      <div class="mb-12 aspect-video overflow-hidden rounded-lg">
+      <div class="mb-14 aspect-[3/2] overflow-hidden rounded-sm md:aspect-[2/1]">
         <img
           src={post.coverImage}
           alt={post.coverImageAlt ?? ""}
@@ -95,9 +120,51 @@ function postHref(p: { _sys: { filename: string } }): string {
       </div>
     )
   }
+  {
+    showOffer && (
+      <p
+        class="mb-24 max-w-[640px] border-l-2 border-ink pl-5 text-[14px] leading-relaxed text-ink/78"
+        data-hide-from={offerHideFrom ?? undefined}
+        data-tina-field={tinaField(post, "offer")}
+      >
+        {post.offer?.label && <span class="mr-2 font-mono text-[.72rem] tracking-[.1em] text-ink uppercase">{post.offer.label}</span>}
+        {post.offer?.text}
+      </p>
+    )
+  }
 
-  <div class="mx-auto max-w-[700px]" data-tina-field={tinaField(post, "body")}>
-    <TinaMarkdown content={post.body} components={{ p: BodyParagraph, blockquote: BodyQuote, img: BodyImage }} />
+  <div class="mx-auto max-w-[640px] text-[15px] leading-[1.85] text-ink/78 [&_li]:mb-3 [&_ol]:mb-6 [&_ol]:list-decimal [&_ol]:pl-6 [&_ul]:mb-6 [&_ul]:list-disc [&_ul]:pl-6" data-tina-field={tinaField(post, "body")}>
+    <TinaMarkdown content={post.body} components={{ p: BodyParagraph, h2: BodyHeading, blockquote: BodyQuote, img: BodyImage, Split: BodySplit }} />
+
+    {
+      faq.length > 0 && (
+        <div class="mt-12">
+          {post.faqHeading && (
+            <h2 class="mb-6 text-[22px]" data-tina-field={tinaField(post, "faqHeading")}>
+              {post.faqHeading}
+            </h2>
+          )}
+          <div class="divide-y divide-ink/14 border-y border-ink/14">
+            {faq.map((q, i) => (
+              <details class="group py-4" data-tina-field={tinaField(post, "faq", i)}>
+                <summary class="cursor-pointer list-none font-semibold text-ink marker:hidden focus-visible:outline-2 focus-visible:outline-offset-4 [&::-webkit-details-marker]:hidden">
+                  {q.question}
+                </summary>
+                <p class="mt-3 text-ink/74">{q.answer}</p>
+              </details>
+            ))}
+          </div>
+        </div>
+      )
+    }
+
+    {
+      post.closing && (
+        <div class="mt-12" data-tina-field={tinaField(post, "closing")}>
+          <TinaMarkdown content={post.closing} components={{ p: BodyParagraph, h2: BodyHeading, blockquote: BodyQuote, img: BodyImage, Split: BodySplit }} />
+        </div>
+      )
+    }
 
     {
       post.ctaLabel?.trim() && post.ctaHref?.trim() && (
@@ -105,6 +172,14 @@ function postHref(p: { _sys: { filename: string } }): string {
           <Button href={homeAnchor(locale, post.ctaHref.trim())} variant="primary" context="default" data-tina-field={tinaField(post, "ctaLabel")}>
             {post.ctaLabel.trim()}
           </Button>
+        </p>
+      )
+    }
+
+    {
+      showNote && (
+        <p class="mt-4 text-center text-[13px] text-ink/64 italic" data-hide-from={offerHideFrom ?? undefined} data-tina-field={tinaField(post, "ctaNote")}>
+          {post.ctaNote}
         </p>
       )
     }

@@ -351,6 +351,15 @@ function initPromo() {
   });
 }
 
+/* ---------- Time-limited blocks: [data-hide-from="<ISO date>"] stops showing on that date ---------- */
+function initExpiring() {
+  const now = Date.now();
+  $$<HTMLElement>("[data-hide-from]").forEach((el) => {
+    const from = Date.parse(el.dataset.hideFrom ?? "");
+    if (!Number.isNaN(from) && now >= from) el.hidden = true;
+  });
+}
+
 /* ---------- Footer copyright year ---------- */
 function initYear() {
   const year = $("[data-year]");
@@ -495,6 +504,7 @@ function boot() {
   safe(initMagnetic, "initMagnetic");
   safe(initSounder, "initSounder");
   safe(initPromo, "initPromo");
+  safe(initExpiring, "initExpiring");
   safe(initYear, "initYear");
   safe(initConsent, "initConsent");
   safe(initTinaReinit, "initTinaReinit");

@@ -86,6 +86,7 @@ export const blogPost: Collection = {
       label: "Show as the featured story on the listing page",
       description: "Only one post should be featured at a time — if several are marked, the most recent wins.",
     },
+    seoField(),
     { type: "image", name: "coverImage", label: "Cover photo" },
     { type: "string", name: "coverImageAlt", label: "Cover photo alt text" },
     {
@@ -111,7 +112,67 @@ export const blogPost: Collection = {
     },
     { type: "string", name: "authorRole", label: "Author role", description: 'e.g. "Naturalist Guide"' },
     { type: "image", name: "authorAvatar", label: "Author photo" },
-    { type: "rich-text", name: "body", label: "Body", required: true },
+    {
+      type: "string",
+      name: "summary",
+      label: "Opening summary (\"In short\")",
+      description: "Optional. Large text just under the title: two sentences that answer the post's main question. If it starts with a short label and a colon, e.g. \"In short:\", the label is shown small above the text.",
+      ui: textarea,
+    },
+    {
+      type: "object",
+      name: "offer",
+      label: "Offer banner (under the summary)",
+      description: "Optional. A visible banner for a time-limited offer. It disappears by itself on the date you choose, and so does the note under the final button.",
+      fields: [
+        { type: "string", name: "label", label: "Label", description: 'e.g. "Holiday offer"' },
+        { type: "string", name: "text", label: "Offer text", ui: textarea },
+        { type: "datetime", name: "hideFrom", label: "Stop showing it from", description: "The banner and the note under the button stop showing on this date." },
+      ],
+    },
+    {
+      type: "rich-text",
+      name: "body",
+      label: "Body",
+      required: true,
+      parser: { type: "mdx" },
+      templates: [
+        {
+          name: "Split",
+          label: "Photo beside text",
+          ui: { defaultItem: { imageSide: "right" } },
+          fields: [
+            { type: "image", name: "image", label: "Photo" },
+            { type: "string", name: "imageAlt", label: "Photo alt text" },
+            {
+              type: "string",
+              name: "imageSide",
+              label: "Photo on the…",
+              options: [
+                { value: "right", label: "Right" },
+                { value: "left", label: "Left" },
+              ],
+            },
+            { type: "string", name: "heading", label: "Section heading" },
+            { type: "rich-text", name: "children", label: "Text" },
+          ],
+        },
+      ],
+    },
+    { type: "string", name: "faqHeading", label: "Questions: heading", description: 'e.g. "Frequently asked questions". Leave empty for no questions section.' },
+    {
+      type: "object",
+      name: "faq",
+      label: "Questions and answers",
+      description: "Shown as questions that open on click, after the body. Google and AI search tools also read them as questions and answers.",
+      list: true,
+      ui: { itemProps: (item) => ({ label: item?.question }) },
+      fields: [
+        { type: "string", name: "question", label: "Question", required: true },
+        { type: "string", name: "answer", label: "Answer", required: true, ui: textarea },
+      ],
+    },
+    { type: "rich-text", name: "closing", label: "Closing text (after the questions, before the button)", description: "Optional. For example a final heading and a short invitation." },
     {
       type: "string",
       name: "ctaLabel",
@@ -123,6 +184,13 @@ export const blogPost: Collection = {
       name: "ctaHref",
       label: "Button at the end of the post: link",
       description: 'e.g. "/en/customize-your-expedition/", "/en/contact/" or a full address starting with https://',
+    },
+    {
+      type: "string",
+      name: "ctaNote",
+      label: "Note under the final button",
+      description: "Optional small italic line. It stops showing on the offer's end date (see Offer banner).",
+      ui: textarea,
     },
   ],
 };

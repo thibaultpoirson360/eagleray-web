@@ -30,16 +30,49 @@ const [postResult, allPostsResult, blogSectionResult] = await Promise.all([
 ]);
 const post = postResult.data.blogPost;
 const related = allPostsResult.posts.filter((p) => p._sys.filename !== slug).slice(0, 2);
+const site = Astro.site ?? new URL("https://eaglerayexpeditions.com");
+const abs = (u: string) => new URL(u, site).href;
+const faqItems = (post.faq ?? []).filter((q): q is NonNullable<typeof q> => !!q?.question && !!q?.answer);
+const publisher = { "@type": "Organization", name: "Eagle Ray Expeditions" };
+const jsonLd = [
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    headline: post.title,
+    description: post.seo?.description ?? post.excerpt ?? post.subtitle ?? undefined,
+    image: post.coverImage ? abs(post.coverImage) : undefined,
+    datePublished: post.date,
+    mainEntityOfPage: abs(`/${locale}/blog/${slug}/`),
+    author: publisher,
+    publisher,
+  },
+  ...(faqItems.length
+    ? [
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          mainEntity: faqItems.map((q) => ({
+            "@type": "Question",
+            name: q.question,
+            acceptedAnswer: { "@type": "Answer", text: q.answer },
+          })),
+        },
+      ]
+    : []),
+];
 ---
 
 <BaseLayout
-  title={`${post.title} — Eagle Ray Expeditions`}
-  description={post.excerpt ?? post.subtitle ?? undefined}
+  title={post.seo?.title ?? `${post.title} — Eagle Ray Expeditions`}
+  description={post.seo?.description ?? post.excerpt ?? post.subtitle ?? undefined}
+  ogTitle={post.seo?.ogTitle ?? undefined}
+  ogDescription={post.seo?.ogDescription ?? undefined}
   ogImage={post.coverImage ?? undefined}
   locale={locale}
   path={`blog/${slug}/`}
   transparentNav={false}
 >
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
   <main id="main">
     <TinaIsland name="blogPost" wrapper={{ tag: "div" }} params={{ locale, slug }}>
       <BlogPostView post={post} related={related} blogSection={blogSectionResult.data.blogSection} locale={locale} />

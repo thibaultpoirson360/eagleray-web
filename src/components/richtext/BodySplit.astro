@@ -1,0 +1,39 @@
+---
+/**
+ * `Split` block in a blog post body (added in the editor with the "+" in the
+ * text): a photo on one side and a heading with text on the other from `md`
+ * up, stacked on a phone. It is wider than the reading column, like BodyImage.
+ * The heading is a real <h2>, so it counts in the post's outline.
+ */
+import TinaMarkdown from "@tinacms/astro/TinaMarkdown.astro";
+import BodyParagraph from "./BodyParagraph.astro";
+
+interface Props {
+  image?: string;
+  imageAlt?: string;
+  imageSide?: "left" | "right";
+  heading?: string;
+  children?: unknown;
+}
+
+const { image, imageAlt, imageSide = "right", heading, children } = Astro.props;
+const imageFirst = imageSide === "left";
+---
+
+<div class="relative left-1/2 my-24 grid w-[min(60rem,calc(100vw-2rem))] -translate-x-1/2 items-center gap-8 md:grid-cols-12 md:gap-14">
+  {
+    image && (
+      <img
+        src={image}
+        alt={imageAlt ?? ""}
+        loading="lazy"
+        decoding="async"
+        class:list={["block h-auto max-h-[80vh] w-full rounded-sm object-cover md:col-span-7", imageFirst ? "md:order-1" : "md:order-2"]}
+      />
+    )
+  }
+  <div class:list={["md:col-span-5", imageFirst ? "md:order-2" : "md:order-1"]}>
+    {heading && <h2 class="mb-5 font-display text-quote leading-[1.2] text-ink">{heading}</h2>}
+    <TinaMarkdown content={children as any} components={{ p: BodyParagraph }} />
+  </div>
+</div>
