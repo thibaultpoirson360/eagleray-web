@@ -40,14 +40,14 @@
   "history": "\"I've guided groups of every size, from all over the world. On a sailboat, I prefer small ones. From the first briefing, I watch how each diver moves, who is relaxed and who is nervous, and I plan the dives around them.\"",
   "why": "\"What keeps me at sea is the life underwater. Ocean people are like a family: everybody helps everybody. I left corporate life to have fun and to make people as happy as the sea makes me.\"",
   "images": [
-    "/assets/img/crew-monique.png",
+    "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Eagle_Ray_Expedition_Leader_-_Monik_Saab_bsxscr.jpg",
     "/assets/img/crew/monique-01.webp",
+    "/assets/img/crew-monique.png",
     "/assets/img/crew/monique-02.webp",
     "/assets/img/crew/monique-03.webp",
-    "/assets/img/crew/monique-04.webp",
-    "/assets/img/crew/monique-05.webp"
+    "/assets/img/crew/monique-04.webp"
   ],
-  "image": "/assets/img/crew-monique.png",
+  "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Eagle_Ray_Expedition_Leader_-_Monik_Saab_bsxscr.jpg",
   "imageAlt": "Monik, expedition leader with Eagle Ray Expeditions",
   "order": 4
 }
