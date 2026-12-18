@@ -37,13 +37,14 @@
   "history": "\"The story I tell most: seeing Kavachi, an active underwater volcano in the Solomon Islands.\n\nCrossing the equator is when I understood what sailing does for my life, and decided to spend it bringing other people closer to the ocean.\"",
   "why": "\"I love the calm of deep, glassy water, and the adrenaline of the perfect wave and the right wind.\n\nWhat I look for in guests is the spark in their eyes when the sea starts to work on them. I've watched it change people, me included.\"",
   "images": [
+    "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/DSC05342_t2lzsh.jpg",
     "/assets/img/crew-lou.jpeg",
     "/assets/img/crew/lou-01.webp",
     "/assets/img/crew/lou-02.webp",
     "/assets/img/crew/lou-03.webp",
     "/assets/img/crew/lou-04.webp"
   ],
-  "image": "/assets/img/crew-lou.jpeg",
+  "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/DSC05342_t2lzsh.jpg",
   "imageAlt": "Lou, captain and expedition leader with Eagle Ray Expeditions",
   "order": 2
 }
