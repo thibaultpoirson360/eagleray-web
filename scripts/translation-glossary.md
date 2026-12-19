@@ -38,6 +38,7 @@ Warm, direct, calm. No exclamation marks unless the English has one. Keep headin
 | Expedition Leader | Líder de expedición | Chef d'expédition | The memory also has "Líder de Expedición" and "Leader d'expédition" for the label alone. **guess:** prefer the lowercase forms in running text |
 | Your expedition | Tu expedición | Votre expédition | |
 | Customize your expedition | Personaliza tu expedición | Personnalisez votre expédition | |
+| Cabin(s) (on a boat) | Camarote(s) | Cabine(s) | Spanish: **never "cabaña(s)"**. Confirmed by Angela |
 | Anchorage | Fondeadero | Mouillage | Depth gauge label |
 | Private catamaran / private boat | Catamarán privado / barco privado | Catamaran privé / bateau privé | |
 | Crew | Tripulación | Équipage | |
