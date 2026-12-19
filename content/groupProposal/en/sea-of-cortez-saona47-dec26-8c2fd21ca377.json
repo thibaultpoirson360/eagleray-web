@@ -1,0 +1,491 @@
+{
+  "title": "Sea of Cortez, Saona 47 catamaran, December 26 to 29, 2026 (private, group of 10)",
+  "airy": true,
+  "order": [
+    "video",
+    "leader",
+    "crew",
+    "chart",
+    "break1",
+    "boats",
+    "route",
+    "itinerary",
+    "break2",
+    "family",
+    "food",
+    "aboard",
+    "dive",
+    "expedition",
+    "faq",
+    "closing"
+  ],
+  "hero": {
+    "image": "/assets/img/boats/fountaine-pajot-saona-47-02.webp",
+    "imageAlt": "A Fountaine Pajot Saona 47 catamaran under sail, seen from behind, with the sails set and the sea behind it",
+    "note": "Recommended by China",
+    "title": "Your Eagle Ray expedition after Christmas",
+    "subtitle": "Dec 26–29 · 3 nights aboard · 10 guests",
+    "button": {
+      "label": "See the price",
+      "href": "#pricing"
+    },
+    "zoom": true
+  },
+  "video": {
+    "title": "This is Eagle Ray Expeditions.",
+    "url": "https://www.youtube-nocookie.com/embed/Zk1YfnQ9WE4"
+  },
+  "crew": {
+    "title": "Led by passionate Sea People",
+    "text": "Two more people look after the boat and the table.",
+    "leaderTitle": "Your Expedition Leader",
+    "leader": {
+      "member": "alexis",
+      "image": "/assets/img/crew/alexis-09.webp",
+      "imageAlt": "Alexis in a wetsuit and dive gear beside the water, making the okay sign",
+      "name": "Alexis",
+      "role": "Expedition Leader · Scuba, PADI instructor",
+      "facts": [
+        "PADI instructor",
+        "Speaks English, Spanish and French",
+        "Skipper, Level III",
+        "Background in hospitality"
+      ],
+      "text": "Alexis is a PADI instructor who has lived in more than seven countries and explored 58, mostly by water. On board he leads the snorkeling and the dives, and he is usually the one suggesting which cove to anchor in.\n\nHe designs the days with the captain around what the ten of you want: more snorkel, more beach, more time at anchor."
+    },
+    "people": [
+      {
+        "name": "Your captain",
+        "role": "Captain",
+        "text": "Your captain sails the boat out of La Paz and chooses each day's anchorages according to wind and weather."
+      },
+      {
+        "name": "Your chef",
+        "role": "Onboard chef",
+        "text": "Your chef cooks every meal on board, with produce from the La Paz market and the catch of the day when the sea gives it."
+      }
+    ]
+  },
+  "chart": {
+    "eyebrow": "Our 2027 chart",
+    "title": "Your waters on the chart",
+    "image": "/assets/proposals/sea-of-cortez-dive-and-sail-dec21/ere-carta-mar-de-cortes-2027.webp",
+    "imageAlt": "Eagle Ray Expeditions 2027 chart of the Sea of Cortez, from Loreto to Los Cabos, with La Paz, the Espíritu Santo archipelago and Balandra",
+    "caption": "Your waters: from La Paz to Espíritu Santo, Isla San Francisco and Isla San José.",
+    "zoomLabel": "Press the chart to enlarge it"
+  },
+  "breaks": {
+    "items": [
+      {
+        "image": "/assets/proposals/day-trip-catamaran/balandra-aerial.webp",
+        "alt": "Balandra bay from above, with white sand, turquoise shallows and red mountains behind",
+        "text": "Day 1 · Balandra and Espíritu Santo"
+      },
+      {
+        "image": "/assets/proposals/day-trip-catamaran/espiritu-santo-aerial.webp",
+        "alt": "Isla Espíritu Santo from above, with red rock ridges and bays of turquoise water",
+        "text": "Four days, ten of you. The only schedule is the sea's."
+      }
+    ]
+  },
+  "boats": {
+    "options": [
+      {
+        "name": "Fountaine Pajot Saona 47",
+        "intro": "A 47-foot catamaran with five cabins, private for the ten of you. Refitted in 2026. The flybridge has its own lounge, so half the group can read in the shade up there while the other half is already out on a paddleboard. The watermaker means a fresh shower after every swim, wherever you are anchored.",
+        "gallery": [
+          {
+            "image": "/assets/img/boats/fountaine-pajot-saona-47-02.webp",
+            "alt": "The Saona 47 catamaran under sail, seen from behind",
+            "caption": "Exterior"
+          },
+          {
+            "image": "/assets/img/boats/fountaine-pajot-saona-47-14.webp",
+            "alt": "Cockpit with a long dining table and cushioned benches, open to the stern",
+            "caption": "Cockpit and outdoor dining"
+          },
+          {
+            "image": "/assets/img/boats/fountaine-pajot-saona-47-06.webp",
+            "alt": "Cockpit dining table set with a patterned cloth and flowers, with cushioned benches",
+            "caption": "Cockpit and outdoor dining"
+          },
+          {
+            "image": "/assets/img/boats/fountaine-pajot-saona-47-08.webp",
+            "alt": "Cockpit lounge with a dining table and a wide cushioned bench",
+            "caption": "Cockpit and outdoor dining"
+          },
+          {
+            "image": "/assets/img/boats/fountaine-pajot-saona-47-15.webp",
+            "alt": "Shaded lounge on deck with a wide sun lounger and a view of turquoise water",
+            "caption": "Lounging on deck"
+          },
+          {
+            "image": "/assets/img/boats/fountaine-pajot-saona-47-13.webp",
+            "alt": "A cushioned sun lounge on the bow, with a beach in the background",
+            "caption": "Lounging on deck"
+          },
+          {
+            "image": "/assets/img/boats/fountaine-pajot-saona-47-05.webp",
+            "alt": "Cushioned sun loungers on the foredeck",
+            "caption": "Lounging on deck"
+          },
+          {
+            "image": "/assets/img/boats/fountaine-pajot-saona-47-04.webp",
+            "alt": "Foredeck sunpad in the shade of the sail",
+            "caption": "Lounging on deck"
+          },
+          {
+            "image": "/assets/img/boats/fountaine-pajot-saona-47-03.webp",
+            "alt": "Side deck with a cushioned seat and a view of the marina",
+            "caption": "Lounging on deck"
+          },
+          {
+            "image": "/assets/img/boats/fountaine-pajot-saona-47-07.webp",
+            "alt": "Saloon with a wide corner sofa and a table, with windows all round",
+            "caption": "Saloon"
+          },
+          {
+            "image": "/assets/img/boats/fountaine-pajot-saona-47-09.webp",
+            "alt": "Galley with a gas hob, oven and double sink",
+            "caption": "Galley"
+          },
+          {
+            "image": "/assets/img/boats/fountaine-pajot-saona-47-10.webp",
+            "alt": "Double cabin with a navy headboard and striped bed linen",
+            "caption": "Cabins"
+          },
+          {
+            "image": "/assets/img/boats/fountaine-pajot-saona-47-11.webp",
+            "alt": "Cabin with bunk beds and striped bedding",
+            "caption": "Cabins"
+          }
+        ],
+        "specs": "Fountaine Pajot Saona 47 · 47 ft · 5 cabins · 5 bathrooms · refitted in 2026",
+        "featureGroups": [
+          {
+            "title": "Comfort",
+            "items": [
+              "Air conditioning in the cabins and in the saloon",
+              "Starlink wifi on board",
+              "Generator",
+              "Watermaker (fresh water made on board)"
+            ]
+          },
+          {
+            "title": "On deck",
+            "items": [
+              "Flybridge lounge",
+              "Outdoor grill",
+              "Outdoor shower"
+            ]
+          },
+          {
+            "title": "For the water",
+            "items": [
+              "Double kayak",
+              "2 paddleboards",
+              "Snorkeling gear",
+              "Fishing rods"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "route": {
+    "eyebrow": "The route",
+    "title": "The route we would sail",
+    "dates": "Saturday December 26 to Tuesday December 29, 2026",
+    "stops": [
+      {
+        "name": "Day 1 · La Paz → Balandra → Espíritu Santo",
+        "sub": "Saturday 26 · boarding, a swim in the shallows, first beach, sunset at anchor"
+      },
+      {
+        "name": "Day 2 · Los Islotes → Isla San Francisco",
+        "sub": "Sunday 27 · sea lions in the morning, the white beach and the ridge walk"
+      },
+      {
+        "name": "Day 3 · Isla San José",
+        "sub": "Monday 28 · the mangrove estuary, a line out, back south for the last night"
+      },
+      {
+        "name": "Day 4 · Back to La Paz",
+        "sub": "Tuesday 29 · a last swim and breakfast on deck, return in the afternoon"
+      }
+    ],
+    "facts": [
+      "Three nights at anchor in the islands north of La Paz",
+      "A snorkel with the sea lions of Los Islotes, with Alexis",
+      "Beach landings by tender, kayak and paddleboard from the boat"
+    ],
+    "note": "This is the route we'd sail. The captain sets the final one each day with the wind, and with what the ten of you want most: more snorkel, more beach, more fishing, more time at anchor. Eagle Ray answers for the experience at sea; you tell us what matters to you, and the days are built around it."
+  },
+  "itinerary": {
+    "eyebrow": "Day by day",
+    "title": "Four days, three nights aboard",
+    "outro": "December can bring north winds: the captain adapts the route to keep you in sheltered water.",
+    "days": [
+      {
+        "label": "Saturday 26",
+        "title": "La Paz → Espíritu Santo",
+        "moments": [
+          {
+            "time": "Morning",
+            "text": "Boarding in La Paz. Welcome from the crew and Alexis. Exact time and dock confirmed at booking."
+          },
+          {
+            "time": "Late morning",
+            "text": "Sail past Balandra and swim in the shallows."
+          },
+          {
+            "time": "Afternoon",
+            "text": "The south coast of Espíritu Santo. The tender takes you ashore for the first beach landing."
+          },
+          {
+            "time": "Sunset",
+            "text": "Anchor in a bay of the archipelago, for example Ensenada Grande or Caleta Partida."
+          },
+          {
+            "time": "Evening",
+            "text": "Dinner on board."
+          }
+        ],
+        "photos": [
+          {
+            "image": "/assets/proposals/hotel-partners/balandra.webp",
+            "alt": "A calm bay and a wooded headland near Balandra, seen from the water",
+            "caption": ""
+          },
+          {
+            "image": "/assets/proposals/hotel-partners/espiritu-santo-aerea-playa.webp",
+            "alt": "Aerial view of a white-sand beach and turquoise water at Espíritu Santo",
+            "caption": ""
+          }
+        ]
+      },
+      {
+        "label": "Sunday 27",
+        "title": "Los Islotes → Isla San Francisco",
+        "moments": [
+          {
+            "time": "Morning",
+            "text": "Snorkel with the sea lion colony at Los Islotes, with Alexis."
+          },
+          {
+            "time": "Midday",
+            "text": "Sail north to Isla San Francisco, lunch underway or at anchor."
+          },
+          {
+            "time": "Afternoon",
+            "text": "The curved white beach of San Francisquito, then the walk up the ridge for the view over the bay."
+          },
+          {
+            "time": "Night",
+            "text": "At anchor, dinner on board."
+          }
+        ],
+        "photos": []
+      },
+      {
+        "label": "Monday 28",
+        "title": "Isla San José",
+        "moments": [
+          {
+            "time": "Morning",
+            "text": "Kayak or paddleboard in the mangrove estuary on the south of Isla San José."
+          },
+          {
+            "time": "Midday",
+            "text": "Beaches and a swim, then lunch on board."
+          },
+          {
+            "time": "Afternoon",
+            "text": "A trolling line out while sailing back south towards Espíritu Santo."
+          },
+          {
+            "time": "Night",
+            "text": "Last night at anchor in the archipelago."
+          }
+        ],
+        "photos": []
+      },
+      {
+        "label": "Tuesday 29",
+        "title": "Back to La Paz",
+        "moments": [
+          {
+            "time": "Morning",
+            "text": "A last swim and paddle, then breakfast on deck."
+          },
+          {
+            "time": "Late morning",
+            "text": "A last stop at Balandra if time allows."
+          },
+          {
+            "time": "Afternoon",
+            "text": "Return to the marina in La Paz. Exact time and dock confirmed at booking."
+          }
+        ],
+        "photos": []
+      }
+    ]
+  },
+  "family": {
+    "eyebrow": "Days at sea",
+    "title": "What the days look like",
+    "anchor": "days-at-sea",
+    "text": "Beaches, turquoise water, a snorkel, a paddle, long lunches on deck. The days are built around what the ten of you enjoy most.",
+    "tiles": [
+      {
+        "place": "lead",
+        "image": "/assets/proposals/day-trip-catamaran/balandra-shallows-guest.webp",
+        "alt": "A woman in a sun hat standing in knee-deep turquoise water, with rocks and a calm bay behind her",
+        "label": "The shallows",
+        "caption": "White sand, turquoise water, often no one else in the bay."
+      },
+      {
+        "place": "aside1",
+        "image": "/assets/proposals/hotel-partners/bahia-turquesa-aerea.webp",
+        "alt": "A bay of turquoise water between dry brown hills, seen from above"
+      },
+      {
+        "place": "aside2",
+        "image": "/assets/proposals/hotel-partners/paddle.webp",
+        "alt": "Two people on paddleboards on calm, flat water"
+      },
+      {
+        "place": "row1",
+        "image": "/assets/proposals/day-trip-catamaran/beach-canopy-tent-aerial.webp",
+        "alt": "A beach canopy set up on a rocky shore beside turquoise water, seen from above",
+        "label": "The beach set-up",
+        "caption": "The tender takes you ashore; shade, chairs and a table are set up on the beach."
+      },
+      {
+        "place": "row2",
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/snorkeling_in_baja_a6twaz.jpg",
+        "alt": "A person snorkeling at the surface in clear water, with the snorkel tube beside the head",
+        "label": "Snorkel",
+        "caption": "Gear for everyone on board. Alexis goes in with you."
+      },
+      {
+        "place": "row3",
+        "image": "/assets/img/boats/fountaine-pajot-saona-47-14.webp",
+        "alt": "Cockpit with a long dining table and cushioned benches, open to the stern",
+        "label": "On board",
+        "caption": "Deck, shade, a book, lunch for ten at one table."
+      }
+    ]
+  },
+  "food": {
+    "title": "At the table",
+    "text": "The chef cooks on board with produce from the La Paz market, and with the catch of the day when the trolling line brings one in. Breakfast on deck, lunch at anchor, dinner under the stars. Snacks through the day. Tell us about dietary needs when you book.",
+    "note": "A wine selection is available on request, priced separately.",
+    "photos": [
+      {
+        "image": "/assets/proposals/day-trip-catamaran/lunch-fish-tacos.webp",
+        "alt": "Fish tacos on a blue plate with lime",
+        "caption": ""
+      },
+      {
+        "image": "/assets/proposals/day-trip-catamaran/grill-shrimp.webp",
+        "alt": "Shrimp skewers on a grill",
+        "caption": ""
+      },
+      {
+        "image": "/assets/proposals/hotel-partners/dia-comida-ceviche.webp",
+        "alt": "Ceviche served in a white bowl",
+        "caption": ""
+      }
+    ]
+  },
+  "aboard": {
+    "title": "What is included",
+    "text": "One boat, one crew, everything on board for the ten of you.",
+    "groups": [
+      {
+        "title": "Included",
+        "items": [
+          "Private Fountaine Pajot Saona 47 for the group, December 26 to 29, 3 nights aboard",
+          "Captain, chef and Expedition Leader Alexis",
+          "All meals, soft drinks, water and coffee",
+          "Diesel, navigation permits and national park wristbands",
+          "Beach set-up: canopy, chairs and tables"
+        ]
+      },
+      {
+        "title": "On board for the water",
+        "items": [
+          "Snorkeling gear",
+          "Double kayak and 2 paddleboards",
+          "Fishing gear",
+          "Tender for beach landings"
+        ]
+      }
+    ],
+    "offTitle": "Not included",
+    "notOnBoard": [
+      "Flights",
+      "Alcohol (a wine selection is available on request, priced separately)",
+      "Diving and other guided activities (see the add-ons below)",
+      "Crew gratuities (10 to 15% suggested)",
+      "Travel insurance"
+    ]
+  },
+  "dive": {
+    "title": "Add to your expedition",
+    "text": "Alexis is a PADI instructor. Anyone in the group can try scuba for the first time with him, and certified divers can dive with him too. Intro freediving and intro spearfishing are available on request, subject to availability. Prices on request. Tell us each diver's level when you book.",
+    "activities": [
+      "Scuba diving",
+      "Freediving",
+      "Wine selection"
+    ]
+  },
+  "expedition": {
+    "title": "Price and booking",
+    "price": "US$25,900",
+    "priceNote": "for the boat and the group of 10, everything described above. The price is for the whole boat, with no extra charges beyond alcohol and the add-ons you choose.",
+    "perPerson": "US$2,590 per person",
+    "facts": "3 nights, 4 days · December 26 to 29, 2026 · 10 guests",
+    "conditionsTitle": "Booking",
+    "conditions": [
+      "40% at booking, by bank transfer.",
+      "The balance by bank transfer 48 hours before boarding.",
+      "The boat is confirmed once the first transfer is received."
+    ],
+    "buttonLabel": "Book on WhatsApp",
+    "message": "Hi, China recommended Eagle Ray. We'd like to confirm the Sea of Cortez expedition, Dec 26–29, 10 guests."
+  },
+  "faq": {
+    "eyebrow": "Good to know",
+    "title": "Questions and answers",
+    "items": [
+      {
+        "question": "How do we pay?",
+        "answer": "40% at booking by bank transfer, and the balance by bank transfer 48 hours before boarding."
+      },
+      {
+        "question": "What if the weather turns?",
+        "answer": "December can bring north winds: the captain adapts the route to keep you in sheltered water."
+      },
+      {
+        "question": "Can we change the route?",
+        "answer": "Yes. The route above is what we would sail. The captain sets the final one each day with the wind and with what the group wants most."
+      },
+      {
+        "question": "What about dietary needs?",
+        "answer": "Tell us when you book and the chef plans around them."
+      },
+      {
+        "question": "How fast do you reply?",
+        "answer": "The same day."
+      }
+    ]
+  },
+  "closing": {
+    "title": "Come remember what it means to be human.",
+    "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto,w_2400/eagleray-web/ERE_-_Atardecer_desde_barco_n9i4on.jpg",
+    "serifLine": true,
+    "showLogo": true
+  }
+}

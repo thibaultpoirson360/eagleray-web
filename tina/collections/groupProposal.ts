@@ -216,6 +216,7 @@ const groupProposal: Collection = {
         { type: "string", name: "video", label: "Background video (optional)", description: "Path of a video file, e.g. /assets/video/hero-loop.mp4 (the one on the home page). It plays muted and in a loop over the photo; the photo shows while it loads and for visitors who prefer less motion." },
         { type: "image", name: "image", label: "Photo" },
         { type: "string", name: "imageAlt", label: "Photo description (alt text)" },
+        { type: "boolean", name: "zoom", label: "Slow zoom on the photo", description: "Off by default. When on, the opening photo drifts slowly (a few percent over half a minute). Stays still for visitors who prefer less motion." },
         { type: "string", name: "note", label: "Small line above the title" },
         { type: "string", name: "title", label: "Title", required: true },
         { type: "string", name: "subtitle", label: "Subtitle", ui: textarea },

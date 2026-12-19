@@ -236,7 +236,7 @@ const icons: Record<string, string> = {
 <div class:list={["bg-surface font-['Open_Sans',sans-serif] text-ink [&_*]:font-['Open_Sans',sans-serif]", night && "[--night-cream:var(--color-surface)] [--night-navy:var(--color-ink)] [--night-white:var(--color-white)]", airy && "[&_.mt-10]:mt-14 [&_.mt-12]:mt-16 [&_.mt-16]:mt-24 [&_.mt-20]:mt-32 [&_.mt-24]:mt-36"]}>
   <section class:list={["relative isolate flex items-end overflow-hidden bg-ink text-white", compact ? "min-h-[78svh]" : "min-h-svh"]}>
     {hero.image && proposal.photoDownload && <PhotoDownloadButton src={hero.image} name="hero-01" corner="bottom-right" />}
-    {hero.image && <img src={hero.image} alt={hero.imageAlt ?? ""} loading="eager" decoding="async" fetchpriority="high" class="absolute inset-0 z-[-1] h-full w-full object-cover" data-tina-field={tinaField(hero, "image")} />}
+    {hero.image && <img src={hero.image} alt={hero.imageAlt ?? ""} loading="eager" decoding="async" fetchpriority="high" class:list={["absolute inset-0 z-[-1] h-full w-full object-cover", hero.zoom && "motion-safe:animate-hero-zoom"]} data-tina-field={tinaField(hero, "image")} />}
     {hero.video && <video autoplay muted loop playsinline preload="metadata" poster={hero.image ?? undefined} aria-hidden="true" class="absolute inset-0 z-[-1] h-full w-full object-cover motion-reduce:hidden" data-tina-field={tinaField(hero, "video")}><source src={hero.video} type="video/mp4" /></video>}
     <div class="absolute inset-0 z-[-1] bg-linear-to-b from-ink/35 via-ink/25 via-40% to-ink/90"></div>
     <div class={`mx-auto w-full ${wrap} ${gutter} pt-32 ${compact ? "pb-12 md:pb-16" : "pb-16 md:pb-24"}`}>
