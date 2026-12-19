@@ -1,5 +1,5 @@
 import type { Collection, TinaField } from "tinacms";
-import { ctaField, textarea } from "../shared/fields";
+import { ctaField, doNotTranslate, textarea } from "../shared/fields";
 
 /**
  * THE template for private proposals ("cinematic" style: a full-screen opening
@@ -143,6 +143,7 @@ const groupProposal: Collection = {
         { value: "days", label: "The days" },
         { value: "weather", label: "Weather" },
         { value: "crew", label: "The crew" },
+        { value: "leader", label: "The Expedition Leader, as a section of its own (the crew section then keeps only the other people)" },
         { value: "video", label: "Video" },
         { value: "closing", label: "Closing and booking button" },
         { value: "about", label: "Who we are" },
@@ -191,6 +192,18 @@ const groupProposal: Collection = {
         { type: "string", name: "title", label: "Title", required: true },
         { type: "string", name: "subtitle", label: "Subtitle", ui: textarea },
         ctaField("button", "Button"),
+        {
+          type: "object",
+          name: "cobrand",
+          label: "Co-branding line under the title (optional)",
+          description: "Eagle Ray Expeditions × a partner brand, e.g. the Expedition Leader's own dive school.",
+          fields: [
+            { type: "string", name: "name", label: "Partner brand name", description: "Written next to Eagle Ray Expeditions, e.g. NikDive." },
+            { type: "image", name: "logo", label: "Partner logo (optional)" },
+            { type: "string", name: "logoAlt", label: "Logo description (alt text)" },
+            { type: "string", name: "style", label: "Look", options: [{ value: "logo", label: "Logos on a small white card" }, { value: "text", label: "Text only" }], ui: doNotTranslate },
+          ],
+        },
       ],
     },
     {
@@ -808,6 +821,7 @@ const groupProposal: Collection = {
       fields: [
         { type: "string", name: "title", label: "Title", required: true },
         { type: "string", name: "text", label: "Text", ui: textarea, description: "Separate paragraphs with a blank line." },
+        { type: "string", name: "leaderTitle", label: "Expedition Leader section: title", description: "Used only when the order has 'The Expedition Leader' as its own section." },
         { type: "boolean", name: "sideBySide", label: "Team on the left, Expedition Leader on the right", description: "On a laptop the text sits in the left column and the Expedition Leader's profile in the right one. On a phone they stack." },
         { type: "string", name: "explainTitle", label: "Block under the text: title (optional)", description: "e.g. 'Qué es un Expedition Leader'." },
         { type: "string", name: "explainText", label: "Block under the text: text", ui: textarea },
@@ -820,6 +834,8 @@ const groupProposal: Collection = {
             { type: "image", name: "image", label: "Portrait" },
             { type: "string", name: "imageAlt", label: "Portrait description (alt text)" },
             { type: "string", name: "name", label: "Name" },
+            { type: "image", name: "logo", label: "Brand logo next to the name (optional)", description: "e.g. the Expedition Leader's own dive school. Shown small, on a light background." },
+            { type: "string", name: "logoAlt", label: "Brand logo description (alt text)" },
             { type: "string", name: "role", label: "Role" },
             { type: "string", name: "facts", label: "Facts (shown in a row)", list: true },
             { type: "string", name: "text", label: "Text", ui: textarea, description: "Separate paragraphs with a blank line." },

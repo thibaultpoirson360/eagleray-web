@@ -189,6 +189,8 @@ const airy = !!proposal.airy;
 const defaultOrder = ["notice", "brief", "about", "chart", "scenes", "days", "whales", "itinerary", "route", "dive", "boats", "food", "aboard", "crew", "practical", "faq", "video", "closing", "legal", "footer"];
 const chosen = ((proposal.order ?? []) as (string | null)[]).map((k) => String(k ?? "").trim()).filter((k) => k && k !== "notice");
 const order = ["notice", ...chosen, ...defaultOrder.filter((k) => k !== "notice" && !chosen.includes(k))];
+// "leader" in the order: the Expedition Leader has a section of her own, and the crew section keeps only the other people.
+const leaderOwn = order.includes("leader");
 // With "pricing" listed, the price, payment notes and booking terms leave the boat panel and become a section of their own.
 const splitPricing = chosen.includes("pricing");
 // With "pricing" listed and "aboard" not, what is aboard sits beside the price (above it on a phone) instead of in its own section.
@@ -218,7 +220,7 @@ const light = "border-t border-ink/10 bg-surface";
 // swaps them back through the same tokens, so nothing inside the section needs to change.
 const night = !!proposal.night;
 const stayLight = ((proposal.lightSections ?? []) as (string | null)[]).map((k) => String(k ?? "").trim());
-const flipKeys = ["brief", "trips", "regionMap", "itinerary", "season", "family", "route", "dive", "boats", "pricing", "smallGroup", "economy", "crew", "practical", "faq", "weather", "about", "closing", "legal"];
+const flipKeys = ["brief", "trips", "regionMap", "itinerary", "season", "family", "route", "dive", "boats", "pricing", "smallGroup", "economy", "crew", "leader", "practical", "faq", "weather", "about", "closing", "legal"];
 const nightWrap = "bg-surface text-ink [--color-ink:var(--night-cream)] [--color-surface:var(--night-navy)] [--color-white:var(--night-navy)] [--color-ink-hover:var(--night-white)]";
 
 const icons: Record<string, string> = {
@@ -247,6 +249,19 @@ const icons: Record<string, string> = {
       )}
       {hero.note && <p class={`${small} mb-6 text-white/80`} data-tina-field={tinaField(hero, "note")}>{hero.note}</p>}
       <h1 class={`max-w-[15ch] ${heroH1} leading-[1.04] font-semibold tracking-[-.02em] text-white`} data-tina-field={tinaField(hero, "title")}>{hero.title}</h1>
+      {hero.cobrand?.name && (
+        <div class="mt-6 flex flex-wrap items-center gap-3" data-tina-field={tinaField(hero, "cobrand")}>
+          {hero.cobrand.logo && hero.cobrand.style !== "text" ? (
+            <div class="flex h-14 items-center gap-3 rounded-lg bg-white px-4 md:h-16">
+              <img src="/assets/img/logo-wordmark-navy.png" alt="Eagle Ray Expeditions" class="h-5 w-auto md:h-6" />
+              <span class="text-ink/55" aria-hidden="true">×</span>
+              <img src={hero.cobrand.logo} alt={hero.cobrand.logoAlt ?? hero.cobrand.name} class="h-11 w-auto md:h-12" />
+            </div>
+          ) : (
+            <p class="text-[.78rem] font-semibold tracking-[.16em] text-white/88 uppercase md:text-[.84rem]">Eagle Ray Expeditions <span class="px-1.5 text-white/60" aria-hidden="true">×</span> {hero.cobrand.name}</p>
+          )}
+        </div>
+      )}
       {hero.subtitle && <p class="mt-7 max-w-[40ch] text-[clamp(1rem,2.6vw,1.2rem)] leading-[1.6] text-white/88" data-tina-field={tinaField(hero, "subtitle")}>{hero.subtitle}</p>}
       {hero.button?.label && (
         <div class="mt-10">
@@ -1119,6 +1134,54 @@ const icons: Record<string, string> = {
   }
 
   {
+    key === "leader" && crew?.leader && (
+      <section class={light}>
+        <div class={box}>
+          {crew.leaderTitle && <h2 class={h2} data-tina-field={tinaField(crew, "leaderTitle")}>{crew.leaderTitle}</h2>}
+          <div class:list={["grid gap-10 md:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)] md:gap-16", crew.leaderTitle && "mt-12"]} data-tina-field={tinaField(crew, "leader")}>
+            {leaderMember ? (
+              <CrewModal
+                client:visible
+                label={`${crewLabels.meetLabel ?? "Meet"} ${shortName(leaderMember.name)} →`}
+                closeLabel={crewLabels.closeLabel ?? "Close"}
+                name={leaderMember.name}
+                fallbackHref={localePath(locale as any, `passionate-sea-people/#${leaderMember._sys.filename}`)}
+                triggerClass="group relative block aspect-[4/5] w-full overflow-hidden rounded-lg bg-ink/8"
+              >
+                <Fragment slot="trigger">
+                  {leaderPhoto && <img src={leaderPhoto} alt={crew.leader.imageAlt ?? ""} loading="lazy" decoding="async" class="absolute inset-0 h-full w-full object-cover object-[50%_20%] transition duration-700 ease-soft group-hover:scale-[1.03]" data-tina-field={tinaField(crew.leader, "image")} />}
+                  <span class="absolute bottom-4 left-4 rounded bg-white/92 px-4 py-2 text-[.8rem] font-semibold text-ink">{`${crewLabels.meetLabel ?? "Meet"} ${shortName(leaderMember.name)} →`}</span>
+                </Fragment>
+                <CrewFullCard member={leaderMember as any} labels={crewLabels as any} compact gallery class="max-h-[92vh]" />
+              </CrewModal>
+            ) : crew.leader.image ? (
+              <img src={crew.leader.image} alt={crew.leader.imageAlt ?? ""} loading="lazy" decoding="async" class="aspect-[4/5] w-full rounded-lg object-cover" data-tina-field={tinaField(crew.leader, "image")} />
+            ) : (
+              <div class="aspect-[4/5] w-full rounded-lg bg-ink/8" data-tina-field={tinaField(crew.leader, "image")}></div>
+            )}
+            <div class="md:self-center">
+              {crew.leader.logo && <img src={crew.leader.logo} alt={crew.leader.logoAlt ?? ""} loading="lazy" decoding="async" class="mb-6 h-20 w-auto mix-blend-multiply md:h-24" data-tina-field={tinaField(crew.leader, "logo")} />}
+              {crew.leader.name && <h3 class="text-[clamp(1.6rem,5vw,2.2rem)] leading-tight font-semibold" data-tina-field={tinaField(crew.leader, "name")}>{crew.leader.name}</h3>}
+              {crew.leader.role && <p class={`${small} mt-3 text-ink/64`} data-tina-field={tinaField(crew.leader, "role")}>{crew.leader.role}</p>}
+              {list(crew.leader.facts).length > 0 && (
+                <ul class="mt-8 flex flex-wrap gap-x-3 gap-y-2 text-[.9rem] leading-snug font-semibold" data-tina-field={tinaField(crew.leader, "facts")}>
+                  {list(crew.leader.facts).map((f, i) => (
+                    <li class="flex items-center gap-3">
+                      {i > 0 && <span class="text-ink/35" aria-hidden="true">·</span>}
+                      {f}
+                    </li>
+                  ))}
+                </ul>
+              )}
+              {crew.leader.text && <div class={`mt-8 max-w-[52ch] space-y-5 ${body} text-ink/80`} data-tina-field={tinaField(crew.leader, "text")}>{paragraphs(crew.leader.text).map((p) => <p>{p}</p>)}</div>}
+            </div>
+          </div>
+        </div>
+      </section>
+    )
+  }
+
+  {
     key === "crew" && crew && (
       <section class={light}>
         <div class={box}>
@@ -1141,7 +1204,7 @@ const icons: Record<string, string> = {
               {crew.explainText && <div class={`mt-10 space-y-5 ${body} text-ink/80`} data-tina-field={tinaField(crew, "explainText")}>{paragraphs(crew.explainText).map((p) => <p>{p}</p>)}</div>}
             </div>
           )}
-          {crew.leader && (
+          {crew.leader && !leaderOwn && (
             <div class:list={["grid gap-10", crew.sideBySide ? "" : "mt-20 border-t border-ink/14 pt-16 md:grid-cols-[minmax(0,1fr)_minmax(0,1.4fr)] md:gap-20"]} data-tina-field={tinaField(crew, "leader")}>
               {leaderMember ? (
                 <CrewModal

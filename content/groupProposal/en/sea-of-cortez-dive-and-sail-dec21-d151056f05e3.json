@@ -2,6 +2,7 @@
   "title": "Sea of Cortez: dive and sail, December 21 to 23, 2026",
   "order": [
     "video",
+    "leader",
     "about",
     "chart",
     "itinerary",
@@ -16,15 +17,21 @@
     "image": "/assets/proposals/hotel-partners/velero-55-01.webp",
     "imageAlt": "The mast of a 55-foot sailing yacht at anchor in a bay of the Sea of Cortez, with another sailboat in the distance",
     "title": "Two nights on the Sea of Cortez. One dives, one sails, same boat.",
-    "subtitle": "December 21 to 23, 2026 · Marina Palmira, La Paz · Beneteau Sense 55 · 2 guests · Expedition Leader Monik",
+    "subtitle": "Private boat, only the two of you · December 21 to 23, 2026 · Marina Palmira, La Paz · Beneteau Sense 55 · Expedition Leader Monik",
     "button": {
       "label": "See the price",
       "href": "#pricing"
+    },
+    "cobrand": {
+      "name": "NikDive",
+      "logo": "/assets/proposals/sea-of-cortez-dive-and-sail-dec21/nikdive-logo.png",
+      "logoAlt": "NikDive logo",
+      "style": "logo"
     }
   },
   "about": {
     "title": "The idea",
-    "text": "Every year, the dives took you away from each other for the day. This time the boat comes with you. You drop in with Monik; between dives, you are back on deck together, at the same table, at the same anchorage."
+    "text": "Every year, the dives took you away from each other for the day. This time the boat comes with you. You drop in with Monik; between dives, you are back on deck together, at the same table, at the same anchorage.\n\nThe boat is private, only the two of you, and the days are built around your dives and your pace."
   },
   "chart": {
     "eyebrow": "Our 2027 chart",
@@ -177,19 +184,21 @@
   },
   "crew": {
     "title": "Led by passionate Sea People",
-    "text": "Three people look after the boat, the table and the water for the two of you.",
+    "text": "Two more people look after the boat and the table.",
     "leader": {
       "member": "monique",
       "image": "/assets/img/crew/monique-01.webp",
-      "imageAlt": "Monik, Expedition Leader with Eagle Ray Expeditions",
-      "name": "Monik",
+      "imageAlt": "Monik, Expedition Leader with Eagle Ray Expeditions and founder of NikDive",
+      "name": "Monik · NikDive",
       "role": "Expedition Leader · Scuba, PADI instructor",
       "facts": [
         "PADI instructor",
         "English, Spanish, Portuguese, German",
         "Dives these waters year-round"
       ],
-      "text": "Monik leads the three days, guides the dives and drives you to the marina and back."
+      "text": "Five years of dives together. This time, on a private boat, with the two of you on board.",
+      "logo": "/assets/proposals/sea-of-cortez-dive-and-sail-dec21/nikdive-logo.png",
+      "logoAlt": "NikDive logo"
     },
     "people": [
       {
@@ -202,7 +211,8 @@
         "role": "Onboard chef",
         "text": "Chef Walter cooks every meal on board, with produce from the La Paz market and the catch of the day when the sea gives it."
       }
-    ]
+    ],
+    "leaderTitle": "Diving with Monik · NikDive"
   },
   "food": {
     "title": "At the table",
