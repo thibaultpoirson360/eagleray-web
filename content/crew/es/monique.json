@@ -40,14 +40,14 @@
   "history": "\"He guiado grupos de todos los tamaños, de todo el mundo. En un velero prefiero los pequeños. Desde el primer briefing observo cómo se mueve cada buceador, quién está relajado y quién nervioso, y planifico las inmersiones en torno a ellos.\"",
   "why": "\"Lo que me mantiene en el mar es la vida bajo el agua. La gente del océano es como una familia: todos se ayudan entre sí. Dejé la vida corporativa para divertirme y hacer a la gente tan feliz como el mar me hace a mí.\"",
   "images": [
-    "/assets/img/crew-monique.png",
+    "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Eagle_Ray_Expedition_Leader_-_Monik_Saab_bsxscr.jpg",
     "/assets/img/crew/monique-01.webp",
+    "/assets/img/crew-monique.png",
     "/assets/img/crew/monique-02.webp",
     "/assets/img/crew/monique-03.webp",
-    "/assets/img/crew/monique-04.webp",
-    "/assets/img/crew/monique-05.webp"
+    "/assets/img/crew/monique-04.webp"
   ],
-  "image": "/assets/img/crew-monique.png",
+  "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Eagle_Ray_Expedition_Leader_-_Monik_Saab_bsxscr.jpg",
   "imageAlt": "Monik, líder de expedición de Eagle Ray Expeditions",
-  "order": 4
+  "order": 5
 }

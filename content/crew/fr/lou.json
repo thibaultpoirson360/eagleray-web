@@ -37,13 +37,14 @@
   "history": "\"L'histoire que je raconte le plus : avoir vu Kavachi, un volcan sous-marin actif aux îles Salomon.\n\nC'est en traversant l'équateur que j'ai compris ce que la navigation apporte à ma vie, et j'ai décidé de la consacrer à rapprocher d'autres personnes de l'océan.\"",
   "why": "\"J'aime le calme de l'eau profonde et lisse comme un miroir, et l'adrénaline de la vague parfaite et du bon vent.\n\nCe que je recherche chez les invités, c'est l'étincelle dans leurs yeux quand la mer commence à agir sur eux. Je l'ai vue changer des gens, moi y compris.\"",
   "images": [
+    "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/DSC05342_t2lzsh.jpg",
     "/assets/img/crew-lou.jpeg",
     "/assets/img/crew/lou-01.webp",
     "/assets/img/crew/lou-02.webp",
     "/assets/img/crew/lou-03.webp",
     "/assets/img/crew/lou-04.webp"
   ],
-  "image": "/assets/img/crew-lou.jpeg",
+  "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/DSC05342_t2lzsh.jpg",
   "imageAlt": "Lou, capitaine et chef d'expédition",
   "order": 2
 }

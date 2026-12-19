@@ -10,18 +10,18 @@
     "content/boats/en/olympia.json": "5c522658776728d53fb7ac658d9d6f868fd9a428",
     "content/contactPage/en.json": "e6529c564e3f9140beb78fa63b166885a807b4c8",
     "content/crew/en/adly.json": "5c522658776728d53fb7ac658d9d6f868fd9a428",
-    "content/crew/en/alexis.json": "5c522658776728d53fb7ac658d9d6f868fd9a428",
+    "content/crew/en/alexis.json": "8dafeb6f48d58c30ffac911515c2f7619ad74217",
     "content/crew/en/ana.json": "5c522658776728d53fb7ac658d9d6f868fd9a428",
     "content/crew/en/andrea-gutierrez.json": "5c522658776728d53fb7ac658d9d6f868fd9a428",
-    "content/crew/en/juan-carlos.json": "5c522658776728d53fb7ac658d9d6f868fd9a428",
-    "content/crew/en/lou.json": "5c522658776728d53fb7ac658d9d6f868fd9a428",
-    "content/crew/en/monique.json": "5c522658776728d53fb7ac658d9d6f868fd9a428",
+    "content/crew/en/juan-carlos.json": "8dafeb6f48d58c30ffac911515c2f7619ad74217",
+    "content/crew/en/lou.json": "8dafeb6f48d58c30ffac911515c2f7619ad74217",
+    "content/crew/en/monique.json": "8dafeb6f48d58c30ffac911515c2f7619ad74217",
     "content/crew/en/sergio-torres-canei.json": "5c522658776728d53fb7ac658d9d6f868fd9a428",
     "content/crewPage/en.json": "5c522658776728d53fb7ac658d9d6f868fd9a428",
     "content/guestStoriesPage/en.json": "5c522658776728d53fb7ac658d9d6f868fd9a428",
     "content/landingPage/en/2bf06c702e5f2738132b825a7c98ce6dbe91766e.json": "5c522658776728d53fb7ac658d9d6f868fd9a428",
     "content/landingPage/en/dive-the-sea-of-cortez-with-monik-saab.json": "61666f053628c18eb1cb89a54784bc7dc6103e59",
-    "content/landingPage/en/meet-eagle-ray-at-niv.json": "5c522658776728d53fb7ac658d9d6f868fd9a428",
+    "content/landingPage/en/meet-eagle-ray-at-niv.json": "8dafeb6f48d58c30ffac911515c2f7619ad74217",
     "content/landingPage/en/sergio-torres-thanksgiving.json": "b0f34aea36540d0429de83149012a77bb7e481ed",
     "content/navPages/en/ad-hoc-expedition.json": "5c522658776728d53fb7ac658d9d6f868fd9a428",
     "content/navigation/en.json": "132d57a3b09b9bd74d6513eb62f8afa2852b3bde",
@@ -48,6 +48,8 @@
     "content/difference/en.json": "132d57a3b09b9bd74d6513eb62f8afa2852b3bde",
     "content/groupProposal/en/october-2027-eight-couples.json": "3577cd2c7bf3fbf27f8a4a9c0b70934d988be220",
     "content/landingPage/en/sunset-wine-hoteles-63d37ce0d182.json": "c5188414e258c0d99a88a74a88cede9156cc5767",
-    "content/blogPost/en/christmas-new-year-at-sea-la-paz.json": "7bc6c49fe7899c6f6db683f1fe93446f82c11516"
+    "content/blogPost/en/christmas-new-year-at-sea-la-paz.json": "7bc6c49fe7899c6f6db683f1fe93446f82c11516",
+    "content/dayTripCatamaranPage/en.json": "8dafeb6f48d58c30ffac911515c2f7619ad74217",
+    "content/crew/en/thibault.json": "8dafeb6f48d58c30ffac911515c2f7619ad74217"
   }
 }
