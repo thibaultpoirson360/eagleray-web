@@ -40,14 +40,14 @@
   "history": "\"J'ai guidé des groupes de toutes tailles, venus du monde entier. Sur un voilier, je préfère les petits. Dès le premier briefing, j'observe comment chaque plongeur se déplace, qui est détendu et qui est nerveux, et je planifie les plongées en fonction d'eux.\"",
   "why": "\"Ce qui me retient en mer, c'est la vie sous l'eau. Les gens de l'océan sont comme une famille : tout le monde s'entraide. J'ai quitté la vie d'entreprise pour m'amuser et rendre les gens aussi heureux que la mer me rend.\"",
   "images": [
-    "/assets/img/crew-monique.png",
+    "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Eagle_Ray_Expedition_Leader_-_Monik_Saab_bsxscr.jpg",
     "/assets/img/crew/monique-01.webp",
+    "/assets/img/crew-monique.png",
     "/assets/img/crew/monique-02.webp",
     "/assets/img/crew/monique-03.webp",
-    "/assets/img/crew/monique-04.webp",
-    "/assets/img/crew/monique-05.webp"
+    "/assets/img/crew/monique-04.webp"
   ],
-  "image": "/assets/img/crew-monique.png",
+  "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Eagle_Ray_Expedition_Leader_-_Monik_Saab_bsxscr.jpg",
   "imageAlt": "Monik, cheffe d'expédition chez Eagle Ray Expeditions",
-  "order": 4
+  "order": 5
 }

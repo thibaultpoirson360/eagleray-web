@@ -1,5 +1,7 @@
 {
   "es": {
+    "Cabins": "Camarotes",
+    "Cabin": "Camarote",
     "Wildlife": "Fauna",
     "4 cabins, 8 berths, 4 heads. Flybridge, Starlink, watermaker — built for groups who want space and comfort in equal measure.": "4 camarotes, 8 plazas, 4 baños. Flybridge, Starlink, planta potabilizadora — pensado para grupos que quieren espacio y comodidad a partes iguales.",
     "The boats": "Los barcos",
@@ -122,6 +124,8 @@
     "Private invitation x Partners in La Paz": "Invitación privada x Partners en La Paz"
   },
   "fr": {
+    "Cabins": "Cabines",
+    "Cabin": "Cabine",
     "Wildlife": "Faune",
     "4 cabins, 8 berths, 4 heads. Flybridge, Starlink, watermaker — built for groups who want space and comfort in equal measure.": "4 cabines, 8 couchages, 4 salles de bain. Flybridge, Starlink, dessalinisateur — pensé pour les groupes qui veulent autant d'espace que de confort.",
     "The boats": "Les bateaux",
