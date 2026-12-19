@@ -1,0 +1,271 @@
+{
+  "title": "Sea of Cortez: dive and sail, December 21 to 23, 2026",
+  "order": [
+    "video",
+    "about",
+    "chart",
+    "itinerary",
+    "boats",
+    "crew",
+    "food",
+    "aboard",
+    "expedition",
+    "closing"
+  ],
+  "hero": {
+    "image": "/assets/proposals/hotel-partners/velero-55-01.webp",
+    "imageAlt": "The mast of a 55-foot sailing yacht at anchor in a bay of the Sea of Cortez, with another sailboat in the distance",
+    "title": "Two nights on the Sea of Cortez. One dives, one sails, same boat.",
+    "subtitle": "December 21 to 23, 2026 · Marina Palmira, La Paz · Beneteau Sense 55 · 2 guests · Expedition Leader Monik",
+    "button": {
+      "label": "See the price",
+      "href": "#pricing"
+    }
+  },
+  "about": {
+    "title": "The idea",
+    "text": "Every year, the dives took you away from each other for the day. This time the boat comes with you. You drop in with Monik; between dives, you are back on deck together, at the same table, at the same anchorage."
+  },
+  "chart": {
+    "eyebrow": "Our 2027 chart",
+    "title": "Your route on the chart",
+    "image": "/assets/proposals/sea-of-cortez-dive-and-sail-dec21/ere-carta-mar-de-cortes-2027.webp",
+    "imageAlt": "Eagle Ray Expeditions 2027 chart of the Sea of Cortez, from Loreto to Los Cabos, with La Paz, the Espíritu Santo archipelago and Balandra",
+    "caption": "Our 2027 chart of the Sea of Cortez, from Loreto to Los Cabos. Your route: La Paz → Espíritu Santo archipelago → Balandra → La Paz.",
+    "zoomLabel": "Press the chart to enlarge it"
+  },
+  "itinerary": {
+    "eyebrow": "The expedition",
+    "title": "Three days, two nights",
+    "outro": "The route and the anchorages depend on wind and weather. It is the captain's call.",
+    "days": [
+      {
+        "label": "Monday 21",
+        "title": "Evening",
+        "moments": [
+          {
+            "time": "5:00 pm",
+            "text": "Monik drives you to Marina Palmira. Boarding, welcome from Captain Ray and Monik."
+          },
+          {
+            "time": "Sunset",
+            "text": "Leaving the bay of La Paz under the last light."
+          },
+          {
+            "time": "Evening",
+            "text": "Dinner by the chef at anchor, first night aboard."
+          }
+        ],
+        "photos": []
+      },
+      {
+        "label": "Tuesday 22",
+        "title": "The full day at sea",
+        "moments": [
+          {
+            "time": "Dawn",
+            "text": "Coffee on deck, calm water."
+          },
+          {
+            "time": "Morning",
+            "text": "Espíritu Santo archipelago. Two guided dives with Monik for one of you, tanks included. Monik chooses the sites on the day, according to conditions: the Fang Ming wreck or the sea lion colony at Los Islotes, weather and permits allowing. The other stays on deck: shade, a book, a trolling line out while sailing."
+          },
+          {
+            "time": "Noon",
+            "text": "Lunch by the chef (ceviche from the catch, if the line delivers)."
+          },
+          {
+            "time": "Afternoon",
+            "text": "A deserted beach, a swim, and more time in the water for the diver if conditions allow."
+          },
+          {
+            "time": "Evening",
+            "text": "Anchor near Balandra, dinner under the stars, second night aboard."
+          }
+        ],
+        "photos": [
+          {
+            "image": "/assets/img/crew/monique-03.webp",
+            "alt": "Monik diving with a line down from the boat",
+            "caption": ""
+          },
+          {
+            "image": "/assets/proposals/hotel-partners/espiritu-santo-aerea-playa.webp",
+            "alt": "Aerial view of a white-sand beach and turquoise water at Espíritu Santo",
+            "caption": ""
+          },
+          {
+            "image": "/assets/proposals/hotel-partners/dia-nadadores-01.webp",
+            "alt": "Swimmers in open water under a bright sun",
+            "caption": ""
+          },
+          {
+            "image": "/assets/proposals/hotel-partners/snorkel.webp",
+            "alt": "Two snorkelers underwater",
+            "caption": ""
+          }
+        ]
+      },
+      {
+        "label": "Wednesday 23",
+        "title": "Morning",
+        "moments": [
+          {
+            "time": "Early",
+            "text": "Breakfast on deck, a last swim at Balandra."
+          },
+          {
+            "time": "9:00 am",
+            "text": "Back at Marina Palmira. Monik drives you back."
+          }
+        ],
+        "photos": [
+          {
+            "image": "/assets/proposals/hotel-partners/espiritu-santo-agua-turquesa.webp",
+            "alt": "Clear shallow water between two headlands at Espíritu Santo",
+            "caption": ""
+          }
+        ]
+      }
+    ]
+  },
+  "boats": {
+    "options": [
+      {
+        "name": "Beneteau Sense 55",
+        "intro": "A 55-foot sailing yacht, private for the two of you. The master suite is yours; the Expedition Leader has a separate cabin, and the crew is on board the whole time.",
+        "gallery": [
+          {
+            "image": "/assets/proposals/sea-of-cortez-dive-and-sail-dec21/sense55-cockpit.webp",
+            "alt": "Shaded cockpit with lounge seating",
+            "caption": ""
+          },
+          {
+            "image": "/assets/proposals/hotel-partners/velero-55-02.webp",
+            "alt": "Saloon with the table set",
+            "caption": ""
+          },
+          {
+            "image": "/assets/proposals/hotel-partners/velero-55-03.webp",
+            "alt": "Covered cockpit seen from the helm",
+            "caption": ""
+          },
+          {
+            "image": "/assets/proposals/hotel-partners/velero-55-06.webp",
+            "alt": "Double cabin with a striped blanket on the bed",
+            "caption": ""
+          },
+          {
+            "image": "/assets/proposals/hotel-partners/velero-55-07.webp",
+            "alt": "Second cabin",
+            "caption": ""
+          },
+          {
+            "image": "/assets/proposals/hotel-partners/velero-55-08.webp",
+            "alt": "Cabin with a desk and wooden cupboards",
+            "caption": ""
+          },
+          {
+            "image": "/assets/proposals/hotel-partners/velero-55-09.webp",
+            "alt": "Bathroom with a wooden vanity",
+            "caption": ""
+          }
+        ],
+        "specs": "Beneteau Sense 55 · 55-ft sailing yacht · master suite for the two of you · separate cabin for the Expedition Leader · full crew"
+      }
+    ]
+  },
+  "crew": {
+    "title": "Led by passionate Sea People",
+    "text": "Three people look after the boat, the table and the water for the two of you.",
+    "leader": {
+      "member": "monique",
+      "image": "/assets/img/crew/monique-01.webp",
+      "imageAlt": "Monik, Expedition Leader with Eagle Ray Expeditions",
+      "name": "Monik",
+      "role": "Expedition Leader · Scuba, PADI instructor",
+      "facts": [
+        "PADI instructor",
+        "English, Spanish, Portuguese, German",
+        "Dives these waters year-round"
+      ],
+      "text": "Monik leads the three days, guides the dives and drives you to the marina and back."
+    },
+    "people": [
+      {
+        "name": "Captain Ray",
+        "role": "Captain",
+        "text": "Captain Ray sails the boat out of La Paz and chooses each day's anchorages according to wind and weather."
+      },
+      {
+        "name": "Chef Walter",
+        "role": "Onboard chef",
+        "text": "Chef Walter cooks every meal on board, with produce from the La Paz market and the catch of the day when the sea gives it."
+      }
+    ]
+  },
+  "food": {
+    "title": "At the table",
+    "text": "The chef cooks on board with produce from the La Paz market, and with the catch of the day when the sea gives it. Breakfast on deck, lunch at anchor, dinner under the stars.",
+    "note": "A wine selection is available on request.",
+    "photos": [
+      {
+        "image": "/assets/proposals/hotel-partners/dia-comida-ceviche.webp",
+        "alt": "Ceviche served on board",
+        "caption": ""
+      },
+      {
+        "image": "/assets/proposals/hotel-partners/velero-55-04.webp",
+        "alt": "Table set on deck with a fruit platter",
+        "caption": ""
+      },
+      {
+        "image": "/assets/proposals/hotel-partners/velero-55-05.webp",
+        "alt": "Glass of white wine beside the grill on board at night",
+        "caption": ""
+      }
+    ]
+  },
+  "aboard": {
+    "title": "What is included",
+    "onTitle": "Included",
+    "onBoard": [
+      "Private Beneteau Sense 55, Monday 5:00 pm to Wednesday 9:00 am, 2 nights aboard",
+      "Captain and chef on board",
+      "All meals, soft drinks and coffee",
+      "Expedition Leader Monik for all three days",
+      "2 guided dives, tanks included; Monik provides the rest of the gear",
+      "Trolling gear",
+      "Espíritu Santo National Park wristbands",
+      "Transfer to Marina Palmira and back with Monik"
+    ],
+    "offTitle": "Not included",
+    "notOnBoard": [
+      "Alcoholic drinks (a wine selection is available on request, priced separately)",
+      "Crew gratuities, at the guests' discretion"
+    ]
+  },
+  "expedition": {
+    "title": "Price and booking",
+    "price": "USD 4,750",
+    "priceNote": "for two, everything described above. 100% at booking, by bank transfer.",
+    "facts": "2 nights aboard · December 21 to 23, 2026 · 2 guests",
+    "conditionsTitle": "Booking",
+    "conditions": [
+      "100% at booking, by bank transfer only (departure in 2 days).",
+      "The boat is confirmed once the transfer is received."
+    ],
+    "buttonLabel": "Book on WhatsApp",
+    "message": "Hi, we'd like to book the Sea of Cortez dive & sail, Dec 21–23."
+  },
+  "closing": {
+    "title": "Come remember what it means to be human.",
+    "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto,w_2400/eagleray-web/ERE_-_Atardecer_desde_barco_n9i4on.jpg",
+    "serifLine": true,
+    "showLogo": true
+  },
+  "video": {
+    "title": "This is Eagle Ray Expeditions.",
+    "url": "https://www.youtube-nocookie.com/embed/Zk1YfnQ9WE4"
+  }
+}
