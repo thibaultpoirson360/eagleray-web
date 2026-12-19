@@ -1,7 +1,7 @@
 {
   "hideFromSearch": true,
-  "title": "Un día en el mar",
-  "subtitle": "Un barco, tu grupo y el Mar de Cortés de la mañana al atardecer.",
+  "title": "Un día en el mar.",
+  "subtitle": "Un barco, tu grupo, y de vuelta en La Paz para la cena.",
   "heroImage": "/assets/proposals/hotel-partners/bahia-turquesa-aerea.webp",
   "heroImageAlt": "Vista aérea de una bahía turquesa con dos veleros fondeados",
   "facts": [
@@ -22,127 +22,104 @@
       "icon": "clock"
     }
   ],
-  "intro": "No necesitas una semana para navegar con nosotros. Sube a bordo en La Paz por la mañana, nada desde la popa antes de comer y regresa a tiempo para la cena. Tu líder de expedición se encarga del día; a ti solo te toca estar ahí.",
+  "intro": "Subes a bordo en la Marina de La Paz por la mañana. Tu líder de expedición lee el viento y el agua y da forma al día según tu grupo: un primer baño en una bahía tranquila, el almuerzo en el fondeo, un rato al timón o una larga tarde sin hacer casi nada.",
   "introPhoto": {
-    "image": "/assets/proposals/hotel-partners/snorkel.webp",
-    "imageAlt": "Dos personas haciendo snorkel lado a lado en agua cristalina",
+    "image": "/assets/proposals/hotel-partners/velero-clasico-01.webp",
+    "imageAlt": "Dos tripulantes trabajando en la proa de un velero, con el mar abierto y una costa clara al frente",
     "imageNote": ""
   },
-  "tripsEyebrow": "Paseos de un día",
-  "tripsTitle": "Elige tu experiencia",
+  "tripsEyebrow": "",
+  "tripsTitle": "Los días",
   "trips": [
     {
       "name": "Atardecer y vino",
-      "duration": "3 horas",
-      "text": "La bahía de La Paz al final de la tarde. Vino y tapas fondeados mientras la luz se vuelve dorada.",
+      "duration": "3 horas · Bahía de La Paz",
+      "text": "Última hora de la tarde en la bahía. Vino y tapas en el fondeo mientras la luz cae detrás de la Sierra.",
       "photo": {
         "image": "/assets/proposals/hotel-partners/sunset-atardecer-01.webp",
-        "imageAlt": "La silueta de una persona en una tabla de paddle al atardecer, con el cielo dorado",
+        "imageAlt": "Una silueta sobre una tabla de paddle al atardecer, bajo un cielo dorado",
         "imageNote": ""
       },
       "prices": [
         {
           "boat": "classic",
           "guestsFrom": 1,
-          "guestsTo": 4,
-          "price": 1050
-        },
-        {
-          "boat": "classic",
-          "guestsFrom": 5,
           "guestsTo": 8,
-          "price": 1250
+          "price": 1150
         },
         {
           "boat": "yacht",
           "guestsFrom": 1,
           "guestsTo": 8,
-          "price": 1950
+          "price": 1750
         },
         {
           "boat": "catamaran",
           "guestsFrom": 1,
           "guestsTo": 8,
-          "price": 2450
+          "price": 2350
         }
-      ]
+      ],
+      "photo2": {
+        "image": "/assets/proposals/hotel-partners/paddle.webp",
+        "imageAlt": "Dos personas en tabla de paddle sobre agua en calma con la luz de la tarde",
+        "imageNote": ""
+      }
     },
     {
       "name": "Un día en Espíritu Santo",
-      "duration": "8 horas",
-      "text": "Balandra y las bahías del sur de la isla. Snorkel, kayak y paddle, comida a bordo y un turno al timón si quieres.",
+      "duration": "8 horas · Espíritu Santo",
+      "text": "Balandra y las bahías del sur de la isla. Snorkel, kayak y paddle, almuerzo a bordo y el timón si quieres.",
       "photo": {
-        "image": "/assets/proposals/hotel-partners/espiritu-santo-aerea-playa.webp",
-        "imageAlt": "Vista aérea de una playa de arena blanca y agua turquesa en la isla Espíritu Santo",
+        "image": "/assets/proposals/hotel-partners/dia-nadadores-01.webp",
+        "imageAlt": "Cuatro personas nadando en agua verde y clara, con una costa lejana y un sol brillante",
         "imageNote": ""
       },
       "prices": [
         {
           "boat": "classic",
           "guestsFrom": 1,
-          "guestsTo": 4,
-          "price": 1700
-        },
-        {
-          "boat": "classic",
-          "guestsFrom": 5,
           "guestsTo": 8,
-          "price": 1950
+          "price": 2050
         },
         {
           "boat": "yacht",
           "guestsFrom": 1,
           "guestsTo": 8,
-          "price": 3100
+          "price": 3250
         },
         {
           "boat": "catamaran",
           "guestsFrom": 1,
           "guestsTo": 8,
-          "price": 4000
+          "price": 4200
         }
-      ]
-    },
-    {
-      "name": "Los Islotes",
-      "duration": "8 horas",
-      "text": "Una lancha rápida para nadar con los lobos marinos, comida a bordo y la navegación de regreso.",
-      "photo": {
-        "image": "/assets/img/la-paz/hero-sea-lion-beach.webp",
-        "imageAlt": "Un lobo marino descansando en una playa de arena",
+      ],
+      "photo2": {
+        "image": "/assets/proposals/hotel-partners/balandra.webp",
+        "imageAlt": "Un promontorio rocoso y una playa clara junto a agua verde y transparente",
         "imageNote": ""
-      },
-      "prices": [
-        {
-          "boat": "yacht",
-          "guestsFrom": 1,
-          "guestsTo": 8,
-          "price": 4000
-        },
-        {
-          "boat": "catamaran",
-          "guestsFrom": 1,
-          "guestsTo": 8,
-          "price": 4900
-        }
-      ]
+      }
     }
   ],
-  "tripsNote": "La ruta sigue al viento. El capitán decide dónde fondeamos.",
+  "tripsNote": "El viento marca la ruta. Tu capitán elige dónde fondear.",
   "onboardTitle": "A bordo",
   "onboardItems": [
-    "barco privado con capitán y chef",
-    "líder de expedición de Eagle Ray (en inglés, español o francés)",
-    "comida o tapas, agua, refrescos y botanas",
+    "un barco privado con capitán",
+    "tu líder de expedición en inglés, español o francés",
+    "almuerzo o tapas",
+    "agua y refrescos",
     "snorkel, kayak y tabla de paddle",
-    "introducción al buceo libre con tu líder de expedición",
-    "pulsera del Parque Nacional"
+    "trajes de neopreno",
+    "una iniciación al snorkel o a la pesca submarina",
+    "el brazalete del Parque Nacional"
   ],
   "notOnboardTitle": "No incluido a bordo",
   "notOnboardItems": [
     "traslado desde el hotel",
-    "alcohol además del vino de Atardecer y vino",
-    "Propina para la tripulación (se recomienda 15 %)"
+    "buceo con tanque y buceo libre (ver más abajo)",
+    "alcohol, bajo petición (ver más abajo)",
+    "propina para la tripulación (15 % sugerido)"
   ],
   "boatsTitle": "Elige tu barco",
   "boatsDotsLabel": "Ir al barco",
@@ -150,10 +127,10 @@
     {
       "name": "Velero clásico",
       "size": "38 pies",
-      "text": "Para parejas y grupos pequeños.",
+      "text": "Para parejas y grupos pequeños. Almuerzo servido a bordo.",
       "photo": {
-        "image": "/assets/proposals/hotel-partners/velero-clasico-07.webp",
-        "imageAlt": "Invitados relajándose en la cubierta de un velero en marcha, con la costa detrás",
+        "image": "/assets/proposals/hotel-partners/velero-clasico-02.webp",
+        "imageAlt": "Un velero clásico con detalles de madera, amarrado en una marina soleada con palmeras al fondo",
         "imageNote": ""
       },
       "id": "classic"
@@ -161,7 +138,7 @@
     {
       "name": "Yate de vela",
       "size": "55 pies",
-      "text": "Para grupos más grandes, con chef a bordo.",
+      "text": "Más espacio para moverse, con un chef a bordo.",
       "photo": {
         "image": "/assets/proposals/hotel-partners/velero-55-01.webp",
         "imageAlt": "Un yate de vela fondeado frente a una costa rocosa clara, bajo un cielo azul",
@@ -172,91 +149,149 @@
     {
       "name": "Catamarán",
       "size": "45 pies",
-      "text": "El mayor espacio en cubierta, con chef a bordo.",
+      "text": "El mayor espacio en cubierta, con un chef a bordo.",
       "photo": {
-        "image": "/assets/proposals/hotel-partners/catamaran-02.webp",
-        "imageAlt": "El cockpit de un catamarán con una mesa de teca y sillones, frente al mar",
+        "image": "/assets/proposals/hotel-partners/catamaran-01.webp",
+        "imageAlt": "Un catamarán visto desde arriba, fondeado en agua turquesa",
         "imageNote": ""
       },
       "id": "catamaran"
     }
   ],
-  "boatsNote": "Hasta 8 invitados en cada barco. Confirmamos el barco exacto al reservar.",
+  "boatsNote": "Hasta 8 invitados en cada barco. Confirmamos el barco exacto cuando reservas.",
   "addTitle": "Agrega a tu día",
   "addItems": [
     {
-      "label": "Descubre el buceo con tanque o inmersiones para buzos certificados",
-      "href": "/es/activities/water/",
+      "label": "Buceo con tanque, para quienes empiezan o ya están certificados.",
       "photo": {
         "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ERE_-_People_-_Expediton_Leader_-_Monik_Saab_-_Scuba_dxiktq.avif",
         "imageAlt": "Un buzo bajo el agua sobre un arrecife rocoso, haciendo una señal con la mano a la cámara",
         "imageNote": ""
       },
-      "extraPrice": 180,
-      "extraPriceText": "$180-$220"
+      "variants": [
+        {
+          "name": "Descubre el buceo con tanque",
+          "condition": "No necesitas certificación. Instructor PADI a bordo; desde los 10 años.",
+          "price": 280
+        },
+        {
+          "name": "Buceo con tanque para buzos certificados, 2 inmersiones",
+          "condition": "Mínimo Open Water. Equipo incluido.",
+          "price": 310
+        }
+      ]
     },
     {
-      "label": "Kitesurf y wing foil para riders avanzados",
-      "href": "/es/activities/wind/",
+      "label": "Buceo libre, con un especialista a bordo.",
+      "photo": {
+        "image": "/assets/proposals/hotel-partners/snorkel.webp",
+        "imageAlt": "Dos personas haciendo snorkel lado a lado en agua cristalina",
+        "imageNote": ""
+      },
+      "variants": [
+        {
+          "name": "Iniciación al buceo libre",
+          "condition": "Solo con un líder de expedición de buceo libre a bordo.",
+          "price": 205
+        },
+        {
+          "name": "Buceo libre para apneístas certificados",
+          "condition": "Certificación o experiencia demostrada.",
+          "price": 240
+        }
+      ]
+    },
+    {
+      "label": "Kitesurf, para quienes ya navegan por su cuenta, en La Ventana.",
       "photo": {
         "image": "/assets/proposals/kite/hero-kite.webp",
         "imageAlt": "Un kitesurfista deslizándose sobre el agua",
         "imageNote": ""
       },
-      "extraPrice": 320
+      "variants": [
+        {
+          "name": "Kitesurf, equipo completo",
+          "condition": "Solo para riders avanzados. Sin clases para principiantes; coaching a tu medida. Temporada de diciembre a febrero.",
+          "price": 200,
+          "priceText": "$200 / day"
+        }
+      ]
     },
     {
-      "label": "Pregúntanos por la selección de vinos",
-      "href": "/es/contact/",
+      "label": "Vino, cerveza y otras bebidas, bajo petición.",
       "photo": {
         "image": "/assets/proposals/hotel-partners/velero-clasico-06.webp",
         "imageAlt": "Botellas de vino y una cubeta de hielo en la barra de un velero",
         "imageNote": ""
-      }
+      },
+      "variants": [
+        {
+          "name": "Selección de vinos",
+          "condition": "Precio por confirmar.",
+          "priceText": "On request"
+        },
+        {
+          "name": "Cerveza",
+          "condition": "Precio por confirmar.",
+          "priceText": "On request"
+        }
+      ]
     }
   ],
-  "addNote": "El buceo y el kite en un paseo de un día se reservan con anticipación.",
-  "quoteTitle": "Pide tu cotización",
+  "addNote": "Reserva el buceo, el buceo libre y el kitesurf con al menos dos semanas de antelación, para asignarte al líder de expedición adecuado.",
+  "quoteTitle": "Planea tu día",
   "quoteExperienceLabel": "Experiencia",
   "quoteBoatLabel": "Barco",
   "quoteGuestsLabel": "Invitados",
   "quoteDateLabel": "Fecha",
-  "quoteExtrasLabel": "Actividades extra",
+  "quoteExtrasLabel": "Extras",
   "quotePerBoat": "por barco",
   "quotePerPerson": "por persona",
   "quoteTbc": "Por confirmar",
-  "quoteNote": "Es un costo aproximado.",
+  "quoteNote": "Este es un costo aproximado. El precio final se confirma al reservar.",
   "quoteExtrasNote": "Se paga aparte",
   "quoteExtrasTotalLabel": "Extras",
   "quoteTotalLabel": "Total estimado",
   "quoteButton": "Pedir este día por WhatsApp",
-  "quoteMessage": "¡Hola! Quisiera una cotización para un paseo de un día. Experiencia: {experience}. Barco: {boat}. Personas: {guests}. Fecha: {date}. Actividades extra: {extras}.",
+  "quoteMessage": "¡Hola! Me gustaría solicitar un día de navegación. Día: {experience}. Barco: {boat}. Invitados: {guests}. Fecha: {date}. Extras: {extras}. Estimado: {estimate}.",
   "nightPhoto": {
     "image": "/assets/proposals/hotel-partners/velero-55-05.webp",
     "imageAlt": "Una copa de vino blanco sobre una parrilla con comida asándose, a bordo de noche",
     "imageNote": ""
   },
-  "nightTitle": "Una noche basta para cambiar el día",
-  "nightText": "Duerme fondeado frente a Espíritu Santo, cena bajo las estrellas y Los Islotes con las primeras luces.",
+  "nightTitle": "Quédate a dormir.",
+  "nightText": "Duerme fondeado frente a Espíritu Santo, cena en cubierta y, por la mañana, la isla solo para ustedes.",
   "nightButton": "Ver expediciones",
   "nightHref": "/en/sail-with-us/",
   "faqTitle": "Conviene saber",
   "faq": [
     {
-      "question": "¿Cómo se paga?",
-      "answer": "Todo al reservar, mediante un enlace seguro."
+      "question": "Pago",
+      "answer": "El total al reservar, mediante un enlace de pago seguro."
     },
     {
-      "question": "¿Y si cambia el clima?",
-      "answer": "Movemos tu día o te lo reembolsamos por completo."
+      "question": "Clima",
+      "answer": "Si el mar no es seguro, cambiamos tu día de fecha o te lo reembolsamos por completo."
     },
     {
-      "question": "¿Puedo cancelar?",
+      "question": "Cancelación",
       "answer": "Gratis hasta 72 horas antes."
     },
     {
-      "question": "¿Qué tan rápido responden?",
-      "answer": "El mismo día, garantizado."
+      "question": "Niños",
+      "answer": "Son bienvenidos con sus padres. Buceo con tanque desde los 10 años."
+    },
+    {
+      "question": "Dónde nos encontramos",
+      "answer": "Marina de La Paz. Después de reservar te enviamos el punto exacto y el contacto de tu líder de expedición."
+    },
+    {
+      "question": "Qué llevar",
+      "answer": "Protector solar, sombrero, toalla y una muda de ropa."
+    },
+    {
+      "question": "Respuestas",
+      "answer": "Respondemos el mismo día."
     }
   ],
   "ctaPhoto": {
@@ -266,8 +301,88 @@
   },
   "ctaTitle": "Elige tu día",
   "ctaText": "Dinos la fecha, cuántos son y qué día tienes en mente.",
-  "whatsappLabel": "WhatsApp",
+  "whatsappLabel": "Solicitar por WhatsApp",
   "whatsappMessage": "¡Hola! Quisiera reservar un paseo de un día con Eagle Ray.",
   "contactLabel": "Contacto",
-  "contactHref": "/en/contact/"
+  "contactHref": "/en/contact/",
+  "heroLabel": "Mar de Cortés · La Paz",
+  "heroButton": "Elige tu día",
+  "heroSecondaryButton": "Ver los días",
+  "ratesLabel": "Tarifas",
+  "maxGuests": 8,
+  "tripsRatesNote": "Por barco privado, hasta 8 invitados, en USD. Misma tarifa todo el año.",
+  "leaderTitle": "Alguien a bordo que conoce estas aguas.",
+  "leaderText": "Cada día en el mar navega con uno de nuestros Sea People: buzos, apneístas, capitanes y kiters que viven en La Paz. Elegimos quién te acompaña según lo que quiera hacer tu grupo.",
+  "leaderPhoto": {
+    "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ERE_-_People_-_Expediton_Leader_-_Monik_Saab_-_Scuba_dxiktq.avif",
+    "imageAlt": "Un buzo bajo el agua sobre un arrecife rocoso, haciendo una señal con la mano a la cámara",
+    "imageNote": ""
+  },
+  "leaderPortraits": [
+    {
+      "name": "Lou",
+      "line": "Capitán y Líder de Expedición",
+      "photo": {
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/DSC05342_t2lzsh.jpg",
+        "imageAlt": "Lou, capitán y líder de expedición de Eagle Ray Expeditions",
+        "imageNote": ""
+      }
+    },
+    {
+      "name": "Monik Saab",
+      "line": "Líder de Expedición",
+      "photo": {
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Eagle_Ray_Expedition_Leader_-_Monik_Saab_bsxscr.jpg",
+        "imageAlt": "Monik, líder de expedición de Eagle Ray Expeditions",
+        "imageNote": ""
+      }
+    },
+    {
+      "name": "Juan Carlos",
+      "line": "Líder de Expedición",
+      "photo": {
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Eagle_Ray_Expeditions_-_Juan_Expedition_Leader_fo16em.jpg",
+        "imageAlt": "Juan Carlos, líder de expedición",
+        "imageNote": ""
+      }
+    },
+    {
+      "name": "Alexis",
+      "line": "Coordinación de Líderes de Expedición",
+      "photo": {
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Alexis_Ramos_Eagle_Ray_Expedition_Leader_uud5kf.jpg",
+        "imageAlt": "Alexis, líder de expedición de Eagle Ray Expeditions",
+        "imageNote": ""
+      }
+    }
+  ],
+  "addRatesLabel": "Tarifas por persona",
+  "addRatesNote": "Por persona, en USD, se suma al precio del barco. Misma tarifa todo el año.",
+  "nightRates": [
+    {
+      "label": "Yate de vela de 55 pies · 4 invitados",
+      "price": 5150
+    },
+    {
+      "label": "Catamarán de 45 pies · 7 invitados",
+      "price": 8600
+    }
+  ],
+  "nightRatesNote": "Una noche en la isla. Por barco privado, en USD. Misma tarifa todo el año.",
+  "introPhoto2": {
+    "image": "/assets/proposals/hotel-partners/snorkel.webp",
+    "imageAlt": "Dos personas haciendo snorkel lado a lado en agua cristalina",
+    "imageNote": ""
+  },
+  "interludeA": {
+    "image": "/assets/proposals/hotel-partners/espiritu-santo-aerea-playa.webp",
+    "imageAlt": "Vista aérea de una playa de arena blanca y agua turquesa en la isla Espíritu Santo",
+    "imageNote": ""
+  },
+  "interludeB": {
+    "image": "/assets/proposals/hotel-partners/catamaran-04.webp",
+    "imageAlt": "El timón de un catamarán, con las colinas secas de una isla al otro lado del agua",
+    "imageNote": ""
+  },
+  "calcLinkLabel": "Calcula tu día en nuestra calculadora"
 }

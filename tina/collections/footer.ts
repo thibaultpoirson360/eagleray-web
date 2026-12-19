@@ -50,12 +50,13 @@ const footer: Collection = {
     allowedActions: { delete: false },
   },
   fields: [
-    { type: "string", name: "claim", label: "Claim", required: true },
+    { type: "string", name: "claim", label: "Claim", description: "Brand tagline: never translated, English in every language.", required: true, ui: doNotTranslate },
     {
       type: "string",
       name: "claimEmphasis",
       label: "Claim, italic second line",
-      description: "Rendered on its own line inside <em>. Leave blank for a one-line claim.",
+      description: "Rendered on its own line inside <em>. Leave blank for a one-line claim. Never translated.",
+      ui: doNotTranslate,
     },
     {
       type: "object",
