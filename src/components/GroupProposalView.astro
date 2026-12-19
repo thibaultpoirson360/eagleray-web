@@ -45,7 +45,7 @@ interface Props {
 }
 
 const { proposal, locale } = Astro.props;
-const { breaks, partner, whales, video, hero, notice, brief, about, scenes, days, itinerary, route, dive, boats, book, food, aboard, crew, practical, faq, closing, legal, footer, weather, trips, kite, season, family, regionMap, smallGroup, economy, expedition } = proposal;
+const { breaks, partner, whales, video, hero, notice, brief, about, chart, scenes, days, itinerary, route, dive, boats, book, food, aboard, crew, practical, faq, closing, legal, footer, weather, trips, kite, season, family, regionMap, smallGroup, economy, expedition } = proposal;
 
 const [settings, sailResult, crewResult, crewSection] = await Promise.all([loadSiteSettings(), loadSailWithUsOrEnglish(locale as any), loadCrew(locale as any), loadCrewSection(locale as any)]);
 // A proposal booked through a partner shows no WhatsApp button at all: every button that needs the number is hidden.
@@ -144,7 +144,9 @@ const BoatName = options.length > 1 ? "h3" : "h2";
 const paragraphs = (text?: string | null) => (text ?? "").split(/\n{2,}/).map((p) => p.trim()).filter(Boolean);
 const list = (items?: (string | null)[] | null) => (items ?? []).filter((x): x is string => !!x);
 // Photos of the boats open enlarged only on proposals that carry the smaller-group block.
-const zoom = !!smallGroup;
+const zoom = !!smallGroup || !!chart?.image;
+// Labels of the enlarged-photo viewer: Spanish for Spanish proposals (as before), English otherwise.
+const lb = locale === "en" ? { dialog: "Enlarged photo", close: "Close", prev: "Previous photo", next: "Next photo" } : { dialog: "Galería ampliada", close: "Cerrar", prev: "Foto anterior", next: "Foto siguiente" };
 const smallGroupHref = smallGroup?.message && number ? `https://wa.me/${number}?text=${encodeURIComponent(smallGroup.message)}` : "";
 // Small text format for the long terms dropdown: blank line = new block, "## " small heading, "### " bold heading, "- " list, "1. " numbered list (an indented line continues the item above).
 type Node = { type: "h2" | "h3" | "p"; text: string } | { type: "ul" | "ol"; items: string[] };
@@ -184,7 +186,7 @@ const airy = !!proposal.airy;
 
 // Sections in the order the editor chose (the "Order of the sections" field). What is not listed follows in the usual order,
 // and the notice bar always comes right under the opening photo. "pricing" and "weather" exist only when listed.
-const defaultOrder = ["notice", "brief", "about", "scenes", "days", "whales", "itinerary", "route", "dive", "boats", "food", "aboard", "crew", "practical", "faq", "video", "closing", "legal", "footer"];
+const defaultOrder = ["notice", "brief", "about", "chart", "scenes", "days", "whales", "itinerary", "route", "dive", "boats", "food", "aboard", "crew", "practical", "faq", "video", "closing", "legal", "footer"];
 const chosen = ((proposal.order ?? []) as (string | null)[]).map((k) => String(k ?? "").trim()).filter((k) => k && k !== "notice");
 const order = ["notice", ...chosen, ...defaultOrder.filter((k) => k !== "notice" && !chosen.includes(k))];
 // With "pricing" listed, the price, payment notes and booking terms leave the boat panel and become a section of their own.
@@ -778,6 +780,7 @@ const icons: Record<string, string> = {
               {expedition.perPerson && <p class="mt-10 border-t border-ink/14 pt-8 text-[clamp(1.6rem,5vw,2.4rem)] leading-tight font-semibold" data-tina-field={tinaField(expedition, "perPerson")}>{expedition.perPerson}</p>}
               {expedition.facts && <p class={`${small} mt-5 text-ink/64`} data-tina-field={tinaField(expedition, "facts")}>{expedition.facts}</p>}
             </div>
+            <div>
             {list(expedition.conditions).length > 0 && (
               <details class="group border-y border-ink/14 py-6" data-tina-field={tinaField(expedition, "conditions")}>
                 <summary class="flex cursor-pointer list-none items-center justify-between gap-6 text-[1.15rem] font-semibold focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ink [&::-webkit-details-marker]:hidden">
@@ -789,6 +792,12 @@ const icons: Record<string, string> = {
                 </ul>
               </details>
             )}
+            {expedition.buttonLabel && number && (
+              <div class="mt-10">
+                <Button href={`https://wa.me/${number}${expedition.message ? `?text=${encodeURIComponent(expedition.message)}` : ""}`} variant="primary" data-tina-field={tinaField(expedition, "buttonLabel")}>{expedition.buttonLabel}</Button>
+              </div>
+            )}
+            </div>
           </div>
         </div>
       </section>
@@ -999,11 +1008,30 @@ const icons: Record<string, string> = {
   }
 
   {
+    key === "chart" && chart && (
+      <section class={light} data-lb-group>
+        <div class={box}>
+          {chart.eyebrow && <p class={`${small} text-ink/64`} data-tina-field={tinaField(chart, "eyebrow")}>{chart.eyebrow}</p>}
+          <h2 class={`${chart.eyebrow ? "mt-7 " : ""}${h2}`} data-tina-field={tinaField(chart, "title")}>{chart.title}</h2>
+          {chart.image && (
+            <button type="button" data-lb-open class="mt-14 block w-full cursor-zoom-in rounded-lg focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-current" aria-label={`${locale === "en" ? "Enlarge" : "Ampliar"}: ${chart.imageAlt ?? chart.title}`}>
+              <img src={chart.image} alt={chart.imageAlt ?? ""} loading="lazy" decoding="async" class="h-auto w-full rounded-lg" data-tina-field={tinaField(chart, "image")} />
+            </button>
+          )}
+          {chart.zoomLabel && <p class={`${small} mt-5 text-ink/64`} data-tina-field={tinaField(chart, "zoomLabel")}>{chart.zoomLabel}</p>}
+          {chart.caption && <p class={`mt-8 max-w-[62ch] ${body} text-ink/80`} data-tina-field={tinaField(chart, "caption")}>{chart.caption}</p>}
+        </div>
+      </section>
+    )
+  }
+
+  {
     key === "food" && food && (
       <section class="bg-ink text-white">
         <div class={box}>
           <h2 class={`${h2} text-white`} data-tina-field={tinaField(food, "title")}>{food.title}</h2>
           {food.text && <p class={`mt-10 max-w-[56ch] ${body} text-white/84`} data-tina-field={tinaField(food, "text")}>{food.text}</p>}
+          {food.note && <p class="mt-6 max-w-[56ch] text-[.88rem] leading-[1.8] text-white/64" data-tina-field={tinaField(food, "note")}>{food.note}</p>}
           {(food.meals?.length ?? 0) > 0 && (
             <div class="mt-20 border-t border-white/20">
               {((food.meals ?? []) as any[]).filter(Boolean).map((m) => (
@@ -1154,6 +1182,18 @@ const icons: Record<string, string> = {
           )}
           </div>
           {crewTwoCols && <ProposalPhotos photos={crew.photos} slots strip dl={dl("crew")} class="mt-20" />}
+          {((crew.people ?? []) as any[]).filter((p) => p?.name).length > 0 && (
+            <ul class="mt-16 grid gap-6 md:grid-cols-2 md:gap-8" data-tina-field={tinaField(crew, "people")}>
+              {((crew.people ?? []) as any[]).filter((p) => p?.name).map((p) => (
+                <li class="rounded-lg border border-ink/14 p-8 md:p-10" data-tina-field={tinaField(p)}>
+                  {p.image && <img src={p.image} alt={p.imageAlt ?? ""} loading="lazy" decoding="async" class="mb-8 aspect-[4/5] w-full rounded-lg object-cover object-[50%_20%]" data-tina-field={tinaField(p, "image")} />}
+                  <h3 class="text-[clamp(1.3rem,4vw,1.7rem)] leading-tight font-semibold" data-tina-field={tinaField(p, "name")}>{p.name}</h3>
+                  {p.role && <p class={`${small} mt-3 text-ink/64`} data-tina-field={tinaField(p, "role")}>{p.role}</p>}
+                  {p.text && <p class={`mt-6 max-w-[44ch] ${body} text-ink/80`} data-tina-field={tinaField(p, "text")}>{p.text}</p>}
+                </li>
+              ))}
+            </ul>
+          )}
           {crewMembers.length > 0 && (
             <div class="mt-20">
               <div class="-mx-5 flex scroll-px-5 snap-x snap-mandatory gap-6 overflow-x-auto px-5 pb-4 [-webkit-overflow-scrolling:touch] [scrollbar-width:none] md:mx-0 md:px-0 [&::-webkit-scrollbar]:hidden" data-crew-showcase tabindex="0" role="group" aria-label={crew.title}>
@@ -1380,13 +1420,14 @@ const icons: Record<string, string> = {
         {closing.image && <img src={closing.image} alt="" loading="lazy" decoding="async" class="absolute inset-0 z-[-1] h-full w-full object-cover" data-tina-field={tinaField(closing, "image")} />}
         {closing.image && <div class="absolute inset-0 z-[-1] bg-ink/70"></div>}
         <div class={`${box} text-center`}>
-          <h2 class:list={[h2, "mx-auto", closing.image ? "text-white" : ""]} data-tina-field={tinaField(closing, "title")}>{closing.title}</h2>
+          <h2 class:list={[h2, "mx-auto", closing.image ? "text-white" : "", closing.serifLine && "max-w-[22ch] font-serif! font-normal italic"]} data-tina-field={tinaField(closing, "title")}>{closing.title}</h2>
           {closing.text && <p class:list={["mx-auto mt-8 max-w-[44ch]", body, closing.image ? "text-white/86" : "text-ink/80"]} data-tina-field={tinaField(closing, "text")}>{closing.text}</p>}
           {closingHref && closing.buttonLabel && (
             <div class="mt-12">
               <Button href={closingHref} variant="primary" context={closing.image ? "hero" : "default"} data-tina-field={tinaField(closing, "buttonLabel")}>{closing.buttonLabel}</Button>
             </div>
           )}
+          {closing.showLogo && <img src="/assets/img/logo-wordmark-cream.png" alt="Eagle Ray Expeditions" class="mx-auto mt-14 h-9 w-auto md:h-10" data-tina-field={tinaField(closing, "showLogo")} />}
           {closing.note && <p class:list={["mx-auto mt-8 max-w-[46ch] text-[.78rem] leading-relaxed", closing.image ? "text-white/64" : "text-ink/64"]} data-tina-field={tinaField(closing, "note")}>{closing.note}</p>}
           {(closing.agentLine || (closing.contacts?.length ?? 0) > 0) && (
             <div class:list={["mt-16 border-t pt-10 text-[.85rem]", closing.image ? "border-white/20 text-white/78" : "border-ink/14 text-ink/70"]}>
@@ -1427,11 +1468,11 @@ const icons: Record<string, string> = {
   </div>))}
   {zoom && (
   <>
-    <dialog id="sg-lightbox" class="fixed inset-0 m-0 hidden h-full max-h-none w-full max-w-none items-center justify-center border-0 bg-ink p-0 text-surface backdrop:bg-ink open:flex" aria-label="Galería ampliada">
-      <button type="button" data-lb-close class="absolute top-4 right-4 z-10 rounded-full px-4 py-2 font-mono text-xs tracking-widest uppercase hover:bg-surface/15 focus-visible:outline-2 focus-visible:outline-current">Cerrar ✕</button>
-      <button type="button" data-lb-prev class="absolute left-2 z-10 rounded-full px-4 py-6 text-3xl hover:bg-surface/15 focus-visible:outline-2 focus-visible:outline-current md:left-6" aria-label="Foto anterior">←</button>
+    <dialog id="sg-lightbox" class="fixed inset-0 m-0 hidden h-full max-h-none w-full max-w-none items-center justify-center border-0 bg-ink p-0 text-surface backdrop:bg-ink open:flex" aria-label={lb.dialog}>
+      <button type="button" data-lb-close class="absolute top-4 right-4 z-10 rounded-full px-4 py-2 font-mono text-xs tracking-widest uppercase hover:bg-surface/15 focus-visible:outline-2 focus-visible:outline-current">{lb.close} ✕</button>
+      <button type="button" data-lb-prev class="absolute left-2 z-10 rounded-full px-4 py-6 text-3xl hover:bg-surface/15 focus-visible:outline-2 focus-visible:outline-current md:left-6" aria-label={lb.prev}>←</button>
       <img data-lb-img src="" alt="" class="max-h-[90vh] max-w-[calc(100vw-7rem)] object-contain" />
-      <button type="button" data-lb-next class="absolute right-2 z-10 rounded-full px-4 py-6 text-3xl hover:bg-surface/15 focus-visible:outline-2 focus-visible:outline-current md:right-6" aria-label="Foto siguiente">→</button>
+      <button type="button" data-lb-next class="absolute right-2 z-10 rounded-full px-4 py-6 text-3xl hover:bg-surface/15 focus-visible:outline-2 focus-visible:outline-current md:right-6" aria-label={lb.next}>→</button>
     </dialog>
     <script>
       const dlg = document.getElementById("sg-lightbox") as HTMLDialogElement | null;

@@ -146,6 +146,7 @@ const groupProposal: Collection = {
         { value: "video", label: "Video" },
         { value: "closing", label: "Closing and booking button" },
         { value: "about", label: "Who we are" },
+        { value: "chart", label: "Chart: one big image that opens enlarged" },
         { value: "trips", label: "Trip options (e.g. 3 or 5 nights, or two destinations)" },
         { value: "regionMap", label: "Map of Baja California Sur with pins" },
         { value: "kite", label: "Information section 1, dark background (e.g. wine, or kite and wing)" },
@@ -249,6 +250,20 @@ const groupProposal: Collection = {
         { type: "boolean", name: "photoBelowTitle", label: "Photo right under the title", description: "Puts the photo in the left column, just under the title, instead of under the whole section." },
         { type: "image", name: "image", label: "Wide photo under the text" },
         { type: "string", name: "imageAlt", label: "Photo description (alt text)" },
+      ],
+    },
+    {
+      type: "object",
+      name: "chart",
+      label: "Chart (optional)",
+      description: "One big image (a chart, a map) that opens enlarged when pressed. Add 'Chart' to the order of the sections to show it.",
+      fields: [
+        { type: "string", name: "eyebrow", label: "Small label" },
+        { type: "string", name: "title", label: "Title", required: true },
+        { type: "image", name: "image", label: "Image" },
+        { type: "string", name: "imageAlt", label: "Image description (alt text)" },
+        { type: "string", name: "caption", label: "Caption under the image", ui: textarea },
+        { type: "string", name: "zoomLabel", label: "Hint under the image", description: "e.g. 'Press the chart to enlarge it'." },
       ],
     },
     {
@@ -562,6 +577,8 @@ const groupProposal: Collection = {
         { type: "string", name: "facts", label: "Small line under the price", description: "e.g. 'nights, boats, couples'." },
         { type: "string", name: "conditionsTitle", label: "Right title" },
         { type: "string", name: "conditions", label: "Conditions", list: true, description: "One line each." },
+        { type: "string", name: "buttonLabel", label: "Booking button text (optional)", description: "Opens WhatsApp with the message below." },
+        { type: "string", name: "message", label: "WhatsApp message for the booking button", ui: textarea },
       ],
     },
     {
@@ -732,6 +749,7 @@ const groupProposal: Collection = {
       fields: [
         { type: "string", name: "title", label: "Title", required: true },
         { type: "string", name: "text", label: "Text", ui: textarea },
+        { type: "string", name: "note", label: "One discreet line under the text (optional)", description: "e.g. a wine selection on request." },
         photos("photos", "Food photos"),
         {
           type: "object",
@@ -815,6 +833,21 @@ const groupProposal: Collection = {
           ],
         },
         { type: "string", name: "members", label: "Crew cards (file names in Crew, optional)", list: true, description: "e.g. benji, lou. Shown as a slider of cards, each opening the full profile." },
+        {
+          type: "object",
+          name: "people",
+          label: "People cards, text only (optional)",
+          description: "A card per person with a name, a role and one sentence. A photo is optional: with no photo the card is text only.",
+          list: true,
+          ui: { itemProps: (item: Record<string, string>) => ({ label: item?.name }) },
+          fields: [
+            { type: "string", name: "name", label: "Name", required: true },
+            { type: "string", name: "role", label: "Role" },
+            { type: "string", name: "text", label: "One factual sentence", ui: textarea },
+            { type: "image", name: "image", label: "Photo (optional)" },
+            { type: "string", name: "imageAlt", label: "Photo description (alt text)" },
+          ],
+        },
         { type: "string", name: "note", label: "Note under the cards", ui: textarea },
         photos("photos", "Photos"),
       ],
@@ -1011,6 +1044,8 @@ const groupProposal: Collection = {
         { type: "string", name: "href", label: "Button link (optional)", description: "For example the Mogu booking page. Leave empty to open WhatsApp instead." },
         { type: "string", name: "message", label: "WhatsApp message", ui: textarea, description: "Written in the chat when the button opens WhatsApp. The number is the one in Site settings." },
         { type: "string", name: "note", label: "Small print under the button", ui: textarea },
+        { type: "boolean", name: "serifLine", label: "Show the title as one centred italic line", description: "For a single closing sentence over the photo." },
+        { type: "boolean", name: "showLogo", label: "Show the Eagle Ray logo under the line" },
         { type: "string", name: "agentLine", label: "Your Eagle Ray contact", description: "e.g. 'Your agent: Angela Idini'." },
         {
           type: "object",
