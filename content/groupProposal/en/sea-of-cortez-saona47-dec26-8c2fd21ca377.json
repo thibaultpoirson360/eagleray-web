@@ -22,7 +22,7 @@
   "hero": {
     "image": "/assets/img/boats/fountaine-pajot-saona-47-02.webp",
     "imageAlt": "A Fountaine Pajot Saona 47 catamaran under sail, seen from behind, with the sails set and the sea behind it",
-    "note": "Recommended by China",
+    "note": "Recommended by Shaina",
     "title": "Your Eagle Ray expedition after Christmas",
     "subtitle": "Dec 26–29 · 3 nights aboard · 10 guests",
     "button": {
@@ -444,17 +444,15 @@
   "expedition": {
     "title": "Price and booking",
     "price": "US$25,900",
-    "priceNote": "for the boat and the group of 10, everything described above. The price is for the whole boat, with no extra charges beyond alcohol and the add-ons you choose.",
+    "priceNote": "for the boat and the group of 10, everything described above. The price is for the whole boat, with no extra charges beyond alcohol and the add-ons you choose. 100% at booking by bank transfer · boat confirmed on receipt.",
     "perPerson": "US$2,590 per person",
     "facts": "3 nights, 4 days · December 26 to 29, 2026 · 10 guests",
     "conditionsTitle": "Booking",
     "conditions": [
-      "40% at booking, by bank transfer.",
-      "The balance by bank transfer 48 hours before boarding.",
-      "The boat is confirmed once the first transfer is received."
+      "100% at booking by bank transfer · boat confirmed on receipt."
     ],
     "buttonLabel": "Book on WhatsApp",
-    "message": "Hi, China recommended Eagle Ray. We'd like to confirm the Sea of Cortez expedition, Dec 26–29, 10 guests."
+    "message": "Hi, Shaina recommended Eagle Ray. We'd like to confirm the Sea of Cortez expedition, Dec 26–29, 10 guests."
   },
   "faq": {
     "eyebrow": "Good to know",
@@ -462,7 +460,7 @@
     "items": [
       {
         "question": "How do we pay?",
-        "answer": "40% at booking by bank transfer, and the balance by bank transfer 48 hours before boarding."
+        "answer": "100% at booking by bank transfer. The trip is less than a month away, in high season, and this is the last 5-cabin catamaran available for these dates: we confirm the boat as soon as the transfer is received."
       },
       {
         "question": "What if the weather turns?",
