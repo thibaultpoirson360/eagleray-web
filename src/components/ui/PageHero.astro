@@ -27,6 +27,10 @@ interface Props {
   /** A longer line under the sub-headline. */
   supporting?: string | null;
   cta?: { label: string; href: string } | null;
+  /** A second, quieter button next to `cta`. */
+  secondaryCta?: { label: string; href: string } | null;
+  /** A slow zoom on the photo (off when the visitor prefers reduced motion). */
+  zoom?: boolean;
   /** "quiet": a smaller headline (the h2 size) and more room, for a calmer page. */
   tone?: "default" | "quiet";
   /** Fills the whole screen (the Wind page), instead of 60% of it. */
@@ -35,10 +39,10 @@ interface Props {
   imagePosition?: string;
   /** Extra classes for the banner itself (for example a taller banner on phones). */
   heroClass?: string;
-  fields?: { title?: string; kicker?: string; lede?: string; supporting?: string; image?: string; cta?: string };
+  fields?: { title?: string; kicker?: string; lede?: string; supporting?: string; image?: string; cta?: string; secondaryCta?: string };
 }
 
-const { title, kicker, lede, image, imageAlt, supporting, cta, tone = "default", full = false, imagePosition = "", heroClass = "", fields = {} } = Astro.props;
+const { title, kicker, lede, image, imageAlt, supporting, cta, secondaryCta, zoom = false, tone = "default", full = false, imagePosition = "", heroClass = "", fields = {} } = Astro.props;
 const quiet = tone === "quiet";
 ---
 
@@ -52,7 +56,7 @@ const quiet = tone === "quiet";
           loading="eager"
           decoding="async"
           fetchpriority="high"
-          class:list={["h-full w-full object-cover", imagePosition]}
+          class:list={["h-full w-full object-cover", zoom && "origin-[50%_40%] animate-hero-zoom motion-reduce:animate-none", imagePosition]}
           data-tina-field={fields.image}
         />
       )
@@ -84,10 +88,15 @@ const quiet = tone === "quiet";
     }
     {
       cta && (
-        <div class={quiet ? "mt-12" : "mt-[2.3rem]"}>
+        <div class:list={[quiet ? "mt-12" : "mt-[2.3rem]", "flex flex-wrap items-center gap-3"]}>
           <Button href={cta.href} variant="primary" context="hero" data-tina-field={fields.cta}>
             {cta.label}
           </Button>
+          {secondaryCta && (
+            <Button href={secondaryCta.href} variant="ghost" context="hero" data-tina-field={fields.secondaryCta}>
+              {secondaryCta.label}
+            </Button>
+          )}
         </div>
       )
     }

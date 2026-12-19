@@ -7,8 +7,9 @@ import { useState } from "preact/hooks";
  * already says what they chose. Nothing is stored or sent from the page: the
  * visitor sends the message from their own WhatsApp, which carries their number.
  *
- * Prices are rows in content/dayTripsPage/en.json (one per boat and group size).
- * Extra activities have no price yet, so they only go into the message. The
+ * Prices are rows in content/dayTripsPage/en.json (one per boat). Extra
+ * activities are priced per person and added to the estimate; one without a
+ * price only goes into the message. The estimate is also in the message. The
  * button copies Button.astro's classes (an Astro component cannot run here).
  * Without JavaScript the page shows the first choice and the button still works.
  */
@@ -36,6 +37,8 @@ interface Extra {
   price?: number;
   /** The price as it is shown (e.g. a range); defaults to `price`. */
   priceText?: string;
+  /** A small photo on the choice. */
+  image?: string;
 }
 interface Props {
   trips: Trip[];
@@ -52,11 +55,11 @@ interface Props {
 const money = (n: number) => `$${n.toLocaleString("en-US")}`;
 
 const photoChip = (on: boolean, disabled = false) =>
-  `group overflow-hidden rounded-sm border text-left transition-colors motion-reduce:transition-none ${
+  `group flex flex-col overflow-hidden rounded-sm border text-left transition-colors motion-reduce:transition-none ${
     on ? "border-ink" : disabled ? "cursor-not-allowed border-ink/10" : "border-ink/20 hover:border-ink/50"
   }`;
 const photoLabel = (on: boolean, disabled = false) =>
-  `block px-4 py-2.5 text-[.85rem] leading-[1.3] transition-colors motion-reduce:transition-none ${
+  `block flex-1 px-4 py-2.5 text-[.85rem] leading-[1.3] transition-colors motion-reduce:transition-none ${
     on ? "bg-ink text-surface" : disabled ? "text-ink/30" : "bg-white text-ink/80"
   }`;
 
@@ -88,23 +91,26 @@ export default function DayTripsQuote({ trips, boats, extras, maxGuests, whatsap
   };
   const toggle = (i: number) => setPicked((cur) => (cur.includes(i) ? cur.filter((x) => x !== i) : [...cur, i]));
 
-  const text = message
+  const extrasTotal = picked.reduce((sum, i) => sum + (extras[i]?.price ?? 0) * guests, 0);
+  const estimate = row ? money(row.price + extrasTotal) : "-";
+  const text = (message
     .replace("{experience}", trip?.name ?? "")
     .replace("{boat}", boat ? `${boat.name}${boat.size ? ` (${boat.size})` : ""}` : "")
     .replace("{guests}", String(guests))
     .replace("{date}", date ? new Date(`${date}T12:00:00`).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" }) : "___")
-    .replace("{extras}", picked.length ? picked.map((i) => extras[i].label).join(", ") : "-");
-  const extrasTotal = picked.reduce((sum, i) => sum + (extras[i]?.price ?? 0) * guests, 0);
+    .replace("{extras}", picked.length ? picked.map((i) => extras[i].label).join(", ") : "-"))
+    .replace("{estimate}", estimate);
   const href = whatsapp ? `https://wa.me/${whatsapp}?text=${encodeURIComponent(text)}` : undefined;
 
   const legend = "mb-3 font-mono text-[.64rem] tracking-[.12em] text-ink/56 uppercase md:text-[.7rem]";
 
   return (
-    <div class="grid gap-10 lg:grid-cols-12 lg:gap-16">
-      <div class="grid gap-8 lg:col-span-7">
+    <div class="@container">
+    <div class="grid gap-10 @3xl:grid-cols-12 @3xl:gap-14">
+      <div class="grid gap-8 @3xl:col-span-7">
         <fieldset>
           <legend class={legend} data-tina-field={fields.experience}>{labels.experience}</legend>
-          <div class="grid gap-2 sm:grid-cols-3">
+          <div class="grid grid-cols-2 gap-2 @xl:grid-cols-3">
             {trips.map((t, i) => (
               <button type="button" class={photoChip(i === tripIx)} aria-pressed={i === tripIx} onClick={() => chooseTrip(i)}>
                 {t.image && <img src={t.image} alt="" loading="lazy" decoding="async" class="h-20 w-full object-cover" />}
@@ -116,7 +122,7 @@ export default function DayTripsQuote({ trips, boats, extras, maxGuests, whatsap
 
         <fieldset>
           <legend class={legend} data-tina-field={fields.boat}>{labels.boat}</legend>
-          <div class="grid gap-2 sm:grid-cols-3">
+          <div class="grid grid-cols-2 gap-2 @xl:grid-cols-3">
             {boats.map((b) => {
               const ok = offers(b.id);
               return (
@@ -160,12 +166,15 @@ export default function DayTripsQuote({ trips, boats, extras, maxGuests, whatsap
               <span data-tina-field={fields.extras}>{labels.extras}</span>
               {labels.extrasNote && <span class="ml-3 tracking-[.08em] normal-case text-ink/45" data-tina-field={fields.extrasNote}>· {labels.extrasNote}</span>}
             </legend>
-            <div class="grid gap-2 sm:grid-cols-3">
+            <div class="grid grid-cols-2 gap-2 @xl:grid-cols-3">
               {extras.map((e, i) => (
-                <button type="button" class={chip(picked.includes(i))} aria-pressed={picked.includes(i)} onClick={() => toggle(i)}>
-                  {e.label}
-                  <span class="mt-1.5 block font-mono text-[.64rem] tracking-[.1em] uppercase opacity-60">
-                    {e.price || e.priceText ? `${e.priceText ?? money(e.price ?? 0)} ${labels.perPerson}` : labels.tbc}
+                <button type="button" class={photoChip(picked.includes(i))} aria-pressed={picked.includes(i)} onClick={() => toggle(i)}>
+                  {e.image && <img src={e.image} alt="" loading="lazy" decoding="async" class="h-20 w-full object-cover" />}
+                  <span class={photoLabel(picked.includes(i))}>
+                    {e.label}
+                    <span class="mt-1.5 block font-mono text-[.64rem] tracking-[.1em] uppercase opacity-60">
+                      {e.price || e.priceText ? `${e.priceText ?? money(e.price ?? 0)}${e.price ? ` ${labels.perPerson}` : ""}` : labels.tbc}
+                    </span>
                   </span>
                 </button>
               ))}
@@ -174,21 +183,14 @@ export default function DayTripsQuote({ trips, boats, extras, maxGuests, whatsap
         )}
       </div>
 
-      <div class="self-start border-t border-ink/15 pt-8 lg:col-span-5 lg:border-t-0 lg:border-l lg:pt-0 lg:pl-12">
+      <div class="self-start border-t border-ink/15 pt-8 @3xl:col-span-5 @3xl:border-t-0 @3xl:border-l @3xl:pt-0 @3xl:pl-10">
         <p class="text-[.9rem] leading-[1.6] text-ink/70" aria-live="polite">
           {trip?.name} · {boat?.name} · {guests}
         </p>
         <p class="mt-4 flex flex-wrap items-baseline gap-x-3 text-[2rem] leading-[1.1] font-light tracking-[-.01em]" aria-live="polite">
           {row ? money(row.price) : "—"}
           <span class="text-[.85rem] font-normal tracking-normal text-ink/60" data-tina-field={fields.perBoat}>{labels.perBoat}</span>
-          <span class="rounded-sm border border-ink/25 px-2 py-0.5 font-mono text-[.64rem] tracking-[.12em] text-ink/70 uppercase" data-tina-field={fields.tbc}>{labels.tbc}</span>
         </p>
-        {row && (
-          <p class="mt-3 text-[1.1rem] leading-[1.3] font-light" aria-live="polite">
-            {money(Math.round(row.price / guests))}
-            <span class="ml-2 text-[.85rem] font-normal text-ink/60" data-tina-field={fields.perPerson}>{labels.perPerson}</span>
-          </p>
-        )}
         {extrasTotal > 0 && (
           <div class="mt-6 border-t border-ink/15 pt-5" aria-live="polite">
             <p class="flex items-baseline justify-between gap-4 text-[.9rem] text-ink/70">
@@ -209,13 +211,14 @@ export default function DayTripsQuote({ trips, boats, extras, maxGuests, whatsap
             href={href}
             target="_blank"
             rel="noopener"
-            class="mt-8 inline-flex items-center justify-center gap-2 rounded border border-transparent bg-ink px-7 py-4 text-center text-sm font-medium whitespace-normal text-white transition duration-500 ease-soft hover:-translate-y-0.5 hover:bg-ink-hover focus-visible:bg-ink-hover sm:whitespace-nowrap motion-reduce:transition-none"
+            class="mt-8 inline-flex items-center justify-center gap-2 rounded border border-transparent bg-ink px-7 py-4 text-center text-sm font-medium whitespace-normal text-white transition duration-500 ease-soft hover:-translate-y-0.5 hover:bg-ink-hover focus-visible:bg-ink-hover motion-reduce:transition-none"
             data-tina-field={fields.button}
           >
             {labels.button}
           </a>
         )}
       </div>
+    </div>
     </div>
   );
 }
