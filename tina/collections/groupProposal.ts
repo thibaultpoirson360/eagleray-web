@@ -36,9 +36,37 @@ const infoSection = (name: string, label: string, description: string): TinaFiel
   fields: [
     { type: "string", name: "eyebrow", label: "Small label" },
     { type: "string", name: "title", label: "Title", required: true },
+    { type: "string", name: "anchor", label: "Link name for this section (optional)", description: "Lowercase letters and hyphens, e.g. her-days. Lets a link end in #her-days to jump here.", ui: doNotTranslate },
     { type: "string", name: "text", label: "Text", ui: textarea, description: "Separate paragraphs with a blank line." },
     { type: "string", name: "items", label: "List", list: true, description: "One line per item. Write 'Label: details' to show the label in small capitals beside the details." },
     { type: "string", name: "note", label: "Small note", ui: textarea },
+    {
+      type: "object",
+      name: "tiles",
+      label: "Photo mosaic under the text (optional)",
+      description: "A large photo and a mosaic of photos, each with its own caption, all opening in the enlarged-photo viewer. Give each photo a place. Photos should be shown no larger than their size allows.",
+      list: true,
+      ui: { itemProps: (item: Record<string, string>) => ({ label: item?.label || item?.alt || "Photo" }) },
+      fields: [
+        {
+          type: "string",
+          name: "place",
+          label: "Place in the mosaic",
+          options: [
+            { value: "lead", label: "Large photo, on the left" },
+            { value: "aside1", label: "Beside the large photo, top" },
+            { value: "aside2", label: "Beside the large photo, bottom" },
+            { value: "row1", label: "Bottom row, left" },
+            { value: "row2", label: "Bottom row, middle" },
+            { value: "row3", label: "Bottom row, right" },
+          ],
+        },
+        { type: "image", name: "image", label: "Photo" },
+        { type: "string", name: "alt", label: "Photo description (alt text)" },
+        { type: "string", name: "label", label: "Small label above the caption (optional)" },
+        { type: "string", name: "caption", label: "Caption (optional)", ui: textarea },
+      ],
+    },
     {
       type: "object",
       name: "sideImage",

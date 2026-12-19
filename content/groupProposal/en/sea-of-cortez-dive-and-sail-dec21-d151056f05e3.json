@@ -3,7 +3,9 @@
   "order": [
     "video",
     "leader",
+    "kite",
     "about",
+    "family",
     "chart",
     "itinerary",
     "boats",
@@ -16,8 +18,8 @@
   "hero": {
     "image": "/assets/proposals/hotel-partners/velero-55-01.webp",
     "imageAlt": "The mast of a 55-foot sailing yacht at anchor in a bay of the Sea of Cortez, with another sailboat in the distance",
-    "title": "Two nights on the Sea of Cortez. One dives, one sails, same boat.",
-    "subtitle": "Private boat, only the two of you · December 21 to 23, 2026 · Marina Palmira, La Paz · Beneteau Sense 55 · Expedition Leader Monik",
+    "title": "Three days on the Sea of Cortez. One dives, one sails, same boat.",
+    "subtitle": "Private boat, only the two of you · 2 nights, 3 days at sea · Monday 5:00 pm to Wednesday 6:00 pm, December 21 to 23, 2026 · Marina Palmira, La Paz · Beneteau Sense 55",
     "button": {
       "label": "See the price",
       "href": "#pricing"
@@ -31,7 +33,7 @@
   },
   "about": {
     "title": "The idea",
-    "text": "Every year, the dives took you away from each other for the day. This time the boat comes with you. You drop in with Monik; between dives, you are back on deck together, at the same table, at the same anchorage.\n\nThe boat is private, only the two of you, and the days are built around your dives and your pace."
+    "text": "Every year, the dives took you away from each other for the day. This time the boat comes with you. Four dives with Monik over two days; between dives you are back on deck together, at the same table, at the same anchorage.\n\nThe boat is private, only the two of you, and the days are built around your dives and your pace."
   },
   "chart": {
     "eyebrow": "Our 2027 chart",
@@ -43,7 +45,7 @@
   },
   "itinerary": {
     "eyebrow": "The expedition",
-    "title": "Three days, two nights",
+    "title": "Three days at sea, two nights aboard",
     "outro": "The route and the anchorages depend on wind and weather. It is the captain's call.",
     "days": [
       {
@@ -52,7 +54,7 @@
         "moments": [
           {
             "time": "5:00 pm",
-            "text": "Monik drives you to Marina Palmira. Boarding, welcome from Captain Ray and Monik."
+            "text": "Monik drives you to Marina Palmira. Boarding, welcome from Captain Ray, Chef Walter and Monik."
           },
           {
             "time": "Sunset",
@@ -60,14 +62,14 @@
           },
           {
             "time": "Evening",
-            "text": "Dinner by the chef at anchor, first night aboard."
+            "text": "Chef Walter's dinner at anchor, first night aboard."
           }
         ],
         "photos": []
       },
       {
         "label": "Tuesday 22",
-        "title": "The full day at sea",
+        "title": "Espíritu Santo",
         "moments": [
           {
             "time": "Dawn",
@@ -75,19 +77,19 @@
           },
           {
             "time": "Morning",
-            "text": "Espíritu Santo archipelago. Two guided dives with Monik for one of you, tanks included. Monik chooses the sites on the day, according to conditions: the Fang Ming wreck or the sea lion colony at Los Islotes, weather and permits allowing. The other stays on deck: shade, a book, a trolling line out while sailing."
+            "text": "First dive with Monik. She takes the beach: white sand, turquoise water, the tender drops her ashore and picks her up."
           },
           {
             "time": "Noon",
-            "text": "Lunch by the chef (ceviche from the catch, if the line delivers)."
+            "text": "Lunch on board."
           },
           {
             "time": "Afternoon",
-            "text": "A deserted beach, a swim, and more time in the water for the diver if conditions allow."
+            "text": "Second dive. Then a swim together, a trolling line out while sailing to the evening anchorage."
           },
           {
             "time": "Evening",
-            "text": "Anchor near Balandra, dinner under the stars, second night aboard."
+            "text": "Dinner under the stars at anchor in the archipelago, second night aboard."
           }
         ],
         "photos": [
@@ -115,15 +117,27 @@
       },
       {
         "label": "Wednesday 23",
-        "title": "Morning",
+        "title": "The extra day",
         "moments": [
           {
-            "time": "Early",
-            "text": "Breakfast on deck, a last swim at Balandra."
+            "time": "Morning",
+            "text": "Two more dives with Monik, around Los Islotes and the north of the archipelago. Snorkel with the sea lions together if she wants."
           },
           {
-            "time": "9:00 am",
-            "text": "Back at Marina Palmira. Monik drives you back."
+            "time": "Noon",
+            "text": "Lunch on board (ceviche from the catch if the line delivered)."
+          },
+          {
+            "time": "Afternoon",
+            "text": "One last beach, then Balandra on the way back."
+          },
+          {
+            "time": "Sunset",
+            "text": "Sailing back to La Paz."
+          },
+          {
+            "time": "6:00 pm",
+            "text": "Marina Palmira, Monik drives you back."
           }
         ],
         "photos": [
@@ -193,10 +207,11 @@
       "role": "Expedition Leader · Scuba, PADI instructor",
       "facts": [
         "PADI instructor",
+        "4 dives together",
         "English, Spanish, Portuguese, German",
         "Dives these waters year-round"
       ],
-      "text": "Five years of dives together. This time, on a private boat, with the two of you on board.",
+      "text": "Five years of dives together. This time, on a private boat, with the two of you on board.\n\nFour dives guided by Monik: two on Tuesday around the Espíritu Santo archipelago, two on Wednesday morning. Tanks included; Monik brings the rest of the gear. She chooses the sites on the day, depending on conditions: for example the Fang Ming wreck, the sea lion colony at Los Islotes, the reefs of Espíritu Santo.",
       "logo": "/assets/proposals/sea-of-cortez-dive-and-sail-dec21/nikdive-logo.png",
       "logoAlt": "NikDive logo"
     },
@@ -240,11 +255,11 @@
     "title": "What is included",
     "onTitle": "Included",
     "onBoard": [
-      "Private Beneteau Sense 55, Monday 5:00 pm to Wednesday 9:00 am, 2 nights aboard",
+      "Private Beneteau Sense 55, Monday 5:00 pm to Wednesday 6:00 pm, 2 nights aboard",
       "Captain and chef on board",
       "All meals, soft drinks and coffee",
       "Expedition Leader Monik for all three days",
-      "2 guided dives, tanks included; Monik provides the rest of the gear",
+      "4 guided dives with Monik (2 on Tuesday, 2 on Wednesday), tanks included; Monik provides the rest of the gear",
       "Trolling gear",
       "Espíritu Santo National Park wristbands",
       "Transfer to Marina Palmira and back with Monik"
@@ -258,15 +273,15 @@
   "expedition": {
     "title": "Price and booking",
     "price": "USD 4,750",
-    "priceNote": "for two, everything described above. 100% at booking, by bank transfer.",
-    "facts": "2 nights aboard · December 21 to 23, 2026 · 2 guests",
+    "priceNote": "for two, everything described above, including Wednesday's extra day at sea until 6:00 pm at no extra cost. 100% at booking, by bank transfer.",
+    "facts": "2 nights, 3 days at sea · 4 dives with Monik · December 21 to 23, 2026 · 2 guests",
     "conditionsTitle": "Booking",
     "conditions": [
       "100% at booking, by bank transfer only (departure in 2 days).",
       "The boat is confirmed once the transfer is received."
     ],
     "buttonLabel": "Book on WhatsApp",
-    "message": "Hi, we'd like to book the Sea of Cortez dive & sail, Dec 21–23."
+    "message": "Hi, we'd like to book the Sea of Cortez dive & sail, Dec 21–23 (Monday 5:00 pm to Wednesday 6:00 pm, 4 dives with Monik)."
   },
   "closing": {
     "title": "Come remember what it means to be human.",
@@ -277,5 +292,56 @@
   "video": {
     "title": "This is Eagle Ray Expeditions.",
     "url": "https://www.youtube-nocookie.com/embed/Zk1YfnQ9WE4"
+  },
+  "kite": {
+    "eyebrow": "Wednesday 23",
+    "title": "Wednesday is on us",
+    "text": "A two-night trip usually ends at 9:00 am. For you, the boat stays yours until 6:00 pm on Wednesday: a full extra day at sea, at no extra cost."
+  },
+  "family": {
+    "eyebrow": "Her days",
+    "title": "Her days on Isla Espíritu Santo",
+    "text": "On Tuesday and Wednesday, while he dives, she spends her days on the beaches of Isla Espíritu Santo. The island is a marine national park and part of the UNESCO World Heritage site \"Islands and Protected Areas of the Gulf of California\".",
+    "tiles": [
+      {
+        "place": "lead",
+        "image": "/assets/proposals/day-trip-catamaran/balandra-shallows-guest.webp",
+        "alt": "A woman in a sun hat standing in knee-deep turquoise water at Balandra, with rocks and a calm bay behind her",
+        "label": "The beaches",
+        "caption": "White sand, turquoise water, often no one else in the bay."
+      },
+      {
+        "place": "aside1",
+        "image": "/assets/proposals/day-trip-catamaran/espiritu-santo-aerial.webp",
+        "alt": "Isla Espíritu Santo from above, with red rock ridges, bays of turquoise water and the open sea around it"
+      },
+      {
+        "place": "aside2",
+        "image": "/assets/proposals/day-trip-catamaran/balandra-aerial.webp",
+        "alt": "Balandra bay from above, with a curve of white sand and shallow turquoise water in front of the mountains"
+      },
+      {
+        "place": "row1",
+        "image": "/assets/proposals/day-trip-catamaran/beach-canopy-tent-aerial.webp",
+        "alt": "A white canopy on a small beach beside turquoise water, seen from above",
+        "label": "The beach set-up",
+        "caption": "The tender takes her ashore; shade, chairs and a table are set up on the beach."
+      },
+      {
+        "place": "row2",
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/snorkeling_in_baja_a6twaz.jpg",
+        "alt": "A woman with a snorkel and mask, floating in clear blue water",
+        "label": "Wednesday, together",
+        "caption": "If she feels like it, the two of you snorkel with the sea lions of Los Islotes, in calm water, Monik beside you. If not, the deck is hers."
+      },
+      {
+        "place": "row3",
+        "image": "/assets/proposals/sea-of-cortez-dive-and-sail-dec21/sense55-cockpit.webp",
+        "alt": "The shaded cockpit of the sailing yacht, with grey lounge seating and a teak table under the bimini",
+        "label": "On board",
+        "caption": "Deck, shade, a book, swimming, lunch by Chef Walter."
+      }
+    ],
+    "anchor": "her-days"
   }
 }
