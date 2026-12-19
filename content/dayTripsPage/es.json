@@ -175,7 +175,7 @@
       "size": "45 pies",
       "text": "El mayor espacio en cubierta, con chef a bordo.",
       "photo": {
-        "image": "/assets/proposals/hotel-partners/catamaran-02.webp",
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Boats/ERE_-_Boat_-_Fountaine_Pajot_Saona_47_-_Catamaran_-_Kaia_-_Kaia_vista_aerea_de_atras_listn5.jpg",
         "imageAlt": "El cockpit de un catamarán con una mesa de teca y sillones, frente al mar",
         "imageNote": ""
       }
