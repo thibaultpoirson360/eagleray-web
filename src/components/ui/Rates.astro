@@ -1,0 +1,33 @@
+---
+/**
+ * A price drop-down: one fine line with a label and a +, closed by default.
+ * Opening it slides the content down smoothly (browsers that cannot animate
+ * a <details> simply open it at once). It is a plain <details>, so it works
+ * without JavaScript and with the keyboard. Prices on the Day Trips page live
+ * only in these; `tone="dark"` is for the navy section.
+ */
+interface Props {
+  label: string;
+  tone?: "light" | "dark";
+  /** `data-tina-field` marker for the label. */
+  field?: string;
+}
+const { label, tone = "light", field } = Astro.props;
+const dark = tone === "dark";
+---
+
+<details
+  class:list={[
+    "group border-y [interpolate-size:allow-keywords] details-content:h-0 details-content:overflow-hidden details-content:transition-[height,content-visibility] details-content:duration-500 details-content:ease-soft details-content:transition-discrete open:details-content:h-auto motion-reduce:details-content:transition-none",
+    dark ? "border-surface/30" : "border-ink/20",
+  ]}
+>
+  <summary class="flex cursor-pointer list-none items-center justify-between gap-6 py-4 font-mono text-[.72rem] tracking-[.16em] uppercase focus-visible:outline-offset-4 [&::-webkit-details-marker]:hidden">
+    <span data-tina-field={field}>{label}</span>
+    <svg aria-hidden="true" viewBox="0 0 24 24" class="size-4 shrink-0" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round">
+      <path d="M5 12h14"></path>
+      <path d="M12 5v14" class="origin-center transition-transform duration-300 group-open:scale-y-0 motion-reduce:transition-none"></path>
+    </svg>
+  </summary>
+  <div class="pb-5"><slot /></div>
+</details>

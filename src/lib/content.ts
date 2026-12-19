@@ -460,7 +460,10 @@ export async function loadDayTripsPage(locale: Locale, options?: RequestOptions)
     requestWithMetadata(databaseClient.queries.dayTripsPage({ relativePath: `${l}.json` }), options);
   try {
     const result = await load(locale);
-    if (result.data?.dayTripsPage) return result;
+    // A translation drafted before the redesign has no "Expedition Leader"
+    // heading (and still carries the old prices): show the English page until
+    // /translate drafts the new one.
+    if (result.data?.dayTripsPage && (locale === defaultLocale || result.data.dayTripsPage.leaderTitle)) return result;
   } catch {
     /* fall through to English */
   }

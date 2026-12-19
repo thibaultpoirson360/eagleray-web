@@ -55,12 +55,12 @@ const mailHref = contact?.email ? `mailto:${contact.email}` : undefined;
       </div>
       {
         footer.claim && (
-          <p class="footer-claim font-display text-footer-claim max-md:text-center" data-tina-field={tinaField(footer, "claim")}>
+          <p class="footer-claim font-display text-footer-claim font-light tracking-[-.01em] text-ink/50 max-md:text-center" data-tina-field={tinaField(footer, "claim")}>
             {footer.claim}
             {footer.claimEmphasis && (
               <>
                 <br />
-                <em class="text-ink" data-tina-field={tinaField(footer, "claimEmphasis")}>
+                <em class="mt-1 inline-block text-[1.35em] leading-[1.1] font-normal tracking-[-.02em] text-ink" data-tina-field={tinaField(footer, "claimEmphasis")}>
                   {footer.claimEmphasis}
                 </em>
               </>
