@@ -92,6 +92,7 @@ const dayTripsPage: Collection = {
     { type: "string", name: "intro", label: "Intro", ui: textarea },
     { ...photo("introPhoto", "Intro tile 1: photo (links to the first day below)") },
     { ...photo("introPhoto2", "Intro tile 2: photo (links to the second day below)") },
+    { type: "string", name: "introMoreLabel", label: "Intro tiles: label shown on hover", description: 'Appears on the two photo tiles when someone points at them, e.g. "+ info".' },
     { type: "string", name: "tripsEyebrow", label: "Experiences: small label above the heading" },
     { type: "string", name: "tripsTitle", label: "Experiences: heading" },
     {

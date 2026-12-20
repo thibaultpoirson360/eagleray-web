@@ -95,8 +95,12 @@ const label = "font-mono text-[.64rem] tracking-[.18em] uppercase md:text-[.68re
             return trip?.name ? (
               <a href={`#day-${n}`} class="group relative block aspect-[4/5] w-full rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ink lg:col-span-4">
                 <WindPhoto hideEmpty photo={tile.photo} field={tinaField(page, tile.key as "introPhoto")} class="h-full w-full rounded-sm" />
-                <span class="absolute inset-0 flex items-end bg-ink/55 p-6 opacity-0 transition-opacity duration-500 group-hover:opacity-100 group-focus-visible:opacity-100 motion-reduce:transition-none [@media(hover:none)]:opacity-100">
+                <span class="absolute inset-0 bg-gradient-to-t from-ink/80 via-ink/15 to-transparent transition-colors duration-500 group-hover:bg-ink/45 group-focus-visible:bg-ink/45 motion-reduce:transition-none" aria-hidden="true"></span>
+                <span class="absolute inset-x-0 bottom-0 flex items-end justify-between gap-4 p-6">
                   <span class="font-display text-[1.5rem] font-light leading-tight text-white">{trip.name}</span>
+                  {page.introMoreLabel && (
+                    <span class="shrink-0 font-mono text-[.64rem] uppercase tracking-[.14em] text-white opacity-0 transition-opacity duration-500 group-hover:opacity-100 group-focus-visible:opacity-100 motion-reduce:transition-none [@media(hover:none)]:opacity-100" data-tina-field={tinaField(page, "introMoreLabel")}>{page.introMoreLabel}</span>
+                  )}
                 </span>
               </a>
             ) : (
