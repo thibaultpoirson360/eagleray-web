@@ -2,8 +2,30 @@
   "hideFromSearch": true,
   "title": "Une journée en mer.",
   "subtitle": "Un bateau, votre groupe, et de retour à La Paz pour le dîner.",
-  "heroImage": "/assets/proposals/hotel-partners/bahia-turquesa-aerea.webp",
+  "heroLabel": "Mer de Cortez · La Paz",
+  "heroImage": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Activities/Eagle_Ray_Expeditions_A_day_at_Sea_in_La_Paz_vw6zvx.jpg",
   "heroImageAlt": "Vue aérienne d'une baie turquoise avec deux voiliers au mouillage",
+  "heroButton": "Choisissez votre jour",
+  "heroSecondaryButton": "Voir les journées",
+  "includedLabel": "Ce qui est inclus",
+  "tripsHint": "Vous hésitez ? Sunset & Wine est une soirée facile sur l'eau, idéale pour tout groupe. Une journée à Espíritu Santo s'adresse à ceux qui veulent les îles, la baignade et le snorkeling.",
+  "stepsTitle": "Comment ça marche",
+  "steps": [
+    {
+      "title": "Choisissez",
+      "text": "Choisissez votre journée, votre bateau et votre date, ici ou sur WhatsApp."
+    },
+    {
+      "title": "Confirmez",
+      "text": "Nous confirmons la disponibilité et le bateau exact le jour même."
+    },
+    {
+      "title": "Payez",
+      "text": "En totalité, par un lien de paiement sécurisé. Les coordonnées de votre Expedition Leader vous parviennent après la réservation."
+    }
+  ],
+  "ratesLabel": "Tarifs",
+  "maxGuests": 8,
   "facts": [
     {
       "label": "Seulement votre groupe à bord",
@@ -24,8 +46,13 @@
   ],
   "intro": "Vous embarquez à la Marina de La Paz le matin. Votre chef d'expédition lit le vent et l'eau et façonne la journée autour de votre groupe : une première baignade dans une baie tranquille, le déjeuner au mouillage, un tour à la barre, ou un long après-midi à ne presque rien faire.",
   "introPhoto": {
-    "image": "/assets/proposals/hotel-partners/velero-clasico-01.webp",
-    "imageAlt": "Deux membres d'équipage au travail à l'avant d'un voilier, avec la pleine mer et une côte claire devant",
+    "image": "/assets/proposals/hotel-partners/sunset-sailing-a-bordo.webp",
+    "imageAlt": "Des invités se détendent sur le pont d'un voilier au coucher du soleil doré",
+    "imageNote": ""
+  },
+  "introPhoto2": {
+    "image": "/assets/proposals/hotel-partners/snorkel.webp",
+    "imageAlt": "Deux personnes faisant du snorkeling côte à côte dans une eau claire",
     "imageNote": ""
   },
   "tripsEyebrow": "",
@@ -35,11 +62,13 @@
       "name": "Coucher de soleil et vin",
       "duration": "3 heures · Baie de La Paz",
       "text": "La fin d'après-midi dans la baie. Vin et tapas au mouillage pendant que la lumière tombe derrière la Sierra.",
-      "photo": {
-        "image": "/assets/proposals/hotel-partners/sunset-atardecer-01.webp",
-        "imageAlt": "Une silhouette sur un paddle au coucher du soleil, sous un ciel doré",
-        "imageNote": ""
-      },
+      "included": [
+        "3 heures sur l'eau, jusqu'à 8 invités",
+        "Un bateau privé et un capitaine",
+        "Votre Expedition Leader",
+        "Vin et tapas au mouillage",
+        "Eau et boissons non alcoolisées"
+      ],
       "prices": [
         {
           "boat": "classic",
@@ -60,6 +89,11 @@
           "price": 2350
         }
       ],
+      "photo": {
+        "image": "/assets/proposals/hotel-partners/sunset-atardecer-01.webp",
+        "imageAlt": "Une silhouette sur un paddle au coucher du soleil, sous un ciel doré",
+        "imageNote": ""
+      },
       "photo2": {
         "image": "/assets/proposals/hotel-partners/paddle.webp",
         "imageAlt": "Deux personnes sur des paddles, sur une eau calme à la lumière du soir",
@@ -70,11 +104,17 @@
       "name": "Une journée à Espíritu Santo",
       "duration": "8 heures · Espíritu Santo",
       "text": "Balandra et les baies du sud de l'île. Snorkeling, kayak et paddle, déjeuner à bord, et la barre si vous le souhaitez.",
-      "photo": {
-        "image": "/assets/proposals/hotel-partners/dia-nadadores-01.webp",
-        "imageAlt": "Quatre nageurs dans une eau verte et limpide, avec une côte au loin et un soleil éclatant",
-        "imageNote": ""
-      },
+      "included": [
+        "8 heures, jusqu'à 8 invités",
+        "Un bateau privé et un capitaine",
+        "Votre Expedition Leader",
+        "Déjeuner à bord",
+        "Eau et boissons non alcoolisées",
+        "Snorkeling, kayak et paddleboard",
+        "Combinaisons",
+        "Une initiation au snorkeling ou à la chasse sous-marine",
+        "Le bracelet du Parc National"
+      ],
       "prices": [
         {
           "boat": "classic",
@@ -95,6 +135,11 @@
           "price": 4200
         }
       ],
+      "photo": {
+        "image": "/assets/proposals/hotel-partners/dia-nadadores-01.webp",
+        "imageAlt": "Quatre nageurs dans une eau verte et limpide, avec une côte au loin et un soleil éclatant",
+        "imageNote": ""
+      },
       "photo2": {
         "image": "/assets/proposals/hotel-partners/balandra.webp",
         "imageAlt": "Un promontoire rocheux et une plage claire au bord d'une eau verte et transparente",
@@ -103,6 +148,60 @@
     }
   ],
   "tripsNote": "Le vent fixe la route. Votre capitaine choisit où mouiller.",
+  "calcLinkLabel": "Devis de votre journée",
+  "bookLabel": "Réserver sur WhatsApp",
+  "bookMessage": "Bonjour ! Je souhaite réserver : {day}.\n\nNombre d'invités :\nDate :\nPréférence de boissons ou besoins particuliers :",
+  "tripsRatesNote": "Par bateau privé, jusqu'à 8 personnes, en USD. Même tarif toute l'année.",
+  "interludeA": {
+    "image": "/assets/proposals/hotel-partners/espiritu-santo-aerea-playa.webp",
+    "imageAlt": "Vue aérienne d'une plage de sable blanc et d'une eau turquoise sur l'île d'Espíritu Santo",
+    "imageNote": ""
+  },
+  "leaderTitle": "Quelqu'un à bord qui connaît ces eaux.",
+  "leaderText": "Chaque journée en mer se vit avec l'un de nos Sea People : plongeurs, apnéistes, capitaines et kiters qui vivent à La Paz. Nous choisissons qui vous accompagne selon ce que veut faire votre groupe.",
+  "leaderPhoto": {
+    "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ERE_-_People_-_Expediton_Leader_-_Monik_Saab_-_Scuba_dxiktq.avif",
+    "imageAlt": "Un plongeur sous l'eau au-dessus d'un récif rocheux, qui fait un signe de la main à la caméra",
+    "imageNote": ""
+  },
+  "leaderPortraits": [
+    {
+      "name": "Lou",
+      "line": "Capitaine et Leader d'expédition",
+      "photo": {
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/DSC05342_t2lzsh.jpg",
+        "imageAlt": "Lou, capitaine et leader d'expédition chez Eagle Ray Expeditions",
+        "imageNote": ""
+      }
+    },
+    {
+      "name": "Monik Saab",
+      "line": "Leader d'expédition",
+      "photo": {
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Eagle_Ray_Expedition_Leader_-_Monik_Saab_bsxscr.jpg",
+        "imageAlt": "Monik, leader d'expédition chez Eagle Ray Expeditions",
+        "imageNote": ""
+      }
+    },
+    {
+      "name": "Juan Carlos",
+      "line": "Leader d'expédition",
+      "photo": {
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Eagle_Ray_Expeditions_-_Juan_Expedition_Leader_fo16em.jpg",
+        "imageAlt": "Juan Carlos, leader d'expédition",
+        "imageNote": ""
+      }
+    },
+    {
+      "name": "Alexis",
+      "line": "Coordination des leaders d'expédition",
+      "photo": {
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Alexis_Ramos_Eagle_Ray_Expedition_Leader_uud5kf.jpg",
+        "imageAlt": "Alexis, leader d'expédition chez Eagle Ray Expeditions",
+        "imageNote": ""
+      }
+    }
+  ],
   "onboardTitle": "À bord",
   "onboardItems": [
     "un bateau privé avec capitaine",
@@ -122,10 +221,12 @@
     "pourboire pour l'équipage (15 % suggéré)"
   ],
   "boatsTitle": "Choisissez votre bateau",
-  "boatsDotsLabel": "Aller au bateau",
+  "boatsDotsLabel": "Aller à la photo",
   "boats": [
     {
+      "id": "classic",
       "name": "Voilier classique",
+      "model": "Downeast 38",
       "size": "38 pieds",
       "text": "Pour les couples et les petits groupes. Déjeuner servi à bord.",
       "photo": {
@@ -133,10 +234,37 @@
         "imageAlt": "Un voilier classique aux détails en bois, amarré dans une marina ensoleillée avec des palmiers derrière",
         "imageNote": ""
       },
-      "id": "classic"
+      "gallery": [
+        {
+          "image": "/assets/img/boats/olympia-06.webp",
+          "imageAlt": "Le voilier Downeast 38 amarré dans une marina, coque blanche et détails en bois"
+        },
+        {
+          "image": "/assets/img/boats/olympia-05.webp",
+          "imageAlt": "Le cockpit avec la barre, des coussins bleus et un taud au-dessus du pont"
+        },
+        {
+          "image": "/assets/img/boats/olympia-02.webp",
+          "imageAlt": "Des coussins pour s'allonger à l'avant"
+        },
+        {
+          "image": "/assets/img/boats/olympia-08.webp",
+          "imageAlt": "Une barre à roue en bois et des coussins dans le cockpit"
+        },
+        {
+          "image": "/assets/img/boats/olympia-04.webp",
+          "imageAlt": "Un barbecue sur le balcon arrière, avec la marina en arrière-plan"
+        },
+        {
+          "image": "/assets/img/boats/olympia-07.webp",
+          "imageAlt": "Le voilier vu depuis le quai, avec un taud sur le pont"
+        }
+      ]
     },
     {
+      "id": "yacht",
       "name": "Yacht à voile",
+      "model": "Beneteau Sense 55",
       "size": "55 pieds",
       "text": "Plus de place pour circuler, avec un chef cuisinier à bord.",
       "photo": {
@@ -144,21 +272,79 @@
         "imageAlt": "Un yacht à voile au mouillage devant une côte rocheuse claire, sous un ciel bleu",
         "imageNote": ""
       },
-      "id": "yacht"
+      "gallery": [
+        {
+          "image": "/assets/img/boats/beneteau-sense-55-03.webp",
+          "imageAlt": "Le voilier de luxe au mouillage dans une baie d'un bleu profond, à la côte rocheuse"
+        },
+        {
+          "image": "/assets/img/boats/beneteau-sense-55-11.webp",
+          "imageAlt": "Coin salon ombragé dans le cockpit, coussins gris et table basse"
+        },
+        {
+          "image": "/assets/img/boats/beneteau-sense-55-08.webp",
+          "imageAlt": "Salon lumineux avec une table dressée pour le déjeuner et une cuisine en bois"
+        },
+        {
+          "image": "/assets/img/boats/beneteau-sense-55-02.webp",
+          "imageAlt": "Un verre de vin blanc tenu au-dessus d'un gril où cuit un repas à bord"
+        },
+        {
+          "image": "/assets/img/boats/beneteau-sense-55-05.webp",
+          "imageAlt": "Un plateau de fruits et une table dressée à bord"
+        },
+        {
+          "image": "/assets/img/boats/beneteau-sense-55-01.webp",
+          "imageAlt": "Une cabine double avec un couvre-lit bleu et des panneaux de bois"
+        }
+      ]
     },
     {
+      "id": "catamaran",
       "name": "Catamaran",
+      "model": "Lagoon 450",
       "size": "45 pieds",
       "text": "Le plus grand espace sur le pont, avec un chef cuisinier à bord.",
       "photo": {
-        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Boats/ERE_-_Boat_-_Fountaine_Pajot_Saona_47_-_Catamaran_-_Kaia_-_Kaia_vista_aerea_de_atras_listn5.jpg",
-        "imageAlt": "Un catamaran vu du ciel, au mouillage dans une eau turquoise",
+        "image": "/assets/img/boats/lagoon-450-2018-03.webp",
+        "imageAlt": "Le catamaran au mouillage dans une eau turquoise limpide, vu d'en haut",
         "imageNote": ""
       },
-      "id": "catamaran"
+      "gallery": [
+        {
+          "image": "/assets/img/boats/lagoon-450-2018-06.webp",
+          "imageAlt": "Cockpit ombragé avec table à manger et banquettes à coussins, ouvert sur la mer"
+        },
+        {
+          "image": "/assets/img/boats/lagoon-450-2018-11.webp",
+          "imageAlt": "Coussins du pont avant et filets du trampoline"
+        },
+        {
+          "image": "/assets/img/boats/lagoon-450-2018-09.webp",
+          "imageAlt": "Table à manger du cockpit avec chaises de réalisateur et la cuisine à côté"
+        },
+        {
+          "image": "/assets/img/boats/lagoon-450-2018-10.webp",
+          "imageAlt": "Salon avec canapé d'angle, une table et des fenêtres tout autour"
+        },
+        {
+          "image": "/assets/img/boats/lagoon-450-2018-08.webp",
+          "imageAlt": "De larges coussins de bain de soleil sur le pont, en mer"
+        },
+        {
+          "image": "/assets/img/boats/lagoon-450-2018-05.webp",
+          "imageAlt": "Le catamaran au mouillage au crépuscule sous une sombre crête montagneuse"
+        }
+      ]
     }
   ],
-  "boatsNote": "Jusqu'à 8 personnes sur chaque bateau. Nous confirmons le bateau exact à la réservation.",
+  "boatsPhotoNote": "Ce modèle ou un autre de catégorie égale ou supérieure, confirmé à la réservation.",
+  "boatsNote": "Jusqu'à 8 invités sur chaque bateau.",
+  "interludeB": {
+    "image": "/assets/proposals/hotel-partners/catamaran-04.webp",
+    "imageAlt": "La barre d'un catamaran, avec les collines sèches d'une île de l'autre côté de l'eau",
+    "imageNote": ""
+  },
   "addTitle": "Ajoutez à votre journée",
   "addItems": [
     {
@@ -238,6 +424,8 @@
       ]
     }
   ],
+  "addRatesLabel": "Tarifs par personne",
+  "addRatesNote": "Par personne, en USD, ajouté au prix du bateau. Même tarif toute l'année.",
   "addNote": "Réservez la plongée, l'apnée et le kitesurf au moins deux semaines à l'avance, pour que nous puissions vous associer le bon chef d'expédition.",
   "quoteTitle": "Planifiez votre journée",
   "quoteExperienceLabel": "Expérience",
@@ -247,13 +435,13 @@
   "quoteExtrasLabel": "Suppléments",
   "quotePerBoat": "par bateau",
   "quotePerPerson": "par personne",
-  "quoteTbc": "À confirmer",
   "quoteNote": "Ce coût est approximatif. Le prix final est confirmé à la réservation.",
   "quoteExtrasNote": "Payé séparément",
   "quoteExtrasTotalLabel": "Suppléments",
   "quoteTotalLabel": "Total estimé",
+  "quoteTbc": "À confirmer",
   "quoteButton": "Demander cette journée sur WhatsApp",
-  "quoteMessage": "Bonjour ! Je souhaite demander une journée en mer. Journée : {experience}. Bateau : {boat}. Personnes : {guests}. Date : {date}. Options : {extras}. Estimation : {estimate}.",
+  "quoteMessage": "Bonjour ! Je souhaite demander une excursion d'une journée. Journée : {experience}. Bateau : {boat}. Invités : {guests}. Date : {date}. Extras : {extras}.",
   "nightPhoto": {
     "image": "/assets/proposals/hotel-partners/velero-55-05.webp",
     "imageAlt": "Un verre de vin blanc tenu au-dessus d'un gril où cuit un repas, à bord, la nuit",
@@ -263,6 +451,17 @@
   "nightText": "Dormez au mouillage au large d'Espíritu Santo, dînez sur le pont et, au matin, l'île rien que pour vous.",
   "nightButton": "Voir les expéditions",
   "nightHref": "/en/sail-with-us/",
+  "nightRates": [
+    {
+      "label": "Yacht à voile de 55 pieds · 4 personnes",
+      "price": 5150
+    },
+    {
+      "label": "Catamaran de 45 pieds · 7 personnes",
+      "price": 8600
+    }
+  ],
+  "nightRatesNote": "Une nuit sur l'île. Par bateau privé, en USD. Même tarif toute l'année.",
   "faqTitle": "Bon à savoir",
   "faq": [
     {
@@ -302,87 +501,7 @@
   "ctaTitle": "Choisissez votre jour",
   "ctaText": "Indiquez-nous la date, combien vous êtes et quel jour vous avez en tête.",
   "whatsappLabel": "Demander sur WhatsApp",
-  "whatsappMessage": "Bonjour ! Je voudrais réserver une sortie à la journée avec Eagle Ray.",
+  "whatsappMessage": "Bonjour ! Je souhaite réserver une excursion d'une journée avec Eagle Ray.\nNombre d'invités :\nDate :\nPréférences de boissons :\nRestrictions alimentaires ou besoins particuliers : ",
   "contactLabel": "Contact",
-  "contactHref": "/en/contact/",
-  "heroLabel": "Mer de Cortez · La Paz",
-  "heroButton": "Choisissez votre jour",
-  "heroSecondaryButton": "Voir les journées",
-  "ratesLabel": "Tarifs",
-  "maxGuests": 8,
-  "tripsRatesNote": "Par bateau privé, jusqu'à 8 personnes, en USD. Même tarif toute l'année.",
-  "leaderTitle": "Quelqu'un à bord qui connaît ces eaux.",
-  "leaderText": "Chaque journée en mer se vit avec l'un de nos Sea People : plongeurs, apnéistes, capitaines et kiters qui vivent à La Paz. Nous choisissons qui vous accompagne selon ce que veut faire votre groupe.",
-  "leaderPhoto": {
-    "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ERE_-_People_-_Expediton_Leader_-_Monik_Saab_-_Scuba_dxiktq.avif",
-    "imageAlt": "Un plongeur sous l'eau au-dessus d'un récif rocheux, qui fait un signe de la main à la caméra",
-    "imageNote": ""
-  },
-  "leaderPortraits": [
-    {
-      "name": "Lou",
-      "line": "Capitaine et Leader d'expédition",
-      "photo": {
-        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/DSC05342_t2lzsh.jpg",
-        "imageAlt": "Lou, capitaine et leader d'expédition chez Eagle Ray Expeditions",
-        "imageNote": ""
-      }
-    },
-    {
-      "name": "Monik Saab",
-      "line": "Leader d'expédition",
-      "photo": {
-        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Eagle_Ray_Expedition_Leader_-_Monik_Saab_bsxscr.jpg",
-        "imageAlt": "Monik, leader d'expédition chez Eagle Ray Expeditions",
-        "imageNote": ""
-      }
-    },
-    {
-      "name": "Juan Carlos",
-      "line": "Leader d'expédition",
-      "photo": {
-        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Eagle_Ray_Expeditions_-_Juan_Expedition_Leader_fo16em.jpg",
-        "imageAlt": "Juan Carlos, leader d'expédition",
-        "imageNote": ""
-      }
-    },
-    {
-      "name": "Alexis",
-      "line": "Coordination des leaders d'expédition",
-      "photo": {
-        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Alexis_Ramos_Eagle_Ray_Expedition_Leader_uud5kf.jpg",
-        "imageAlt": "Alexis, leader d'expédition chez Eagle Ray Expeditions",
-        "imageNote": ""
-      }
-    }
-  ],
-  "addRatesLabel": "Tarifs par personne",
-  "addRatesNote": "Par personne, en USD, ajouté au prix du bateau. Même tarif toute l'année.",
-  "nightRates": [
-    {
-      "label": "Yacht à voile de 55 pieds · 4 personnes",
-      "price": 5150
-    },
-    {
-      "label": "Catamaran de 45 pieds · 7 personnes",
-      "price": 8600
-    }
-  ],
-  "nightRatesNote": "Une nuit sur l'île. Par bateau privé, en USD. Même tarif toute l'année.",
-  "introPhoto2": {
-    "image": "/assets/proposals/hotel-partners/snorkel.webp",
-    "imageAlt": "Deux personnes faisant du snorkeling côte à côte dans une eau claire",
-    "imageNote": ""
-  },
-  "interludeA": {
-    "image": "/assets/proposals/hotel-partners/espiritu-santo-aerea-playa.webp",
-    "imageAlt": "Vue aérienne d'une plage de sable blanc et d'une eau turquoise sur l'île d'Espíritu Santo",
-    "imageNote": ""
-  },
-  "interludeB": {
-    "image": "/assets/proposals/hotel-partners/catamaran-04.webp",
-    "imageAlt": "La barre d'un catamaran, avec les collines sèches d'une île de l'autre côté de l'eau",
-    "imageNote": ""
-  },
-  "calcLinkLabel": "Calculez votre journée dans notre calculateur"
+  "contactHref": "/en/contact/"
 }
