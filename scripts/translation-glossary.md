@@ -27,6 +27,7 @@ Warm, direct, calm. No exclamation marks unless the English has one. Keep headin
 | La Paz, Baja California Sur (BCS), Espíritu Santo, Los Islotes | Place names. French "Basse-Californie du Sud" is used in long form (translation memory) |
 | WhatsApp, Instagram, Starlink, PADI, Ironman, Survivor México | Brands and titles |
 | Chef Gold, Chef Silver | Kept as in the memory |
+| Driven by passion, connected by the ocean. | Footer tagline: always English in every language. Confirmed by Angela. Marked `doNotTranslate` in the editor |
 
 ## Fixed phrases
 

@@ -4,9 +4,9 @@
   "hideLinks": true,
   "blocks": [
     {
-      "kicker": "Invitation privée x Partners à La Paz",
+      "kicker": "Invitation privée · Hôtels partenaires",
       "title": "Sunset & Wine à bord",
-      "lede": "Vendredi 18 décembre. Voilier de 55 pieds, Marina Palmira. Une place par hôtel.",
+      "lede": "Vendredi 18 décembre · Marina Palmira, La Paz",
       "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ERE_-_Atardecer_desde_barco_n9i4on.jpg",
       "imageAlt": "Deux voiliers au mouillage dans une eau calme au coucher du soleil, sous un ciel rose et orange",
       "cta": {
@@ -18,18 +18,67 @@
       "_template": "hero"
     },
     {
-      "pairCards": [
+      "heading": "L'après-midi",
+      "text": "Nous naviguons sur un voilier de 55 pieds dans la baie de La Paz jusqu'au coucher du soleil. C'est la même sortie Sunset & Wine que vous pourrez proposer à vos clients, et nous souhaitons que vous l'essayiez à bord avant de la recommander. Une place par hôtel.",
+      "layout": "side",
+      "photos": [
         {
-          "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Atardecer_en_la_paz_desde_catamarán_gfmtmp.jpg",
-          "alt": "Coucher de soleil d’Eagle Ray Expeditions sur une eau calme",
-          "heading": "L'après-midi",
-          "text": "Nous naviguons dans la baie de La Paz jusqu'au coucher du soleil. C'est la même sortie Sunset & Wine que vous pourrez proposer à vos clients, et nous voulons que vous la découvriez à bord avant de la recommander."
+          "image": "/assets/proposals/hotel-partners/velero-55-navegando.webp",
+          "alt": "Voilier de 55 pieds naviguant sur la mer de Cortez"
+        }
+      ],
+      "_template": "eventShowcase"
+    },
+    {
+      "heading": "À bord",
+      "text": "Vins mexicains et français, bière, eau et boissons non alcoolisées. Fromages français et tapas. Vins sélectionnés avec notre partenaire viticole.",
+      "layout": "pair",
+      "photos": [
+        {
+          "image": "/assets/proposals/hotel-partners/velero-55-mesa-frutas.webp",
+          "alt": "Table dressée à bord avec des fruits frais"
         },
         {
-          "image": "/assets/proposals/hotel-partners/sunset-a-bordo-01.webp",
-          "alt": "Trois amies avec un verre à bord, la baie de La Paz derrière elles",
-          "heading": "À bord",
-          "text": "Vins mexicains et français, bière, eau et boissons gazeuses. Fromages français et tapas."
+          "image": "/assets/proposals/hotel-partners/velero-55-vino-parrilla.webp",
+          "alt": "Verre de vin blanc près du barbecue à bord"
+        }
+      ],
+      "_template": "eventShowcase"
+    },
+    {
+      "kicker": "Le voilier · 55 pieds",
+      "text": "Un pont large et ombragé pour le coucher du soleil, un carré lumineux et des cabines pour les séjours avec nuit à bord.",
+      "layout": "mosaic",
+      "photos": [
+        {
+          "image": "/assets/proposals/hotel-partners/velero-55-cockpit.webp",
+          "alt": "Cockpit ombragé avec banquettes à bord du voilier"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/velero-55-salon.webp",
+          "alt": "Carré du voilier avec la table dressée"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/velero-55-cabina.webp",
+          "alt": "Cabine double du voilier"
+        }
+      ],
+      "_template": "eventShowcase"
+    },
+    {
+      "sectionTitle": "Ce que vos clients peuvent vivre",
+      "pairCards": [
+        {
+          "image": "/assets/proposals/hotel-partners/sunset-atardecer-01.webp",
+          "alt": "Silhouette sur un paddle au coucher du soleil, sous un ciel doré",
+          "heading": "Sunset & Wine",
+          "text": "Une sortie d'après-midi en voilier dans la baie de La Paz, avec vin et tapas à bord et le coucher du soleil au mouillage."
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/espiritu-santo-aerea-playa.webp",
+          "alt": "Vue aérienne d'une plage de sable blanc et d'une eau turquoise à Espíritu Santo",
+          "heading": "Journée à Espíritu Santo",
+          "text": "Huit heures entre Balandra et les baies du sud de l'île, avec déjeuner à bord, snorkeling, kayak et paddle."
         }
       ],
       "_template": "eventPairs"
@@ -57,15 +106,15 @@
       "pairCards": [
         {
           "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ERE_PEOPLE_Thibault_03_ueafc9.jpg",
-          "alt": "Thibault Poirson à bord d'un voilier au coucher du soleil",
-          "heading": "Thibault Poirson, fondateur",
+          "alt": "Thibault Poirson de Cardon à la barre d'un voilier au coucher du soleil",
+          "heading": "Thibault Poirson de Cardon, fondateur",
           "text": "Il raconte comment la traversée de l'Atlantique à la voile l'a conduit à créer Eagle Ray Expeditions."
         },
         {
-          "image": "/assets/proposals/hotel-partners/alexis-hotel.webp",
-          "alt": "Alexis en blazer clair et casquette, souriant",
+          "image": "/assets/proposals/hotel-partners/alexis-pirate-buceo.webp",
+          "alt": "Alexis, responsable des expéditions d'Eagle Ray, prêt à plonger",
           "heading": "Alexis, Head of Expeditions",
-          "text": "Il parle de ce qu'un client retient d'une journée en mer, au-delà du vin et du bateau."
+          "text": "Explique ce qu'un client retient d'une journée en mer, au-delà du vin et du bateau."
         }
       ],
       "_template": "eventPairs"
@@ -81,13 +130,18 @@
             },
             {
               "label": "Départ :",
-              "text": "15 h 30 précises. Retour à la marina : 18 h 00"
+              "text": "15 h 30 précises."
+            },
+            {
+              "label": "Retour :",
+              "text": "18 h, à la marina."
             },
             {
               "label": "À apporter :",
-              "text": "des vêtements confortables, des sandales ou des baskets à semelle légère, une veste légère pour quand il fraîchit au coucher du soleil, des lunettes de soleil et une casquette. "
+              "text": "Des vêtements confortables, des sandales ou des baskets à semelle légère, une veste légère pour quand la température baisse au coucher du soleil, des lunettes de soleil et une casquette."
             },
             {
+              "label": "Météo :",
               "text": "En cas de vent ou de mauvais temps, nous vous préviendrons sur WhatsApp avant 9 h 00 le vendredi et fixerons une nouvelle date."
             }
           ]
@@ -96,8 +150,8 @@
       "_template": "eventDetails"
     },
     {
-      "image": "/assets/proposals/hotel-partners/sunset-copa-atardecer-01.webp",
-      "alt": "Un verre de vin blanc sur une table au coucher du soleil, avec le soleil à l'horizon au-dessus de la mer",
+      "image": "/assets/proposals/hotel-partners/sunset-sailing-a-bordo.webp",
+      "alt": "Voyageurs à bord d'un voilier au coucher du soleil dans la baie de La Paz",
       "fullPhoto": true,
       "_template": "eventPlace"
     },
@@ -107,13 +161,16 @@
       "primaryHref": "https://tally.so/r/J1RKBr",
       "whatsappLabel": "Des questions ? Écrivez-nous sur WhatsApp",
       "whatsappHref": "https://wa.me/525527419922?text=Hi%2C%20I%20have%20a%20question%20about%20the%20Sunset%20%26%20Wine%20on%20Friday%20the%2018th.",
-      "_template": "eventActions"
+      "_template": "eventActions",
+      "thanks": "Merci pour votre temps. Ce sera un plaisir de vous accueillir à bord.",
+      "thanksSignature": "Thibault & Alexis"
     }
   ],
   "seo": {
     "title": "Sunset & Wine à bord | Eagle Ray Expeditions",
     "description": "Vendredi 18 décembre. Voilier de 55 pieds, Marina Palmira. Une place par hôtel.",
-    "ogTitle": "Sunset & Wine à bord",
-    "ogDescription": "Vendredi 18 décembre. Voilier de 55 pieds, Marina Palmira. Une place par hôtel."
-  }
+    "ogTitle": "Sunset & Wine à bord · Invitation privée",
+    "ogDescription": "Vendredi 18 décembre, Marina Palmira, La Paz. Une sortie au coucher du soleil pour découvrir Sunset & Wine à bord."
+  },
+  "invitationStyle": true
 }
