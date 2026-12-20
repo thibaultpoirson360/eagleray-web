@@ -1,4 +1,4 @@
-import { useState } from "preact/hooks";
+import { useEffect, useState } from "preact/hooks";
 
 /**
  * The quote calculator on the Day Trips page. The visitor picks an experience,
@@ -74,6 +74,16 @@ export default function DayTripsQuote({ trips, boats, extras, maxGuests, whatsap
   const [guests, setGuests] = useState(2);
   const [picked, setPicked] = useState<number[]>([]);
   const [date, setDate] = useState("");
+
+  // A "Quote your day" button elsewhere on the page can choose the day for the visitor.
+  useEffect(() => {
+    const pick = (i: number) => Number.isInteger(i) && trips[i] && chooseTrip(i);
+    const early = (window as unknown as { __dayTripChoice?: number }).__dayTripChoice;
+    if (early != null) pick(early);
+    const onChoose = (e: Event) => pick((e as CustomEvent<number>).detail);
+    window.addEventListener("daytrip:choose", onChoose);
+    return () => window.removeEventListener("daytrip:choose", onChoose);
+  }, []);
 
   const trip = trips[tripIx];
   const offers = (id: string) => !!trip?.prices.some((p) => p.boat === id);

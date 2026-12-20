@@ -11,12 +11,15 @@ interface Props {
   field?: string;
   tone?: "light" | "dark";
   eager?: boolean;
+  /** Draws nothing when there is no photo (a public page must not show a grey box). */
+  hideEmpty?: boolean;
 }
 
-const { photo, class: className = "", field, tone = "light", eager = false } = Astro.props;
+const { photo, class: className = "", field, tone = "light", eager = false, hideEmpty = false } = Astro.props;
+const empty = hideEmpty && !photo?.image;
 ---
 
-<div class:list={["relative overflow-hidden", tone === "dark" ? "bg-surface/10" : "bg-ink/10", className]} data-tina-field={field}>
+{!empty && <div class:list={["relative overflow-hidden", tone === "dark" ? "bg-surface/10" : "bg-ink/10", className]} data-tina-field={field}>
   {
     photo?.image ? (
       <img src={photo.image} alt={photo.imageAlt ?? ""} loading={eager ? "eager" : "lazy"} decoding="async" class="absolute inset-0 h-full w-full object-cover" />
@@ -29,4 +32,4 @@ const { photo, class: className = "", field, tone = "light", eager = false } = A
     )
   }
   <slot />
-</div>
+</div>}
