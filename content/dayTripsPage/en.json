@@ -441,7 +441,7 @@
   "quoteTotalLabel": "Estimated total",
   "quoteTbc": "TBC",
   "quoteButton": "Request this day on WhatsApp",
-  "quoteMessage": "Hi! I'd like to request a day trip. Day: {experience}. Boat: {boat}. Guests: {guests}. Date: {date}. Extras: {extras}. Estimate: {estimate}.",
+  "quoteMessage": "Hi! I'd like to request a day trip. Day: {experience}. Boat: {boat}. Guests: {guests}. Date: {date}. Extras: {extras}.",
   "nightPhoto": {
     "image": "/assets/proposals/hotel-partners/velero-55-05.webp",
     "imageAlt": "A glass of white wine held over a grill with food cooking, on board at night",
