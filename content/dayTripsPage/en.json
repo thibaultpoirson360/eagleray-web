@@ -2,8 +2,30 @@
   "hideFromSearch": true,
   "title": "A day at sea.",
   "subtitle": "One boat, your group, back in La Paz for dinner.",
-  "heroImage": "/assets/proposals/hotel-partners/bahia-turquesa-aerea.webp",
+  "heroLabel": "Sea of Cortez · La Paz",
+  "heroImage": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Activities/Eagle_Ray_Expeditions_A_day_at_Sea_in_La_Paz_vw6zvx.jpg",
   "heroImageAlt": "Aerial view of a turquoise bay with two sailboats at anchor",
+  "heroButton": "Pick your day",
+  "heroSecondaryButton": "See the days",
+  "includedLabel": "What's included",
+  "tripsHint": "Not sure which one? Sunset & Wine is an easy evening on the water, good for any group. A day in Espíritu Santo is for those who want the islands, the swimming and the snorkel.",
+  "stepsTitle": "How it works",
+  "steps": [
+    {
+      "title": "Choose",
+      "text": "Pick your day, your boat and your date, here or on WhatsApp."
+    },
+    {
+      "title": "Confirm",
+      "text": "We confirm availability and the exact boat the same day."
+    },
+    {
+      "title": "Pay",
+      "text": "In full, through a secure payment link. Your Expedition Leader's contact arrives after booking."
+    }
+  ],
+  "ratesLabel": "Rates",
+  "maxGuests": 8,
   "facts": [
     {
       "label": "Just your group aboard",
@@ -28,6 +50,11 @@
     "imageAlt": "Two crew members working at the bow of a sailboat, with the open sea and a pale coast ahead",
     "imageNote": ""
   },
+  "introPhoto2": {
+    "image": "/assets/proposals/hotel-partners/snorkel.webp",
+    "imageAlt": "Two people snorkelling side by side in clear water",
+    "imageNote": ""
+  },
   "tripsEyebrow": "",
   "tripsTitle": "The days",
   "trips": [
@@ -35,11 +62,13 @@
       "name": "Sunset & Wine",
       "duration": "3 hours · La Paz Bay",
       "text": "Late afternoon in the bay. Wine and tapas at anchor while the light goes down behind the Sierra.",
-      "photo": {
-        "image": "/assets/proposals/hotel-partners/sunset-atardecer-01.webp",
-        "imageAlt": "A silhouette on a paddleboard at sunset, under a golden sky",
-        "imageNote": ""
-      },
+      "included": [
+        "3 hours on the water, up to 8 guests",
+        "A private boat and captain",
+        "Your Expedition Leader",
+        "Wine and tapas at anchor",
+        "Water and soft drinks"
+      ],
       "prices": [
         {
           "boat": "classic",
@@ -60,28 +89,32 @@
           "price": 2350
         }
       ],
+      "photo": {
+        "image": "/assets/proposals/hotel-partners/sunset-atardecer-01.webp",
+        "imageAlt": "A silhouette on a paddleboard at sunset, under a golden sky",
+        "imageNote": ""
+      },
       "photo2": {
         "image": "/assets/proposals/hotel-partners/paddle.webp",
         "imageAlt": "Two paddleboarders on calm water in the evening light",
         "imageNote": ""
-      },
-      "included": [
-        "3 hours on the water, up to 8 guests",
-        "A private boat and captain",
-        "Your Expedition Leader",
-        "Wine and tapas at anchor",
-        "Water and soft drinks"
-      ]
+      }
     },
     {
       "name": "A day in Espíritu Santo",
       "duration": "8 hours · Espíritu Santo",
       "text": "Balandra and the southern bays of the island. Snorkel, kayak and paddle, lunch on board, and the helm if you want it.",
-      "photo": {
-        "image": "/assets/proposals/hotel-partners/dia-nadadores-01.webp",
-        "imageAlt": "Four swimmers in clear green water, with a distant coast and a bright sun",
-        "imageNote": ""
-      },
+      "included": [
+        "8 hours, up to 8 guests",
+        "A private boat and captain",
+        "Your Expedition Leader",
+        "Lunch on board",
+        "Water and soft drinks",
+        "Snorkel, kayak and paddleboard",
+        "Wetsuits",
+        "A snorkel or spearfishing discovery",
+        "The National Park wristband"
+      ],
       "prices": [
         {
           "boat": "classic",
@@ -102,25 +135,73 @@
           "price": 4200
         }
       ],
+      "photo": {
+        "image": "/assets/proposals/hotel-partners/dia-nadadores-01.webp",
+        "imageAlt": "Four swimmers in clear green water, with a distant coast and a bright sun",
+        "imageNote": ""
+      },
       "photo2": {
         "image": "/assets/proposals/hotel-partners/balandra.webp",
         "imageAlt": "A rocky headland and a pale beach beside clear green water",
         "imageNote": ""
-      },
-      "included": [
-        "8 hours, up to 8 guests",
-        "A private boat and captain",
-        "Your Expedition Leader",
-        "Lunch on board",
-        "Water and soft drinks",
-        "Snorkel, kayak and paddleboard",
-        "Wetsuits",
-        "A snorkel or spearfishing discovery",
-        "The National Park wristband"
-      ]
+      }
     }
   ],
   "tripsNote": "The wind sets the route. Your captain chooses where to anchor.",
+  "calcLinkLabel": "Quote your day",
+  "bookLabel": "Book on WhatsApp",
+  "bookMessage": "Hi! I'd like to book: {day}.\n\nNumber of guests:\nDate:\nBeverage preference or requirements:",
+  "tripsRatesNote": "Per private boat, up to 8 guests, USD. Same rate all year.",
+  "interludeA": {
+    "image": "/assets/proposals/hotel-partners/espiritu-santo-aerea-playa.webp",
+    "imageAlt": "Aerial view of a white sand beach and turquoise water on Espíritu Santo island",
+    "imageNote": ""
+  },
+  "leaderTitle": "Someone on board who knows these waters.",
+  "leaderText": "Every day at sea sails with one of our Sea People: divers, freedivers, captains and kiters who live in La Paz. We choose who joins you based on what your group wants to do.",
+  "leaderPhoto": {
+    "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ERE_-_People_-_Expediton_Leader_-_Monik_Saab_-_Scuba_dxiktq.avif",
+    "imageAlt": "A diver underwater over a rocky reef, making a hand signal to the camera",
+    "imageNote": ""
+  },
+  "leaderPortraits": [
+    {
+      "name": "Lou",
+      "line": "Captain & Expedition Leader",
+      "photo": {
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/DSC05342_t2lzsh.jpg",
+        "imageAlt": "Lou, captain and expedition leader with Eagle Ray Expeditions",
+        "imageNote": ""
+      }
+    },
+    {
+      "name": "Monik Saab",
+      "line": "Expedition Leader",
+      "photo": {
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Eagle_Ray_Expedition_Leader_-_Monik_Saab_bsxscr.jpg",
+        "imageAlt": "Monik, expedition leader with Eagle Ray Expeditions",
+        "imageNote": ""
+      }
+    },
+    {
+      "name": "Juan Carlos",
+      "line": "Expedition Leader",
+      "photo": {
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Eagle_Ray_Expeditions_-_Juan_Expedition_Leader_fo16em.jpg",
+        "imageAlt": "Juan Carlos, Expedition Leader",
+        "imageNote": ""
+      }
+    },
+    {
+      "name": "Alexis",
+      "line": "Expedition Leader Coordinator",
+      "photo": {
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Alexis_Ramos_Eagle_Ray_Expedition_Leader_uud5kf.jpg",
+        "imageAlt": "Alexis, expedition leader with Eagle Ray Expeditions",
+        "imageNote": ""
+      }
+    }
+  ],
   "onboardTitle": "On board",
   "onboardItems": [
     "a private boat and captain",
@@ -143,7 +224,9 @@
   "boatsDotsLabel": "Go to photo",
   "boats": [
     {
+      "id": "classic",
       "name": "Classic sailboat",
+      "model": "Downeast 38",
       "size": "38 ft",
       "text": "For couples and small groups. Lunch served on board.",
       "photo": {
@@ -151,8 +234,6 @@
         "imageAlt": "A classic wooden-trimmed sailboat moored in a sunny marina with palm trees behind",
         "imageNote": ""
       },
-      "id": "classic",
-      "model": "Downeast 38",
       "gallery": [
         {
           "image": "/assets/img/boats/olympia-06.webp",
@@ -181,7 +262,9 @@
       ]
     },
     {
+      "id": "yacht",
       "name": "Sailing yacht",
+      "model": "Beneteau Sense 55",
       "size": "55 ft",
       "text": "More room to move, with a chef on board.",
       "photo": {
@@ -189,8 +272,6 @@
         "imageAlt": "A sailing yacht at anchor off a pale rocky coast under a blue sky",
         "imageNote": ""
       },
-      "id": "yacht",
-      "model": "Beneteau Sense 55",
       "gallery": [
         {
           "image": "/assets/img/boats/beneteau-sense-55-03.webp",
@@ -219,7 +300,9 @@
       ]
     },
     {
+      "id": "catamaran",
       "name": "Catamaran",
+      "model": "Lagoon 450",
       "size": "45 ft",
       "text": "The most deck space, with a chef on board.",
       "photo": {
@@ -227,8 +310,6 @@
         "imageAlt": "The catamaran at anchor in clear turquoise water, seen from above",
         "imageNote": ""
       },
-      "id": "catamaran",
-      "model": "Lagoon 450",
       "gallery": [
         {
           "image": "/assets/img/boats/lagoon-450-2018-06.webp",
@@ -257,7 +338,13 @@
       ]
     }
   ],
+  "boatsPhotoNote": "This model or one of equal or higher category, confirmed when you book.",
   "boatsNote": "Up to 8 guests on every boat.",
+  "interludeB": {
+    "image": "/assets/proposals/hotel-partners/catamaran-04.webp",
+    "imageAlt": "The helm of a catamaran, with the dry hills of an island across the water",
+    "imageNote": ""
+  },
   "addTitle": "Add to your day",
   "addItems": [
     {
@@ -337,6 +424,8 @@
       ]
     }
   ],
+  "addRatesLabel": "Rates per person",
+  "addRatesNote": "Per person, USD, added to the boat price. Same rate all year.",
   "addNote": "Book diving, freediving and kite at least two weeks ahead, so we can match the right Expedition Leader.",
   "quoteTitle": "Plan your day",
   "quoteExperienceLabel": "Experience",
@@ -346,11 +435,11 @@
   "quoteExtrasLabel": "Extras",
   "quotePerBoat": "per boat",
   "quotePerPerson": "per person",
-  "quoteTbc": "TBC",
   "quoteNote": "This is an approximate cost. The final price is confirmed when you book.",
   "quoteExtrasNote": "Paid separately",
   "quoteExtrasTotalLabel": "Extras",
   "quoteTotalLabel": "Estimated total",
+  "quoteTbc": "TBC",
   "quoteButton": "Request this day on WhatsApp",
   "quoteMessage": "Hi! I'd like to request a day trip. Day: {experience}. Boat: {boat}. Guests: {guests}. Date: {date}. Extras: {extras}. Estimate: {estimate}.",
   "nightPhoto": {
@@ -362,6 +451,17 @@
   "nightText": "Sleep at anchor off Espíritu Santo, dinner on deck, and the island to yourselves in the morning.",
   "nightButton": "See expeditions",
   "nightHref": "/en/sail-with-us/",
+  "nightRates": [
+    {
+      "label": "Sailing yacht 55 ft · 4 guests",
+      "price": 5150
+    },
+    {
+      "label": "Catamaran 45 ft · 7 guests",
+      "price": 8600
+    }
+  ],
+  "nightRatesNote": "One night on the island. Per private boat, USD. Same rate all year.",
   "faqTitle": "Good to know",
   "faq": [
     {
@@ -403,105 +503,5 @@
   "whatsappLabel": "Request on WhatsApp",
   "whatsappMessage": "Hi! I'd like to book a day trip with Eagle Ray.",
   "contactLabel": "Contact",
-  "contactHref": "/en/contact/",
-  "heroLabel": "Sea of Cortez · La Paz",
-  "heroButton": "Pick your day",
-  "heroSecondaryButton": "See the days",
-  "ratesLabel": "Rates",
-  "maxGuests": 8,
-  "tripsRatesNote": "Per private boat, up to 8 guests, USD. Same rate all year.",
-  "leaderTitle": "Someone on board who knows these waters.",
-  "leaderText": "Every day at sea sails with one of our Sea People: divers, freedivers, captains and kiters who live in La Paz. We choose who joins you based on what your group wants to do.",
-  "leaderPhoto": {
-    "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ERE_-_People_-_Expediton_Leader_-_Monik_Saab_-_Scuba_dxiktq.avif",
-    "imageAlt": "A diver underwater over a rocky reef, making a hand signal to the camera",
-    "imageNote": ""
-  },
-  "leaderPortraits": [
-    {
-      "name": "Lou",
-      "line": "Captain & Expedition Leader",
-      "photo": {
-        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/DSC05342_t2lzsh.jpg",
-        "imageAlt": "Lou, captain and expedition leader with Eagle Ray Expeditions",
-        "imageNote": ""
-      }
-    },
-    {
-      "name": "Monik Saab",
-      "line": "Expedition Leader",
-      "photo": {
-        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Eagle_Ray_Expedition_Leader_-_Monik_Saab_bsxscr.jpg",
-        "imageAlt": "Monik, expedition leader with Eagle Ray Expeditions",
-        "imageNote": ""
-      }
-    },
-    {
-      "name": "Juan Carlos",
-      "line": "Expedition Leader",
-      "photo": {
-        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Eagle_Ray_Expeditions_-_Juan_Expedition_Leader_fo16em.jpg",
-        "imageAlt": "Juan Carlos, Expedition Leader",
-        "imageNote": ""
-      }
-    },
-    {
-      "name": "Alexis",
-      "line": "Expedition Leader Coordinator",
-      "photo": {
-        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Alexis_Ramos_Eagle_Ray_Expedition_Leader_uud5kf.jpg",
-        "imageAlt": "Alexis, expedition leader with Eagle Ray Expeditions",
-        "imageNote": ""
-      }
-    }
-  ],
-  "addRatesLabel": "Rates per person",
-  "addRatesNote": "Per person, USD, added to the boat price. Same rate all year.",
-  "nightRates": [
-    {
-      "label": "Sailing yacht 55 ft · 4 guests",
-      "price": 5150
-    },
-    {
-      "label": "Catamaran 45 ft · 7 guests",
-      "price": 8600
-    }
-  ],
-  "nightRatesNote": "One night on the island. Per private boat, USD. Same rate all year.",
-  "introPhoto2": {
-    "image": "/assets/proposals/hotel-partners/snorkel.webp",
-    "imageAlt": "Two people snorkelling side by side in clear water",
-    "imageNote": ""
-  },
-  "interludeA": {
-    "image": "/assets/proposals/hotel-partners/espiritu-santo-aerea-playa.webp",
-    "imageAlt": "Aerial view of a white sand beach and turquoise water on Espíritu Santo island",
-    "imageNote": ""
-  },
-  "interludeB": {
-    "image": "/assets/proposals/hotel-partners/catamaran-04.webp",
-    "imageAlt": "The helm of a catamaran, with the dry hills of an island across the water",
-    "imageNote": ""
-  },
-  "calcLinkLabel": "Quote your day",
-  "boatsPhotoNote": "This model or one of equal or higher category, confirmed when you book.",
-  "bookLabel": "Book on WhatsApp",
-  "bookMessage": "Hi! I'd like to book: {day}.\n\nNumber of guests:\nDate:\nBeverage preference or requirements:",
-  "includedLabel": "What's included",
-  "tripsHint": "Not sure which one? Sunset & Wine is an easy evening on the water, good for any group. A day in Espíritu Santo is for those who want the islands, the swimming and the snorkel.",
-  "stepsTitle": "How it works",
-  "steps": [
-    {
-      "title": "Choose",
-      "text": "Pick your day, your boat and your date, here or on WhatsApp."
-    },
-    {
-      "title": "Confirm",
-      "text": "We confirm availability and the exact boat the same day."
-    },
-    {
-      "title": "Pay",
-      "text": "In full, through a secure payment link. Your Expedition Leader's contact arrives after booking."
-    }
-  ]
+  "contactHref": "/en/contact/"
 }
