@@ -201,6 +201,11 @@ export default function DayTripsQuote({ trips, boats, extras, maxGuests, whatsap
           {row ? money(row.price) : "—"}
           <span class="text-[.85rem] font-normal tracking-normal text-ink/60" data-tina-field={fields.perBoat}>{labels.perBoat}</span>
         </p>
+        {row && (
+          <p class="mt-2 text-[.8rem] text-ink/55" aria-live="polite">
+            {money(Math.round(row.price / guests))} <span data-tina-field={fields.perPerson}>{labels.perPerson}</span>
+          </p>
+        )}
         {extrasTotal > 0 && (
           <div class="mt-6 border-t border-ink/15 pt-5" aria-live="polite">
             <p class="flex items-baseline justify-between gap-4 text-[.9rem] text-ink/70">
@@ -211,6 +216,11 @@ export default function DayTripsQuote({ trips, boats, extras, maxGuests, whatsap
               <p class="mt-3 flex items-baseline justify-between gap-4 text-[1.1rem]">
                 <span data-tina-field={fields.total}>{labels.total}</span>
                 <span class="font-medium">{money(row.price + extrasTotal)}</span>
+              </p>
+            )}
+            {row && (
+              <p class="mt-1 text-right text-[.8rem] text-ink/55">
+                {money(Math.round((row.price + extrasTotal) / guests))} {labels.perPerson}
               </p>
             )}
           </div>
