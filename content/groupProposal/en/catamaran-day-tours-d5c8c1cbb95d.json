@@ -1,0 +1,626 @@
+{
+  "title": "Catamaran Day Tours with Eagle Ray (private)",
+  "order": [
+    "video",
+    "choose",
+    "boats",
+    "leader",
+    "crew",
+    "chart",
+    "itinerary",
+    "food",
+    "aboard",
+    "dive",
+    "compare",
+    "faq",
+    "closing"
+  ],
+  "hero": {
+    "image": "/assets/proposals/day-trip-catamaran/catamaran-aerial-anchor-topdown-hero.webp",
+    "imageAlt": "A catamaran at anchor in turquoise water seen from straight above, with a person on a paddleboard beside it",
+    "focus": "centre-right",
+    "title": "Catamaran Day Tours with Eagle Ray",
+    "subtitle": "A private day at sea from La Paz to Balandra and Espíritu Santo. Three catamarans, from small groups to 16 guests.\nPrivate boat · about 8 hours · captain, chef and Expedition Leader · breakfast and lunch on board",
+    "button": {
+      "label": "Choose your catamaran",
+      "href": "#choose"
+    }
+  },
+  "video": {
+    "title": "This is Eagle Ray Expeditions.",
+    "url": "https://www.youtube-nocookie.com/embed/Zk1YfnQ9WE4"
+  },
+  "choose": {
+    "title": "Choose your catamaran",
+    "intro": "The same private day on three boats. Pick the one that fits your group.",
+    "photosLabel": "See photos",
+    "planLabel": "See the deck plan",
+    "note": "Not sure which one? Tell us how many you are and we'll suggest the right boat."
+  },
+  "boats": {
+    "stacked": true,
+    "title": "The three boats in detail",
+    "intro": "Each one, area by area. We confirm the exact boat when you book.",
+    "options": [
+      {
+        "name": "Lagoon 450F",
+        "intro": "Four cabins, a flybridge and a deck made for long lunches. The one for families and groups of up to 12.",
+        "gallery": [
+          {
+            "image": "/assets/proposals/day-trip-catamaran/catamaran-anchor-3q.webp",
+            "alt": "A catamaran at anchor on turquoise water, in front of a red rock cliff",
+            "caption": "The whole boat"
+          },
+          {
+            "image": "/assets/proposals/hotel-partners/catamaran-01.webp",
+            "alt": "The catamaran seen from straight above, at anchor",
+            "caption": "The whole boat"
+          },
+          {
+            "image": "/assets/proposals/day-trip-catamaran/catamaran-bow-trampolines-aerial.webp",
+            "alt": "The bow of the catamaran from above, with guests having a picnic on the deck",
+            "caption": "Bow and trampolines"
+          },
+          {
+            "image": "/assets/proposals/day-trip-catamaran/catamaran-bow-sunset.webp",
+            "alt": "The bow of the catamaran at sunset, with the sun on the horizon",
+            "caption": "Bow and trampolines"
+          },
+          {
+            "image": "/assets/proposals/hotel-partners/catamaran-09.webp",
+            "alt": "The foredeck of the catamaran under way, with the sea ahead",
+            "caption": "Bow and trampolines"
+          },
+          {
+            "image": "/assets/proposals/hotel-partners/catamaran-02.webp",
+            "alt": "The cockpit of the catamaran with a teak table and sofas, looking out to the sea",
+            "caption": "Outdoor dining"
+          },
+          {
+            "image": "/assets/proposals/hotel-partners/catamaran-03.webp",
+            "alt": "The cockpit sofa with cushions, looking out to the bay",
+            "caption": "Outdoor dining"
+          },
+          {
+            "image": "/assets/proposals/hotel-partners/catamaran-04.webp",
+            "alt": "The helm and the teak table seen from the cockpit",
+            "caption": "Outdoor dining"
+          },
+          {
+            "image": "/assets/proposals/hotel-partners/catamaran-06.webp",
+            "alt": "A cockpit sofa with cushions and a straw hat",
+            "caption": "Outdoor dining"
+          },
+          {
+            "image": "/assets/proposals/day-trip-catamaran/catamaran-stern-platform-aerial.webp",
+            "alt": "The stern of the catamaran at anchor, with a tender, a paddleboard and a floating platform with a canopy on turquoise water",
+            "caption": "Stern and water toys"
+          },
+          {
+            "image": "/assets/proposals/day-trip-catamaran/catamaran-stern-toys-aerial.webp",
+            "alt": "The catamaran seen from behind, with the stern steps, a round float, a paddleboard, the tender and a floating canopy platform",
+            "caption": "Stern and water toys"
+          },
+          {
+            "image": "/assets/proposals/hotel-partners/catamaran-05.webp",
+            "alt": "The saloon seen from the cockpit through the open doors",
+            "caption": "Saloon"
+          },
+          {
+            "image": "/assets/proposals/day-trip-catamaran/catamaran-saloon.webp",
+            "alt": "The saloon with a long sofa, a table and windows on three sides",
+            "caption": "Saloon"
+          },
+          {
+            "image": "/assets/proposals/day-trip-catamaran/catamaran-galley-01.webp",
+            "alt": "The galley with a gas hob, an oven, a double sink and a window to the sea",
+            "caption": "Galley"
+          },
+          {
+            "image": "/assets/proposals/day-trip-catamaran/catamaran-galley-02.webp",
+            "alt": "Part of the galley counter with a kettle, a toaster and a window to the sea",
+            "caption": "Galley"
+          },
+          {
+            "image": "/assets/proposals/hotel-partners/catamaran-08.webp",
+            "alt": "A double cabin with a hatch and a window",
+            "caption": "Cabins"
+          },
+          {
+            "image": "/assets/proposals/hotel-partners/catamaran-10.webp",
+            "alt": "A bathroom with a washbasin and a toilet",
+            "caption": "Bathrooms"
+          }
+        ],
+        "plan": "/assets/proposals/day-trip-catamaran/catamaran-deck-plan.webp",
+        "planAlt": "Deck plan of the catamaran: four cabins and four bathrooms in the two hulls, the saloon and the galley between them",
+        "planTitle": "Deck plan",
+        "planCaption": "Deck plan: 4 cabins, 4 bathrooms.",
+        "specs": "Lagoon 450F · 46 ft (13.96 m) · 4 cabins · 4 bathrooms · up to 12 guests for the day",
+        "features": [
+          "Flybridge catamaran, built 2016, refit 2022, has already sailed around the world",
+          "4 cabins with queen beds, each with its own air conditioning",
+          "4 private bathrooms with shower",
+          "Flybridge, watermaker, ice maker, outdoor shower",
+          "Bluetooth sound system and Starlink wifi",
+          "Tender with outboard for beach landings",
+          "Up to 12 guests for the day"
+        ],
+        "tier": "Medium",
+        "cardSize": "46 ft · 4 cabins",
+        "guestsHeadline": "Up to 12 guests",
+        "priceHeadline": "US$4,500",
+        "fromPerPerson": "From US$375 per person",
+        "suits": "Families and small groups."
+      },
+      {
+        "name": "Fountaine Pajot Saona 47",
+        "intro": "A 47-foot catamaran with five cabins, refitted in 2026. The flybridge has its own lounge, so half the group can read in the shade up there while the other half is out on a paddleboard.",
+        "gallery": [
+          {
+            "image": "/assets/img/boats/fountaine-pajot-saona-47-02.webp",
+            "alt": "The Saona 47 catamaran under sail, seen from behind",
+            "caption": "Exterior"
+          },
+          {
+            "image": "/assets/img/boats/fountaine-pajot-saona-47-14.webp",
+            "alt": "Cockpit with a long dining table and cushioned benches, open to the stern",
+            "caption": "Cockpit and outdoor dining"
+          },
+          {
+            "image": "/assets/img/boats/fountaine-pajot-saona-47-06.webp",
+            "alt": "Cockpit dining table set with a patterned cloth and flowers, with cushioned benches",
+            "caption": "Cockpit and outdoor dining"
+          },
+          {
+            "image": "/assets/img/boats/fountaine-pajot-saona-47-08.webp",
+            "alt": "Cockpit lounge with a dining table and a wide cushioned bench",
+            "caption": "Cockpit and outdoor dining"
+          },
+          {
+            "image": "/assets/img/boats/fountaine-pajot-saona-47-15.webp",
+            "alt": "Shaded lounge on deck with a wide sun lounger and a view of turquoise water",
+            "caption": "Lounging on deck"
+          },
+          {
+            "image": "/assets/img/boats/fountaine-pajot-saona-47-13.webp",
+            "alt": "A cushioned sun lounge on the bow, with a beach in the background",
+            "caption": "Lounging on deck"
+          },
+          {
+            "image": "/assets/img/boats/fountaine-pajot-saona-47-05.webp",
+            "alt": "Cushioned sun loungers on the foredeck",
+            "caption": "Lounging on deck"
+          },
+          {
+            "image": "/assets/img/boats/fountaine-pajot-saona-47-04.webp",
+            "alt": "Foredeck sunpad in the shade of the sail",
+            "caption": "Lounging on deck"
+          },
+          {
+            "image": "/assets/img/boats/fountaine-pajot-saona-47-03.webp",
+            "alt": "Side deck with a cushioned seat and a view of the marina",
+            "caption": "Lounging on deck"
+          },
+          {
+            "image": "/assets/img/boats/fountaine-pajot-saona-47-07.webp",
+            "alt": "Saloon with a wide corner sofa and a table, with windows all round",
+            "caption": "Saloon"
+          },
+          {
+            "image": "/assets/img/boats/fountaine-pajot-saona-47-09.webp",
+            "alt": "Galley with a gas hob, oven and double sink",
+            "caption": "Galley"
+          },
+          {
+            "image": "/assets/img/boats/fountaine-pajot-saona-47-10.webp",
+            "alt": "Double cabin with a navy headboard and striped bed linen",
+            "caption": "Cabins"
+          },
+          {
+            "image": "/assets/img/boats/fountaine-pajot-saona-47-11.webp",
+            "alt": "Cabin with bunk beds and striped bedding",
+            "caption": "Cabins"
+          }
+        ],
+        "specs": "Fountaine Pajot Saona 47 · 47 ft · 5 cabins · 5 bathrooms · refitted in 2026 · up to 14 guests for the day",
+        "featureGroups": [
+          {
+            "title": "Comfort",
+            "items": [
+              "Air conditioning in the cabins and in the saloon",
+              "Starlink wifi on board",
+              "Generator",
+              "Watermaker (fresh water made on board)"
+            ]
+          },
+          {
+            "title": "On deck",
+            "items": [
+              "Flybridge lounge",
+              "Outdoor grill",
+              "Outdoor shower"
+            ]
+          },
+          {
+            "title": "For the water",
+            "items": [
+              "Double kayak",
+              "2 paddleboards",
+              "Snorkeling gear",
+              "Fishing rods"
+            ]
+          }
+        ],
+        "tier": "Large",
+        "cardSize": "47 ft · 5 cabins",
+        "guestsHeadline": "Up to 14 guests",
+        "priceHeadline": "US$7,000",
+        "fromPerPerson": "From US$500 per person",
+        "suits": "Groups of 10 to 14 who want room."
+      },
+      {
+        "name": "Lagoon 52",
+        "tier": "Extra Large",
+        "cardSize": "52 ft · 6 cabins",
+        "guestsHeadline": "Up to 16 guests",
+        "priceHeadline": "US$8,500",
+        "fromPerPerson": "From US$531 per person",
+        "suits": "Large groups and celebrations.",
+        "intro": "A 52-foot catamaran with six cabins, the most room on the water we offer. The flybridge is where everyone gathers to watch the next island get closer.",
+        "gallery": [
+          {
+            "image": "/assets/proposals/catamaran-day-tours/xl-marina-stern.webp",
+            "alt": "Stern of the Lagoon 52 catamaran moored at a marina, with the tender on the platform and a red kayak on the side deck",
+            "caption": "Exterior"
+          },
+          {
+            "image": "/assets/proposals/catamaran-day-tours/xl-flybridge-lounge.webp",
+            "alt": "Flybridge with a wide cushioned lounge and a view of the bay",
+            "caption": "Flybridge"
+          },
+          {
+            "image": "/assets/proposals/catamaran-day-tours/xl-flybridge-sunpad.webp",
+            "alt": "Flybridge sunpad with cushions, beside the helm",
+            "caption": "Flybridge"
+          },
+          {
+            "image": "/assets/proposals/catamaran-day-tours/xl-cockpit-dining.webp",
+            "alt": "Cockpit with a dining table set for a meal, cushioned benches and a view of the water",
+            "caption": "Cockpit and outdoor dining"
+          },
+          {
+            "image": "/assets/proposals/catamaran-day-tours/xl-bow-netting.webp",
+            "alt": "Bow of the catamaran with trampoline netting and a sunbathing deck",
+            "caption": "Bow and netting"
+          },
+          {
+            "image": "/assets/proposals/catamaran-day-tours/xl-bow-lounge.webp",
+            "alt": "Foredeck lounge and bow netting, looking back towards the flybridge",
+            "caption": "Bow and netting"
+          },
+          {
+            "image": "/assets/proposals/catamaran-day-tours/xl-saloon.webp",
+            "alt": "Saloon with a large corner sofa, a table and two cream pouffes",
+            "caption": "Saloon"
+          },
+          {
+            "image": "/assets/proposals/catamaran-day-tours/xl-cabin-double.webp",
+            "alt": "Double cabin with a wide bed, wooden cupboards and a window",
+            "caption": "Cabins"
+          },
+          {
+            "image": "/assets/proposals/catamaran-day-tours/xl-cabin-queen.webp",
+            "alt": "Cabin with a bed, curtains and a shelf running along the window",
+            "caption": "Cabins"
+          },
+          {
+            "image": "/assets/proposals/catamaran-day-tours/xl-cabin-bunk.webp",
+            "alt": "Cabin with bunk beds",
+            "caption": "Cabins"
+          },
+          {
+            "image": "/assets/proposals/catamaran-day-tours/xl-bathroom.webp",
+            "alt": "Bathroom with a glass shower, a toilet and wooden cupboards",
+            "caption": "Bathroom"
+          }
+        ],
+        "specs": "Lagoon 52 · 52 ft · 6 cabins · 6 bathrooms · up to 16 guests for the day",
+        "featureGroups": [
+          {
+            "title": "Comfort",
+            "items": [
+              "Air conditioning in every cabin and in the saloon",
+              "Starlink wifi on board",
+              "Generator",
+              "Watermaker (fresh water made on board)"
+            ]
+          },
+          {
+            "title": "On deck",
+            "items": [
+              "Flybridge",
+              "Outdoor grill and outside shower"
+            ]
+          },
+          {
+            "title": "For the water",
+            "items": [
+              "Double kayak and 2 paddleboards",
+              "Snorkeling gear and fishing rods"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "crew": {
+    "title": "Led by passionate Sea People",
+    "text": "Two more people look after the boat and the table. On the Extra Large with a big group, a second Sea Person can join the crew on request.",
+    "leaderTitle": "Your Expedition Leader",
+    "leader": {
+      "member": "alexis",
+      "image": "/assets/img/crew/alexis-09.webp",
+      "imageAlt": "Alexis in a wetsuit and dive gear beside the water, making the okay sign",
+      "name": "Alexis",
+      "role": "Expedition Leader · Scuba, PADI instructor",
+      "facts": [
+        "PADI instructor",
+        "Speaks English, Spanish and French",
+        "Leads the snorkel and the beach",
+        "Looks after the group all day"
+      ],
+      "text": "Alexis is a PADI instructor who has lived in more than seven countries and explored 58, mostly by water. On board he leads the snorkeling and the beach landings, and he looks after the group from boarding to the sail back.\n\nHe designs the day with the captain around what your group wants: more snorkel, more beach, more time at anchor."
+    },
+    "people": [
+      {
+        "name": "Your captain",
+        "role": "Captain",
+        "text": "Your captain sails the boat out of La Paz and picks the anchorages with the wind."
+      },
+      {
+        "name": "Your chef",
+        "role": "Onboard chef",
+        "text": "Your chef cooks breakfast and lunch on board and the snacks through the day, with produce from the La Paz market."
+      }
+    ]
+  },
+  "chart": {
+    "eyebrow": "Our 2027 chart",
+    "title": "Your day on the chart",
+    "image": "/assets/proposals/sea-of-cortez-dive-and-sail-dec21/ere-carta-mar-de-cortes-2027.webp",
+    "imageAlt": "Eagle Ray Expeditions 2027 chart of the Sea of Cortez, from Loreto to Los Cabos, with La Paz, the Espíritu Santo archipelago and Balandra",
+    "caption": "Your day: La Paz, Balandra and the Espíritu Santo archipelago, in the Sea of Cortez.",
+    "zoomLabel": "Press the chart to enlarge it"
+  },
+  "itinerary": {
+    "eyebrow": "Your day",
+    "title": "A day to follow, not a timetable",
+    "intro": "Same day on all three boats. The exact date and boat are confirmed at booking. The captain picks the anchorages with the wind and with what your group wants.",
+    "days": [
+      {
+        "label": "About 9:00",
+        "title": "Boarding in La Paz",
+        "moments": [
+          {
+            "text": "Boarding at the marina in La Paz, a briefing and breakfast on board."
+          }
+        ],
+        "photos": []
+      },
+      {
+        "label": "Morning",
+        "title": "Balandra",
+        "moments": [
+          {
+            "text": "Sail to Balandra: shallow turquoise water, swimming and paddle."
+          }
+        ],
+        "photos": [
+          {
+            "image": "/assets/proposals/day-trip-catamaran/balandra-aerial.webp",
+            "alt": "Balandra bay from above, with a curve of white sand and turquoise shallows",
+            "caption": ""
+          },
+          {
+            "image": "/assets/proposals/day-trip-catamaran/balandra-shallows-guest.webp",
+            "alt": "A person walking in clear shallow water beside rocks, with a boat in the distance",
+            "caption": ""
+          }
+        ]
+      },
+      {
+        "label": "Midday",
+        "title": "South of Isla Espíritu Santo",
+        "moments": [
+          {
+            "text": "Cross to the south side of Isla Espíritu Santo: Playa Bonanza or Ensenada de la Dispensa. The captain picks with the wind."
+          }
+        ],
+        "photos": [
+          {
+            "image": "/assets/proposals/day-trip-catamaran/espiritu-santo-aerial.webp",
+            "alt": "Isla Espíritu Santo from above, with red rock ridges and bays of turquoise water",
+            "caption": ""
+          }
+        ]
+      },
+      {
+        "label": "Lunch",
+        "title": "Lunch on board",
+        "moments": [
+          {
+            "text": "Lunch is cooked by the chef and served at the outdoor table."
+          }
+        ],
+        "photos": []
+      },
+      {
+        "label": "Afternoon",
+        "title": "The beach",
+        "moments": [
+          {
+            "text": "The tender takes the group to the beach. The crew sets up the canopy tent, beach chairs and table on an uninhabited island: no road, no bar, just the group. Snorkel and double kayak. There is an optional dive slot (see add-ons)."
+          }
+        ],
+        "photos": [
+          {
+            "image": "/assets/proposals/day-trip-catamaran/catamaran-tender-beach.webp",
+            "alt": "The tender moored at the stern of the catamaran, in a turquoise bay with red hills behind",
+            "caption": ""
+          },
+          {
+            "image": "/assets/proposals/day-trip-catamaran/beach-canopy-tent-aerial.webp",
+            "alt": "A white canopy tent on a small beach beside turquoise water, seen from above",
+            "caption": ""
+          }
+        ]
+      },
+      {
+        "label": "Late afternoon",
+        "title": "Sail back to La Paz",
+        "moments": [
+          {
+            "text": "Sail back to La Paz, with the helm for whoever wants it. Back in time for dinner."
+          }
+        ],
+        "photos": []
+      }
+    ],
+    "outro": "Espíritu Santo is a national marine park, and the park wristband is included. Balandra is a protected natural area."
+  },
+  "food": {
+    "title": "Food and drinks",
+    "text": "Breakfast and lunch cooked on board by the chef, and snacks through the day. Soft drinks and water are included. Tell us about diets and allergies when you book. Beer, wine and cocktails are available on request, priced separately.",
+    "photos": [
+      {
+        "image": "/assets/proposals/day-trip-catamaran/lunch-table-wine-deck.webp",
+        "alt": "A table on deck with a plate of sliced fish, a glass of red wine and the sea behind",
+        "caption": ""
+      },
+      {
+        "image": "/assets/proposals/day-trip-catamaran/grill-shrimp.webp",
+        "alt": "Prawns on skewers cooking on a grill",
+        "caption": ""
+      },
+      {
+        "image": "/assets/proposals/day-trip-catamaran/lunch-fish-tacos.webp",
+        "alt": "A plate of three fish tacos with avocado and lime",
+        "caption": ""
+      },
+      {
+        "image": "/assets/proposals/day-trip-catamaran/snack-bruschetta.webp",
+        "alt": "A board of toasted bread with tomato, soft cheese and basil",
+        "caption": ""
+      }
+    ]
+  },
+  "aboard": {
+    "title": "On board",
+    "text": "One boat, one crew, everything for the day.",
+    "groups": [
+      {
+        "title": "Included",
+        "items": [
+          "Private boat with captain and chef",
+          "Eagle Ray Expedition Leader (English, Spanish or French)",
+          "Breakfast, lunch, water, soft drinks and snacks",
+          "Snorkel, kayak and paddleboard",
+          "National Park wristband"
+        ]
+      },
+      {
+        "title": "In the water",
+        "items": [
+          "Snorkeling gear",
+          "Double kayak",
+          "Paddleboard",
+          "Inflatable swim platform",
+          "Outdoor shower"
+        ]
+      },
+      {
+        "title": "On the beach",
+        "items": [
+          "Beach canopy tent",
+          "Beach chairs",
+          "Beach tables",
+          "Beach towels",
+          "Portable speaker"
+        ]
+      },
+      {
+        "title": "On board",
+        "items": [
+          "Board games",
+          "Hammock",
+          "Bluetooth sound system",
+          "Ice maker",
+          "Starlink wifi"
+        ]
+      }
+    ],
+    "offTitle": "Not included",
+    "notOnBoard": [
+      "Transfer from Todos Santos or Los Cabos, available on request",
+      "Hotel pickup in La Paz, available on request",
+      "Alcohol (beer, wine and cocktails, on request)",
+      "Crew gratuities (10 to 15% suggested, given to the captain and shared with the crew)"
+    ]
+  },
+  "dive": {
+    "title": "Add to your day",
+    "text": "Alexis is a PADI instructor. Anyone in the group can try scuba for the first time with him (Discover Scuba), and certified divers can take a guided dive. An introduction to freediving or spearfishing, and wine by the bottle, are available too. All on request, prices on request, subject to availability. Tell us each diver's level and what you'd like to add when you book.",
+    "activities": [
+      "Scuba diving",
+      "Freediving",
+      "Wine selection"
+    ]
+  },
+  "compare": {
+    "title": "Price",
+    "boatLabel": "Boat",
+    "guestsLabel": "Guests for the day",
+    "priceLabel": "Price for the boat, about 8 hours",
+    "perPersonLabel": "From, per person (full boat)",
+    "note": "Final price for the whole boat. 100% at booking by bank transfer; the boat is confirmed on receipt.\n\nIn high season, availability changes fast: once you choose your date and boat, we confirm availability the same day."
+  },
+  "faq": {
+    "eyebrow": "Good to know",
+    "title": "Questions and answers",
+    "items": [
+      {
+        "question": "Which boat for our group?",
+        "answer": "Up to 12 guests: Medium. 13 or 14: Large. 15 or 16: Extra Large. More than 16: two boats, on request."
+      },
+      {
+        "question": "How do we pay?",
+        "answer": "100% at booking by bank transfer. In high season availability changes fast: we confirm the boat as soon as the transfer is received."
+      },
+      {
+        "question": "What if the weather turns?",
+        "answer": "We move your day or refund it in full."
+      },
+      {
+        "question": "Do you also do sunsets?",
+        "answer": "Yes. A shorter sunset sail is available on the same boats, on request."
+      },
+      {
+        "question": "Can you arrange the transfer?",
+        "answer": "Transfers from Todos Santos or Los Cabos are available on request."
+      },
+      {
+        "question": "How fast do you reply?",
+        "answer": "The same day."
+      }
+    ]
+  },
+  "closing": {
+    "title": "Come remember what it means to be human.",
+    "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto,w_2400/eagleray-web/ERE_-_Atardecer_desde_barco_n9i4on.jpg",
+    "serifLine": true,
+    "showLogo": true,
+    "buttonLabel": "Ask on WhatsApp",
+    "message": "Hi, we'd like a catamaran day tour with Eagle Ray. Date: … Number of guests: … Boat: Medium / Large / Extra Large."
+  }
+}
