@@ -90,8 +90,19 @@ const label = "font-mono text-[.64rem] tracking-[.18em] uppercase md:text-[.68re
       <section class={`${sectionY} bg-surface`}>
         <div class={`${wrap} grid items-start gap-16 lg:grid-cols-12 lg:gap-x-10`}>
           <p class={`${body} text-ink/80 lg:col-span-4`} data-reveal data-tina-field={tinaField(page, "intro")}>{page.intro}</p>
-          <WindPhoto hideEmpty photo={page.introPhoto} field={tinaField(page, "introPhoto")} class="aspect-[4/5] w-full rounded-sm lg:col-span-4" />
-          <WindPhoto hideEmpty photo={page.introPhoto2} field={tinaField(page, "introPhoto2")} class="aspect-[4/5] w-full rounded-sm lg:col-span-4" />
+          {[{ photo: page.introPhoto, key: "introPhoto" }, { photo: page.introPhoto2, key: "introPhoto2" }].map((tile, n) => {
+            const trip = trips[n]?.t;
+            return trip?.name ? (
+              <a href={`#day-${n}`} class="group relative block aspect-[4/5] w-full rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ink lg:col-span-4">
+                <WindPhoto hideEmpty photo={tile.photo} field={tinaField(page, tile.key as "introPhoto")} class="h-full w-full rounded-sm" />
+                <span class="absolute inset-0 flex items-end bg-ink/55 p-6 opacity-0 transition-opacity duration-500 group-hover:opacity-100 group-focus-visible:opacity-100 motion-reduce:transition-none [@media(hover:none)]:opacity-100">
+                  <span class="font-display text-[1.5rem] font-light leading-tight text-white">{trip.name}</span>
+                </span>
+              </a>
+            ) : (
+              <WindPhoto hideEmpty photo={tile.photo} field={tinaField(page, tile.key as "introPhoto")} class="aspect-[4/5] w-full rounded-sm lg:col-span-4" />
+            );
+          })}
         </div>
       </section>
     )
@@ -107,7 +118,7 @@ const label = "font-mono text-[.64rem] tracking-[.18em] uppercase md:text-[.68re
             {trips.map(({ t, i }, n) => {
               const odd = n % 2 === 1;
               return (
-                <article class="grid gap-14 lg:grid-cols-12 lg:gap-x-10" data-tina-field={tinaField(page, "trips", i)}>
+                <article id={`day-${n}`} class="grid scroll-mt-28 gap-14 lg:grid-cols-12 lg:gap-x-10" data-tina-field={tinaField(page, "trips", i)}>
                   <WindPhoto hideEmpty photo={t.photo} class={`aspect-[4/5] w-full max-w-md rounded-sm lg:col-span-5 lg:max-w-none ${odd ? "lg:col-start-8" : "lg:col-start-1"}`} />
                   <div class={`flex flex-col justify-between gap-16 lg:col-span-5 ${odd ? "lg:col-start-1 lg:row-start-1" : "lg:col-start-7"}`} data-reveal>
                     <div>
