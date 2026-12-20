@@ -501,7 +501,7 @@
   "ctaTitle": "Pick your day",
   "ctaText": "Tell us the date, how many of you, and which day you have in mind.",
   "whatsappLabel": "Request on WhatsApp",
-  "whatsappMessage": "Hi! I'd like to book a day trip with Eagle Ray.",
+  "whatsappMessage": "Hi! I'd like to book a day trip with Eagle Ray.\nNumber of guests:\nDate:\nBeverage preferences:\nDietary restriction or requirements: ",
   "contactLabel": "Contact",
   "contactHref": "/en/contact/"
 }
