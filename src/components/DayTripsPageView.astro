@@ -14,6 +14,7 @@ import PageHero from "./ui/PageHero.astro";
 import Button from "./ui/Button.astro";
 import Rates from "./ui/Rates.astro";
 import WindPhoto from "./WindPhoto.astro";
+import SliderDots from "./SliderDots.tsx";
 import DayTripsQuote from "./DayTripsQuote";
 import type { Locale } from "../i18n/config";
 import type { DayTripsPageQuery, SiteSettingsQuery } from "../../tina/__generated__/types";
@@ -46,6 +47,7 @@ const waHref = siteSettings.contact?.whatsapp
   ? `https://wa.me/${siteSettings.contact.whatsapp}${page.whatsappMessage ? `?text=${encodeURIComponent(page.whatsappMessage)}` : ""}`
   : undefined;
 const contactHref = localize(page.contactHref);
+const waBase = siteSettings.contact?.whatsapp ? `https://wa.me/${siteSettings.contact.whatsapp}` : undefined;
 
 const quoteTrips = trips.map(({ t }) => ({
   name: t.name ?? "",
@@ -86,10 +88,10 @@ const label = "font-mono text-[.64rem] tracking-[.18em] uppercase md:text-[.68re
   {
     page.intro && (
       <section class={`${sectionY} bg-surface`}>
-        <div class={`${wrap} grid items-start gap-20 lg:grid-cols-12 lg:gap-x-10`}>
-          <p class={`${body} text-ink/80 lg:col-span-4 lg:col-start-1 lg:mt-24`} data-reveal data-tina-field={tinaField(page, "intro")}>{page.intro}</p>
-          <WindPhoto photo={page.introPhoto} field={tinaField(page, "introPhoto")} class="aspect-[4/5] w-full max-w-sm rounded-sm lg:col-span-4 lg:col-start-5 lg:max-w-none" />
-          <WindPhoto photo={page.introPhoto2} field={tinaField(page, "introPhoto2")} class="aspect-[4/3] w-full self-end rounded-sm lg:col-span-4 lg:col-start-9 lg:mt-40" />
+        <div class={`${wrap} grid items-start gap-16 lg:grid-cols-12 lg:gap-x-10`}>
+          <p class={`${body} text-ink/80 lg:col-span-4`} data-reveal data-tina-field={tinaField(page, "intro")}>{page.intro}</p>
+          <WindPhoto hideEmpty photo={page.introPhoto} field={tinaField(page, "introPhoto")} class="aspect-[4/5] w-full rounded-sm lg:col-span-4" />
+          <WindPhoto hideEmpty photo={page.introPhoto2} field={tinaField(page, "introPhoto2")} class="aspect-[4/5] w-full rounded-sm lg:col-span-4" />
         </div>
       </section>
     )
@@ -100,36 +102,50 @@ const label = "font-mono text-[.64rem] tracking-[.18em] uppercase md:text-[.68re
       <section id="days" class="scroll-mt-24 bg-surface pb-28 md:pb-44">
         <div class={wrap}>
           {page.tripsTitle && <h2 class="sr-only" data-tina-field={tinaField(page, "tripsTitle")}>{page.tripsTitle}</h2>}
+          {page.tripsHint && <p class={`${body} mb-24 text-ink/60 md:mb-32 lg:ml-[calc(100%/12*5)]`} data-reveal data-tina-field={tinaField(page, "tripsHint")}>{page.tripsHint}</p>}
           <div class="grid gap-40 md:gap-56">
             {trips.map(({ t, i }, n) => {
               const odd = n % 2 === 1;
               return (
-                <article class="grid gap-14 lg:grid-cols-12 lg:gap-x-10 lg:gap-y-20" data-tina-field={tinaField(page, "trips", i)}>
-                  <WindPhoto photo={t.photo} class={`aspect-[4/5] w-full max-w-sm rounded-sm lg:col-span-5 lg:row-start-1 lg:max-w-none ${odd ? "lg:col-start-8" : "lg:col-start-1"}`} />
-                  <div class={`self-center lg:col-span-4 lg:row-start-1 ${odd ? "lg:col-start-2" : "lg:col-start-7"}`} data-reveal>
-                    {t.duration && <p class={`${label} text-ink/60`}>{t.duration}</p>}
-                    {t.name && <h3 class="mt-6 font-display text-[1.4rem] leading-[1.2] font-light tracking-[-.015em] md:text-[1.8rem]">{t.name}</h3>}
-                    {t.text && <p class={`${body} mt-7 text-ink/75`}>{t.text}</p>}
-                    {page.ratesLabel && (t.prices ?? []).length > 0 && (
-                      <div class="mt-12 max-w-sm">
-                        <Rates label={page.ratesLabel} field={tinaField(page, "ratesLabel")}>
-                          <dl class="divide-y divide-ink/10">
-                            {(t.prices ?? []).flatMap((p) =>
-                              p?.boat ? [<div class="flex items-baseline justify-between gap-6 py-3 text-[.88rem]"><dt>{boatLabel(p.boat)}</dt><dd class="tabular-nums">{money(p.price)}</dd></div>] : [],
-                            )}
-                          </dl>
-                          {page.tripsRatesNote && <p class="mt-3 text-[.76rem] leading-[1.6] text-ink/55" data-tina-field={tinaField(page, "tripsRatesNote")}>{page.tripsRatesNote}</p>}
-                        </Rates>
-                        {showQuote && page.calcLinkLabel && (
-                          <a href="#plan" class="mt-5 inline-flex items-center gap-2 text-[.76rem] text-ink/60 underline-offset-4 transition-colors hover:text-ink hover:underline focus-visible:outline-offset-4 motion-reduce:transition-none" data-tina-field={tinaField(page, "calcLinkLabel")}>
-                            {page.calcLinkLabel}
-                            <svg aria-hidden="true" viewBox="0 0 24 24" class="size-3.5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"></path></svg>
-                          </a>
-                        )}
-                      </div>
-                    )}
+                <article class="grid gap-14 lg:grid-cols-12 lg:gap-x-10" data-tina-field={tinaField(page, "trips", i)}>
+                  <WindPhoto hideEmpty photo={t.photo} class={`aspect-[4/5] w-full max-w-md rounded-sm lg:col-span-5 lg:max-w-none ${odd ? "lg:col-start-8" : "lg:col-start-1"}`} />
+                  <div class={`flex flex-col justify-between gap-16 lg:col-span-5 ${odd ? "lg:col-start-1 lg:row-start-1" : "lg:col-start-7"}`} data-reveal>
+                    <div>
+                      {t.duration && <p class={`${label} text-ink/60`}>{t.duration}</p>}
+                      {t.name && <h3 class="mt-6 font-display text-[1.4rem] leading-[1.2] font-light tracking-[-.015em] md:text-[1.8rem]">{t.name}</h3>}
+                      {t.text && <p class={`${body} mt-7 text-ink/75`}>{t.text}</p>}
+                      {page.includedLabel && (t.included ?? []).length > 0 && (
+                        <div class="mt-12 max-w-sm">
+                          <Rates label={page.includedLabel} field={tinaField(page, "includedLabel")}>
+                            <ul class="grid gap-2.5 py-1 text-[.88rem] leading-[1.6] text-ink/80" data-tina-field={tinaField(page, "trips", i)}>
+                              {(t.included ?? []).flatMap((x) => (x ? [<li>{x}</li>] : []))}
+                            </ul>
+                          </Rates>
+                        </div>
+                      )}
+                      {page.ratesLabel && (t.prices ?? []).length > 0 && (
+                        <div class={`${(t.included ?? []).length > 0 && page.includedLabel ? "mt-6" : "mt-12"} max-w-sm`}>
+                          <Rates label={page.ratesLabel} field={tinaField(page, "ratesLabel")}>
+                            <dl class="divide-y divide-ink/10">
+                              {(t.prices ?? []).flatMap((p) =>
+                                p?.boat ? [<div class="flex items-baseline justify-between gap-6 py-3 text-[.88rem]"><dt>{boatLabel(p.boat)}</dt><dd class="tabular-nums">{money(p.price)}</dd></div>] : [],
+                              )}
+                            </dl>
+                            {page.tripsRatesNote && <p class="mt-3 text-[.76rem] leading-[1.6] text-ink/55" data-tina-field={tinaField(page, "tripsRatesNote")}>{page.tripsRatesNote}</p>}
+                            <div class="mt-6 flex flex-wrap gap-3">
+                              {showQuote && page.calcLinkLabel && (
+                                <span class="contents" data-plan-trip={String(n)}><Button href="#plan" variant="ghost" size="sm" data-tina-field={tinaField(page, "calcLinkLabel")}>{page.calcLinkLabel}</Button></span>
+                              )}
+                              {waBase && page.bookLabel && (
+                                <Button href={`${waBase}?text=${encodeURIComponent((page.bookMessage ?? "").replace("{day}", t.name ?? ""))}`} variant="primary" size="sm" target="_blank" data-tina-field={tinaField(page, "bookLabel")}>{page.bookLabel}</Button>
+                              )}
+                            </div>
+                          </Rates>
+                        </div>
+                      )}
+                    </div>
+                    <WindPhoto hideEmpty photo={t.photo2} class="aspect-[3/2] w-full rounded-sm" />
                   </div>
-                  <WindPhoto photo={t.photo2} class={`aspect-[4/3] w-full rounded-sm lg:col-span-5 lg:row-start-2 ${odd ? "lg:col-start-2" : "lg:col-start-7"}`} />
                 </article>
               );
             })}
@@ -140,7 +156,7 @@ const label = "font-mono text-[.64rem] tracking-[.18em] uppercase md:text-[.68re
     )
   }
 
-  <WindPhoto photo={page.interludeA} field={tinaField(page, "interludeA")} class="aspect-[4/3] w-full md:aspect-[21/9]" />
+  <WindPhoto hideEmpty photo={page.interludeA} field={tinaField(page, "interludeA")} class="aspect-[4/3] w-full md:aspect-[21/9]" />
 
   {
     page.leaderTitle && (
@@ -150,12 +166,12 @@ const label = "font-mono text-[.64rem] tracking-[.18em] uppercase md:text-[.68re
             <h2 class={`${title} max-w-[14em] lg:col-span-5`} data-tina-field={tinaField(page, "leaderTitle")}>{page.leaderTitle}</h2>
             {page.leaderText && <p class={`${body} text-ink/75 lg:col-span-4 lg:col-start-7`} data-tina-field={tinaField(page, "leaderText")}>{page.leaderText}</p>}
           </div>
-          <WindPhoto photo={page.leaderPhoto} field={tinaField(page, "leaderPhoto")} class="mt-24 aspect-[3/2] w-full rounded-sm lg:w-8/12" />
+          <WindPhoto hideEmpty photo={page.leaderPhoto} field={tinaField(page, "leaderPhoto")} class="mt-24 aspect-[3/2] w-full rounded-sm lg:w-8/12" />
           {portraits.length > 0 && (
             <ul class="mt-28 grid grid-cols-2 gap-x-6 gap-y-16 md:grid-cols-4 lg:gap-x-10" data-tina-field={tinaField(page, "leaderPortraits")}>
               {portraits.map(({ p, i }) => (
                 <li data-tina-field={tinaField(page, "leaderPortraits", i)}>
-                  <WindPhoto photo={p.photo} class="aspect-[4/5] w-full rounded-sm" />
+                  <WindPhoto hideEmpty photo={p.photo} class="aspect-[4/5] w-full rounded-sm" />
                   {p.name && <p class="mt-5 text-[.88rem] font-medium">{p.name}</p>}
                   {p.line && <p class="mt-1.5 max-w-[22em] text-[.84rem] leading-[1.65] text-ink/60">{p.line}</p>}
                 </li>
@@ -172,19 +188,40 @@ const label = "font-mono text-[.64rem] tracking-[.18em] uppercase md:text-[.68re
       <section class="bg-surface pb-28 md:pb-44">
         <div class={wrap}>
           <h2 class={title} data-reveal data-tina-field={tinaField(page, "boatsTitle")}>{page.boatsTitle}</h2>
-          <ul class="mt-20 grid gap-28 md:gap-40" data-reveal>
-            {boats.map(({ b, i }) => (
-              <li data-tina-field={tinaField(page, "boats", i)}>
-                <WindPhoto photo={b.photo} class="aspect-[4/3] w-full rounded-sm md:aspect-[16/9]" />
-                <div class="mt-10 grid gap-6 lg:grid-cols-12 lg:gap-x-10">
-                  <div class="lg:col-span-5">
-                    {b.size && <p class={`${label} text-ink/60`}>{b.size}</p>}
-                    {b.name && <h3 class="mt-3 font-display text-[1.4rem] leading-[1.2] font-light tracking-[-.015em] md:text-[1.8rem]">{b.name}</h3>}
+          <ul class="mt-20 grid gap-32 md:gap-44">
+            {boats.map(({ b, i }) => {
+              const slides = [b.photo, ...(b.gallery ?? [])].flatMap((ph) => (ph?.image ? [{ image: ph.image, alt: ph.imageAlt ?? "" }] : []));
+              return (
+                <li data-tina-field={tinaField(page, "boats", i)}>
+                  {slides.length > 0 && (
+                    <div
+                      data-boat-slider={String(i)}
+                      class="flex snap-x snap-mandatory gap-4 overflow-x-auto pb-2 [scrollbar-width:none] md:gap-6 [&::-webkit-scrollbar]:hidden"
+                      tabindex="0"
+                      role="group"
+                      aria-label={[b.name, b.model].filter(Boolean).join(" · ")}
+                    >
+                      {slides.map((sl, k) => (
+                        <div class="boat-slide aspect-[4/3] w-[88%] shrink-0 snap-start overflow-hidden rounded-sm bg-ink/10 md:aspect-[16/10] md:w-[72%]">
+                          <img src={sl.image} alt={sl.alt} loading={k === 0 ? "eager" : "lazy"} decoding="async" class="h-full w-full object-cover" />
+                        </div>
+                      ))}
+                    </div>
+                  )}
+                  {slides.length > 1 && <SliderDots client:visible sliderSelector={`[data-boat-slider="${i}"]`} cardSelector=".boat-slide" count={slides.length} labelPrefix={page.boatsDotsLabel ?? "Go to photo"} />}
+                  <div class="mt-10 grid gap-6 lg:grid-cols-12 lg:gap-x-10">
+                    <div class="lg:col-span-5">
+                      {(b.model || b.size) && <p class={`${label} text-ink/60`}>{b.model ?? b.size}</p>}
+                      {b.name && <h3 class="mt-3 font-display text-[1.4rem] leading-[1.2] font-light tracking-[-.015em] md:text-[1.8rem]">{b.name}</h3>}
+                    </div>
+                    <div class="lg:col-span-5 lg:col-start-7">
+                      {b.text && <p class={`${body} text-ink/70`}>{b.text}</p>}
+                      {page.boatsPhotoNote && <p class="mt-4 text-[.76rem] leading-[1.6] text-ink/50" data-tina-field={tinaField(page, "boatsPhotoNote")}>{page.boatsPhotoNote}</p>}
+                    </div>
                   </div>
-                  {b.text && <p class={`${body} text-ink/70 lg:col-span-5 lg:col-start-7`}>{b.text}</p>}
-                </div>
-              </li>
-            ))}
+                </li>
+              );
+            })}
           </ul>
           {page.boatsNote && <p class="mt-28 max-w-[40em] text-[.85rem] leading-[1.75] text-ink/55" data-reveal data-tina-field={tinaField(page, "boatsNote")}>{page.boatsNote}</p>}
         </div>
@@ -192,7 +229,7 @@ const label = "font-mono text-[.64rem] tracking-[.18em] uppercase md:text-[.68re
     )
   }
 
-  <WindPhoto photo={page.interludeB} field={tinaField(page, "interludeB")} class="aspect-[4/3] w-full md:aspect-[21/9]" />
+  <WindPhoto hideEmpty photo={page.interludeB} field={tinaField(page, "interludeB")} class="aspect-[4/3] w-full md:aspect-[21/9]" />
 
   {
     (onboard.length > 0 || notOnboard.length > 0) && (
@@ -226,7 +263,7 @@ const label = "font-mono text-[.64rem] tracking-[.18em] uppercase md:text-[.68re
           <ul class="mt-24 grid grid-cols-2 gap-x-5 gap-y-16 md:grid-cols-4 lg:gap-x-10" data-reveal data-tina-field={tinaField(page, "addItems")}>
             {adds.map(({ a, i }) => (
               <li data-tina-field={tinaField(page, "addItems", i)}>
-                <WindPhoto photo={a.photo} class="aspect-[4/5] w-full rounded-sm" />
+                <WindPhoto hideEmpty photo={a.photo} class="aspect-[4/5] w-full rounded-sm" />
                 <p class="mt-5 max-w-[16em] text-[.88rem] leading-[1.65] text-ink/80">{a.label}</p>
               </li>
             ))}
@@ -267,7 +304,7 @@ const label = "font-mono text-[.64rem] tracking-[.18em] uppercase md:text-[.68re
           {page.ctaPhoto?.image && (
             <img src={page.ctaPhoto.image} alt={page.ctaPhoto.imageAlt ?? ""} loading="lazy" decoding="async" class="h-full w-full object-cover" data-tina-field={tinaField(page, "ctaPhoto")} />
           )}
-          <div class="absolute inset-0 bg-ink/45"></div>
+          <div class="absolute inset-0 bg-ink/55"></div>
         </div>
         <div class="mx-auto w-full max-w-5xl" data-reveal>
           <div class="text-center">
@@ -275,8 +312,28 @@ const label = "font-mono text-[.64rem] tracking-[.18em] uppercase md:text-[.68re
             {page.ctaText && <p class="mx-auto mt-7 max-w-[30em] text-[.95rem] leading-[1.85] text-surface/90 md:text-[1rem]" data-tina-field={tinaField(page, "ctaText")}>{page.ctaText}</p>}
           </div>
           {
+            (page.steps ?? []).length > 0 && (
+              <div class="mt-20 text-left">
+                {page.stepsTitle && <h3 class={`${label} text-surface/70`} data-tina-field={tinaField(page, "stepsTitle")}>{page.stepsTitle}</h3>}
+                <ol class="mt-8 grid gap-10 md:grid-cols-3 md:gap-12" data-tina-field={tinaField(page, "steps")}>
+                  {(page.steps ?? []).flatMap((st, n) =>
+                    st?.title
+                      ? [
+                          <li class="border-t border-surface/40 pt-5">
+                            <p class="font-mono text-[.64rem] tracking-[.18em] text-surface/60">{String(n + 1).padStart(2, "0")}</p>
+                            <p class="mt-3 font-display text-[1.1rem] leading-[1.3] font-light">{st.title}</p>
+                            {st.text && <p class="mt-3 max-w-[26em] text-[.85rem] leading-[1.75] text-surface/80">{st.text}</p>}
+                          </li>,
+                        ]
+                      : [],
+                  )}
+                </ol>
+              </div>
+            )
+          }
+          {
             showQuote && (
-              <details class="group mx-auto mt-16 max-w-2xl open:max-w-5xl [&_summary]:mx-auto">
+              <details class="group mx-auto mt-20 max-w-2xl open:max-w-5xl [&_summary]:mx-auto">
                 <summary class="flex cursor-pointer list-none items-center justify-between gap-6 border-y border-surface/50 py-5 font-display text-[1.05rem] font-light focus-visible:outline-offset-4 [&::-webkit-details-marker]:hidden">
                   <span data-tina-field={tinaField(page, "quoteTitle")}>{page.quoteTitle}</span>
                   <svg aria-hidden="true" viewBox="0 0 24 24" class="size-4 shrink-0" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M5 12h14"></path><path d="M12 5v14" class="origin-center transition-transform duration-300 group-open:scale-y-0 motion-reduce:transition-none"></path></svg>
@@ -407,13 +464,18 @@ const label = "font-mono text-[.64rem] tracking-[.18em] uppercase md:text-[.68re
 </div>
 
 <script>
-  // "Pick your day" and the small calculator links open the folded calculator when they scroll to it.
-  const openPlan = () => {
+  // "Quote your day" buttons open the folded calculator with that day already chosen.
+  const openPlan = (trip?: string | null) => {
     const d = document.querySelector<HTMLDetailsElement>("#plan details");
     if (d) d.open = true;
+    if (trip != null && trip !== "") {
+      (window as unknown as { __dayTripChoice?: number }).__dayTripChoice = Number(trip);
+      window.dispatchEvent(new CustomEvent("daytrip:choose", { detail: Number(trip) }));
+    }
   };
   document.addEventListener("click", (e) => {
-    if ((e.target as Element).closest('a[href="#plan"]')) openPlan();
+    const a = (e.target as Element).closest<HTMLElement>('a[href="#plan"]');
+    if (a) openPlan(a.closest<HTMLElement>("[data-plan-trip]")?.dataset.planTrip);
   });
   if (location.hash === "#plan") openPlan();
 </script>

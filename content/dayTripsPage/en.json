@@ -64,7 +64,14 @@
         "image": "/assets/proposals/hotel-partners/paddle.webp",
         "imageAlt": "Two paddleboarders on calm water in the evening light",
         "imageNote": ""
-      }
+      },
+      "included": [
+        "3 hours on the water, up to 8 guests",
+        "A private boat and captain",
+        "Your Expedition Leader",
+        "Wine and tapas at anchor",
+        "Water and soft drinks"
+      ]
     },
     {
       "name": "A day in Espíritu Santo",
@@ -99,7 +106,18 @@
         "image": "/assets/proposals/hotel-partners/balandra.webp",
         "imageAlt": "A rocky headland and a pale beach beside clear green water",
         "imageNote": ""
-      }
+      },
+      "included": [
+        "8 hours, up to 8 guests",
+        "A private boat and captain",
+        "Your Expedition Leader",
+        "Lunch on board",
+        "Water and soft drinks",
+        "Snorkel, kayak and paddleboard",
+        "Wetsuits",
+        "A snorkel or spearfishing discovery",
+        "The National Park wristband"
+      ]
     }
   ],
   "tripsNote": "The wind sets the route. Your captain chooses where to anchor.",
@@ -122,7 +140,7 @@
     "crew tip (15% suggested)"
   ],
   "boatsTitle": "Choose your boat",
-  "boatsDotsLabel": "Go to boat",
+  "boatsDotsLabel": "Go to photo",
   "boats": [
     {
       "name": "Classic sailboat",
@@ -133,7 +151,34 @@
         "imageAlt": "A classic wooden-trimmed sailboat moored in a sunny marina with palm trees behind",
         "imageNote": ""
       },
-      "id": "classic"
+      "id": "classic",
+      "model": "Downeast 38",
+      "gallery": [
+        {
+          "image": "/assets/img/boats/olympia-06.webp",
+          "imageAlt": "The Downeast 38 sailboat moored in a marina, white hull with wooden trim"
+        },
+        {
+          "image": "/assets/img/boats/olympia-05.webp",
+          "imageAlt": "The cockpit with the helm, blue cushions and a shade over the deck"
+        },
+        {
+          "image": "/assets/img/boats/olympia-02.webp",
+          "imageAlt": "Cushions to lie back on at the bow"
+        },
+        {
+          "image": "/assets/img/boats/olympia-08.webp",
+          "imageAlt": "A wooden steering wheel and cushions in the cockpit"
+        },
+        {
+          "image": "/assets/img/boats/olympia-04.webp",
+          "imageAlt": "A barbecue on the stern rail, with the marina behind"
+        },
+        {
+          "image": "/assets/img/boats/olympia-07.webp",
+          "imageAlt": "The sailboat seen from the dock, with a shade sail over the deck"
+        }
+      ]
     },
     {
       "name": "Sailing yacht",
@@ -144,21 +189,75 @@
         "imageAlt": "A sailing yacht at anchor off a pale rocky coast under a blue sky",
         "imageNote": ""
       },
-      "id": "yacht"
+      "id": "yacht",
+      "model": "Beneteau Sense 55",
+      "gallery": [
+        {
+          "image": "/assets/img/boats/beneteau-sense-55-03.webp",
+          "imageAlt": "The sailing yacht at anchor in a deep blue bay with a rocky coast"
+        },
+        {
+          "image": "/assets/img/boats/beneteau-sense-55-11.webp",
+          "imageAlt": "Shaded cockpit lounge with grey cushions and a low table"
+        },
+        {
+          "image": "/assets/img/boats/beneteau-sense-55-08.webp",
+          "imageAlt": "Bright saloon with a table set for lunch and a wooden galley"
+        },
+        {
+          "image": "/assets/img/boats/beneteau-sense-55-02.webp",
+          "imageAlt": "A glass of white wine held over a grill with food cooking on board"
+        },
+        {
+          "image": "/assets/img/boats/beneteau-sense-55-05.webp",
+          "imageAlt": "A fruit platter and a table set on board"
+        },
+        {
+          "image": "/assets/img/boats/beneteau-sense-55-01.webp",
+          "imageAlt": "A double cabin with a blue bedspread and wood panelling"
+        }
+      ]
     },
     {
       "name": "Catamaran",
       "size": "45 ft",
       "text": "The most deck space, with a chef on board.",
       "photo": {
-        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Boats/ERE_-_Boat_-_Fountaine_Pajot_Saona_47_-_Catamaran_-_Kaia_-_Kaia_vista_aerea_de_atras_listn5.jpg",
-        "imageAlt": "A catamaran seen from above at anchor in turquoise water",
+        "image": "/assets/img/boats/lagoon-450-2018-03.webp",
+        "imageAlt": "The catamaran at anchor in clear turquoise water, seen from above",
         "imageNote": ""
       },
-      "id": "catamaran"
+      "id": "catamaran",
+      "model": "Lagoon 450",
+      "gallery": [
+        {
+          "image": "/assets/img/boats/lagoon-450-2018-06.webp",
+          "imageAlt": "Shaded cockpit with a dining table and cushioned lounges, open to the sea behind"
+        },
+        {
+          "image": "/assets/img/boats/lagoon-450-2018-11.webp",
+          "imageAlt": "Foredeck lounge cushions and trampoline nets"
+        },
+        {
+          "image": "/assets/img/boats/lagoon-450-2018-09.webp",
+          "imageAlt": "Cockpit dining table with director's chairs and the galley beside it"
+        },
+        {
+          "image": "/assets/img/boats/lagoon-450-2018-10.webp",
+          "imageAlt": "Saloon with a corner sofa, a table and windows all around"
+        },
+        {
+          "image": "/assets/img/boats/lagoon-450-2018-08.webp",
+          "imageAlt": "Wide sunbathing cushions on the deck at sea"
+        },
+        {
+          "image": "/assets/img/boats/lagoon-450-2018-05.webp",
+          "imageAlt": "The catamaran at anchor at dusk under a dark mountain ridge"
+        }
+      ]
     }
   ],
-  "boatsNote": "Up to 8 guests on every boat. The exact boat is confirmed when you book.",
+  "boatsNote": "Up to 8 guests on every boat.",
   "addTitle": "Add to your day",
   "addItems": [
     {
@@ -384,5 +483,25 @@
     "imageAlt": "The helm of a catamaran, with the dry hills of an island across the water",
     "imageNote": ""
   },
-  "calcLinkLabel": "Quote your day in our calculator"
+  "calcLinkLabel": "Quote your day",
+  "boatsPhotoNote": "This model or one of equal or higher category, confirmed when you book.",
+  "bookLabel": "Book on WhatsApp",
+  "bookMessage": "Hi! I'd like to book: {day}.\n\nNumber of guests:\nDate:\nBeverage preference or requirements:",
+  "includedLabel": "What's included",
+  "tripsHint": "Not sure which one? Sunset & Wine is an easy evening on the water, good for any group. A day in Espíritu Santo is for those who want the islands, the swimming and the snorkel.",
+  "stepsTitle": "How it works",
+  "steps": [
+    {
+      "title": "Choose",
+      "text": "Pick your day, your boat and your date, here or on WhatsApp."
+    },
+    {
+      "title": "Confirm",
+      "text": "We confirm availability and the exact boat the same day."
+    },
+    {
+      "title": "Pay",
+      "text": "In full, through a secure payment link. Your Expedition Leader's contact arrives after booking."
+    }
+  ]
 }
