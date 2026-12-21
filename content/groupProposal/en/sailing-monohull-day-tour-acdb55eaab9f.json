@@ -1,0 +1,282 @@
+{
+  "title": "Sea of Cortez day tour on a sailing monohull (private)",
+  "order": [
+    "glance",
+    "cinematicRoute",
+    "boats",
+    "aboard",
+    "dive",
+    "faq",
+    "closing"
+  ],
+  "hero": {
+    "image": "/assets/proposals/day-trip-catamaran/balandra-aerial.webp",
+    "imageAlt": "Aerial view of Balandra: white sand, turquoise water and red hills",
+    "note": "Your private day",
+    "title": "Your Eagle Ray day at sea",
+    "subtitle": "Marina Palmira · 9:00 am to about 5:00 pm · Isla Espíritu Santo · a private sailing monohull, your own Expedition Leader."
+  },
+  "cinematicRoute": {
+    "title": "Your day, hour by hour",
+    "intro": "You leave Marina Palmira at 9:00 am and are back at about 5:00 pm. The morning is the same for everyone. For the afternoon, choose between Balandra and swimming with sea lions: the two tabs show each option.",
+    "places": [
+      {
+        "key": "palmira",
+        "name": "Marina Palmira",
+        "sub": "Start and finish",
+        "lat": 24.1585,
+        "lon": -110.3245
+      },
+      {
+        "key": "beach",
+        "name": "La Dispensa or Punta Lupona",
+        "sub": "Beach time, about 40 minutes",
+        "lat": 24.4475,
+        "lon": -110.3395
+      },
+      {
+        "key": "balandra",
+        "name": "Playa Balandra",
+        "sub": "Clear shallow water, about 40 minutes",
+        "lat": 24.3158,
+        "lon": -110.3236
+      },
+      {
+        "key": "lions",
+        "name": "Sea lion colony",
+        "sub": "Swim and snorkel with a certified guide",
+        "lat": 24.5988,
+        "lon": -110.402
+      }
+    ],
+    "trips": [
+      {
+        "tab": "Balandra",
+        "beats": [
+          {
+            "label": "9:00 am to 12:40 pm · To the island",
+            "title": "Marina Palmira to Espíritu Santo",
+            "text": "You board at 9:00 and sail north. Your Expedition Leader tells you what to look for on the way. You reach Espíritu Santo between 11:40 and noon, about 2 hours 40 minutes to 3 hours of sailing, and spend about 40 minutes on one of two beaches: La Dispensa or Punta Lupona, depending on the sea.",
+            "night": "",
+            "from": "palmira",
+            "to": "beach",
+            "image": "/assets/img/boats/monohull-38-02.webp",
+            "imageAlt": "Cushions to lie back on at the bow of a sailing monohull",
+            "imageNote": ""
+          },
+          {
+            "label": "12:40 to 2:40 pm · Option 1",
+            "title": "Playa Balandra",
+            "text": "We sail back along the coast and anchor at Balandra: about 40 minutes of clear, shallow water and time for photographs.",
+            "night": "",
+            "from": "beach",
+            "to": "balandra",
+            "image": "/assets/proposals/day-trip-catamaran/balandra-aerial.webp",
+            "imageAlt": "Aerial view of Balandra: white sand, turquoise water and red hills",
+            "imageNote": ""
+          },
+          {
+            "label": "2:40 to 5:00 pm · Back",
+            "title": "Back to Marina Palmira",
+            "text": "The sail home, with the afternoon light. We reach the dock at about 5:00 pm.",
+            "night": "",
+            "from": "balandra",
+            "to": "palmira",
+            "image": "/assets/proposals/hotel-partners/sunset-sailing-a-bordo.webp",
+            "imageAlt": "Guests on the deck of a sailboat at golden sunset",
+            "imageNote": ""
+          }
+        ]
+      },
+      {
+        "tab": "Sea lions",
+        "beats": [
+          {
+            "label": "9:00 am to 12:40 pm · To the island",
+            "title": "Marina Palmira to Espíritu Santo",
+            "text": "You board at 9:00 and sail north. Your Expedition Leader tells you what to look for on the way. You reach Espíritu Santo between 11:40 and noon, about 2 hours 40 minutes to 3 hours of sailing, and spend about 40 minutes on one of two beaches: La Dispensa or Punta Lupona, depending on the sea.",
+            "night": "",
+            "from": "palmira",
+            "to": "beach",
+            "image": "/assets/img/boats/monohull-38-02.webp",
+            "imageAlt": "Cushions to lie back on at the bow of a sailing monohull",
+            "imageNote": ""
+          },
+          {
+            "label": "12:40 to 2:40 pm · Option 2",
+            "title": "Swim with sea lions",
+            "text": "Swim and snorkel with the sea lions, with a certified guide in the water with you. This activity costs $1,000 MXN per person, and the group decides together.",
+            "night": "",
+            "from": "beach",
+            "to": "lions",
+            "image": "/assets/img/la-paz/hero-sea-lion-beach.webp",
+            "imageAlt": "A sea lion resting on a sandy beach",
+            "imageNote": ""
+          },
+          {
+            "label": "2:40 to 5:00 pm · Back",
+            "title": "Back to Marina Palmira",
+            "text": "The sail home, with the afternoon light. We reach the dock at about 5:00 pm.",
+            "night": "",
+            "from": "lions",
+            "to": "palmira",
+            "image": "/assets/proposals/hotel-partners/sunset-sailing-a-bordo.webp",
+            "imageAlt": "Guests on the deck of a sailboat at golden sunset",
+            "imageNote": ""
+          }
+        ]
+      }
+    ],
+    "mapNote": "Approximate route. The times depend on the sea, the weather and how the day goes. Map data © OpenStreetMap contributors.",
+    "footnote": "Times are approximate and can change with the sea, the weather and how the activities go. Swimming with sea lions is an extra, $1,000 MXN per person, and needs a certified guide. Your captain confirms the beach and the afternoon on the day."
+  },
+  "boats": {
+    "title": "Your boat",
+    "intro": "A sailing monohull for your group, the whole day. The exact boat is confirmed when you book: this model or one of equal or higher category.",
+    "options": [
+      {
+        "name": "Sailing monohull",
+        "intro": "A classic sailing monohull with a wooden-trimmed deck, a shaded cockpit and cushions at the bow to lie back on.",
+        "gallery": [
+          {
+            "image": "/assets/img/boats/monohull-38-06.webp",
+            "alt": "The Downeast 38 sailboat moored in a marina, white hull with wooden trim",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/monohull-38-05.webp",
+            "alt": "The cockpit with the helm, blue cushions and a shade over the deck",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/monohull-38-02.webp",
+            "alt": "Cushions to lie back on at the bow",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/monohull-38-08.webp",
+            "alt": "A wooden steering wheel and cushions in the cockpit",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/monohull-38-04.webp",
+            "alt": "A barbecue on the stern rail, with the marina behind",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/monohull-38-07.webp",
+            "alt": "The sailboat seen from the dock, with a shade sail over the deck",
+            "caption": ""
+          }
+        ],
+        "specs": "Downeast 38 · 38 ft (11.6 m)",
+        "features": [
+          "Shaded cockpit with cushions and a helm you can take a turn at",
+          "Cushions at the bow to lie back on",
+          "Barbecue on the stern rail",
+          "Tender for beach landings"
+        ],
+        "tier": "Your boat",
+        "cardSize": "Sailing monohull · 38 ft",
+        "guestsHeadline": "",
+        "priceHeadline": "",
+        "fromPerPerson": "",
+        "dates": "",
+        "suits": "",
+        "foodDrinks": ""
+      }
+    ]
+  },
+  "aboard": {
+    "title": "Included and not included",
+    "text": "One boat, one crew, everything for the day.",
+    "onTitle": "Included",
+    "onBoard": [
+      "8 hours, up to 8 guests",
+      "A private boat and captain",
+      "Your Expedition Leader",
+      "Lunch on board",
+      "Water and soft drinks",
+      "Snorkel, kayak and paddleboard",
+      "Wetsuits",
+      "A snorkel or spearfishing discovery",
+      "The National Park wristband"
+    ],
+    "offTitle": "Not included",
+    "notOnBoard": [
+      "Swimming with sea lions: $1,000 MXN per person, with a certified guide",
+      "Alcohol, available on request",
+      "Crew gratuities (15% recommended)"
+    ]
+  },
+  "dive": {
+    "title": "Add to your day",
+    "text": "One extra most groups ask for.",
+    "activities": [],
+    "feature": {
+      "title": "Swimming with sea lions",
+      "text": "Swim and snorkel with the sea lions, with a certified guide in the water with you. $1,000 MXN per person. It replaces Balandra in the afternoon, and the group decides together.",
+      "image": "/assets/img/la-paz/hero-sea-lion-beach.webp",
+      "imageAlt": "A sea lion resting on a sandy beach",
+      "items": []
+    }
+  },
+  "faq": {
+    "eyebrow": "Good to know",
+    "title": "Questions and answers",
+    "items": [
+      {
+        "question": "What time do we leave and come back?",
+        "answer": "We leave Marina Palmira at 9:00 am and are back at about 5:00 pm. The times are approximate and depend on the sea and the weather."
+      },
+      {
+        "question": "Which beach do we go to?",
+        "answer": "One of two: La Dispensa or Punta Lupona, depending on the sea on the day. Your captain decides when you are there."
+      },
+      {
+        "question": "Balandra or sea lions?",
+        "answer": "The afternoon is one or the other. Swimming with sea lions is an extra, $1,000 MXN per person, with a certified guide. Tell your Expedition Leader before you board."
+      },
+      {
+        "question": "What if the weather turns?",
+        "answer": "We move your day or refund it in full."
+      }
+    ]
+  },
+  "closing": {
+    "title": "Come remember what it means to be human.",
+    "image": "/assets/proposals/hotel-partners/balandra.webp",
+    "serifLine": true,
+    "showLogo": true,
+    "buttonLabel": "Write to us on WhatsApp",
+    "message": "Hi! We have a question about our day tour on the sailing monohull."
+  },
+  "glance": {
+    "items": [
+      {
+        "label": "Day",
+        "value": "Tuesday, December 22"
+      },
+      {
+        "label": "Place",
+        "value": "Marina Palmira, La Paz"
+      },
+      {
+        "label": "Departure",
+        "value": "9:00 am"
+      },
+      {
+        "label": "Back",
+        "value": "About 5:00 pm"
+      },
+      {
+        "label": "Where",
+        "value": "Isla Espíritu Santo"
+      },
+      {
+        "label": "Boat",
+        "value": "Sailing monohull · Downeast 38"
+      }
+    ]
+  }
+}

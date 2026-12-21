@@ -1,3 +1,4 @@
+import { cinematicRouteFields } from "../shared/landingBlocks";
 import type { Collection, TinaField } from "tinacms";
 import { ctaField, doNotTranslate, textarea } from "../shared/fields";
 
@@ -165,7 +166,9 @@ const groupProposal: Collection = {
         { value: "boats", label: "The boat" },
         { value: "food", label: "Food on board" },
         { value: "aboard", label: "What is aboard" },
+        { value: "glance", label: "The day at a glance (dark strip of small boxes)" },
         { value: "route", label: "Route and map" },
+        { value: "cinematicRoute", label: "Route with a scroll map (photos change as you scroll, a map draws the route)" },
         { value: "dive", label: "Extra activities" },
         { value: "pricing", label: "Price and how to pay" },
         { value: "expedition", label: "Price and booking, in two columns (price left, conditions right)" },
@@ -485,6 +488,32 @@ const groupProposal: Collection = {
           ],
         },
       ],
+    },
+    {
+      type: "object",
+      name: "glance",
+      label: "The day at a glance: a dark strip of small boxes (optional)",
+      description: "Small boxes such as Day, Place, Time. Add 'The day at a glance' to the order of the sections to show it.",
+      fields: [
+        {
+          type: "object",
+          name: "items",
+          label: "Boxes",
+          list: true,
+          ui: { itemProps: (item: Record<string, any>) => ({ label: item?.label || "Box" }) },
+          fields: [
+            { type: "string", name: "label", label: "Small label", description: 'e.g. "Day"' },
+            { type: "string", name: "value", label: "Value", description: 'e.g. "Tuesday, December 22"' },
+          ],
+        },
+      ],
+    },
+    {
+      type: "object",
+      name: "cinematicRoute",
+      label: "Route with a scroll map (optional)",
+      description: "Full-screen photos that change as the visitor scrolls, with a map that draws the route. Each tab is one way to spend the day. Add 'Route with a scroll map' to the order of the sections to show it.",
+      fields: cinematicRouteFields,
     },
     {
       type: "object",

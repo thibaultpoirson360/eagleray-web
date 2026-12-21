@@ -11,8 +11,9 @@ interface Props {
   tone?: "light" | "dark";
   /** `data-tina-field` marker for the label. */
   field?: string;
+  class?: string;
 }
-const { label, tone = "light", field } = Astro.props;
+const { label, tone = "light", field, class: className = "" } = Astro.props;
 const dark = tone === "dark";
 ---
 
@@ -20,6 +21,7 @@ const dark = tone === "dark";
   class:list={[
     "group border-y [interpolate-size:allow-keywords] details-content:h-0 details-content:overflow-hidden details-content:transition-[height,content-visibility] details-content:duration-500 details-content:ease-soft details-content:transition-discrete open:details-content:h-auto motion-reduce:details-content:transition-none",
     dark ? "border-surface/30" : "border-ink/20",
+    className,
   ]}
 >
   <summary class="flex cursor-pointer list-none items-center justify-between gap-6 py-4 font-mono text-[.72rem] tracking-[.16em] uppercase focus-visible:outline-offset-4 [&::-webkit-details-marker]:hidden">
