@@ -509,6 +509,21 @@
       ]
     },
     {
+      "label": "Swimming with sea lions, with a certified guide.",
+      "photo": {
+        "image": "/assets/proposals/monohull-day/sea-lion.webp",
+        "imageAlt": "A sea lion diving head first through deep blue water, with a trail of bubbles",
+        "imageNote": ""
+      },
+      "variants": [
+        {
+          "name": "Swimming with sea lions",
+          "condition": "Replaces Balandra in the afternoon; the group decides together. A certified guide is in the water with you.",
+          "priceText": "$1,000 MXN / person"
+        }
+      ]
+    },
+    {
       "label": "Kitesurf, pour ceux qui naviguent déjà en autonomie, à La Ventana.",
       "photo": {
         "image": "/assets/proposals/kite/hero-kite.webp",
