@@ -155,7 +155,7 @@
         "guestsHeadline": "10 guests included, up to 30",
         "priceHeadline": "US$7,200",
         "fromPerPerson": "US$720 per person for 10 guests",
-        "extraGuests": "+US$310 per additional guest",
+        "extraGuests": "+US$310 per additional guest, from the 11th",
         "dates": "Mon Dec 28 · Tue Dec 29",
         "suits": "More ground in a day, a long table and an open bar: for groups who want to celebrate.",
         "foodDrinks": "The chef's full menu in courses, from breakfast to dessert. Open bar included, plus soft drinks, juices and water.",
@@ -287,11 +287,11 @@
         "photos": []
       },
       {
-        "label": "Afternoon",
+        "label": "Plan A · Sail",
         "title": "The beach",
         "moments": [
           {
-            "text": "The tender takes the group to the beach. The crew sets up the canopy tent, beach chairs and table on an uninhabited island: no road, no bar, just the group. Snorkel, kayak and paddle. There is an optional dive slot (see add-ons)."
+            "text": "On the Sail, the tender takes the group to the beach. The crew sets up the canopy tent, beach chairs and table on an uninhabited island: no road, no bar, just the group. Snorkel, kayak and paddleboard. There is an optional dive slot (see add-ons)."
           }
         ],
         "photos": [
@@ -308,11 +308,14 @@
         ]
       },
       {
-        "label": "PowerCat only",
-        "title": "Los Islotes",
+        "label": "Plan B · PowerCat",
+        "title": "Swim stops and Los Islotes",
         "moments": [
           {
-            "text": "The PowerCat is faster, so there is time to go on to Los Islotes, home to a sea lion colony. Snorkel with the sea lions, weather allowing."
+            "text": "On the PowerCat, swim stops along the way."
+          },
+          {
+            "text": "Los Islotes is home to a sea lion colony. Snorkel with the sea lions, weather allowing."
           }
         ],
         "photos": []
@@ -328,7 +331,7 @@
         "photos": []
       }
     ],
-    "outro": "Espíritu Santo is a national marine park, and the park wristband is included. Balandra is a protected natural area."
+    "outro": "Espíritu Santo is a national marine park. Balandra is a protected natural area. On the Sail, the park wristband is included. Snorkel gear is brought by Eagle Ray on both plans."
   },
   "food": {
     "title": "At the table on the PowerCat",
@@ -343,66 +346,66 @@
           {
             "image": "/assets/proposals/shaina-sail-vs-powercat/desayuno-huevos-tocino.webp",
             "alt": "Eggs baked in small black skillets beside strips of crisp bacon",
-            "caption": "Eggs and bacon. Baked eggs in small skillets, with crisp bacon."
+            "caption": "Eggs and bacon"
           },
           {
             "image": "/assets/proposals/shaina-sail-vs-powercat/desayuno-quesadillas.webp",
             "alt": "Quesadillas on a wooden board with salad leaves, salsa and cream",
-            "caption": "Quesadillas. With salsa, cream and fresh leaves."
+            "caption": "Quesadillas"
           },
           {
             "image": "/assets/proposals/shaina-sail-vs-powercat/desayuno-hot-cakes.webp",
             "alt": "A stack of hot cakes with butter, strawberries and blackberries",
-            "caption": "Hot cakes. With berries and butter."
+            "caption": "Hot cakes"
           },
           {
             "image": "/assets/proposals/shaina-sail-vs-powercat/desayuno-molletes.webp",
             "alt": "Two molletes topped with pico de gallo, beside three small dishes of salsa",
-            "caption": "Molletes. Toasted bread with pico de gallo and three salsas."
+            "caption": "Molletes"
           },
           {
             "image": "/assets/proposals/shaina-sail-vs-powercat/desayuno-tostada-aguacate.webp",
             "alt": "Avocado toast with tomato, cucumber and seeds on a long white plate",
-            "caption": "Avocado toast. With tomato, cucumber and seeds."
+            "caption": "Avocado toast"
           }
         ]
       },
       {
         "name": "To share",
         "time": "For the table",
-        "text": "Two starters, set in the middle of the table.",
+        "text": "Guacamole in the molcajete and hummus with olives.",
         "photos": [
           {
             "image": "/assets/proposals/shaina-sail-vs-powercat/guacamole-molcajete.webp",
             "alt": "Guacamole in a stone mortar, topped with tomato, radish and pumpkin seeds",
-            "caption": "Guacamole in the molcajete. Served in the stone mortar, with pumpkin seeds."
+            "caption": "Guacamole in the molcajete"
           },
           {
             "image": "/assets/proposals/shaina-sail-vs-powercat/hummus-olivas.webp",
             "alt": "A plate of hummus with chickpeas, a bowl of olives, two dips and flatbread",
-            "caption": "Hummus with olives. With chickpeas, olives and warm flatbread."
+            "caption": "Hummus with olives"
           }
         ]
       },
       {
         "name": "First course",
         "time": "Course 1",
-        "text": "Three small plates for everyone.",
+        "text": "Truffle potato croquettes, melon spheres with serrano ham and garlic and parsley potato wedges.",
         "photos": [
           {
             "image": "/assets/proposals/shaina-sail-vs-powercat/croqueta-papa-trufada.webp",
             "alt": "Three potato croquettes, each on a white spoon-shaped dish",
-            "caption": "Truffle potato croquettes. Crisp outside, soft inside."
+            "caption": "Truffle potato croquettes"
           },
           {
             "image": "/assets/proposals/shaina-sail-vs-powercat/esfera-melon-jamon-serrano.webp",
             "alt": "Three white spoons, each with a melon sphere and a slice of serrano ham",
-            "caption": "Melon spheres with serrano ham. Served on spoons."
+            "caption": "Melon spheres with serrano ham"
           },
           {
             "image": "/assets/proposals/shaina-sail-vs-powercat/papas-gajo.webp",
             "alt": "Golden potato wedges with parsley on a white dish",
-            "caption": "Garlic and parsley potato wedges. Fried and seasoned with parsley."
+            "caption": "Garlic and parsley potato wedges"
           }
         ]
       },
@@ -414,37 +417,37 @@
           {
             "image": "/assets/proposals/shaina-sail-vs-powercat/tapas-caprese.webp",
             "alt": "Toasted bread with pesto, cheese and cherry tomatoes",
-            "caption": "Caprese tapas. Tomato and cheese on toasted bread, with pesto."
+            "caption": "Caprese tapas"
           },
           {
             "image": "/assets/proposals/shaina-sail-vs-powercat/mini-tacos-wonton-atun.webp",
             "alt": "Small crisp tacos filled with diced tuna and mango",
-            "caption": "Tuna wonton mini tacos. Tuna with mango, in crisp wonton shells."
+            "caption": "Tuna wonton mini tacos"
           },
           {
             "image": "/assets/proposals/shaina-sail-vs-powercat/alitas.webp",
             "alt": "Chicken wings with sesame on a wooden board, with carrot and cucumber sticks and two dips",
-            "caption": "Wings. With sesame, vegetable sticks and dips."
+            "caption": "Wings"
           },
           {
             "image": "/assets/proposals/shaina-sail-vs-powercat/nachos.webp",
             "alt": "Nachos with melted cheese, jalapeño slices and cilantro",
-            "caption": "Nachos. With melted cheese, jalapeño and guacamole."
+            "caption": "Nachos"
           },
           {
             "image": "/assets/proposals/shaina-sail-vs-powercat/spring-rolls.webp",
             "alt": "Vegetable spring rolls on a white plate with salad",
-            "caption": "Vegetable spring rolls. With a salad of fresh leaves."
+            "caption": "Vegetable spring rolls"
           },
           {
             "image": "/assets/proposals/shaina-sail-vs-powercat/dip-alcachofa-espinaca.webp",
             "alt": "A hot skillet of artichoke and spinach dip beside slices of grilled bread",
-            "caption": "Artichoke and spinach dip. Served hot, with grilled bread."
+            "caption": "Artichoke and spinach dip"
           },
           {
             "image": "/assets/proposals/shaina-sail-vs-powercat/queso-fundido.webp",
             "alt": "A skillet of melted cheese with grilled bread slices",
-            "caption": "Queso fundido. Melted cheese, served hot with grilled bread."
+            "caption": "Queso fundido"
           }
         ]
       },
@@ -456,22 +459,22 @@
           {
             "image": "/assets/proposals/shaina-sail-vs-powercat/sushi-nigiris.webp",
             "alt": "A wooden tray of sushi rolls and nigiri with avocado and cucumber",
-            "caption": "Sushi and nigiri. A tray of rolls and nigiri."
+            "caption": "Sushi and nigiri"
           },
           {
             "image": "/assets/proposals/shaina-sail-vs-powercat/ceviche-tradicional.webp",
             "alt": "Ceviche in small clay dishes, topped with crisp chips",
-            "caption": "Traditional ceviche. In clay dishes, with crisp chips."
+            "caption": "Traditional ceviche"
           },
           {
             "image": "/assets/proposals/shaina-sail-vs-powercat/empanadas.webp",
             "alt": "Fried empanadas on a board with a bowl of green sauce and a salad",
-            "caption": "Empanadas. With a green sauce."
+            "caption": "Empanadas"
           },
           {
             "image": "/assets/proposals/shaina-sail-vs-powercat/brochetas.webp",
             "alt": "Grilled skewers of meat and shrimp with salad leaves",
-            "caption": "Skewers. Grilled meat and seafood."
+            "caption": "Skewers"
           }
         ]
       },
@@ -482,43 +485,43 @@
         "feature": {
           "image": "/assets/proposals/shaina-sail-vs-powercat/parrillada-mar-y-tierra.webp",
           "alt": "A mixed grill on a wooden board: baby ribs, shrimp, grilled meats and chicken, with grilled corn and vegetables and guacamole in a stone mortar",
-          "caption": "The mixed grill. Meat and seafood, with grilled vegetables, guacamole and corn."
+          "caption": "Mixed grill"
         },
         "photos": [
           {
             "image": "/assets/proposals/shaina-sail-vs-powercat/salmon-grill.webp",
             "alt": "Grilled salmon with salad leaves and shaved radish on a dark plate",
-            "caption": "Grilled salmon. With a fresh salad."
+            "caption": "Grilled salmon"
           },
           {
             "image": "/assets/proposals/shaina-sail-vs-powercat/filet-mignon.webp",
             "alt": "A filet mignon with sauce, grilled corn and a fresh salad",
-            "caption": "Filet mignon. With grilled corn."
+            "caption": "Filet mignon"
           },
           {
             "image": "/assets/proposals/shaina-sail-vs-powercat/pulpo-chimichurri.webp",
             "alt": "Grilled octopus with chimichurri and crisp fried threads on a dark plate",
-            "caption": "Octopus with chimichurri. With potatoes and fried leek."
+            "caption": "Octopus with chimichurri"
           },
           {
             "image": "/assets/proposals/shaina-sail-vs-powercat/tacos-camaron.webp",
             "alt": "A row of battered shrimp tacos with avocado and cabbage on a wooden board",
-            "caption": "Shrimp tacos. With avocado and red cabbage."
+            "caption": "Shrimp tacos"
           },
           {
             "image": "/assets/proposals/shaina-sail-vs-powercat/lasana.webp",
             "alt": "A square of lasagna with herbs and crisp topping on a sauce",
-            "caption": "Lasagna. With a green herb sauce."
+            "caption": "Lasagna"
           },
           {
             "image": "/assets/proposals/shaina-sail-vs-powercat/pollo-grill.webp",
             "alt": "Grilled chicken breast with baby corn and a green sauce",
-            "caption": "Grilled chicken. With baby corn and a green sauce."
+            "caption": "Grilled chicken"
           },
           {
             "image": "/assets/proposals/shaina-sail-vs-powercat/baby-ribs-elote.webp",
             "alt": "Glazed baby ribs on an iron plate with grilled corn",
-            "caption": "Baby ribs with corn. From the grill."
+            "caption": "Baby ribs"
           }
         ]
       },
@@ -529,7 +532,7 @@
         "feature": {
           "image": "/assets/proposals/shaina-sail-vs-powercat/postres-mix.webp",
           "alt": "Small desserts on a wooden stand: alfajores, a brownie, cheesecake and strawberries",
-          "caption": "Brownie, cheesecake, alfajores and strawberries."
+          "caption": "Brownie, cheesecake, alfajores and chocolate-dipped strawberries"
         },
         "photos": []
       }
@@ -557,7 +560,7 @@
           "Private sailing catamaran with captain and chef",
           "Eagle Ray Expedition Leader (English, Spanish or French)",
           "Breakfast, lunch, water, soft drinks and snacks",
-          "Snorkel, kayak and paddleboard",
+          "Snorkel gear, kayak and paddleboard",
           "National Park wristband"
         ]
       },
@@ -566,6 +569,7 @@
         "items": [
           "Private motor catamaran with captain, chef and host",
           "Eagle Ray Expedition Leader (English, Spanish or French)",
+          "Snorkel gear, brought by Eagle Ray",
           "The chef's full menu in courses, from breakfast to dessert",
           "Open bar: beer, wine, cocktails and spirits",
           "Soft drinks, juices, water and mineral water"
@@ -633,7 +637,7 @@
       },
       {
         "question": "Can more than 12 of us come?",
-        "answer": "Yes, on the PowerCat: up to 30 guests, US$310 per additional guest beyond 10."
+        "answer": "Yes, on the PowerCat: up to 30 guests, US$310 per additional guest from the 11th."
       },
       {
         "question": "What if the weather turns?",
@@ -673,7 +677,9 @@
     "priceLabel": "Price for the boat, about 8 hours",
     "perPersonLabel": "Per person, for 10 guests",
     "note": "Final price for the whole boat. The transfer from Todos Santos is available on request. Crew gratuities of 10 to 15% are suggested.",
-    "booking": "This is the busiest week of the year on the Sea of Cortez, and boats are held only once they are paid. To secure your boat and your date, the full amount is settled at booking, by bank transfer to the US account of Eagle Ray Inc. Your day is confirmed the moment the transfer arrives; we send the account details with your booking confirmation."
+    "booking": "This is the busiest week of the year on the Sea of Cortez, and boats are held only once they are paid. To secure your boat and your date, the full amount is settled at booking, by bank transfer to the US account of Eagle Ray Inc. Your day is confirmed the moment the transfer arrives; we send the account details with your booking confirmation.",
+    "buttonLabel": "Book on WhatsApp",
+    "message": "Hi, Shaina recommended Eagle Ray. We'd like to book the Sea of Cortez day tour for 10 guests. Option: Plan A (Sail) / Plan B (PowerCat). Preferred date: Dec 27 / 28 / 29."
   },
   "family": {
     "eyebrow": "Plan A · Sail",
@@ -718,7 +724,8 @@
     "note": "If a bottle isn't available on the day, we serve one of the same category.",
     "sideImage": {
       "image": "/assets/proposals/shaina-sail-vs-powercat/bar-drinks-on-deck.webp",
-      "alt": "Two guests on the deck with long drinks, and a wooden board of sliced fruit beside them"
+      "alt": "Two long drinks with citrus slices and fruit, next to a platter of sliced fruit",
+      "caption": "Long drinks with citrus and fruit."
     }
   }
 }

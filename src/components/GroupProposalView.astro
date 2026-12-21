@@ -702,6 +702,11 @@ const icons: Record<string, string> = {
           </div>
           {compare.note && <div class={`mt-10 max-w-[60ch] space-y-4 ${body} text-ink/76`} data-tina-field={tinaField(compare, "note")}>{paragraphs(compare.note).map((p) => <p>{p}</p>)}</div>}
           {compare.booking && <div class={`mt-10 max-w-[60ch] space-y-4 border-l-2 border-ink/30 pl-6 ${body} text-ink/80`} data-tina-field={tinaField(compare, "booking")}>{paragraphs(compare.booking).map((p) => <p>{p}</p>)}</div>}
+          {compare.booking && compare.buttonLabel && number && (
+            <div class="mt-8">
+              <Button href={`https://wa.me/${number}${compare.message ? `?text=${encodeURIComponent(compare.message)}` : ""}`} variant="primary" data-tina-field={tinaField(compare, "buttonLabel")}>{compare.buttonLabel}</Button>
+            </div>
+          )}
         </div>
       </section>
     )

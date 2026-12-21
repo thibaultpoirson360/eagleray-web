@@ -75,6 +75,7 @@ const infoSection = (name: string, label: string, description: string): TinaFiel
       fields: [
         { type: "image", name: "image", label: "Photo" },
         { type: "string", name: "alt", label: "Photo description (alt text)" },
+        { type: "string", name: "caption", label: "Caption under the photo (optional)" },
       ],
     },
     {
@@ -654,6 +655,8 @@ const groupProposal: Collection = {
         { type: "string", name: "foodLabel", label: "Column: food and drinks (optional)", description: "Shown only when the boats have a food and drinks line." },
         { type: "string", name: "note", label: "Text under the table", ui: textarea },
         { type: "string", name: "booking", label: "Booking note, set apart under the table (optional)", ui: textarea, description: "A quiet block with a rule on its left, for how the booking is paid and confirmed." },
+        { type: "string", name: "buttonLabel", label: "Booking button under the booking note (optional)", description: "Opens WhatsApp with the message below." },
+        { type: "string", name: "message", label: "WhatsApp message for that button", ui: textarea },
       ],
     },
     {
