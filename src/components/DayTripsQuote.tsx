@@ -52,7 +52,7 @@ interface Props {
   fields?: Partial<Record<"experience" | "boat" | "guests" | "date" | "extras" | "perBoat" | "perPerson" | "note" | "extrasNote" | "extrasTotal" | "total" | "tbc" | "button", string>>;
 }
 
-const money = (n: number) => `$${n.toLocaleString("en-US")}`;
+const money = (n: number) => `$${n.toLocaleString("en-US")} USD`;
 
 const photoChip = (on: boolean, disabled = false) =>
   `group flex flex-col overflow-hidden rounded-sm border text-left transition-colors motion-reduce:transition-none ${
