@@ -46,8 +46,8 @@
   ],
   "intro": "You board at Marina de La Paz in the morning. Your Expedition Leader reads the wind and the water and shapes the day around your group: a first swim in a quiet bay, lunch at anchor, a turn at the helm, or a long afternoon doing very little.",
   "introPhoto": {
-    "image": "/assets/proposals/hotel-partners/sunset-sailing-a-bordo.webp",
-    "imageAlt": "Guests relaxing on the deck of a sailboat at golden sunset",
+    "image": "/assets/proposals/monohull-day/sunset-wine.webp",
+    "imageAlt": "A sailboat under full sail on the open sea at sunset, with the sun just above the horizon behind it",
     "imageNote": ""
   },
   "introPhoto2": {
@@ -125,8 +125,8 @@
       ],
       "strip": [
         {
-          "image": "/assets/proposals/hotel-partners/sunset-sailing-a-bordo.webp",
-          "imageAlt": "Guests relaxing on the deck of a sailboat at golden sunset"
+          "image": "/assets/proposals/monohull-day/sunset-wine.webp",
+          "imageAlt": "A sailboat under full sail on the open sea at sunset, with the sun just above the horizon behind it"
         },
         {
           "image": "/assets/proposals/hotel-partners/sunset-atardecer-01.webp",
