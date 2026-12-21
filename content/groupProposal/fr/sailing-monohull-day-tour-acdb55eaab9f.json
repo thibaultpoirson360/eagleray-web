@@ -1,0 +1,282 @@
+{
+  "title": "Excursion d'une journée en mer de Cortés sur un monocoque à voile (privée)",
+  "order": [
+    "glance",
+    "cinematicRoute",
+    "boats",
+    "aboard",
+    "dive",
+    "faq",
+    "closing"
+  ],
+  "hero": {
+    "image": "/assets/proposals/day-trip-catamaran/balandra-aerial.webp",
+    "imageAlt": "Vue aérienne de Balandra : sable blanc, eau turquoise et collines rouges",
+    "note": "Votre journée privée",
+    "title": "Votre journée Eagle Ray en mer",
+    "subtitle": "Marina Palmira · de 9 h 00 à 17 h 00 environ · Isla Espíritu Santo · un monocoque à voile privé, avec votre propre Expedition Leader."
+  },
+  "cinematicRoute": {
+    "title": "Votre journée, heure par heure",
+    "intro": "Vous quittez Marina Palmira à 9 h 00 et êtes de retour vers 17 h 00. Le matin est le même pour tous. Pour l'après-midi, choisissez entre Balandra et la nage avec les otaries : les deux onglets présentent chaque option.",
+    "places": [
+      {
+        "key": "palmira",
+        "name": "Marina Palmira",
+        "sub": "Départ et arrivée",
+        "lat": 24.1585,
+        "lon": -110.3245
+      },
+      {
+        "key": "beach",
+        "name": "La Dispensa ou Punta Lupona",
+        "sub": "Temps de plage, environ 40 minutes",
+        "lat": 24.4475,
+        "lon": -110.3395
+      },
+      {
+        "key": "balandra",
+        "name": "Playa Balandra",
+        "sub": "Eau claire et peu profonde, environ 40 minutes",
+        "lat": 24.3158,
+        "lon": -110.3236
+      },
+      {
+        "key": "lions",
+        "name": "Colonie d'otaries",
+        "sub": "Nage et snorkeling avec un guide certifié",
+        "lat": 24.5988,
+        "lon": -110.402
+      }
+    ],
+    "trips": [
+      {
+        "tab": "Balandra",
+        "beats": [
+          {
+            "label": "De 9 h 00 à 12 h 40 · Vers l'île",
+            "title": "De Marina Palmira à Espíritu Santo",
+            "text": "Vous embarquez à 9 h 00 et faites route vers le nord. Votre Expedition Leader vous dit ce qu'il faut observer en chemin. Vous arrivez à Espíritu Santo entre 11 h 40 et midi, après environ 2 h 40 à 3 h de navigation, et passez environ 40 minutes sur l'une de deux plages : La Dispensa ou Punta Lupona, selon la mer.",
+            "night": "",
+            "from": "palmira",
+            "to": "beach",
+            "image": "/assets/img/boats/monohull-38-02.webp",
+            "imageAlt": "Des coussins pour s'allonger à la proue d'un voilier monocoque",
+            "imageNote": ""
+          },
+          {
+            "label": "De 12 h 40 à 14 h 40 · Option 1",
+            "title": "Playa Balandra",
+            "text": "Nous longeons la côte au retour et mouillons à Balandra : environ 40 minutes dans une eau claire et peu profonde, avec le temps de prendre des photos.",
+            "night": "",
+            "from": "beach",
+            "to": "balandra",
+            "image": "/assets/proposals/day-trip-catamaran/balandra-aerial.webp",
+            "imageAlt": "Vue aérienne de Balandra : sable blanc, eau turquoise et collines rouges",
+            "imageNote": ""
+          },
+          {
+            "label": "De 14 h 40 à 17 h 00 · Retour",
+            "title": "Retour à Marina Palmira",
+            "text": "Le retour à la voile, dans la lumière de l'après-midi. Nous arrivons au quai vers 17 h 00.",
+            "night": "",
+            "from": "balandra",
+            "to": "palmira",
+            "image": "/assets/proposals/hotel-partners/sunset-sailing-a-bordo.webp",
+            "imageAlt": "Des invités sur le pont d'un voilier au coucher du soleil doré",
+            "imageNote": ""
+          }
+        ]
+      },
+      {
+        "tab": "Otaries",
+        "beats": [
+          {
+            "label": "De 9 h 00 à 12 h 40 · Vers l'île",
+            "title": "De Marina Palmira à Espíritu Santo",
+            "text": "Vous embarquez à 9 h 00 et faites route vers le nord. Votre Expedition Leader vous dit ce qu'il faut observer en chemin. Vous arrivez à Espíritu Santo entre 11 h 40 et midi, après environ 2 h 40 à 3 h de navigation, et passez environ 40 minutes sur l'une de deux plages : La Dispensa ou Punta Lupona, selon la mer.",
+            "night": "",
+            "from": "palmira",
+            "to": "beach",
+            "image": "/assets/img/boats/monohull-38-02.webp",
+            "imageAlt": "Des coussins pour s'allonger à la proue d'un voilier monocoque",
+            "imageNote": ""
+          },
+          {
+            "label": "De 12 h 40 à 14 h 40 · Option 2",
+            "title": "Nagez avec les otaries",
+            "text": "Nagez et faites du snorkeling avec les otaries, accompagné d'un guide certifié dans l'eau. Cette activité coûte 1 000 MXN par personne, et le groupe en décide ensemble.",
+            "night": "",
+            "from": "beach",
+            "to": "lions",
+            "image": "/assets/img/la-paz/hero-sea-lion-beach.webp",
+            "imageAlt": "Une otarie qui se repose sur une plage de sable",
+            "imageNote": ""
+          },
+          {
+            "label": "De 14 h 40 à 17 h 00 · Retour",
+            "title": "Retour à Marina Palmira",
+            "text": "Le retour à la voile, dans la lumière de l'après-midi. Nous arrivons au quai vers 17 h 00.",
+            "night": "",
+            "from": "lions",
+            "to": "palmira",
+            "image": "/assets/proposals/hotel-partners/sunset-sailing-a-bordo.webp",
+            "imageAlt": "Des invités sur le pont d'un voilier au coucher du soleil doré",
+            "imageNote": ""
+          }
+        ]
+      }
+    ],
+    "mapNote": "Itinéraire approximatif. Les horaires dépendent de la mer, de la météo et du déroulement de la journée. Données cartographiques © contributeurs OpenStreetMap.",
+    "footnote": "Les horaires sont approximatifs et peuvent changer selon la mer, la météo et le déroulement des activités. La nage avec les otaries est un supplément de 1 000 MXN par personne et nécessite un guide certifié. Votre capitaine confirme la plage et l'après-midi le jour même."
+  },
+  "boats": {
+    "title": "Votre bateau",
+    "intro": "Un monocoque à voile pour votre groupe, toute la journée. Le bateau exact est confirmé à la réservation : ce modèle ou un autre de catégorie égale ou supérieure.",
+    "options": [
+      {
+        "name": "Monocoque à voile",
+        "intro": "Un monocoque à voile classique, avec un pont aux détails en bois, un cockpit ombragé et des coussins à l'avant pour s'allonger.",
+        "gallery": [
+          {
+            "image": "/assets/img/boats/monohull-38-06.webp",
+            "alt": "Le voilier Downeast 38 amarré dans une marina, coque blanche et détails en bois",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/monohull-38-05.webp",
+            "alt": "Le cockpit avec la barre, des coussins bleus et un taud au-dessus du pont",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/monohull-38-02.webp",
+            "alt": "Des coussins pour s'allonger à l'avant",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/monohull-38-08.webp",
+            "alt": "Une barre à roue en bois et des coussins dans le cockpit",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/monohull-38-04.webp",
+            "alt": "Un barbecue sur le balcon arrière, avec la marina en arrière-plan",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/monohull-38-07.webp",
+            "alt": "Le voilier vu depuis le quai, avec un taud sur le pont",
+            "caption": ""
+          }
+        ],
+        "specs": "Downeast 38 · 38 pieds (11,6 m)",
+        "features": [
+          "Cockpit ombragé avec coussins, et une barre à laquelle vous pouvez vous relayer",
+          "Des coussins à l'avant pour s'allonger",
+          "Barbecue sur le balcon arrière",
+          "Annexe pour les débarquements sur la plage"
+        ],
+        "tier": "Votre bateau",
+        "cardSize": "Monocoque à voile · 38 pieds",
+        "guestsHeadline": "",
+        "priceHeadline": "",
+        "fromPerPerson": "",
+        "dates": "",
+        "suits": "",
+        "foodDrinks": ""
+      }
+    ]
+  },
+  "aboard": {
+    "title": "Inclus et non inclus",
+    "text": "Un bateau, un équipage, tout pour la journée.",
+    "onTitle": "Inclus",
+    "onBoard": [
+      "8 heures, jusqu'à 8 invités",
+      "Un bateau privé et un capitaine",
+      "Votre Expedition Leader",
+      "Déjeuner à bord",
+      "Eau et boissons non alcoolisées",
+      "Snorkeling, kayak et paddleboard",
+      "Combinaisons",
+      "Une initiation au snorkeling ou à la chasse sous-marine",
+      "Le bracelet du Parc National"
+    ],
+    "offTitle": "Non inclus",
+    "notOnBoard": [
+      "Nage avec les otaries : 1 000 MXN par personne, avec un guide certifié",
+      "Alcool, disponible sur demande",
+      "Pourboires pour l'équipage (15 % recommandés)"
+    ]
+  },
+  "dive": {
+    "title": "Ajoutez à votre journée",
+    "text": "Un supplément que demandent la plupart des groupes.",
+    "activities": [],
+    "feature": {
+      "title": "Nage avec les otaries",
+      "text": "Nagez et faites du snorkeling avec les otaries, accompagné d'un guide certifié dans l'eau. 1 000 MXN par personne. Cette option remplace Balandra l'après-midi, et le groupe en décide ensemble.",
+      "image": "/assets/img/la-paz/hero-sea-lion-beach.webp",
+      "imageAlt": "Une otarie qui se repose sur une plage de sable",
+      "items": []
+    }
+  },
+  "faq": {
+    "eyebrow": "Bon à savoir",
+    "title": "Questions et réponses",
+    "items": [
+      {
+        "question": "À quelle heure partons-nous et revenons-nous ?",
+        "answer": "Nous quittons Marina Palmira à 9 h 00 et sommes de retour vers 17 h 00. Les horaires sont approximatifs et dépendent de la mer et de la météo."
+      },
+      {
+        "question": "Sur quelle plage allons-nous ?",
+        "answer": "L'une des deux : La Dispensa ou Punta Lupona, selon la mer ce jour-là. Votre capitaine décide une fois sur place."
+      },
+      {
+        "question": "Balandra ou otaries ?",
+        "answer": "L'après-midi, c'est l'un ou l'autre. La nage avec les otaries est un supplément de 1 000 MXN par personne, avec un guide certifié. Dites-le à votre Expedition Leader avant d'embarquer."
+      },
+      {
+        "question": "Et si le temps tourne ?",
+        "answer": "Nous déplaçons votre journée ou la remboursons intégralement."
+      }
+    ]
+  },
+  "closing": {
+    "title": "Venez vous souvenir de ce que signifie être humain.",
+    "image": "/assets/proposals/hotel-partners/balandra.webp",
+    "serifLine": true,
+    "showLogo": true,
+    "buttonLabel": "Écrivez-nous sur WhatsApp",
+    "message": "Bonjour ! Nous avons une question sur notre excursion d'une journée sur le monocoque à voile."
+  },
+  "glance": {
+    "items": [
+      {
+        "label": "Jour",
+        "value": "Mardi 22 décembre"
+      },
+      {
+        "label": "Lieu",
+        "value": "Marina Palmira, La Paz"
+      },
+      {
+        "label": "Départ",
+        "value": "9 h 00"
+      },
+      {
+        "label": "Retour",
+        "value": "Vers 17 h 00"
+      },
+      {
+        "label": "Destination",
+        "value": "Isla Espíritu Santo"
+      },
+      {
+        "label": "Bateau",
+        "value": "Monocoque à voile · Downeast 38"
+      }
+    ]
+  }
+}
