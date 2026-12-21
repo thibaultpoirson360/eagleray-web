@@ -75,6 +75,7 @@ const infoSection = (name: string, label: string, description: string): TinaFiel
       fields: [
         { type: "image", name: "image", label: "Photo" },
         { type: "string", name: "alt", label: "Photo description (alt text)" },
+        { type: "string", name: "caption", label: "Caption under the photo (optional)" },
       ],
     },
     {
@@ -650,7 +651,12 @@ const groupProposal: Collection = {
         { type: "string", name: "guestsLabel", label: "Column: guests" },
         { type: "string", name: "priceLabel", label: "Column: price for the boat" },
         { type: "string", name: "perPersonLabel", label: "Column: from, per person" },
+        { type: "string", name: "datesLabel", label: "Column: available dates (optional)", description: "Shown only when the boats have dates." },
+        { type: "string", name: "foodLabel", label: "Column: food and drinks (optional)", description: "Shown only when the boats have a food and drinks line." },
         { type: "string", name: "note", label: "Text under the table", ui: textarea },
+        { type: "string", name: "booking", label: "Booking note, set apart under the table (optional)", ui: textarea, description: "A quiet block with a rule on its left, for how the booking is paid and confirmed." },
+        { type: "string", name: "buttonLabel", label: "Booking button under the booking note (optional)", description: "Opens WhatsApp with the message below." },
+        { type: "string", name: "message", label: "WhatsApp message for that button", ui: textarea },
       ],
     },
     {
@@ -740,6 +746,9 @@ const groupProposal: Collection = {
             { type: "string", name: "priceHeadline", label: "Price for the boat", description: "e.g. 'US$4,500'." },
             { type: "string", name: "fromPerPerson", label: "From, per person", description: "e.g. 'From US$375 per person'." },
             { type: "string", name: "suits", label: "Who it suits (one line)" },
+            { type: "string", name: "dates", label: "Available dates (optional)", description: "e.g. 'Dec 27 · 28 · 29'. Shown on the card and in the table." },
+            { type: "string", name: "extraGuests", label: "Extra guests line (optional)", description: "e.g. '+US$310 per additional guest'. Shown under the price." },
+            { type: "string", name: "foodDrinks", label: "Food and drinks (for the table, optional)" },
             { type: "string", name: "tag", label: "Tag", description: "e.g. 'Recommended'. Shown above the boat's name." },
             { type: "string", name: "name", label: "Boat name", required: true },
             { type: "string", name: "intro", label: "Intro", ui: textarea },
@@ -841,6 +850,17 @@ const groupProposal: Collection = {
             { type: "string", name: "name", label: "Meal", required: true, description: "e.g. 'Desayuno'." },
             { type: "string", name: "time", label: "Small label", description: "e.g. 'A bordo, al salir'." },
             { type: "string", name: "text", label: "Text", ui: textarea },
+            {
+              type: "object",
+              name: "feature",
+              label: "Tall photo (optional)",
+              description: "One tall photo beside the others, for a dish that deserves it.",
+              fields: [
+                { type: "image", name: "image", label: "Photo" },
+                { type: "string", name: "alt", label: "Photo description (alt text)" },
+                { type: "string", name: "caption", label: "Caption" },
+              ],
+            },
             photos("photos", "Photos of this meal"),
           ],
         },
