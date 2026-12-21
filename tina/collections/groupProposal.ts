@@ -588,6 +588,8 @@ const groupProposal: Collection = {
             { type: "string", name: "text", label: "Text", ui: textarea },
             { type: "image", name: "image", label: "Photo" },
             { type: "string", name: "imageAlt", label: "Photo description (alt text)" },
+            { type: "string", name: "buttonLabel", label: "Button (optional)", description: 'e.g. "I want to add it". Opens WhatsApp with the message below.' },
+            { type: "string", name: "buttonMessage", label: "WhatsApp message for the button", ui: textarea },
             { type: "string", name: "toggleLabel", label: "Small label above the options (optional)", description: "e.g. 'Choose a selection'." },
             {
               type: "object",
