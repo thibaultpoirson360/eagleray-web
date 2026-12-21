@@ -99,7 +99,48 @@
         "image": "/assets/proposals/hotel-partners/paddle.webp",
         "imageAlt": "Two paddleboarders on calm water in the evening light",
         "imageNote": ""
-      }
+      },
+      "momentsTitle": "How the evening flows",
+      "moments": [
+        {
+          "time": "",
+          "title": "Board in La Paz",
+          "text": "Your Expedition Leader welcomes you on board."
+        },
+        {
+          "time": "",
+          "title": "Sail out into the golden hour",
+          "text": "The bay turns copper as the wind drops."
+        },
+        {
+          "time": "",
+          "title": "Wine and tapas at anchor",
+          "text": "We anchor in a quiet spot to watch the sun go down."
+        },
+        {
+          "time": "",
+          "title": "Back at the marina",
+          "text": "After dark, with the city lights ahead."
+        }
+      ],
+      "strip": [
+        {
+          "image": "/assets/proposals/hotel-partners/sunset-sailing-a-bordo.webp",
+          "imageAlt": "Guests relaxing on the deck of a sailboat at golden sunset"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/sunset-atardecer-01.webp",
+          "imageAlt": "A paddleboarder in silhouette at sunset"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/sunset-copa-atardecer-01.webp",
+          "imageAlt": "A glass of wine held up to the sunset"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/paddle.webp",
+          "imageAlt": "Paddleboarding in calm water"
+        }
+      ]
     },
     {
       "name": "A day in Espíritu Santo",
@@ -145,7 +186,52 @@
         "image": "/assets/proposals/hotel-partners/balandra.webp",
         "imageAlt": "A rocky headland and a pale beach beside clear green water",
         "imageNote": ""
-      }
+      },
+      "momentsTitle": "How the day flows",
+      "moments": [
+        {
+          "time": "9:00 am",
+          "title": "Leave Marina Palmira",
+          "text": "Sail north towards the islands."
+        },
+        {
+          "time": "Late morning",
+          "title": "Arrive at Espíritu Santo",
+          "text": "A first beach, La Dispensa or Punta Lupona, depending on the sea."
+        },
+        {
+          "time": "Afternoon",
+          "title": "Balandra, or swim with sea lions",
+          "text": "Two ways to spend the afternoon: see the route below."
+        },
+        {
+          "time": "About 5:00 pm",
+          "title": "Back at the marina",
+          "text": ""
+        }
+      ],
+      "strip": [
+        {
+          "image": "/assets/img/la-paz/balandra.webp",
+          "imageAlt": "Balandra bay with white sand and turquoise water"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/snorkel.webp",
+          "imageAlt": "Two people snorkelling side by side in clear water"
+        },
+        {
+          "image": "/assets/proposals/day-trip-catamaran/beach-canopy-tent-aerial.webp",
+          "imageAlt": "A white shade sail on a beach beside turquoise water, seen from above"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/dia-nadadores-01.webp",
+          "imageAlt": "Swimmers in open blue water under a bright sun"
+        },
+        {
+          "image": "/assets/img/boats/monohull-38-02.webp",
+          "imageAlt": "Cushions to lie back on at the bow of a sailing monohull"
+        }
+      ]
     }
   ],
   "tripsNote": "The wind sets the route. Your captain chooses where to anchor.",
@@ -173,7 +259,8 @@
         "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/DSC05342_t2lzsh.jpg",
         "imageAlt": "Lou, captain and expedition leader with Eagle Ray Expeditions",
         "imageNote": ""
-      }
+      },
+      "member": "lou"
     },
     {
       "name": "Monik Saab",
@@ -182,7 +269,8 @@
         "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Eagle_Ray_Expedition_Leader_-_Monik_Saab_bsxscr.jpg",
         "imageAlt": "Monik, expedition leader with Eagle Ray Expeditions",
         "imageNote": ""
-      }
+      },
+      "member": "monique"
     },
     {
       "name": "Juan Carlos",
@@ -191,7 +279,8 @@
         "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Eagle_Ray_Expeditions_-_Juan_Expedition_Leader_fo16em.jpg",
         "imageAlt": "Juan Carlos, Expedition Leader",
         "imageNote": ""
-      }
+      },
+      "member": "juan-carlos"
     },
     {
       "name": "Alexis",
@@ -199,6 +288,37 @@
       "photo": {
         "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Alexis_Ramos_Eagle_Ray_Expedition_Leader_uud5kf.jpg",
         "imageAlt": "Alexis, expedition leader with Eagle Ray Expeditions",
+        "imageNote": ""
+      },
+      "member": "alexis"
+    },
+    {
+      "name": "Thibault",
+      "member": "thibault",
+      "line": "Founder & Expedition Host",
+      "photo": {
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Thibault_Poirson_Eagle_Ray_Founder_fdext5.jpg",
+        "imageAlt": "Thibault Poirson De Cardon, Founder of Eagle Ray Expeditions",
+        "imageNote": ""
+      }
+    },
+    {
+      "name": "Andrea",
+      "member": "andrea-gutierrez",
+      "line": "Expedition Leader",
+      "photo": {
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Andrea_Gutierrez_omh70q.png",
+        "imageAlt": "Andrea, expedition leader with Eagle Ray Expeditions",
+        "imageNote": ""
+      }
+    },
+    {
+      "name": "Adly",
+      "member": "adly",
+      "line": "Expedition Leader",
+      "photo": {
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ERE_-_Crew_-_Expedition_Leader_-_Mohamed_Elsdly_Adly_Profile_dosvz1.jpg",
+        "imageAlt": "Adly, expedition leader with Eagle Ray Expeditions",
         "imageNote": ""
       }
     }
@@ -237,27 +357,27 @@
       },
       "gallery": [
         {
-          "image": "/assets/img/boats/olympia-06.webp",
+          "image": "/assets/img/boats/monohull-38-06.webp",
           "imageAlt": "The Downeast 38 sailboat moored in a marina, white hull with wooden trim"
         },
         {
-          "image": "/assets/img/boats/olympia-05.webp",
+          "image": "/assets/img/boats/monohull-38-05.webp",
           "imageAlt": "The cockpit with the helm, blue cushions and a shade over the deck"
         },
         {
-          "image": "/assets/img/boats/olympia-02.webp",
+          "image": "/assets/img/boats/monohull-38-02.webp",
           "imageAlt": "Cushions to lie back on at the bow"
         },
         {
-          "image": "/assets/img/boats/olympia-08.webp",
+          "image": "/assets/img/boats/monohull-38-08.webp",
           "imageAlt": "A wooden steering wheel and cushions in the cockpit"
         },
         {
-          "image": "/assets/img/boats/olympia-04.webp",
+          "image": "/assets/img/boats/monohull-38-04.webp",
           "imageAlt": "A barbecue on the stern rail, with the marina behind"
         },
         {
-          "image": "/assets/img/boats/olympia-07.webp",
+          "image": "/assets/img/boats/monohull-38-07.webp",
           "imageAlt": "The sailboat seen from the dock, with a shade sail over the deck"
         }
       ]
@@ -504,5 +624,124 @@
   "whatsappLabel": "Request on WhatsApp",
   "whatsappMessage": "Hi! I'd like to book a day trip with Eagle Ray.\nNumber of guests:\nDate:\nBeverage preferences:\nDietary restriction or requirements: ",
   "contactLabel": "Contact",
-  "contactHref": "/en/contact/"
+  "contactHref": "/en/contact/",
+  "route": {
+    "title": "A day in Espíritu Santo, hour by hour",
+    "intro": "The day leaves Marina Palmira at 9:00 am and is back at about 5:00 pm. The morning is the same for everyone. The afternoon has two options: Balandra, or swimming with sea lions.",
+    "places": [
+      {
+        "key": "palmira",
+        "name": "Marina Palmira",
+        "sub": "Start and finish",
+        "lat": 24.1585,
+        "lon": -110.3245
+      },
+      {
+        "key": "beach",
+        "name": "La Dispensa or Punta Lupona",
+        "sub": "Beach time, about 40 minutes",
+        "lat": 24.4475,
+        "lon": -110.3395
+      },
+      {
+        "key": "balandra",
+        "name": "Playa Balandra",
+        "sub": "Clear shallow water, about 40 minutes",
+        "lat": 24.3158,
+        "lon": -110.3236
+      },
+      {
+        "key": "lions",
+        "name": "Sea lion colony",
+        "sub": "Swim and snorkel with a certified guide",
+        "lat": 24.5988,
+        "lon": -110.402
+      }
+    ],
+    "trips": [
+      {
+        "tab": "Balandra",
+        "beats": [
+          {
+            "label": "9:00 am to 12:40 pm · To the island",
+            "title": "Marina Palmira to Espíritu Santo",
+            "text": "You board at 9:00 and sail north. Your Expedition Leader tells you what to look for on the way. You reach Espíritu Santo between 11:40 and noon, about 2 hours 40 minutes to 3 hours of sailing, and spend about 40 minutes on one of two beaches: La Dispensa or Punta Lupona, depending on the sea.",
+            "night": "",
+            "from": "palmira",
+            "to": "beach",
+            "image": "/assets/img/boats/monohull-38-02.webp",
+            "imageAlt": "Cushions to lie back on at the bow of a sailing monohull",
+            "imageNote": ""
+          },
+          {
+            "label": "12:40 to 2:40 pm · Option 1",
+            "title": "Playa Balandra",
+            "text": "We sail back along the coast and anchor at Balandra: about 40 minutes of clear, shallow water and time for photographs.",
+            "night": "",
+            "from": "beach",
+            "to": "balandra",
+            "image": "/assets/proposals/day-trip-catamaran/balandra-aerial.webp",
+            "imageAlt": "Aerial view of Balandra: white sand, turquoise water and red hills",
+            "imageNote": ""
+          },
+          {
+            "label": "2:40 to 5:00 pm · Back",
+            "title": "Back to Marina Palmira",
+            "text": "The sail home, with the afternoon light. We reach the dock at about 5:00 pm.",
+            "night": "",
+            "from": "balandra",
+            "to": "palmira",
+            "image": "/assets/proposals/hotel-partners/sunset-sailing-a-bordo.webp",
+            "imageAlt": "Guests on the deck of a sailboat at golden sunset",
+            "imageNote": ""
+          }
+        ]
+      },
+      {
+        "tab": "Sea lions",
+        "beats": [
+          {
+            "label": "9:00 am to 12:40 pm · To the island",
+            "title": "Marina Palmira to Espíritu Santo",
+            "text": "You board at 9:00 and sail north. Your Expedition Leader tells you what to look for on the way. You reach Espíritu Santo between 11:40 and noon, about 2 hours 40 minutes to 3 hours of sailing, and spend about 40 minutes on one of two beaches: La Dispensa or Punta Lupona, depending on the sea.",
+            "night": "",
+            "from": "palmira",
+            "to": "beach",
+            "image": "/assets/img/boats/monohull-38-02.webp",
+            "imageAlt": "Cushions to lie back on at the bow of a sailing monohull",
+            "imageNote": ""
+          },
+          {
+            "label": "12:40 to 2:40 pm · Option 2",
+            "title": "Swim with sea lions",
+            "text": "Swim and snorkel with the sea lions, with a certified guide in the water with you. This activity costs $1,000 MXN per person, and the group decides together.",
+            "night": "",
+            "from": "beach",
+            "to": "lions",
+            "image": "/assets/img/la-paz/hero-sea-lion-beach.webp",
+            "imageAlt": "A sea lion resting on a sandy beach",
+            "imageNote": ""
+          },
+          {
+            "label": "2:40 to 5:00 pm · Back",
+            "title": "Back to Marina Palmira",
+            "text": "The sail home, with the afternoon light. We reach the dock at about 5:00 pm.",
+            "night": "",
+            "from": "lions",
+            "to": "palmira",
+            "image": "/assets/proposals/hotel-partners/sunset-sailing-a-bordo.webp",
+            "imageAlt": "Guests on the deck of a sailboat at golden sunset",
+            "imageNote": ""
+          }
+        ]
+      }
+    ],
+    "mapNote": "Approximate route. The times depend on the sea, the weather and how the day goes. Map data © OpenStreetMap contributors.",
+    "footnote": "Times are approximate and can change with the sea, the weather and how the activities go. Swimming with sea lions is an extra, $1,000 MXN per person, and needs a certified guide. Your captain confirms the beach and the afternoon on the day."
+  },
+  "routeAfterDay": 2,
+  "leaderMoreLabel": "Know more",
+  "leaderYearsLabel": "years of experience",
+  "leaderLanguagesLabel": "Languages",
+  "leaderCertificatesLabel": "Certificates"
 }

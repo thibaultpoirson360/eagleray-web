@@ -16,11 +16,21 @@ import type { LandingPageBlocksParent } from "./blockTypes";
 
 interface Props {
   block: any;
-  landingPage: LandingPageBlocksParent;
-  index: number;
+  landingPage?: LandingPageBlocksParent;
+  index?: number;
+  /** Click-to-edit marker for the section, when it is not a landing-page block. */
+  field?: string;
+  /** Extra classes for the section (e.g. a background). */
+  class?: string;
+  /** Reads as part of the content above it: no top rule, less air, a lighter heading. */
+  flush?: boolean;
+  /** Replaces the heading style and adds classes to the heading block (for pages with their own type scale). */
+  headingClass?: string;
+  headerClass?: string;
 }
 
-const { block, landingPage, index } = Astro.props;
+const { block, landingPage, index = 0, field, class: className = "", flush = false, headingClass, headerClass } = Astro.props;
+const sectionField = field ?? (landingPage ? tinaField(landingPage, "blocks", index) : undefined);
 const places: Record<string, { name: string; sub: string; xy: [number, number] }> = {};
 for (const p of (block.places ?? []) as any[]) {
   if (p?.key && typeof p.lat === "number" && typeof p.lon === "number") places[p.key] = { name: p.name ?? p.key, sub: p.sub ?? "", xy: project(p.lat, p.lon) };
@@ -79,9 +89,9 @@ const vb = trips.length
 
 {
   trips.length > 0 && (
-    <section class="relative border-t border-ink/8" data-tina-field={tinaField(landingPage, "blocks", index)}>
-      <div class="mx-auto max-w-site px-pad py-[calc(var(--spacing-section)*1.5)]">
-        <h2 class="h2 text-h2" data-tina-field={tinaField(block, "title")}>{block.title}</h2>
+    <section class:list={["relative", !flush && "border-t border-ink/8", className]} data-tina-field={sectionField}>
+      <div class:list={["mx-auto max-w-site", flush ? "px-5 pb-14 md:pb-20 lg:pr-pad lg:pl-[calc(var(--spacing-pad)+var(--rail))]" : "px-pad py-[calc(var(--spacing-section)*1.5)]", headerClass]}>
+        <h2 class:list={headingClass ?? (flush ? "font-display text-[1.5rem] leading-[1.2] font-light tracking-[-.015em] md:text-[2rem]" : "h2 text-h2")} data-tina-field={tinaField(block, "title")}>{block.title}</h2>
         {block.intro && <p class="mt-[1.2rem] max-w-[58ch] text-[.95rem] text-ink/74" data-tina-field={tinaField(block, "intro")}>{block.intro}</p>}
       </div>
 

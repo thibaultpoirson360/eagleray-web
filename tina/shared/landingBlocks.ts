@@ -1,6 +1,58 @@
 import type { TinaField } from "tinacms";
 import { ctaField, doNotTranslate, textarea } from "./fields";
 
+/** Fields of the scroll-driven route map. Shared by the landing block and the Day Trips / proposal pages. */
+export const cinematicRouteFields: any[] = [
+  { type: "string", name: "title", label: "Heading", required: true },
+  { type: "string", name: "intro", label: "Text under the heading", ui: textarea },
+  {
+    type: "object",
+    name: "places",
+    label: "Places on the map",
+    list: true,
+    description: "Each place has a latitude and longitude. The route is drawn through the water between them.",
+    ui: { itemProps: (item: Record<string, any>) => ({ label: item?.name || "Place" }) },
+    fields: [
+      { type: "string", name: "key", label: "Short code (no spaces)", required: true, description: 'e.g. "lapaz". The steps below use it.' },
+      { type: "string", name: "name", label: "Name", required: true },
+      { type: "string", name: "sub", label: "Small line under the name", description: 'e.g. "Start and finish"' },
+      { type: "number", name: "lat", label: "Latitude", required: true, description: "e.g. 24.158" },
+      { type: "number", name: "lon", label: "Longitude", required: true, description: "e.g. -110.3245 (negative)" },
+    ],
+  },
+  {
+    type: "object",
+    name: "trips",
+    label: "Trips (one tab each)",
+    list: true,
+    ui: { itemProps: (item: Record<string, any>) => ({ label: item?.tab || "Trip" }) },
+    fields: [
+      { type: "string", name: "tab", label: "Tab name", required: true, description: 'e.g. "Dive Day"' },
+      {
+        type: "object",
+        name: "beats",
+        label: "Steps (one full-screen scene each, in order)",
+        list: true,
+        ui: { itemProps: (item: Record<string, any>) => ({ label: item?.title || "Step" }) },
+        fields: [
+          { type: "string", name: "label", label: "Small line above the title", description: 'e.g. "Dive Day · November 23"' },
+          { type: "string", name: "title", label: "Title", required: true },
+          { type: "string", name: "text", label: "Text", ui: textarea },
+          { type: "string", name: "night", label: "Night line (optional)", description: 'e.g. "Night at anchor · south of Espíritu Santo"' },
+          { type: "string", name: "from", label: "Starts at (place code)", required: true },
+          { type: "string", name: "via", label: "Passes by (place codes, in order, optional)", list: true },
+          { type: "string", name: "to", label: "Ends at (place code)", required: true },
+          { type: "image", name: "image", label: "Full-screen photo" },
+          { type: "string", name: "imageAlt", label: "Photo alt text" },
+          { type: "string", name: "imageNote", label: "Text shown while there is no photo", description: 'e.g. "[PENDIENTE]". Not shown once a photo is set.' },
+        ],
+      },
+    ],
+  },
+  { type: "string", name: "mapNote", label: "Note under the map", description: 'e.g. "Proposed route and anchorages. Final plan depends on weather."' },
+  { type: "string", name: "footnote", label: "Note under the section", ui: textarea },
+];
+
 /**
  * The page-builder "blocks" field (hero, rich text, image gallery, call to
  * action, Mogu trip proposal). Shared by every document that can be built
@@ -312,56 +364,7 @@ export const landingBlocksField = (): TinaField => (
       {
         name: "cinematicRoute",
         label: "Route with a map (full-screen photos that change as you scroll)",
-        fields: [
-          { type: "string", name: "title", label: "Heading", required: true },
-          { type: "string", name: "intro", label: "Text under the heading", ui: textarea },
-          {
-            type: "object",
-            name: "places",
-            label: "Places on the map",
-            list: true,
-            description: "Each place has a latitude and longitude. The route is drawn through the water between them.",
-            ui: { itemProps: (item: Record<string, any>) => ({ label: item?.name || "Place" }) },
-            fields: [
-              { type: "string", name: "key", label: "Short code (no spaces)", required: true, description: 'e.g. "lapaz". The steps below use it.' },
-              { type: "string", name: "name", label: "Name", required: true },
-              { type: "string", name: "sub", label: "Small line under the name", description: 'e.g. "Start and finish"' },
-              { type: "number", name: "lat", label: "Latitude", required: true, description: "e.g. 24.158" },
-              { type: "number", name: "lon", label: "Longitude", required: true, description: "e.g. -110.3245 (negative)" },
-            ],
-          },
-          {
-            type: "object",
-            name: "trips",
-            label: "Trips (one tab each)",
-            list: true,
-            ui: { itemProps: (item: Record<string, any>) => ({ label: item?.tab || "Trip" }) },
-            fields: [
-              { type: "string", name: "tab", label: "Tab name", required: true, description: 'e.g. "Dive Day"' },
-              {
-                type: "object",
-                name: "beats",
-                label: "Steps (one full-screen scene each, in order)",
-                list: true,
-                ui: { itemProps: (item: Record<string, any>) => ({ label: item?.title || "Step" }) },
-                fields: [
-                  { type: "string", name: "label", label: "Small line above the title", description: 'e.g. "Dive Day · November 23"' },
-                  { type: "string", name: "title", label: "Title", required: true },
-                  { type: "string", name: "text", label: "Text", ui: textarea },
-                  { type: "string", name: "night", label: "Night line (optional)", description: 'e.g. "Night at anchor · south of Espíritu Santo"' },
-                  { type: "string", name: "from", label: "Starts at (place code)", required: true },
-                  { type: "string", name: "via", label: "Passes by (place codes, in order, optional)", list: true },
-                  { type: "string", name: "to", label: "Ends at (place code)", required: true },
-                  { type: "image", name: "image", label: "Full-screen photo" },
-                  { type: "string", name: "imageAlt", label: "Photo alt text" },
-                  { type: "string", name: "imageNote", label: "Text shown while there is no photo", description: 'e.g. "[PENDIENTE]". Not shown once a photo is set.' },
-                ],
-              },
-            ],
-          },
-          { type: "string", name: "mapNote", label: "Note under the map", description: 'e.g. "Proposed route and anchorages. Final plan depends on weather."' },
-          { type: "string", name: "footnote", label: "Note under the section", ui: textarea },
-        ],
+        fields: cinematicRouteFields,
       },
       {
         name: "faq",

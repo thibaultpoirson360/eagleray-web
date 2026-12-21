@@ -28,6 +28,7 @@ import ProposalActivityCards from "./ProposalActivityCards.astro";
 import ProposalInfoSection from "./ProposalInfoSection.astro";
 import ProposalRegionMap from "./ProposalRegionMap.astro";
 import ProposalDay from "./ProposalDay.tsx";
+import LandingCinematicRoute from "./landing/LandingCinematicRoute.astro";
 import CrewModal from "./CrewModal.tsx";
 import CrewFullCard from "./CrewFullCard.astro";
 import CrewSummaryCard from "./CrewSummaryCard.astro";
@@ -45,7 +46,7 @@ interface Props {
 }
 
 const { proposal, locale } = Astro.props;
-const { choose, compare, priceGrid, breaks, partner, whales, video, hero, notice, brief, about, chart, scenes, days, itinerary, route, dive, boats, book, food, aboard, crew, practical, faq, closing, legal, footer, weather, trips, kite, season, family, regionMap, smallGroup, economy, expedition } = proposal;
+const { choose, compare, priceGrid, breaks, partner, whales, video, hero, notice, brief, about, chart, scenes, days, itinerary, route, cinematicRoute, glance, dive, boats, book, food, aboard, crew, practical, faq, closing, legal, footer, weather, trips, kite, season, family, regionMap, smallGroup, economy, expedition } = proposal;
 
 const [settings, sailResult, crewResult, crewSection] = await Promise.all([loadSiteSettings(), loadSailWithUsOrEnglish(locale as any), loadCrew(locale as any), loadCrewSection(locale as any)]);
 // A proposal booked through a partner shows no WhatsApp button at all: every button that needs the number is hidden.
@@ -508,6 +509,25 @@ const icons: Record<string, string> = {
       </section>
     )
   }
+
+  {
+    key === "glance" && ((glance?.items ?? []) as any[]).some((i) => i?.value) && (
+      <section class="border-b border-white/15 bg-ink text-white">
+        <div class={`mx-auto ${wrap} ${gutter} py-10 md:py-14`}>
+          <dl class="grid grid-cols-2 gap-3 md:grid-cols-3 md:gap-4 lg:grid-cols-6" data-tina-field={tinaField(glance, "items")}>
+            {((glance.items ?? []) as any[]).filter((i) => i?.value).map((i) => (
+              <div class="rounded-sm border border-white/25 px-4 py-4 md:px-5 md:py-5" data-tina-field={tinaField(i)}>
+                {i.label && <dt class="font-mono text-[.6rem] tracking-[.2em] text-white/60 uppercase" data-tina-field={tinaField(i, "label")}>{i.label}</dt>}
+                <dd class="mt-2 text-[.95rem] leading-snug font-semibold" data-tina-field={tinaField(i, "value")}>{i.value}</dd>
+              </div>
+            ))}
+          </dl>
+        </div>
+      </section>
+    )
+  }
+
+  {key === "cinematicRoute" && (cinematicRoute?.trips?.length ?? 0) > 0 && <LandingCinematicRoute block={cinematicRoute} field={tinaField(proposal, "cinematicRoute")} flush class={light} headingClass={h2} headerClass="pt-28 md:pt-44" />}
 
   {
     key === "route" && stops.length > 0 && (

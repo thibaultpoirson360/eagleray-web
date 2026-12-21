@@ -1,3 +1,4 @@
+import { cinematicRouteFields } from "../shared/landingBlocks";
 import type { Collection } from "tinacms";
 import { doNotTranslate, seoField, textarea } from "../shared/fields";
 
@@ -131,8 +132,42 @@ const dayTripsPage: Collection = {
         },
         { ...photo("photo", "Photo (tall)") },
         { ...photo("photo2", "Second photo (wide)") },
+        {
+          type: "object",
+          name: "moments",
+          label: "The flow of the day (optional): a short list of moments",
+          description: "Shown as a quiet timeline in the card. Leave the time empty for a day with no fixed hours.",
+          list: true,
+          ui: { itemProps: (item: Record<string, any>) => ({ label: item?.title || "Moment" }) },
+          fields: [
+            { type: "string", name: "time", label: "Time or small label (optional)", description: 'e.g. "9:00" or "Golden hour"' },
+            { type: "string", name: "title", label: "Title" },
+            { type: "string", name: "text", label: "Text", ui: textarea },
+          ],
+        },
+        {
+          type: "object",
+          name: "strip",
+          label: "Photo strip under the card (several photos in a row)",
+          description: "A row of photos that scrolls sideways, like a film strip. Add four to six.",
+          list: true,
+          ui: { itemProps: (item: Record<string, any>) => ({ label: item?.imageAlt || "Photo" }) },
+          fields: [
+            { type: "image", name: "image", label: "Photo" },
+            { type: "string", name: "imageAlt", label: "Photo description (alt text)" },
+          ],
+        },
+        { type: "string", name: "momentsTitle", label: "Heading above the flow of the day (optional)", description: 'e.g. "How the day flows"' },
       ],
     },
+    {
+      type: "object",
+      name: "route",
+      label: "Espíritu Santo day: the route on the map (scroll section, optional)",
+      description: "A full-screen section after the days: photos change as the visitor scrolls and a map draws the route. Each tab is one way to spend the afternoon.",
+      fields: cinematicRouteFields,
+    },
+    { type: "number", name: "routeAfterDay", label: "Route on the map: shown right after which experience", description: "1 is the first experience card, 2 the second. The route then reads as part of that day.", ui: doNotTranslate },
     { type: "string", name: "tripsNote", label: "Experiences: line under the cards", ui: textarea },
     { type: "string", name: "calcLinkLabel", label: "Button under Rates: quote the day", description: "Takes the visitor to the calculator with this day already chosen." },
     { type: "string", name: "bookLabel", label: "Button under Rates: book on WhatsApp" },
@@ -140,6 +175,10 @@ const dayTripsPage: Collection = {
     { type: "string", name: "tripsRatesNote", label: "Experiences: grey note inside the Rates drop-down", ui: textarea },
     { ...photo("interludeA", "Wide photo between the days and the Expedition Leader") },
     { type: "string", name: "leaderTitle", label: "Expedition Leader: heading" },
+    { type: "string", name: "leaderMoreLabel", label: "Expedition Leader: \"Know more\" button" },
+    { type: "string", name: "leaderYearsLabel", label: "Expedition Leader: label after the number of years", description: 'e.g. "years of experience"' },
+    { type: "string", name: "leaderLanguagesLabel", label: "Expedition Leader: \"Languages\" label" },
+    { type: "string", name: "leaderCertificatesLabel", label: "Expedition Leader: \"Certificates\" label" },
     { type: "string", name: "leaderText", label: "Expedition Leader: text", ui: textarea },
     { ...photo("leaderPhoto", "Expedition Leader: wide photo") },
     {
@@ -151,6 +190,7 @@ const dayTripsPage: Collection = {
       ui: { itemProps: (item: Record<string, any>) => ({ label: item?.name || "Person" }) },
       fields: [
         { type: "string", name: "name", label: "Name", ui: doNotTranslate },
+        { type: "string", name: "member", label: "Crew file name (optional)", description: 'The person\'s file name in Crew, e.g. "lou", "thibault". Their short story, years, languages and certificates open under "Know more".', ui: doNotTranslate },
         { type: "string", name: "line", label: "Role", description: 'e.g. "Captain & Expedition Leader".' },
         { ...photo("photo", "Portrait (vertical)") },
       ],
