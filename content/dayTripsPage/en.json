@@ -509,6 +509,21 @@
       ]
     },
     {
+      "label": "Swimming with sea lions, with a certified guide.",
+      "photo": {
+        "image": "/assets/proposals/monohull-day/sea-lion.webp",
+        "imageAlt": "A sea lion diving head first through deep blue water, with a trail of bubbles",
+        "imageNote": ""
+      },
+      "variants": [
+        {
+          "name": "Swimming with sea lions",
+          "condition": "Replaces Balandra in the afternoon; the group decides together. A certified guide is in the water with you.",
+          "price": 75
+        }
+      ]
+    },
+    {
       "label": "Kite, for riders who already ride on their own, in La Ventana.",
       "photo": {
         "image": "/assets/proposals/kite/hero-kite.webp",
@@ -714,7 +729,7 @@
           {
             "label": "12:40 to 2:40 pm · Option 2",
             "title": "Swim with sea lions",
-            "text": "Swim and snorkel with the sea lions, with a certified guide in the water with you. This activity costs $1,000 MXN per person, and the group decides together.",
+            "text": "Swim and snorkel with the sea lions, with a certified guide in the water with you. This activity costs $75 USD per person, and the group decides together.",
             "night": "",
             "from": "beach",
             "to": "lions",
@@ -737,11 +752,11 @@
       }
     ],
     "mapNote": "Approximate route. The times depend on the sea, the weather and how the day goes. Map data © OpenStreetMap contributors.",
-    "footnote": "Times are approximate and can change with the sea, the weather and how the activities go. Swimming with sea lions is an extra, $1,000 MXN per person, and needs a certified guide. Your captain confirms the beach and the afternoon on the day."
+    "footnote": "Times are approximate and can change with the sea, the weather and how the activities go. Swimming with sea lions is an extra, $75 USD per person, and needs a certified guide. Your captain confirms the beach and the afternoon on the day."
   },
   "seaLionFeature": {
     "title": "Swimming with sea lions",
-    "text": "Swim and snorkel with the sea lions, with a certified guide in the water with you. $1,000 MXN per person. It replaces Balandra in the afternoon, and the group decides together.",
+    "text": "Swim and snorkel with the sea lions, with a certified guide in the water with you. $75 USD per person. It replaces Balandra in the afternoon, and the group decides together.",
     "image": "/assets/proposals/monohull-day/sea-lion.webp",
     "imageAlt": "A sea lion diving head first through deep blue water, with a trail of bubbles",
     "buttonLabel": "I want to add it",

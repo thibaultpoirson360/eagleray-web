@@ -105,7 +105,7 @@
           {
             "label": "De 12 h 40 à 14 h 40 · Option 2",
             "title": "Nagez avec les otaries",
-            "text": "Nagez et faites du snorkeling avec les otaries, accompagné d'un guide certifié dans l'eau. Cette activité coûte 1 000 MXN par personne, et le groupe en décide ensemble.",
+            "text": "Nagez et faites du snorkeling avec les otaries, accompagné d'un guide certifié dans l'eau. Cette activité coûte 1 500 MXN par personne, et le groupe en décide ensemble.",
             "night": "",
             "from": "beach",
             "to": "lions",
@@ -128,7 +128,7 @@
       }
     ],
     "mapNote": "Itinéraire approximatif. Les horaires dépendent de la mer, de la météo et du déroulement de la journée. Données cartographiques © contributeurs OpenStreetMap.",
-    "footnote": "Les horaires sont approximatifs et peuvent changer selon la mer, la météo et le déroulement des activités. La nage avec les otaries est un supplément de 1 000 MXN par personne et nécessite un guide certifié. Votre capitaine confirme la plage et l'après-midi le jour même."
+    "footnote": "Les horaires sont approximatifs et peuvent changer selon la mer, la météo et le déroulement des activités. La nage avec les otaries est un supplément de 1 500 MXN par personne et nécessite un guide certifié. Votre capitaine confirme la plage et l'après-midi le jour même."
   },
   "boats": {
     "title": "Votre bateau",
@@ -204,7 +204,7 @@
     ],
     "offTitle": "Non inclus",
     "notOnBoard": [
-      "Nage avec les otaries : 1 000 MXN par personne, avec un guide certifié",
+      "Nage avec les otaries : 1 500 MXN par personne, avec un guide certifié",
       "Alcool, disponible sur demande",
       "Pourboires pour l'équipage (15 % recommandés)"
     ]
@@ -215,7 +215,7 @@
     "activities": [],
     "feature": {
       "title": "Nage avec les otaries",
-      "text": "Nagez et faites du snorkeling avec les otaries, accompagné d'un guide certifié dans l'eau. 1 000 MXN par personne. Cette option remplace Balandra l'après-midi, et le groupe en décide ensemble.",
+      "text": "Nagez et faites du snorkeling avec les otaries, accompagné d'un guide certifié dans l'eau. 1 500 MXN par personne. Cette option remplace Balandra l'après-midi, et le groupe en décide ensemble.",
       "image": "/assets/proposals/monohull-day/sea-lion.webp",
       "imageAlt": "Un lion de mer plonge la tête la première dans l'eau d'un bleu profond, laissant une traînée de bulles",
       "items": [],
@@ -237,7 +237,7 @@
       },
       {
         "question": "Balandra ou otaries ?",
-        "answer": "L'après-midi, c'est l'un ou l'autre. La nage avec les otaries est un supplément de 1 000 MXN par personne, avec un guide certifié. Dites-le à votre Expedition Leader avant d'embarquer."
+        "answer": "L'après-midi, c'est l'un ou l'autre. La nage avec les otaries est un supplément de 1 500 MXN par personne, avec un guide certifié. Dites-le à votre Expedition Leader avant d'embarquer."
       },
       {
         "question": "Et si le temps tourne ?",
