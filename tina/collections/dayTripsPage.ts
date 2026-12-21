@@ -224,7 +224,7 @@ const dayTripsPage: Collection = {
             { type: "string", name: "name", label: "Option", description: 'e.g. "Discover Scuba".' },
             { type: "string", name: "condition", label: "Condition that must be visible", description: 'e.g. "PADI instructor on board; from age 10".', ui: textarea },
             { type: "number", name: "price", label: "Price per person (USD)", description: "Added to the quote for each guest. Leave empty if there is no price yet.", ui: doNotTranslate },
-            { type: "string", name: "priceText", label: "Price as shown", description: 'e.g. "$200 / day". Leave empty to show the price above.', ui: doNotTranslate },
+            { type: "string", name: "priceText", label: "Price as shown", description: 'e.g. "$200 USD / day". Leave empty to show the price above.', ui: doNotTranslate },
           ],
         },
       ],

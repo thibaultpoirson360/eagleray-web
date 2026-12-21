@@ -28,7 +28,7 @@ interface Props {
 const { page, siteSettings, locale } = Astro.props;
 // A link written as /en/... follows the visitor's language, as everywhere else.
 const localize = (href?: string | null) => (href?.startsWith("/en/") ? `/${locale}/${href.slice(4)}` : href || undefined);
-const money = (n?: number | null) => `$${(n ?? 0).toLocaleString("en-US")}`;
+const money = (n?: number | null) => `$${(n ?? 0).toLocaleString("en-US")} USD`;
 
 const trips = (page.trips ?? []).flatMap((t, i) => (t ? [{ t, i }] : []));
 const onboard = (page.onboardItems ?? []).flatMap((s, i) => (s ? [{ s, i }] : []));
