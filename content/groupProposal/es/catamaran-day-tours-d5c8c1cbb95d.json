@@ -20,7 +20,7 @@
     "imageAlt": "Un catamarán fondeado en agua turquesa visto desde arriba, con una persona en un paddleboard a su lado",
     "focus": "centre-right",
     "title": "Catamaran Day Tours con Eagle Ray",
-    "subtitle": "Un día privado en el mar, de La Paz a Balandra y Espíritu Santo. Tres catamaranes, desde grupos pequeños hasta 16 invitados.\nBarco privado · unas 8 horas · capitán, chef y Líder de expedición · desayuno y comida a bordo",
+    "subtitle": "Un día privado en el mar, de La Paz a Balandra y Espíritu Santo. Tres catamaranes, desde grupos pequeños hasta 16 invitados.\nBarco privado · unas 8 horas · capitán, chef y Expedition Leader · desayuno y comida a bordo",
     "button": {
       "label": "Elige tu catamarán",
       "href": "#choose"
@@ -146,7 +146,7 @@
           "Lancha auxiliar con fuera de borda para desembarcar en la playa",
           "Hasta 12 invitados durante el día"
         ],
-        "tier": "Medium",
+        "tier": "Mediano",
         "cardSize": "46 ft · 4 camarotes",
         "guestsHeadline": "Hasta 12 invitados",
         "priceHeadline": "Desde US$4,500",
@@ -253,7 +253,7 @@
             ]
           }
         ],
-        "tier": "Large",
+        "tier": "Grande",
         "cardSize": "47 ft · 5 camarotes",
         "guestsHeadline": "Hasta 14 invitados",
         "priceHeadline": "Desde US$6,100",
@@ -263,7 +263,7 @@
       },
       {
         "name": "Lagoon 52",
-        "tier": "Extra Large",
+        "tier": "Extra Grande",
         "cardSize": "52 ft · 6 camarotes",
         "guestsHeadline": "Hasta 16 invitados",
         "priceHeadline": "Desde US$6,900",
@@ -359,14 +359,14 @@
   },
   "crew": {
     "title": "Con gente del mar apasionada",
-    "text": "Dos personas más cuidan el barco y la mesa. En el Extra Large, con un grupo grande, una segunda persona de mar puede sumarse a la tripulación bajo petición.",
-    "leaderTitle": "Tu Líder de expedición",
+    "text": "Dos personas más cuidan el barco y la mesa. En el Extra Grande, con un grupo grande, una segunda persona de mar puede sumarse a la tripulación bajo petición.",
+    "leaderTitle": "Tu Expedition Leader",
     "leader": {
       "member": "alexis",
       "image": "/assets/img/crew/alexis-09.webp",
       "imageAlt": "Alexis con traje de neopreno y equipo de buceo junto al agua, haciendo la señal de okey",
       "name": "Alexis",
-      "role": "Líder de expedición · Buceo con tanque, instructor PADI",
+      "role": "Expedition Leader · Buceo con tanque, instructor PADI",
       "facts": [
         "Instructor PADI",
         "Habla inglés, español y francés",
@@ -526,7 +526,7 @@
         "title": "Incluido",
         "items": [
           "Barco privado con capitán y chef",
-          "Líder de expedición de Eagle Ray (en inglés, español o francés)",
+          "Expedition Leader de Eagle Ray (en inglés, español o francés)",
           "Desayuno, comida, agua, refrescos y snacks",
           "Snorkel, kayak y paddleboard",
           "Pulsera del Parque Nacional"
@@ -568,7 +568,7 @@
       "Traslado desde Todos Santos o Los Cabos, disponible bajo petición",
       "Recogida en el hotel en La Paz, disponible bajo petición",
       "Alcohol (cerveza, vino y cocteles, bajo petición)",
-      "Propinas para la tripulación (se sugiere del 10 al 15 %, para el capitán y repartida con la tripulación)"
+      "Propinas para la tripulación (se sugiere del 10 al 15 %, para el capitán y repartida con la tripulación)"
     ]
   },
   "dive": {
@@ -586,11 +586,11 @@
     "items": [
       {
         "question": "¿Qué barco para nuestro grupo?",
-        "answer": "Hasta 12 invitados: Medium. 13 o 14: Large. 15 o 16: Extra Large. Más de 16: dos barcos, bajo petición."
+        "answer": "Hasta 12 invitados: Mediano. 13 o 14: Grande. 15 o 16: Extra Grande. Más de 16: dos barcos, bajo petición."
       },
       {
         "question": "¿Cómo pagamos?",
-        "answer": "100 % al reservar, por transferencia bancaria. En temporada alta la disponibilidad cambia rápido: confirmamos el barco en cuanto recibimos la transferencia."
+        "answer": "100 % al reservar, por transferencia bancaria. En temporada alta la disponibilidad cambia rápido: confirmamos el barco en cuanto recibimos la transferencia."
       },
       {
         "question": "¿Y si el tiempo cambia?",
@@ -616,7 +616,7 @@
     "serifLine": true,
     "showLogo": true,
     "buttonLabel": "Pregunta por WhatsApp",
-    "message": "Hola, nos gustaría hacer un catamaran day tour con Eagle Ray. Fecha: … Número de invitados: … Barco: Medium / Large / Extra Large."
+    "message": "Hola, nos gustaría hacer un catamaran day tour con Eagle Ray. Fecha: … Número de invitados: … Barco: Mediano / Grande / Extra Grande."
   },
   "priceGrid": {
     "title": "Precio",
@@ -624,15 +624,15 @@
     "guestsLabel": "Invitados",
     "boats": [
       {
-        "tier": "Medium",
+        "tier": "Mediano",
         "name": "Lagoon 450F"
       },
       {
-        "tier": "Large",
+        "tier": "Grande",
         "name": "Fountaine Pajot Saona 47"
       },
       {
-        "tier": "Extra Large",
+        "tier": "Extra Grande",
         "name": "Lagoon 52"
       }
     ],
@@ -679,9 +679,9 @@
       }
     ],
     "notes": [
-      "Los números impares siguen la misma regla (por ejemplo, Medium con 9 invitados: US$4,650).",
+      "Los números impares siguen la misma regla (por ejemplo, Mediano con 9 invitados: US$4,650).",
       "Más de 16 invitados: dos barcos, bajo petición."
     ],
-    "note": "Precio final de tu barco privado, con tripulación y comida incluidas. 100 % al reservar, por transferencia bancaria; el barco se confirma al recibirla.\n\nEn temporada alta la disponibilidad cambia rápido: cuando elijas fecha y barco, confirmamos la disponibilidad el mismo día."
+    "note": "Precio final de tu barco privado, con tripulación y comida incluidas. 100 % al reservar, por transferencia bancaria; el barco se confirma al recibirla.\n\nEn temporada alta la disponibilidad cambia rápido: cuando elijas fecha y barco, confirmamos la disponibilidad el mismo día."
   }
 }
