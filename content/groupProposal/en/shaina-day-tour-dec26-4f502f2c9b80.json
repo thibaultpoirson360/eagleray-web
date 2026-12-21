@@ -1,16 +1,19 @@
 {
-  "title": "Sea of Cortez, day tour on a Lagoon 450F catamaran, December 26 to 29, 2026 (private)",
+  "title": "Sea of Cortez day tour, Plan A sailing catamaran or Plan B PowerCat, December 27–29, 2026 (private)",
   "order": [
     "video",
+    "choose",
     "boats",
+    "family",
+    "kite",
+    "food",
+    "season",
     "leader",
     "crew",
     "chart",
     "itinerary",
-    "food",
-    "kite",
     "aboard",
-    "expedition",
+    "compare",
     "dive",
     "faq",
     "closing"
@@ -20,7 +23,7 @@
     "imageAlt": "A catamaran at anchor in turquoise water seen from straight above, with a person on a paddleboard beside it",
     "note": "Recommended by Shaina",
     "title": "Your Eagle Ray day at sea after Christmas",
-    "subtitle": "One day between Dec 26 and 29 · about 8 hours · up to 12 guests · captain, chef and Expedition Leader · meals on board",
+    "subtitle": "Sunday 27, Monday 28 or Tuesday 29 December · about 8 hours · two ways to spend it: under sail, or on a PowerCat with the chef's full menu and an open bar.",
     "button": {
       "label": "See the price",
       "href": "#pricing"
@@ -34,7 +37,7 @@
     "options": [
       {
         "name": "Lagoon 450F",
-        "intro": "One catamaran for your group, the whole day. Here it is, area by area. The exact boat is confirmed when you book.",
+        "intro": "One sailing catamaran for your group, the whole day. Here it is, area by area.",
         "gallery": [
           {
             "image": "/assets/proposals/day-trip-catamaran/catamaran-anchor-3q.webp",
@@ -135,13 +138,56 @@
           "Bluetooth sound system and Starlink wifi",
           "Tender with outboard for beach landings",
           "Up to 12 guests for the day"
+        ],
+        "tier": "Plan A · Sail",
+        "cardSize": "Sailing catamaran · 46 ft",
+        "guestsHeadline": "Up to 12 guests",
+        "priceHeadline": "US$4,500",
+        "fromPerPerson": "US$450 per person for 10 guests",
+        "dates": "Sun Dec 27 · Mon Dec 28 · Tue Dec 29",
+        "suits": "The classic Espíritu Santo day: wind, quiet, turquoise anchorages.",
+        "foodDrinks": "Breakfast and lunch by the chef. Soft drinks and water; beer, wine and cocktails on request."
+      },
+      {
+        "tier": "Plan B · PowerCat",
+        "name": "Leopard PowerCat 51",
+        "cardSize": "Motor catamaran · 51 ft",
+        "guestsHeadline": "10 guests included, up to 30",
+        "priceHeadline": "US$7,200",
+        "fromPerPerson": "US$720 per person for 10 guests",
+        "extraGuests": "+US$310 per additional guest",
+        "dates": "Mon Dec 28 · Tue Dec 29",
+        "suits": "More ground in a day, a long table and an open bar: for groups who want to celebrate.",
+        "foodDrinks": "The chef's full menu in courses, from breakfast to dessert. Open bar included, plus soft drinks, juices and water.",
+        "intro": "A 51 ft motor catamaran with a flybridge. It covers more ground in a day, so the route reaches Los Islotes, weather allowing. The chef's full menu and an open bar are part of the price.",
+        "gallery": [
+          {
+            "image": "/assets/proposals/shaina-sail-vs-powercat/powercat-sunset-anchor.webp",
+            "alt": "A white motor catamaran with a flybridge at anchor on dark blue water at sunset, with a hill and a cloudy sky behind",
+            "caption": "The whole boat"
+          },
+          {
+            "image": "/assets/proposals/shaina-sail-vs-powercat/powercat-stern-calm.webp",
+            "alt": "The stern of the motor catamaran on flat water: the swim platform, the cockpit and the flybridge with two deck chairs",
+            "caption": "Stern and flybridge"
+          }
+        ],
+        "specs": "Leopard PowerCat 51 · 51 ft motor catamaran · flybridge · 10 guests included, up to 30 for the day",
+        "features": [
+          "Motor catamaran, 51 ft",
+          "Flybridge",
+          "10 guests included, up to 30 for the day",
+          "The chef's full menu in courses and an open bar included"
         ]
       }
-    ]
+    ],
+    "stacked": true,
+    "title": "The two boats in detail",
+    "intro": "Each one, area by area. The exact boat is confirmed when you book."
   },
   "crew": {
     "title": "Led by passionate Sea People",
-    "text": "Two more people look after the boat and the table.",
+    "text": "Two more people look after the boat and the table. On the PowerCat, a host joins the crew to look after the table and the bar.",
     "leaderTitle": "Your Expedition Leader",
     "leader": {
       "member": "alexis",
@@ -161,12 +207,12 @@
       {
         "name": "Your captain",
         "role": "Captain",
-        "text": "Your captain sails the boat out of La Paz and picks the anchorages with the wind."
+        "text": "Your captain takes the boat out of La Paz and picks the anchorages with the wind."
       },
       {
         "name": "Your chef",
         "role": "Onboard chef",
-        "text": "Your chef cooks lunch on board and the snacks through the day, with produce from the La Paz market."
+        "text": "On the Sail, your chef cooks lunch on board and the snacks through the day, with produce from the La Paz market. On the PowerCat, the chef cooks the full menu, course by course."
       }
     ]
   },
@@ -175,20 +221,20 @@
     "title": "Your day on the chart",
     "image": "/assets/proposals/sea-of-cortez-dive-and-sail-dec21/ere-carta-mar-de-cortes-2027.webp",
     "imageAlt": "Eagle Ray Expeditions 2027 chart of the Sea of Cortez, from Loreto to Los Cabos, with La Paz, the Espíritu Santo archipelago and Balandra",
-    "caption": "Your day: La Paz, Balandra and the Espíritu Santo archipelago, in the Sea of Cortez.",
+    "caption": "Your day: La Paz, Balandra and Espíritu Santo — and Los Islotes on the PowerCat.",
     "zoomLabel": "Press the chart to enlarge it"
   },
   "itinerary": {
     "eyebrow": "Your day",
     "title": "A day to follow, not a timetable",
-    "intro": "The exact date is confirmed at booking, between December 26 and 29. The captain picks the anchorages with the wind and with what your group wants.",
+    "intro": "The date is confirmed at booking: Sunday 27, Monday 28 or Tuesday 29 December on the Sail, Monday 28 or Tuesday 29 on the PowerCat. The captain picks the anchorages with the wind and with what your group wants.",
     "days": [
       {
         "label": "About 9:00",
         "title": "Boarding in La Paz",
         "moments": [
           {
-            "text": "Boarding at the marina in La Paz, then a briefing."
+            "text": "Boarding at the marina in La Paz, then a briefing. Breakfast is served on board."
           }
         ],
         "photos": []
@@ -235,7 +281,7 @@
         "title": "Lunch on board",
         "moments": [
           {
-            "text": "Lunch is cooked by the chef and served at the outdoor table."
+            "text": "On the Sail, lunch is cooked by the chef and served at the outdoor table. On the PowerCat, the chef serves the courses, one after another, with the open bar."
           }
         ],
         "photos": []
@@ -245,7 +291,7 @@
         "title": "The beach",
         "moments": [
           {
-            "text": "The tender takes the group to the beach. The crew sets up the canopy tent, beach chairs and table on an uninhabited island: no road, no bar, just the group. Snorkel and double kayak. There is an optional dive slot (see add-ons)."
+            "text": "The tender takes the group to the beach. The crew sets up the canopy tent, beach chairs and table on an uninhabited island: no road, no bar, just the group. Snorkel, kayak and paddle. There is an optional dive slot (see add-ons)."
           }
         ],
         "photos": [
@@ -262,11 +308,21 @@
         ]
       },
       {
-        "label": "Late afternoon",
-        "title": "Sail back to La Paz",
+        "label": "PowerCat only",
+        "title": "Los Islotes",
         "moments": [
           {
-            "text": "Sail back to La Paz, with the helm for whoever wants it. Back in time for dinner."
+            "text": "The PowerCat is faster, so there is time to go on to Los Islotes, home to a sea lion colony. Snorkel with the sea lions, weather allowing."
+          }
+        ],
+        "photos": []
+      },
+      {
+        "label": "Late afternoon",
+        "title": "Back to La Paz",
+        "moments": [
+          {
+            "text": "Back to La Paz in the late afternoon. On the Sail, the helm is open to whoever wants it."
           }
         ],
         "photos": []
@@ -275,59 +331,248 @@
     "outro": "Espíritu Santo is a national marine park, and the park wristband is included. Balandra is a protected natural area."
   },
   "food": {
-    "title": "Lunch",
-    "text": "A full lunch cooked on board, and snacks through the day. Tell us about diets and allergies when you book. Wine is available by the bottle, on request.",
-    "photos": [
+    "title": "At the table on the PowerCat",
+    "text": "The chef cooks on board through the day, course after course. You choose the dishes with us before the trip.",
+    "note": "Vegetarian, vegan and gluten-free options on most dishes.",
+    "meals": [
       {
-        "image": "/assets/proposals/day-trip-catamaran/lunch-table-wine-deck.webp",
-        "alt": "A table on deck with a plate of sliced fish, a glass of red wine and the sea behind",
-        "caption": ""
+        "name": "Breakfast",
+        "time": "Morning",
+        "text": "Fruit, guacamole, hash browns and toast, plus one breakfast for the group: eggs and bacon, quesadillas, hot cakes, molletes or avocado toast.",
+        "photos": [
+          {
+            "image": "/assets/proposals/shaina-sail-vs-powercat/desayuno-huevos-tocino.webp",
+            "alt": "Eggs baked in small black skillets beside strips of crisp bacon",
+            "caption": "Eggs and bacon. Baked eggs in small skillets, with crisp bacon."
+          },
+          {
+            "image": "/assets/proposals/shaina-sail-vs-powercat/desayuno-quesadillas.webp",
+            "alt": "Quesadillas on a wooden board with salad leaves, salsa and cream",
+            "caption": "Quesadillas. With salsa, cream and fresh leaves."
+          },
+          {
+            "image": "/assets/proposals/shaina-sail-vs-powercat/desayuno-hot-cakes.webp",
+            "alt": "A stack of hot cakes with butter, strawberries and blackberries",
+            "caption": "Hot cakes. With berries and butter."
+          },
+          {
+            "image": "/assets/proposals/shaina-sail-vs-powercat/desayuno-molletes.webp",
+            "alt": "Two molletes topped with pico de gallo, beside three small dishes of salsa",
+            "caption": "Molletes. Toasted bread with pico de gallo and three salsas."
+          },
+          {
+            "image": "/assets/proposals/shaina-sail-vs-powercat/desayuno-tostada-aguacate.webp",
+            "alt": "Avocado toast with tomato, cucumber and seeds on a long white plate",
+            "caption": "Avocado toast. With tomato, cucumber and seeds."
+          }
+        ]
       },
       {
-        "image": "/assets/proposals/day-trip-catamaran/grill-shrimp.webp",
-        "alt": "Prawns on skewers cooking on a grill",
-        "caption": ""
+        "name": "To share",
+        "time": "For the table",
+        "text": "Two starters, set in the middle of the table.",
+        "photos": [
+          {
+            "image": "/assets/proposals/shaina-sail-vs-powercat/guacamole-molcajete.webp",
+            "alt": "Guacamole in a stone mortar, topped with tomato, radish and pumpkin seeds",
+            "caption": "Guacamole in the molcajete. Served in the stone mortar, with pumpkin seeds."
+          },
+          {
+            "image": "/assets/proposals/shaina-sail-vs-powercat/hummus-olivas.webp",
+            "alt": "A plate of hummus with chickpeas, a bowl of olives, two dips and flatbread",
+            "caption": "Hummus with olives. With chickpeas, olives and warm flatbread."
+          }
+        ]
       },
       {
-        "image": "/assets/proposals/day-trip-catamaran/lunch-fish-tacos.webp",
-        "alt": "A plate of three fish tacos with avocado and lime",
-        "caption": ""
+        "name": "First course",
+        "time": "Course 1",
+        "text": "Three small plates for everyone.",
+        "photos": [
+          {
+            "image": "/assets/proposals/shaina-sail-vs-powercat/croqueta-papa-trufada.webp",
+            "alt": "Three potato croquettes, each on a white spoon-shaped dish",
+            "caption": "Truffle potato croquettes. Crisp outside, soft inside."
+          },
+          {
+            "image": "/assets/proposals/shaina-sail-vs-powercat/esfera-melon-jamon-serrano.webp",
+            "alt": "Three white spoons, each with a melon sphere and a slice of serrano ham",
+            "caption": "Melon spheres with serrano ham. Served on spoons."
+          },
+          {
+            "image": "/assets/proposals/shaina-sail-vs-powercat/papas-gajo.webp",
+            "alt": "Golden potato wedges with parsley on a white dish",
+            "caption": "Garlic and parsley potato wedges. Fried and seasoned with parsley."
+          }
+        ]
       },
       {
-        "image": "/assets/proposals/day-trip-catamaran/snack-bruschetta.webp",
-        "alt": "A board of toasted bread with tomato, soft cheese and basil",
-        "caption": ""
+        "name": "Second course",
+        "time": "Course 2 · two to choose",
+        "text": "Caprese tapas, tuna wonton mini tacos, wings, nachos, vegetable spring rolls, artichoke and spinach dip, or queso fundido.",
+        "photos": [
+          {
+            "image": "/assets/proposals/shaina-sail-vs-powercat/tapas-caprese.webp",
+            "alt": "Toasted bread with pesto, cheese and cherry tomatoes",
+            "caption": "Caprese tapas. Tomato and cheese on toasted bread, with pesto."
+          },
+          {
+            "image": "/assets/proposals/shaina-sail-vs-powercat/mini-tacos-wonton-atun.webp",
+            "alt": "Small crisp tacos filled with diced tuna and mango",
+            "caption": "Tuna wonton mini tacos. Tuna with mango, in crisp wonton shells."
+          },
+          {
+            "image": "/assets/proposals/shaina-sail-vs-powercat/alitas.webp",
+            "alt": "Chicken wings with sesame on a wooden board, with carrot and cucumber sticks and two dips",
+            "caption": "Wings. With sesame, vegetable sticks and dips."
+          },
+          {
+            "image": "/assets/proposals/shaina-sail-vs-powercat/nachos.webp",
+            "alt": "Nachos with melted cheese, jalapeño slices and cilantro",
+            "caption": "Nachos. With melted cheese, jalapeño and guacamole."
+          },
+          {
+            "image": "/assets/proposals/shaina-sail-vs-powercat/spring-rolls.webp",
+            "alt": "Vegetable spring rolls on a white plate with salad",
+            "caption": "Vegetable spring rolls. With a salad of fresh leaves."
+          },
+          {
+            "image": "/assets/proposals/shaina-sail-vs-powercat/dip-alcachofa-espinaca.webp",
+            "alt": "A hot skillet of artichoke and spinach dip beside slices of grilled bread",
+            "caption": "Artichoke and spinach dip. Served hot, with grilled bread."
+          },
+          {
+            "image": "/assets/proposals/shaina-sail-vs-powercat/queso-fundido.webp",
+            "alt": "A skillet of melted cheese with grilled bread slices",
+            "caption": "Queso fundido. Melted cheese, served hot with grilled bread."
+          }
+        ]
+      },
+      {
+        "name": "Third course",
+        "time": "Course 3 · two to choose",
+        "text": "Sushi and nigiri, traditional ceviche, empanadas, skewers or the Angus burger.",
+        "photos": [
+          {
+            "image": "/assets/proposals/shaina-sail-vs-powercat/sushi-nigiris.webp",
+            "alt": "A wooden tray of sushi rolls and nigiri with avocado and cucumber",
+            "caption": "Sushi and nigiri. A tray of rolls and nigiri."
+          },
+          {
+            "image": "/assets/proposals/shaina-sail-vs-powercat/ceviche-tradicional.webp",
+            "alt": "Ceviche in small clay dishes, topped with crisp chips",
+            "caption": "Traditional ceviche. In clay dishes, with crisp chips."
+          },
+          {
+            "image": "/assets/proposals/shaina-sail-vs-powercat/empanadas.webp",
+            "alt": "Fried empanadas on a board with a bowl of green sauce and a salad",
+            "caption": "Empanadas. With a green sauce."
+          },
+          {
+            "image": "/assets/proposals/shaina-sail-vs-powercat/brochetas.webp",
+            "alt": "Grilled skewers of meat and shrimp with salad leaves",
+            "caption": "Skewers. Grilled meat and seafood."
+          }
+        ]
+      },
+      {
+        "name": "Main",
+        "time": "Two for the group, or the grill",
+        "text": "Two dishes for the group: grilled salmon, filet mignon, octopus with chimichurri, shrimp tacos, lasagna or grilled chicken. Or the mixed grill: Argentine chorizo, baby ribs, grilled octopus, shrimp, arrachera and chicken, with grilled vegetables, provoleta, guacamole and corn.",
+        "feature": {
+          "image": "/assets/proposals/shaina-sail-vs-powercat/parrillada-mar-y-tierra.webp",
+          "alt": "A mixed grill on a wooden board: baby ribs, shrimp, grilled meats and chicken, with grilled corn and vegetables and guacamole in a stone mortar",
+          "caption": "The mixed grill. Meat and seafood, with grilled vegetables, guacamole and corn."
+        },
+        "photos": [
+          {
+            "image": "/assets/proposals/shaina-sail-vs-powercat/salmon-grill.webp",
+            "alt": "Grilled salmon with salad leaves and shaved radish on a dark plate",
+            "caption": "Grilled salmon. With a fresh salad."
+          },
+          {
+            "image": "/assets/proposals/shaina-sail-vs-powercat/filet-mignon.webp",
+            "alt": "A filet mignon with sauce, grilled corn and a fresh salad",
+            "caption": "Filet mignon. With grilled corn."
+          },
+          {
+            "image": "/assets/proposals/shaina-sail-vs-powercat/pulpo-chimichurri.webp",
+            "alt": "Grilled octopus with chimichurri and crisp fried threads on a dark plate",
+            "caption": "Octopus with chimichurri. With potatoes and fried leek."
+          },
+          {
+            "image": "/assets/proposals/shaina-sail-vs-powercat/tacos-camaron.webp",
+            "alt": "A row of battered shrimp tacos with avocado and cabbage on a wooden board",
+            "caption": "Shrimp tacos. With avocado and red cabbage."
+          },
+          {
+            "image": "/assets/proposals/shaina-sail-vs-powercat/lasana.webp",
+            "alt": "A square of lasagna with herbs and crisp topping on a sauce",
+            "caption": "Lasagna. With a green herb sauce."
+          },
+          {
+            "image": "/assets/proposals/shaina-sail-vs-powercat/pollo-grill.webp",
+            "alt": "Grilled chicken breast with baby corn and a green sauce",
+            "caption": "Grilled chicken. With baby corn and a green sauce."
+          },
+          {
+            "image": "/assets/proposals/shaina-sail-vs-powercat/baby-ribs-elote.webp",
+            "alt": "Glazed baby ribs on an iron plate with grilled corn",
+            "caption": "Baby ribs with corn. From the grill."
+          }
+        ]
+      },
+      {
+        "name": "Dessert",
+        "time": "To finish",
+        "text": "Brownie, cheesecake, alfajores and chocolate-dipped strawberries.",
+        "feature": {
+          "image": "/assets/proposals/shaina-sail-vs-powercat/postres-mix.webp",
+          "alt": "Small desserts on a wooden stand: alfajores, a brownie, cheesecake and strawberries",
+          "caption": "Brownie, cheesecake, alfajores and strawberries."
+        },
+        "photos": []
       }
     ]
   },
   "kite": {
-    "eyebrow": "On request",
+    "eyebrow": "Plan A · Sail, on request",
     "title": "Wine on board",
-    "text": "Eagle Ray keeps a selection of international wines, chosen by the sommelier of NIV, our founder's wine bar in Mexico City. Tell us what you'd like when you book, and the bottles will be chilled and waiting on board.",
+    "text": "Wine on request, priced by the bottle. Eagle Ray keeps a selection of international wines, chosen by the sommelier of NIV, our founder's wine bar in Mexico City. Tell us what you'd like when you book, and the bottles will be chilled and waiting on board.",
     "items": [
       "Rosé: Côtes de Provence, Maison Castel, France. A dry Provence rosé for the afternoon at anchor.",
       "White: Albariño, Rías Baixas, Spain. A crisp white from Galicia's Atlantic coast, made for seafood.",
       "Red: Merlot, Baron de Luz, France. A soft French red for the end of the day.",
       "Sparkling: Prosecco Rosé, Italy. Italian sparkling rosé for the sail back."
     ],
-    "note": "Wine is charged separately, by the bottle. Ask us for the full list."
+    "note": "Wine is charged separately, by the bottle. Ask us for the full list. On Plan B the open bar already includes wine."
   },
   "aboard": {
-    "title": "On board",
+    "title": "Included and not included",
     "text": "One boat, one crew, everything for the day.",
     "groups": [
       {
-        "title": "Included",
+        "title": "Included · Plan A · Sail",
         "items": [
-          "Private boat with captain and chef",
+          "Private sailing catamaran with captain and chef",
           "Eagle Ray Expedition Leader (English, Spanish or French)",
-          "Lunch, water, soft drinks and snacks",
+          "Breakfast, lunch, water, soft drinks and snacks",
           "Snorkel, kayak and paddleboard",
           "National Park wristband"
         ]
       },
       {
-        "title": "In the water",
+        "title": "Included · Plan B · PowerCat",
+        "items": [
+          "Private motor catamaran with captain, chef and host",
+          "Eagle Ray Expedition Leader (English, Spanish or French)",
+          "The chef's full menu in courses, from breakfast to dessert",
+          "Open bar: beer, wine, cocktails and spirits",
+          "Soft drinks, juices, water and mineral water"
+        ]
+      },
+      {
+        "title": "In the water · Sail",
         "items": [
           "Snorkeling gear",
           "Double kayak",
@@ -337,7 +582,7 @@
         ]
       },
       {
-        "title": "On the beach",
+        "title": "On the beach · Sail",
         "items": [
           "Beach canopy tent",
           "Beach chairs",
@@ -347,7 +592,7 @@
         ]
       },
       {
-        "title": "On board",
+        "title": "On board · Sail",
         "items": [
           "Board games",
           "Hammock",
@@ -359,24 +604,11 @@
     ],
     "offTitle": "Not included",
     "notOnBoard": [
+      "Sail: alcohol, available on request (wine by the bottle)",
       "Transfer from Todos Santos (about an hour to La Paz), available on request",
       "Hotel pickup in La Paz (available on request)",
-      "Alcohol (wine by the bottle, on request)",
-      "Crew tip (15% suggested)"
+      "Crew gratuities (10 to 15% suggested)"
     ]
-  },
-  "expedition": {
-    "title": "Price and booking",
-    "price": "US$4,500",
-    "priceNote": "for the boat, up to 12 guests, everything described above. Final price for the whole boat. 100% at booking by bank transfer · boat confirmed on receipt.",
-    "perPerson": "US$450 per person for 10 guests",
-    "facts": "One day between Dec 26 and 29 · about 8 hours · up to 12 guests",
-    "conditionsTitle": "Booking",
-    "conditions": [
-      "100% at booking by bank transfer · boat confirmed on receipt."
-    ],
-    "buttonLabel": "Book on WhatsApp",
-    "message": "Hi, Shaina recommended Eagle Ray. We'd like to book the Sea of Cortez day tour for 10 guests, between Dec 26 and 29."
   },
   "dive": {
     "title": "Add to your day",
@@ -393,7 +625,15 @@
     "items": [
       {
         "question": "How do we pay?",
-        "answer": "100% at booking by bank transfer. It's high season: we confirm the boat as soon as the transfer is received."
+        "answer": "In full at booking, by bank transfer to Eagle Ray Inc.'s US account. It's the busiest week of the year, so boats are held only once paid; your day is confirmed as soon as the transfer arrives."
+      },
+      {
+        "question": "What's the difference between the two boats?",
+        "answer": "The Sail is the quiet, classic day under sail. The PowerCat goes further, to Los Islotes, with the full menu and the open bar included."
+      },
+      {
+        "question": "Can more than 12 of us come?",
+        "answer": "Yes, on the PowerCat: up to 30 guests, US$310 per additional guest beyond 10."
       },
       {
         "question": "What if the weather turns?",
@@ -413,6 +653,72 @@
     "title": "Come remember what it means to be human.",
     "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto,w_2400/eagleray-web/ERE_-_Atardecer_desde_barco_n9i4on.jpg",
     "serifLine": true,
-    "showLogo": true
+    "showLogo": true,
+    "buttonLabel": "Book on WhatsApp",
+    "message": "Hi, Shaina recommended Eagle Ray. We'd like to book the Sea of Cortez day tour for 10 guests. Option: Plan A (Sail) / Plan B (PowerCat). Preferred date: Dec 27 / 28 / 29."
+  },
+  "choose": {
+    "title": "Choose your day",
+    "intro": "The same private day at sea, two ways to spend it.",
+    "photosLabel": "See the boat",
+    "planLabel": "See the deck plan",
+    "note": "Not sure which one? Tell us how many you are and we'll suggest the right boat."
+  },
+  "compare": {
+    "title": "Price",
+    "boatLabel": "Option",
+    "datesLabel": "Available dates",
+    "guestsLabel": "Guests",
+    "foodLabel": "Food and drinks",
+    "priceLabel": "Price for the boat, about 8 hours",
+    "perPersonLabel": "Per person, for 10 guests",
+    "note": "Final price for the whole boat. The transfer from Todos Santos is available on request. Crew gratuities of 10 to 15% are suggested.",
+    "booking": "This is the busiest week of the year on the Sea of Cortez, and boats are held only once they are paid. To secure your boat and your date, the full amount is settled at booking, by bank transfer to the US account of Eagle Ray Inc. Your day is confirmed the moment the transfer arrives; we send the account details with your booking confirmation."
+  },
+  "family": {
+    "eyebrow": "Plan A · Sail",
+    "title": "Lunch on the Sail",
+    "text": "A full lunch cooked on board by the chef, and snacks through the day. Tell us about diets and allergies when you book.",
+    "tiles": [
+      {
+        "place": "lead",
+        "image": "/assets/proposals/day-trip-catamaran/lunch-table-wine-deck.webp",
+        "alt": "A table on deck with a plate of sliced fish, a glass of red wine and the sea behind",
+        "caption": "Lunch on deck"
+      },
+      {
+        "place": "aside1",
+        "image": "/assets/proposals/day-trip-catamaran/grill-shrimp.webp",
+        "alt": "Prawns on skewers cooking on a grill",
+        "caption": "Prawns on the grill"
+      },
+      {
+        "place": "aside2",
+        "image": "/assets/proposals/day-trip-catamaran/lunch-fish-tacos.webp",
+        "alt": "A plate of three fish tacos with avocado and lime",
+        "caption": "Fish tacos"
+      }
+    ]
+  },
+  "season": {
+    "eyebrow": "Plan B · PowerCat",
+    "title": "The bar on the PowerCat",
+    "text": "The open bar is included for the whole day: beer, wine, cocktails and spirits, plus soft drinks, juices and water.",
+    "items": [
+      "Beer: Michelob Ultra, Corona Extra",
+      "Gin: Bombay",
+      "Vodka: Absolut",
+      "Mezcal: Alipús",
+      "Tequila: Don Julio Reposado, Maestro Dobel",
+      "Whisky: Chivas Regal 12, Black Label",
+      "Rum: Matusalem Gran Reserva 15",
+      "Wine: Sauvignon Blanc, rosé, Cabernet Sauvignon",
+      "Also: Soft drinks, juices, water and mineral water"
+    ],
+    "note": "If a bottle isn't available on the day, we serve one of the same category.",
+    "sideImage": {
+      "image": "/assets/proposals/shaina-sail-vs-powercat/bar-drinks-on-deck.webp",
+      "alt": "Two guests on the deck with long drinks, and a wooden board of sliced fruit beside them"
+    }
   }
 }
