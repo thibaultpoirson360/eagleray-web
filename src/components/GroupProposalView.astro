@@ -613,6 +613,13 @@ const icons: Record<string, string> = {
                 </div>
               </div>
             )}
+            {diveFeature && ((diveFeature.gallery ?? []) as any[]).filter((g) => g?.image).length > 0 && (
+              <ul class="-mt-8 mb-10 grid grid-cols-2 gap-2 sm:grid-cols-3" data-tina-field={tinaField(diveFeature, "gallery")}>
+                {((diveFeature.gallery ?? []) as any[]).filter((g) => g?.image).map((g) => (
+                  <li class="aspect-[4/3] overflow-hidden rounded-sm bg-ink/10"><img src={g.image} alt={g.imageAlt ?? ""} loading="lazy" decoding="async" class="size-full object-cover" /></li>
+                ))}
+              </ul>
+            )}
             {diveGroups.map(({ g, items }) => (
               <details class="group/dg relative mb-10 overflow-hidden rounded-lg border border-ink/14 bg-white" data-tina-field={tinaField(g)}>
                 <summary class="relative grid cursor-pointer list-none items-stretch focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ink md:grid-cols-[minmax(0,1fr)_minmax(0,2fr)] [&::-webkit-details-marker]:hidden">

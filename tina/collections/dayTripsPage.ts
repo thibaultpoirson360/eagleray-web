@@ -177,6 +177,17 @@ const dayTripsPage: Collection = {
         { type: "string", name: "text", label: "Text", ui: textarea },
         { type: "image", name: "image", label: "Photo" },
         { type: "string", name: "imageAlt", label: "Photo description (alt text)" },
+        {
+          type: "object",
+          name: "gallery",
+          label: "More photos (small row under the card)",
+          list: true,
+          ui: { itemProps: (item: Record<string, string>) => ({ label: item?.imageAlt || "Photo" }) },
+          fields: [
+            { type: "image", name: "image", label: "Photo" },
+            { type: "string", name: "imageAlt", label: "Photo description (alt text)" },
+          ],
+        },
         { type: "string", name: "buttonLabel", label: "Button", description: 'e.g. "I want to add it". Opens WhatsApp with the message below.' },
         { type: "string", name: "buttonMessage", label: "WhatsApp message for the button", ui: textarea },
       ],

@@ -220,7 +220,17 @@
       "imageAlt": "Un lion de mer plonge la tête la première dans l'eau d'un bleu profond, laissant une traînée de bulles",
       "items": [],
       "buttonLabel": "Je veux l'ajouter",
-      "buttonMessage": "Bonjour ! Je souhaite ajouter la nage avec les otaries à notre expédition du 22 décembre."
+      "buttonMessage": "Bonjour ! Je souhaite ajouter la nage avec les otaries à notre expédition du 22 décembre.",
+      "gallery": [
+        {
+          "image": "/assets/proposals/monohull-day/sea-lion-lounger.webp",
+          "imageAlt": "A sea lion asleep on a blue sun lounger"
+        },
+        {
+          "image": "/assets/proposals/monohull-day/sea-lion-beach.webp",
+          "imageAlt": "A sea lion resting on a sandy beach"
+        }
+      ]
     }
   },
   "faq": {

@@ -760,7 +760,17 @@
     "image": "/assets/proposals/monohull-day/sea-lion.webp",
     "imageAlt": "Un lobo marino se zambulle de cabeza en el agua azul profundo, dejando una estela de burbujas",
     "buttonLabel": "Quiero añadirlo",
-    "buttonMessage": "¡Hola! Me gustaría añadir el nado con lobos marinos a nuestro día de excursión."
+    "buttonMessage": "¡Hola! Me gustaría añadir el nado con lobos marinos a nuestro día de excursión.",
+    "gallery": [
+      {
+        "image": "/assets/proposals/monohull-day/sea-lion-lounger.webp",
+        "imageAlt": "A sea lion asleep on a blue sun lounger"
+      },
+      {
+        "image": "/assets/proposals/monohull-day/sea-lion-beach.webp",
+        "imageAlt": "A sea lion resting on a sandy beach"
+      }
+    ]
   },
   "routeAfterDay": 2,
   "leaderMoreLabel": "Saber más",
