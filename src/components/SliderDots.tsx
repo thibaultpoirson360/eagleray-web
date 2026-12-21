@@ -29,6 +29,8 @@ export default function SliderDots({
   labelPrefix = "Go to item",
 }: Props) {
   const [active, setActive] = useState(0);
+  // The dots only make sense when the row really scrolls; on a wide screen where every card fits they are hidden.
+  const [scrollable, setScrollable] = useState(true);
   const sliderRef = useRef<HTMLElement | null>(null);
 
   useEffect(() => {
@@ -40,6 +42,7 @@ export default function SliderDots({
 
     function updateActive() {
       if (!slider || !cards.length) return;
+      setScrollable(slider.scrollWidth > slider.clientWidth + 2);
       const mid = slider.scrollLeft + slider.clientWidth / 2;
       let closest = 0;
       let closestDist = Infinity;
@@ -79,6 +82,8 @@ export default function SliderDots({
     const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     slider.scrollTo({ left: card.offsetLeft - slider.offsetLeft, behavior: reduced ? "auto" : "smooth" });
   }
+
+  if (!scrollable) return null;
 
   return (
     <div class="boats-dots mt-[1.6rem] flex items-center justify-center gap-[.6rem]">
