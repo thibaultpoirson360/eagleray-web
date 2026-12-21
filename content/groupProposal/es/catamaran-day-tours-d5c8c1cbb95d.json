@@ -1,0 +1,687 @@
+{
+  "title": "Catamaran Day Tours con Eagle Ray (privado)",
+  "order": [
+    "video",
+    "choose",
+    "boats",
+    "leader",
+    "crew",
+    "chart",
+    "itinerary",
+    "food",
+    "aboard",
+    "dive",
+    "priceGrid",
+    "faq",
+    "closing"
+  ],
+  "hero": {
+    "image": "/assets/proposals/day-trip-catamaran/catamaran-aerial-anchor-topdown-hero.webp",
+    "imageAlt": "Un catamarán fondeado en agua turquesa visto desde arriba, con una persona en un paddleboard a su lado",
+    "focus": "centre-right",
+    "title": "Catamaran Day Tours con Eagle Ray",
+    "subtitle": "Un día privado en el mar, de La Paz a Balandra y Espíritu Santo. Tres catamaranes, desde grupos pequeños hasta 16 invitados.\nBarco privado · unas 8 horas · capitán, chef y Líder de expedición · desayuno y comida a bordo",
+    "button": {
+      "label": "Elige tu catamarán",
+      "href": "#choose"
+    }
+  },
+  "video": {
+    "title": "Esto es Eagle Ray Expeditions.",
+    "url": "https://www.youtube-nocookie.com/embed/Zk1YfnQ9WE4"
+  },
+  "choose": {
+    "title": "Elige tu catamarán",
+    "intro": "El mismo día privado en tres barcos. Elige el que se ajuste a tu grupo.",
+    "photosLabel": "Ver fotos",
+    "planLabel": "Ver el plano de cubierta",
+    "note": "¿No sabes cuál? Dinos cuántos son y te sugerimos el barco adecuado."
+  },
+  "boats": {
+    "stacked": true,
+    "title": "Los tres barcos en detalle",
+    "intro": "Cada uno, zona por zona. Confirmamos el barco exacto al reservar.",
+    "options": [
+      {
+        "name": "Lagoon 450F",
+        "intro": "Cuatro camarotes, un flybridge y una cubierta pensada para comidas largas. El barco para familias y grupos de hasta 12.",
+        "gallery": [
+          {
+            "image": "/assets/proposals/day-trip-catamaran/catamaran-anchor-3q.webp",
+            "alt": "Un catamarán fondeado en agua turquesa, frente a un acantilado de roca roja",
+            "caption": "El barco completo"
+          },
+          {
+            "image": "/assets/proposals/hotel-partners/catamaran-01.webp",
+            "alt": "El catamarán visto desde arriba, fondeado",
+            "caption": "El barco completo"
+          },
+          {
+            "image": "/assets/proposals/day-trip-catamaran/catamaran-bow-trampolines-aerial.webp",
+            "alt": "La proa del catamarán desde arriba, con invitados haciendo un picnic en la cubierta",
+            "caption": "Proa y redes"
+          },
+          {
+            "image": "/assets/proposals/day-trip-catamaran/catamaran-bow-sunset.webp",
+            "alt": "La proa del catamarán al atardecer, con el sol en el horizonte",
+            "caption": "Proa y redes"
+          },
+          {
+            "image": "/assets/proposals/hotel-partners/catamaran-09.webp",
+            "alt": "La cubierta de proa del catamarán en navegación, con el mar por delante",
+            "caption": "Proa y redes"
+          },
+          {
+            "image": "/assets/proposals/hotel-partners/catamaran-02.webp",
+            "alt": "La bañera del catamarán con una mesa de teca y sofás, mirando al mar",
+            "caption": "Comedor exterior"
+          },
+          {
+            "image": "/assets/proposals/hotel-partners/catamaran-03.webp",
+            "alt": "El sofá de la bañera con cojines, mirando a la bahía",
+            "caption": "Comedor exterior"
+          },
+          {
+            "image": "/assets/proposals/hotel-partners/catamaran-04.webp",
+            "alt": "El timón y la mesa de teca vistos desde la bañera",
+            "caption": "Comedor exterior"
+          },
+          {
+            "image": "/assets/proposals/hotel-partners/catamaran-06.webp",
+            "alt": "Un sofá de la bañera con cojines y un sombrero de paja",
+            "caption": "Comedor exterior"
+          },
+          {
+            "image": "/assets/proposals/day-trip-catamaran/catamaran-stern-platform-aerial.webp",
+            "alt": "La popa del catamarán fondeado, con una lancha auxiliar, un paddleboard y una plataforma flotante con toldo sobre agua turquesa",
+            "caption": "Popa y juguetes de agua"
+          },
+          {
+            "image": "/assets/proposals/day-trip-catamaran/catamaran-stern-toys-aerial.webp",
+            "alt": "El catamarán visto desde atrás, con la escalera de popa, un flotador redondo, un paddleboard, la lancha auxiliar y una plataforma flotante con toldo",
+            "caption": "Popa y juguetes de agua"
+          },
+          {
+            "image": "/assets/proposals/hotel-partners/catamaran-05.webp",
+            "alt": "El salón visto desde la bañera a través de las puertas abiertas",
+            "caption": "Salón"
+          },
+          {
+            "image": "/assets/proposals/day-trip-catamaran/catamaran-saloon.webp",
+            "alt": "El salón con un sofá largo, una mesa y ventanas en tres lados",
+            "caption": "Salón"
+          },
+          {
+            "image": "/assets/proposals/day-trip-catamaran/catamaran-galley-01.webp",
+            "alt": "La cocina con una estufa de gas, un horno, un fregadero doble y una ventana al mar",
+            "caption": "Cocina"
+          },
+          {
+            "image": "/assets/proposals/day-trip-catamaran/catamaran-galley-02.webp",
+            "alt": "Parte de la encimera de la cocina con una tetera, una tostadora y una ventana al mar",
+            "caption": "Cocina"
+          },
+          {
+            "image": "/assets/proposals/hotel-partners/catamaran-08.webp",
+            "alt": "Un camarote doble con una escotilla y una ventana",
+            "caption": "Camarotes"
+          },
+          {
+            "image": "/assets/proposals/hotel-partners/catamaran-10.webp",
+            "alt": "Un baño con lavabo e inodoro",
+            "caption": "Baños"
+          }
+        ],
+        "plan": "/assets/proposals/day-trip-catamaran/catamaran-deck-plan.webp",
+        "planAlt": "Plano de cubierta del catamarán: cuatro camarotes y cuatro baños en los dos cascos, con el salón y la cocina entre ellos",
+        "planTitle": "Plano de cubierta",
+        "planCaption": "Plano de cubierta: 4 camarotes, 4 baños.",
+        "specs": "Lagoon 450F · 46 ft (13.96 m) · 4 camarotes · 4 baños · hasta 12 invitados durante el día",
+        "features": [
+          "Catamarán con flybridge, construido en 2016, reformado en 2022, ya ha dado la vuelta al mundo",
+          "4 camarotes con cama de matrimonio, cada uno con su propio aire acondicionado",
+          "4 baños privados con ducha",
+          "Flybridge, desalinizadora, máquina de hielo, ducha exterior",
+          "Sistema de sonido Bluetooth y wifi Starlink",
+          "Lancha auxiliar con fuera de borda para desembarcar en la playa",
+          "Hasta 12 invitados durante el día"
+        ],
+        "tier": "Medium",
+        "cardSize": "46 ft · 4 camarotes",
+        "guestsHeadline": "Hasta 12 invitados",
+        "priceHeadline": "Desde US$4,500",
+        "fromPerPerson": "Desde US$425 por persona (12 invitados)",
+        "suits": "Familias y grupos pequeños.",
+        "priceSub": "8 invitados incluidos"
+      },
+      {
+        "name": "Fountaine Pajot Saona 47",
+        "intro": "Un catamarán de 47 pies con cinco camarotes, reformado en 2026. El flybridge tiene su propio salón: la mitad del grupo puede leer a la sombra allí arriba mientras la otra mitad sale en paddleboard.",
+        "gallery": [
+          {
+            "image": "/assets/img/boats/fountaine-pajot-saona-47-02.webp",
+            "alt": "El catamarán Saona 47 a vela, visto desde atrás",
+            "caption": "Exterior"
+          },
+          {
+            "image": "/assets/img/boats/fountaine-pajot-saona-47-14.webp",
+            "alt": "Bañera con una mesa larga de comedor y bancos acolchados, abierta a la popa",
+            "caption": "Bañera y comedor exterior"
+          },
+          {
+            "image": "/assets/img/boats/fountaine-pajot-saona-47-06.webp",
+            "alt": "Mesa de comedor de la bañera puesta con un mantel estampado y flores, con bancos acolchados",
+            "caption": "Bañera y comedor exterior"
+          },
+          {
+            "image": "/assets/img/boats/fountaine-pajot-saona-47-08.webp",
+            "alt": "Zona de estar de la bañera con una mesa de comedor y un banco ancho acolchado",
+            "caption": "Bañera y comedor exterior"
+          },
+          {
+            "image": "/assets/img/boats/fountaine-pajot-saona-47-15.webp",
+            "alt": "Zona de descanso en cubierta, a la sombra, con una tumbona ancha y vista al agua turquesa",
+            "caption": "Descanso en cubierta"
+          },
+          {
+            "image": "/assets/img/boats/fountaine-pajot-saona-47-13.webp",
+            "alt": "Un solárium acolchado en la proa, con una playa al fondo",
+            "caption": "Descanso en cubierta"
+          },
+          {
+            "image": "/assets/img/boats/fountaine-pajot-saona-47-05.webp",
+            "alt": "Tumbonas acolchadas en la cubierta de proa",
+            "caption": "Descanso en cubierta"
+          },
+          {
+            "image": "/assets/img/boats/fountaine-pajot-saona-47-04.webp",
+            "alt": "Solárium de proa a la sombra de la vela",
+            "caption": "Descanso en cubierta"
+          },
+          {
+            "image": "/assets/img/boats/fountaine-pajot-saona-47-03.webp",
+            "alt": "Pasillo lateral con un asiento acolchado y vista a la marina",
+            "caption": "Descanso en cubierta"
+          },
+          {
+            "image": "/assets/img/boats/fountaine-pajot-saona-47-07.webp",
+            "alt": "Salón con un sofá grande en esquina y una mesa, con ventanas por todos lados",
+            "caption": "Salón"
+          },
+          {
+            "image": "/assets/img/boats/fountaine-pajot-saona-47-09.webp",
+            "alt": "Cocina con estufa de gas, horno y fregadero doble",
+            "caption": "Cocina"
+          },
+          {
+            "image": "/assets/img/boats/fountaine-pajot-saona-47-10.webp",
+            "alt": "Camarote doble con cabecero azul marino y ropa de cama a rayas",
+            "caption": "Camarotes"
+          },
+          {
+            "image": "/assets/img/boats/fountaine-pajot-saona-47-11.webp",
+            "alt": "Camarote con literas y ropa de cama a rayas",
+            "caption": "Camarotes"
+          }
+        ],
+        "specs": "Fountaine Pajot Saona 47 · 47 ft · 5 camarotes · 5 baños · reformado en 2026 · hasta 14 invitados durante el día",
+        "featureGroups": [
+          {
+            "title": "Comodidad",
+            "items": [
+              "Aire acondicionado en los camarotes y en el salón",
+              "Wifi Starlink a bordo",
+              "Generador",
+              "Desalinizadora (agua dulce hecha a bordo)"
+            ]
+          },
+          {
+            "title": "En cubierta",
+            "items": [
+              "Salón en el flybridge",
+              "Parrilla exterior",
+              "Ducha exterior"
+            ]
+          },
+          {
+            "title": "Para el agua",
+            "items": [
+              "Kayak doble",
+              "2 paddleboards",
+              "Equipo de snorkel",
+              "Cañas de pescar"
+            ]
+          }
+        ],
+        "tier": "Large",
+        "cardSize": "47 ft · 5 camarotes",
+        "guestsHeadline": "Hasta 14 invitados",
+        "priceHeadline": "Desde US$6,100",
+        "fromPerPerson": "Desde US$500 por persona (14 invitados)",
+        "suits": "Grupos de 10 a 14 que quieren espacio.",
+        "priceSub": "8 invitados incluidos"
+      },
+      {
+        "name": "Lagoon 52",
+        "tier": "Extra Large",
+        "cardSize": "52 ft · 6 camarotes",
+        "guestsHeadline": "Hasta 16 invitados",
+        "priceHeadline": "Desde US$6,900",
+        "fromPerPerson": "Desde US$506 por persona (16 invitados)",
+        "suits": "Grupos grandes y celebraciones.",
+        "intro": "Un catamarán de 52 pies con seis camarotes, el que más espacio ofrece sobre el agua. En el flybridge se reúne todo el mundo para ver cómo se acerca la siguiente isla.",
+        "gallery": [
+          {
+            "image": "/assets/proposals/catamaran-day-tours/xl-marina-stern.webp",
+            "alt": "Popa del catamarán Lagoon 52 amarrado en una marina, con la lancha auxiliar en la plataforma y un kayak rojo en el pasillo lateral",
+            "caption": "Exterior"
+          },
+          {
+            "image": "/assets/proposals/catamaran-day-tours/xl-flybridge-lounge.webp",
+            "alt": "Flybridge con un salón ancho acolchado y vista a la bahía",
+            "caption": "Flybridge"
+          },
+          {
+            "image": "/assets/proposals/catamaran-day-tours/xl-flybridge-sunpad.webp",
+            "alt": "Solárium del flybridge con cojines, junto al timón",
+            "caption": "Flybridge"
+          },
+          {
+            "image": "/assets/proposals/catamaran-day-tours/xl-cockpit-dining.webp",
+            "alt": "Bañera con una mesa de comedor puesta para comer, bancos acolchados y vista al agua",
+            "caption": "Bañera y comedor exterior"
+          },
+          {
+            "image": "/assets/proposals/catamaran-day-tours/xl-bow-netting.webp",
+            "alt": "Proa del catamarán con la red de trampolín y una cubierta para tomar el sol",
+            "caption": "Proa y redes"
+          },
+          {
+            "image": "/assets/proposals/catamaran-day-tours/xl-bow-lounge.webp",
+            "alt": "Zona de estar de proa y red de proa, mirando hacia el flybridge",
+            "caption": "Proa y redes"
+          },
+          {
+            "image": "/assets/proposals/catamaran-day-tours/xl-saloon.webp",
+            "alt": "Salón con un sofá grande en esquina, una mesa y dos pufs color crema",
+            "caption": "Salón"
+          },
+          {
+            "image": "/assets/proposals/catamaran-day-tours/xl-cabin-double.webp",
+            "alt": "Camarote doble con una cama ancha, armarios de madera y una ventana",
+            "caption": "Camarotes"
+          },
+          {
+            "image": "/assets/proposals/catamaran-day-tours/xl-cabin-queen.webp",
+            "alt": "Camarote con una cama, cortinas y una repisa a lo largo de la ventana",
+            "caption": "Camarotes"
+          },
+          {
+            "image": "/assets/proposals/catamaran-day-tours/xl-cabin-bunk.webp",
+            "alt": "Camarote con literas",
+            "caption": "Camarotes"
+          },
+          {
+            "image": "/assets/proposals/catamaran-day-tours/xl-bathroom.webp",
+            "alt": "Baño con ducha de cristal, inodoro y armarios de madera",
+            "caption": "Baño"
+          }
+        ],
+        "specs": "Lagoon 52 · 52 ft · 6 camarotes · 6 baños · hasta 16 invitados durante el día",
+        "featureGroups": [
+          {
+            "title": "Comodidad",
+            "items": [
+              "Aire acondicionado en todos los camarotes y en el salón",
+              "Wifi Starlink a bordo",
+              "Generador",
+              "Desalinizadora (agua dulce hecha a bordo)"
+            ]
+          },
+          {
+            "title": "En cubierta",
+            "items": [
+              "Flybridge",
+              "Parrilla exterior y ducha exterior"
+            ]
+          },
+          {
+            "title": "Para el agua",
+            "items": [
+              "Kayak doble y 2 paddleboards",
+              "Equipo de snorkel y cañas de pescar"
+            ]
+          }
+        ],
+        "priceSub": "8 invitados incluidos"
+      }
+    ]
+  },
+  "crew": {
+    "title": "Con gente del mar apasionada",
+    "text": "Dos personas más cuidan el barco y la mesa. En el Extra Large, con un grupo grande, una segunda persona de mar puede sumarse a la tripulación bajo petición.",
+    "leaderTitle": "Tu Líder de expedición",
+    "leader": {
+      "member": "alexis",
+      "image": "/assets/img/crew/alexis-09.webp",
+      "imageAlt": "Alexis con traje de neopreno y equipo de buceo junto al agua, haciendo la señal de okey",
+      "name": "Alexis",
+      "role": "Líder de expedición · Buceo con tanque, instructor PADI",
+      "facts": [
+        "Instructor PADI",
+        "Habla inglés, español y francés",
+        "Dirige el snorkel y la playa",
+        "Cuida del grupo todo el día"
+      ],
+      "text": "Alexis es instructor PADI, ha vivido en más de siete países y ha explorado 58, casi siempre por el agua. A bordo dirige el snorkel y los desembarcos en la playa, y cuida del grupo desde el embarque hasta el regreso.\n\nDiseña el día junto con el capitán según lo que quiera tu grupo: más snorkel, más playa, más tiempo fondeados."
+    },
+    "people": [
+      {
+        "name": "Tu capitán",
+        "role": "Capitán",
+        "text": "Tu capitán navega el barco desde La Paz y elige los fondeaderos según el viento."
+      },
+      {
+        "name": "Tu chef",
+        "role": "Chef a bordo",
+        "text": "Tu chef cocina el desayuno y la comida a bordo y los snacks durante el día, con producto del mercado de La Paz."
+      }
+    ]
+  },
+  "chart": {
+    "eyebrow": "Nuestra carta 2027",
+    "title": "Tu día en la carta",
+    "image": "/assets/proposals/sea-of-cortez-dive-and-sail-dec21/ere-carta-mar-de-cortes-2027.webp",
+    "imageAlt": "Carta 2027 de Eagle Ray Expeditions del Mar de Cortés, de Loreto a Los Cabos, con La Paz, el archipiélago de Espíritu Santo y Balandra",
+    "caption": "Tu día: La Paz, Balandra y el archipiélago de Espíritu Santo, en el Mar de Cortés.",
+    "zoomLabel": "Toca la carta para ampliarla"
+  },
+  "itinerary": {
+    "eyebrow": "Tu día",
+    "title": "Un día para seguir, no un horario",
+    "intro": "El mismo día en los tres barcos. La fecha exacta y el barco se confirman al reservar. El capitán elige los fondeaderos según el viento y lo que quiera tu grupo.",
+    "days": [
+      {
+        "label": "Hacia las 9:00",
+        "title": "Embarque en La Paz",
+        "moments": [
+          {
+            "text": "Embarque en la marina de La Paz, un briefing y desayuno a bordo."
+          }
+        ],
+        "photos": []
+      },
+      {
+        "label": "Mañana",
+        "title": "Balandra",
+        "moments": [
+          {
+            "text": "Navegación a Balandra: agua turquesa poco profunda, baño y paddle."
+          }
+        ],
+        "photos": [
+          {
+            "image": "/assets/proposals/day-trip-catamaran/balandra-aerial.webp",
+            "alt": "La bahía de Balandra vista desde arriba, con una curva de arena blanca y aguas someras turquesa",
+            "caption": ""
+          },
+          {
+            "image": "/assets/proposals/day-trip-catamaran/balandra-shallows-guest.webp",
+            "alt": "Una persona caminando en agua clara y poco profunda junto a unas rocas, con un barco a lo lejos",
+            "caption": ""
+          }
+        ]
+      },
+      {
+        "label": "Mediodía",
+        "title": "Al sur de la isla Espíritu Santo",
+        "moments": [
+          {
+            "text": "Cruce a la costa sur de la isla Espíritu Santo: Playa Bonanza o Ensenada de la Dispensa. El capitán elige según el viento."
+          }
+        ],
+        "photos": [
+          {
+            "image": "/assets/proposals/day-trip-catamaran/espiritu-santo-aerial.webp",
+            "alt": "La isla Espíritu Santo vista desde arriba, con crestas de roca roja y bahías de agua turquesa",
+            "caption": ""
+          }
+        ]
+      },
+      {
+        "label": "Comida",
+        "title": "Comida a bordo",
+        "moments": [
+          {
+            "text": "La comida la cocina el chef y se sirve en la mesa exterior."
+          }
+        ],
+        "photos": []
+      },
+      {
+        "label": "Tarde",
+        "title": "La playa",
+        "moments": [
+          {
+            "text": "La lancha auxiliar lleva al grupo a la playa. La tripulación monta el toldo, las sillas y la mesa en una isla deshabitada: sin carretera, sin bar, solo el grupo. Snorkel y kayak doble. Hay un espacio opcional de buceo (ver los extras)."
+          }
+        ],
+        "photos": [
+          {
+            "image": "/assets/proposals/day-trip-catamaran/catamaran-tender-beach.webp",
+            "alt": "La lancha auxiliar amarrada en la popa del catamarán, en una bahía turquesa con colinas rojas detrás",
+            "caption": ""
+          },
+          {
+            "image": "/assets/proposals/day-trip-catamaran/beach-canopy-tent-aerial.webp",
+            "alt": "Un toldo blanco en una pequeña playa junto a agua turquesa, visto desde arriba",
+            "caption": ""
+          }
+        ]
+      },
+      {
+        "label": "Última hora de la tarde",
+        "title": "Regreso a La Paz",
+        "moments": [
+          {
+            "text": "Regreso a La Paz, con el timón para quien quiera. De vuelta a tiempo para la cena."
+          }
+        ],
+        "photos": []
+      }
+    ],
+    "outro": "Espíritu Santo es un parque nacional marino, y la pulsera del parque está incluida. Balandra es un área natural protegida."
+  },
+  "food": {
+    "title": "Comida y bebidas",
+    "text": "Desayuno y comida cocinados a bordo por el chef, y snacks durante el día. Los refrescos y el agua están incluidos. Cuéntanos tus dietas y alergias al reservar. Cerveza, vino y cocteles están disponibles bajo petición, con cargo aparte.",
+    "photos": [
+      {
+        "image": "/assets/proposals/day-trip-catamaran/lunch-table-wine-deck.webp",
+        "alt": "Una mesa en cubierta con un plato de pescado en lonchas, una copa de vino tinto y el mar detrás",
+        "caption": ""
+      },
+      {
+        "image": "/assets/proposals/day-trip-catamaran/grill-shrimp.webp",
+        "alt": "Langostinos en brocheta cocinándose en una parrilla",
+        "caption": ""
+      },
+      {
+        "image": "/assets/proposals/day-trip-catamaran/lunch-fish-tacos.webp",
+        "alt": "Un plato con tres tacos de pescado con aguacate y limón",
+        "caption": ""
+      },
+      {
+        "image": "/assets/proposals/day-trip-catamaran/snack-bruschetta.webp",
+        "alt": "Una tabla de pan tostado con tomate, queso suave y albahaca",
+        "caption": ""
+      }
+    ]
+  },
+  "aboard": {
+    "title": "A bordo",
+    "text": "Un barco, una tripulación, todo lo necesario para el día.",
+    "groups": [
+      {
+        "title": "Incluido",
+        "items": [
+          "Barco privado con capitán y chef",
+          "Líder de expedición de Eagle Ray (en inglés, español o francés)",
+          "Desayuno, comida, agua, refrescos y snacks",
+          "Snorkel, kayak y paddleboard",
+          "Pulsera del Parque Nacional"
+        ]
+      },
+      {
+        "title": "En el agua",
+        "items": [
+          "Equipo de snorkel",
+          "Kayak doble",
+          "Paddleboard",
+          "Plataforma de baño inflable",
+          "Ducha exterior"
+        ]
+      },
+      {
+        "title": "En la playa",
+        "items": [
+          "Toldo de playa",
+          "Sillas de playa",
+          "Mesas de playa",
+          "Toallas de playa",
+          "Bocina portátil"
+        ]
+      },
+      {
+        "title": "A bordo",
+        "items": [
+          "Juegos de mesa",
+          "Hamaca",
+          "Sistema de sonido Bluetooth",
+          "Máquina de hielo",
+          "Wifi Starlink"
+        ]
+      }
+    ],
+    "offTitle": "No incluido",
+    "notOnBoard": [
+      "Traslado desde Todos Santos o Los Cabos, disponible bajo petición",
+      "Recogida en el hotel en La Paz, disponible bajo petición",
+      "Alcohol (cerveza, vino y cocteles, bajo petición)",
+      "Propinas para la tripulación (se sugiere del 10 al 15 %, para el capitán y repartida con la tripulación)"
+    ]
+  },
+  "dive": {
+    "title": "Añade a tu día",
+    "text": "Alexis es instructor PADI. Cualquiera del grupo puede probar el buceo con tanque por primera vez con él (Discover Scuba), y los buzos certificados pueden hacer una inmersión guiada. También hay una introducción al buceo libre o a la pesca submarina, y vino por botella. Todo bajo petición, precios bajo petición y según disponibilidad. Cuéntanos el nivel de cada buzo y lo que quieras añadir al reservar.",
+    "activities": [
+      "Buceo con tanque",
+      "Buceo libre",
+      "Selección de vinos"
+    ]
+  },
+  "faq": {
+    "eyebrow": "Conviene saber",
+    "title": "Preguntas y respuestas",
+    "items": [
+      {
+        "question": "¿Qué barco para nuestro grupo?",
+        "answer": "Hasta 12 invitados: Medium. 13 o 14: Large. 15 o 16: Extra Large. Más de 16: dos barcos, bajo petición."
+      },
+      {
+        "question": "¿Cómo pagamos?",
+        "answer": "100 % al reservar, por transferencia bancaria. En temporada alta la disponibilidad cambia rápido: confirmamos el barco en cuanto recibimos la transferencia."
+      },
+      {
+        "question": "¿Y si el tiempo cambia?",
+        "answer": "Movemos tu día o te lo reembolsamos por completo."
+      },
+      {
+        "question": "¿También hacen atardeceres?",
+        "answer": "Sí. En los mismos barcos hay una navegación de atardecer más corta, bajo petición."
+      },
+      {
+        "question": "¿Pueden organizar el traslado?",
+        "answer": "Los traslados desde Todos Santos o Los Cabos están disponibles bajo petición."
+      },
+      {
+        "question": "¿Qué tan rápido responden?",
+        "answer": "El mismo día."
+      }
+    ]
+  },
+  "closing": {
+    "title": "Ven a recordar qué significa ser humano.",
+    "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto,w_2400/eagleray-web/ERE_-_Atardecer_desde_barco_n9i4on.jpg",
+    "serifLine": true,
+    "showLogo": true,
+    "buttonLabel": "Pregunta por WhatsApp",
+    "message": "Hola, nos gustaría hacer un catamaran day tour con Eagle Ray. Fecha: … Número de invitados: … Barco: Medium / Large / Extra Large."
+  },
+  "priceGrid": {
+    "title": "Precio",
+    "intro": "Catamarán privado, 8 invitados incluidos. Cada invitado adicional: US$150.",
+    "guestsLabel": "Invitados",
+    "boats": [
+      {
+        "tier": "Medium",
+        "name": "Lagoon 450F"
+      },
+      {
+        "tier": "Large",
+        "name": "Fountaine Pajot Saona 47"
+      },
+      {
+        "tier": "Extra Large",
+        "name": "Lagoon 52"
+      }
+    ],
+    "rows": [
+      {
+        "guests": "8 invitados",
+        "prices": [
+          "US$4,500",
+          "US$6,100",
+          "US$6,900"
+        ]
+      },
+      {
+        "guests": "10 invitados",
+        "prices": [
+          "US$4,800",
+          "US$6,400",
+          "US$7,200"
+        ]
+      },
+      {
+        "guests": "12 invitados",
+        "prices": [
+          "US$5,100",
+          "US$6,700",
+          "US$7,500"
+        ]
+      },
+      {
+        "guests": "14 invitados",
+        "prices": [
+          "—",
+          "US$7,000",
+          "US$7,800"
+        ]
+      },
+      {
+        "guests": "16 invitados",
+        "prices": [
+          "—",
+          "—",
+          "US$8,100"
+        ]
+      }
+    ],
+    "notes": [
+      "Los números impares siguen la misma regla (por ejemplo, Medium con 9 invitados: US$4,650).",
+      "Más de 16 invitados: dos barcos, bajo petición."
+    ],
+    "note": "Precio final de tu barco privado, con tripulación y comida incluidas. 100 % al reservar, por transferencia bancaria; el barco se confirma al recibirla.\n\nEn temporada alta la disponibilidad cambia rápido: cuando elijas fecha y barco, confirmamos la disponibilidad el mismo día."
+  }
+}
