@@ -10,8 +10,8 @@
     "closing"
   ],
   "hero": {
-    "image": "/assets/proposals/day-trip-catamaran/balandra-aerial.webp",
-    "imageAlt": "Aerial view of Balandra: white sand, turquoise water and red hills",
+    "image": "/assets/proposals/monohull-day/cover-swim.webp",
+    "imageAlt": "A guest dives off the stern of a boat into clear water while two people paddle a kayak nearby",
     "note": "Your private day",
     "title": "Your Eagle Ray day at sea",
     "subtitle": "Marina Palmira · 9:00 am to about 5:00 pm · Isla Espíritu Santo · a private sailing monohull, your own Expedition Leader."
@@ -60,8 +60,8 @@
             "night": "",
             "from": "palmira",
             "to": "beach",
-            "image": "/assets/img/boats/monohull-38-02.webp",
-            "imageAlt": "Cushions to lie back on at the bow of a sailing monohull",
+            "image": "/assets/proposals/monohull-day/marina.webp",
+            "imageAlt": "Sailboats and motor yachts moored in a calm marina under a blue sky with big white clouds",
             "imageNote": ""
           },
           {
@@ -82,8 +82,8 @@
             "night": "",
             "from": "balandra",
             "to": "palmira",
-            "image": "/assets/proposals/hotel-partners/sunset-sailing-a-bordo.webp",
-            "imageAlt": "Guests on the deck of a sailboat at golden sunset",
+            "image": "/assets/proposals/monohull-day/skipper.webp",
+            "imageAlt": "A crew member in a white shirt and cap, seen from below, with a full white sail behind him",
             "imageNote": ""
           }
         ]
@@ -98,8 +98,8 @@
             "night": "",
             "from": "palmira",
             "to": "beach",
-            "image": "/assets/img/boats/monohull-38-02.webp",
-            "imageAlt": "Cushions to lie back on at the bow of a sailing monohull",
+            "image": "/assets/proposals/monohull-day/marina.webp",
+            "imageAlt": "Sailboats and motor yachts moored in a calm marina under a blue sky with big white clouds",
             "imageNote": ""
           },
           {
@@ -109,8 +109,8 @@
             "night": "",
             "from": "beach",
             "to": "lions",
-            "image": "/assets/img/la-paz/hero-sea-lion-beach.webp",
-            "imageAlt": "A sea lion resting on a sandy beach",
+            "image": "/assets/proposals/monohull-day/sea-lion.webp",
+            "imageAlt": "A sea lion diving head first through deep blue water, with a trail of bubbles",
             "imageNote": ""
           },
           {
@@ -120,8 +120,8 @@
             "night": "",
             "from": "lions",
             "to": "palmira",
-            "image": "/assets/proposals/hotel-partners/sunset-sailing-a-bordo.webp",
-            "imageAlt": "Guests on the deck of a sailboat at golden sunset",
+            "image": "/assets/proposals/monohull-day/skipper.webp",
+            "imageAlt": "A crew member in a white shirt and cap, seen from below, with a full white sail behind him",
             "imageNote": ""
           }
         ]
@@ -216,8 +216,8 @@
     "feature": {
       "title": "Swimming with sea lions",
       "text": "Swim and snorkel with the sea lions, with a certified guide in the water with you. $1,000 MXN per person. It replaces Balandra in the afternoon, and the group decides together.",
-      "image": "/assets/img/la-paz/sea-lions.webp",
-      "imageAlt": "A sea lion resting with its eyes closed on a blue sun lounger",
+      "image": "/assets/proposals/monohull-day/sea-lion.webp",
+      "imageAlt": "A sea lion diving head first through deep blue water, with a trail of bubbles",
       "items": [],
       "buttonLabel": "I want to add it",
       "buttonMessage": "Hi! I'd like to add swimming with sea lions to our expedition on December 22."

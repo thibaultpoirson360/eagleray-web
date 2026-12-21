@@ -669,8 +669,8 @@
             "night": "",
             "from": "palmira",
             "to": "beach",
-            "image": "/assets/img/boats/monohull-38-02.webp",
-            "imageAlt": "Cushions to lie back on at the bow of a sailing monohull",
+            "image": "/assets/proposals/monohull-day/marina.webp",
+            "imageAlt": "Sailboats and motor yachts moored in a calm marina under a blue sky with big white clouds",
             "imageNote": ""
           },
           {
@@ -691,8 +691,8 @@
             "night": "",
             "from": "balandra",
             "to": "palmira",
-            "image": "/assets/proposals/hotel-partners/sunset-sailing-a-bordo.webp",
-            "imageAlt": "Guests on the deck of a sailboat at golden sunset",
+            "image": "/assets/proposals/monohull-day/skipper.webp",
+            "imageAlt": "A crew member in a white shirt and cap, seen from below, with a full white sail behind him",
             "imageNote": ""
           }
         ]
@@ -707,8 +707,8 @@
             "night": "",
             "from": "palmira",
             "to": "beach",
-            "image": "/assets/img/boats/monohull-38-02.webp",
-            "imageAlt": "Cushions to lie back on at the bow of a sailing monohull",
+            "image": "/assets/proposals/monohull-day/marina.webp",
+            "imageAlt": "Sailboats and motor yachts moored in a calm marina under a blue sky with big white clouds",
             "imageNote": ""
           },
           {
@@ -718,8 +718,8 @@
             "night": "",
             "from": "beach",
             "to": "lions",
-            "image": "/assets/img/la-paz/hero-sea-lion-beach.webp",
-            "imageAlt": "A sea lion resting on a sandy beach",
+            "image": "/assets/proposals/monohull-day/sea-lion.webp",
+            "imageAlt": "A sea lion diving head first through deep blue water, with a trail of bubbles",
             "imageNote": ""
           },
           {
@@ -729,8 +729,8 @@
             "night": "",
             "from": "lions",
             "to": "palmira",
-            "image": "/assets/proposals/hotel-partners/sunset-sailing-a-bordo.webp",
-            "imageAlt": "Guests on the deck of a sailboat at golden sunset",
+            "image": "/assets/proposals/monohull-day/skipper.webp",
+            "imageAlt": "A crew member in a white shirt and cap, seen from below, with a full white sail behind him",
             "imageNote": ""
           }
         ]
