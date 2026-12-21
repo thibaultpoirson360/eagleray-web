@@ -287,11 +287,11 @@
         "photos": []
       },
       {
-        "label": "Plan A · Sail",
+        "label": "Afternoon",
         "title": "The beach",
         "moments": [
           {
-            "text": "On the Sail, the tender takes the group to the beach. The crew sets up the canopy tent, beach chairs and table on an uninhabited island: no road, no bar, just the group. Snorkel, kayak and paddleboard. There is an optional dive slot (see add-ons)."
+            "text": "The tender takes the group to an uninhabited beach: no road, no bar, just the group. Snorkel, kayak and paddleboard. On the Sail, the crew also sets up the canopy tent, beach chairs and table. There is an optional dive slot (see add-ons)."
           }
         ],
         "photos": [
@@ -309,13 +309,10 @@
       },
       {
         "label": "Plan B · PowerCat",
-        "title": "Swim stops and Los Islotes",
+        "title": "Los Islotes",
         "moments": [
           {
-            "text": "On the PowerCat, swim stops along the way."
-          },
-          {
-            "text": "Los Islotes is home to a sea lion colony. Snorkel with the sea lions, weather allowing."
+            "text": "The PowerCat is faster, so there is time to go on to Los Islotes, home to a sea lion colony. Snorkel with the sea lions, weather allowing."
           }
         ],
         "photos": []
@@ -331,11 +328,11 @@
         "photos": []
       }
     ],
-    "outro": "Espíritu Santo is a national marine park. Balandra is a protected natural area. On the Sail, the park wristband is included. Snorkel gear is brought by Eagle Ray on both plans."
+    "outro": "Espíritu Santo is a national marine park, and the park wristband is included. Balandra is a protected natural area. Snorkel gear is brought by Eagle Ray on both plans."
   },
   "food": {
     "title": "At the table on the PowerCat",
-    "text": "The chef cooks on board through the day, course after course. You choose the dishes with us before the trip.",
+    "text": "The chef cooks on board through the day, course after course: the full menu is served across the 8-hour day. You choose the dishes with us before the trip.",
     "note": "Vegetarian, vegan and gluten-free options on most dishes.",
     "meals": [
       {
@@ -561,6 +558,7 @@
           "Eagle Ray Expedition Leader (English, Spanish or French)",
           "Breakfast, lunch, water, soft drinks and snacks",
           "Snorkel gear, kayak and paddleboard",
+          "Tender for beach landings",
           "National Park wristband"
         ]
       },
@@ -569,10 +567,12 @@
         "items": [
           "Private motor catamaran with captain, chef and host",
           "Eagle Ray Expedition Leader (English, Spanish or French)",
-          "Snorkel gear, brought by Eagle Ray",
           "The chef's full menu in courses, from breakfast to dessert",
           "Open bar: beer, wine, cocktails and spirits",
-          "Soft drinks, juices, water and mineral water"
+          "Soft drinks, juices, water and mineral water",
+          "Snorkel gear, kayaks and paddleboards",
+          "Tender for beach landings",
+          "National Park wristband"
         ]
       },
       {
