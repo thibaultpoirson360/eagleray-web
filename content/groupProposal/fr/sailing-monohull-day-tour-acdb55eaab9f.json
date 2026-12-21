@@ -10,7 +10,7 @@
     "closing"
   ],
   "hero": {
-    "image": "/assets/proposals/day-trip-catamaran/balandra-aerial.webp",
+    "image": "/assets/proposals/monohull-day/cover-swim.webp",
     "imageAlt": "Vue aérienne de Balandra : sable blanc, eau turquoise et collines rouges",
     "note": "Votre journée privée",
     "title": "Votre journée Eagle Ray en mer",
@@ -60,7 +60,7 @@
             "night": "",
             "from": "palmira",
             "to": "beach",
-            "image": "/assets/img/boats/monohull-38-02.webp",
+            "image": "/assets/proposals/monohull-day/marina.webp",
             "imageAlt": "Des coussins pour s'allonger à la proue d'un voilier monocoque",
             "imageNote": ""
           },
@@ -82,7 +82,7 @@
             "night": "",
             "from": "balandra",
             "to": "palmira",
-            "image": "/assets/proposals/hotel-partners/sunset-sailing-a-bordo.webp",
+            "image": "/assets/proposals/monohull-day/skipper.webp",
             "imageAlt": "Des invités sur le pont d'un voilier au coucher du soleil doré",
             "imageNote": ""
           }
@@ -98,7 +98,7 @@
             "night": "",
             "from": "palmira",
             "to": "beach",
-            "image": "/assets/img/boats/monohull-38-02.webp",
+            "image": "/assets/proposals/monohull-day/marina.webp",
             "imageAlt": "Des coussins pour s'allonger à la proue d'un voilier monocoque",
             "imageNote": ""
           },
@@ -109,7 +109,7 @@
             "night": "",
             "from": "beach",
             "to": "lions",
-            "image": "/assets/img/la-paz/hero-sea-lion-beach.webp",
+            "image": "/assets/proposals/monohull-day/sea-lion.webp",
             "imageAlt": "Une otarie qui se repose sur une plage de sable",
             "imageNote": ""
           },
@@ -120,7 +120,7 @@
             "night": "",
             "from": "lions",
             "to": "palmira",
-            "image": "/assets/proposals/hotel-partners/sunset-sailing-a-bordo.webp",
+            "image": "/assets/proposals/monohull-day/skipper.webp",
             "imageAlt": "Des invités sur le pont d'un voilier au coucher du soleil doré",
             "imageNote": ""
           }
@@ -216,7 +216,7 @@
     "feature": {
       "title": "Nage avec les otaries",
       "text": "Nagez et faites du snorkeling avec les otaries, accompagné d'un guide certifié dans l'eau. 1 000 MXN par personne. Cette option remplace Balandra l'après-midi, et le groupe en décide ensemble.",
-      "image": "/assets/img/la-paz/sea-lions.webp",
+      "image": "/assets/proposals/monohull-day/sea-lion.webp",
       "imageAlt": "Une otarie qui se repose les yeux fermés sur un transat bleu",
       "items": [],
       "buttonLabel": "Je veux l'ajouter",

@@ -10,7 +10,7 @@
     "closing"
   ],
   "hero": {
-    "image": "/assets/proposals/day-trip-catamaran/balandra-aerial.webp",
+    "image": "/assets/proposals/monohull-day/cover-swim.webp",
     "imageAlt": "Vista aérea de Balandra: arena blanca, agua turquesa y colinas rojizas",
     "note": "Tu día privado",
     "title": "Tu día Eagle Ray en el mar",
@@ -60,7 +60,7 @@
             "night": "",
             "from": "palmira",
             "to": "beach",
-            "image": "/assets/img/boats/monohull-38-02.webp",
+            "image": "/assets/proposals/monohull-day/marina.webp",
             "imageAlt": "Cojines para recostarse en la proa de un velero monocasco",
             "imageNote": ""
           },
@@ -82,7 +82,7 @@
             "night": "",
             "from": "balandra",
             "to": "palmira",
-            "image": "/assets/proposals/hotel-partners/sunset-sailing-a-bordo.webp",
+            "image": "/assets/proposals/monohull-day/skipper.webp",
             "imageAlt": "Invitados en la cubierta de un velero al atardecer dorado",
             "imageNote": ""
           }
@@ -98,7 +98,7 @@
             "night": "",
             "from": "palmira",
             "to": "beach",
-            "image": "/assets/img/boats/monohull-38-02.webp",
+            "image": "/assets/proposals/monohull-day/marina.webp",
             "imageAlt": "Cojines para recostarse en la proa de un velero monocasco",
             "imageNote": ""
           },
@@ -109,7 +109,7 @@
             "night": "",
             "from": "beach",
             "to": "lions",
-            "image": "/assets/img/la-paz/hero-sea-lion-beach.webp",
+            "image": "/assets/proposals/monohull-day/sea-lion.webp",
             "imageAlt": "Un lobo marino descansando en una playa de arena",
             "imageNote": ""
           },
@@ -120,7 +120,7 @@
             "night": "",
             "from": "lions",
             "to": "palmira",
-            "image": "/assets/proposals/hotel-partners/sunset-sailing-a-bordo.webp",
+            "image": "/assets/proposals/monohull-day/skipper.webp",
             "imageAlt": "Invitados en la cubierta de un velero al atardecer dorado",
             "imageNote": ""
           }
@@ -216,7 +216,7 @@
     "feature": {
       "title": "Nado con lobos marinos",
       "text": "Nada y haz snorkel con los lobos marinos, con un guía certificado en el agua contigo. $1,000 MXN por persona. Sustituye a Balandra por la tarde, y el grupo lo decide en conjunto.",
-      "image": "/assets/img/la-paz/sea-lions.webp",
+      "image": "/assets/proposals/monohull-day/sea-lion.webp",
       "imageAlt": "Un lobo marino descansando con los ojos cerrados en una tumbona azul",
       "items": [],
       "buttonLabel": "Quiero añadirlo",
