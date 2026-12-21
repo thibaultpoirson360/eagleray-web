@@ -216,9 +216,11 @@
     "feature": {
       "title": "Swimming with sea lions",
       "text": "Swim and snorkel with the sea lions, with a certified guide in the water with you. $1,000 MXN per person. It replaces Balandra in the afternoon, and the group decides together.",
-      "image": "/assets/img/la-paz/hero-sea-lion-beach.webp",
-      "imageAlt": "A sea lion resting on a sandy beach",
-      "items": []
+      "image": "/assets/img/la-paz/sea-lions.webp",
+      "imageAlt": "A sea lion resting with its eyes closed on a blue sun lounger",
+      "items": [],
+      "buttonLabel": "I want to add it",
+      "buttonMessage": "Hi! I'd like to add swimming with sea lions to our expedition on December 22."
     }
   },
   "faq": {

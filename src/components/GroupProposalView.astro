@@ -592,6 +592,11 @@ const icons: Record<string, string> = {
                 <div class="p-8 md:p-12">
                   <h3 class="text-[1.4rem] leading-tight font-semibold" data-tina-field={tinaField(diveFeature, "title")}>{diveFeature.title}</h3>
                   {diveFeature.text && <p class="mt-4 max-w-[52ch] text-[.95rem] leading-[1.7] text-ink/78" data-tina-field={tinaField(diveFeature, "text")}>{diveFeature.text}</p>}
+                  {diveFeature.buttonLabel && number && (
+                    <div class="mt-8">
+                      <Button href={`https://wa.me/${number}${diveFeature.buttonMessage ? `?text=${encodeURIComponent(diveFeature.buttonMessage)}` : ""}`} variant="primary" size="sm" target="_blank" data-tina-field={tinaField(diveFeature, "buttonLabel")}>{diveFeature.buttonLabel}</Button>
+                    </div>
+                  )}
                   {diveFeature.toggleLabel && <p class="mt-8 font-mono text-[.66rem] tracking-[.18em] text-ink/64 uppercase" data-tina-field={tinaField(diveFeature, "toggleLabel")}>{diveFeature.toggleLabel}</p>}
                   <div class:list={[diveFeature.toggleLabel ? "mt-4" : "mt-8", "border-t border-ink/14"]} data-tina-field={tinaField(diveFeature, "items")}>
                     {((diveFeature.items ?? []) as any[]).filter((i) => i?.name).map((i) => (
