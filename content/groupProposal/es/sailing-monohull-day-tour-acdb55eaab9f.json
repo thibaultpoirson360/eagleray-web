@@ -216,9 +216,11 @@
     "feature": {
       "title": "Nado con lobos marinos",
       "text": "Nada y haz snorkel con los lobos marinos, con un guía certificado en el agua contigo. $1,000 MXN por persona. Sustituye a Balandra por la tarde, y el grupo lo decide en conjunto.",
-      "image": "/assets/img/la-paz/hero-sea-lion-beach.webp",
-      "imageAlt": "Un lobo marino descansando en una playa de arena",
-      "items": []
+      "image": "/assets/img/la-paz/sea-lions.webp",
+      "imageAlt": "Un lobo marino descansando con los ojos cerrados en una tumbona azul",
+      "items": [],
+      "buttonLabel": "Quiero añadirlo",
+      "buttonMessage": "¡Hola! Me gustaría añadir el nado con lobos marinos a nuestra expedición del 22 de diciembre."
     }
   },
   "faq": {

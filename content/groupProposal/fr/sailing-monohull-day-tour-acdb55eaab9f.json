@@ -216,9 +216,11 @@
     "feature": {
       "title": "Nage avec les otaries",
       "text": "Nagez et faites du snorkeling avec les otaries, accompagné d'un guide certifié dans l'eau. 1 000 MXN par personne. Cette option remplace Balandra l'après-midi, et le groupe en décide ensemble.",
-      "image": "/assets/img/la-paz/hero-sea-lion-beach.webp",
-      "imageAlt": "Une otarie qui se repose sur une plage de sable",
-      "items": []
+      "image": "/assets/img/la-paz/sea-lions.webp",
+      "imageAlt": "Une otarie qui se repose les yeux fermés sur un transat bleu",
+      "items": [],
+      "buttonLabel": "Je veux l'ajouter",
+      "buttonMessage": "Bonjour ! Je souhaite ajouter la nage avec les otaries à notre expédition du 22 décembre."
     }
   },
   "faq": {
