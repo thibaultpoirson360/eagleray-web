@@ -519,8 +519,7 @@
         {
           "name": "Nado con lobos marinos",
           "condition": "Sustituye a Balandra por la tarde; el grupo lo decide en conjunto. Un guía certificado va en el agua contigo.",
-          "price": 75,
-          "priceText": "$75 USD / person"
+          "price": 75
         }
       ]
     },

@@ -519,8 +519,7 @@
         {
           "name": "Nage avec les otaries",
           "condition": "Remplace Balandra l'après-midi ; le groupe en décide ensemble. Un guide certifié est dans l'eau avec vous.",
-          "price": 75,
-          "priceText": "$75 USD / person"
+          "price": 75
         }
       ]
     },

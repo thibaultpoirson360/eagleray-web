@@ -519,8 +519,7 @@
         {
           "name": "Swimming with sea lions",
           "condition": "Replaces Balandra in the afternoon; the group decides together. A certified guide is in the water with you.",
-          "price": 75,
-          "priceText": "$75 USD / person"
+          "price": 75
         }
       ]
     },
