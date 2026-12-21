@@ -1,0 +1,282 @@
+{
+  "title": "Excursión de un día por el Mar de Cortés en un monocasco de vela (privada)",
+  "order": [
+    "glance",
+    "cinematicRoute",
+    "boats",
+    "aboard",
+    "dive",
+    "faq",
+    "closing"
+  ],
+  "hero": {
+    "image": "/assets/proposals/day-trip-catamaran/balandra-aerial.webp",
+    "imageAlt": "Vista aérea de Balandra: arena blanca, agua turquesa y colinas rojizas",
+    "note": "Tu día privado",
+    "title": "Tu día Eagle Ray en el mar",
+    "subtitle": "Marina Palmira · de 9:00 am a las 5:00 pm aprox. · Isla Espíritu Santo · un monocasco de vela privado, con tu propio Expedition Leader."
+  },
+  "cinematicRoute": {
+    "title": "Tu día, hora a hora",
+    "intro": "Sales de Marina Palmira a las 9:00 am y estás de vuelta hacia las 5:00 pm. La mañana es igual para todos. Para la tarde, elige entre Balandra y nadar con lobos marinos: las dos pestañas muestran cada opción.",
+    "places": [
+      {
+        "key": "palmira",
+        "name": "Marina Palmira",
+        "sub": "Salida y llegada",
+        "lat": 24.1585,
+        "lon": -110.3245
+      },
+      {
+        "key": "beach",
+        "name": "La Dispensa o Punta Lupona",
+        "sub": "Tiempo de playa, unos 40 minutos",
+        "lat": 24.4475,
+        "lon": -110.3395
+      },
+      {
+        "key": "balandra",
+        "name": "Playa Balandra",
+        "sub": "Aguas claras y poco profundas, unos 40 minutos",
+        "lat": 24.3158,
+        "lon": -110.3236
+      },
+      {
+        "key": "lions",
+        "name": "Colonia de lobos marinos",
+        "sub": "Nado y snorkel con un guía certificado",
+        "lat": 24.5988,
+        "lon": -110.402
+      }
+    ],
+    "trips": [
+      {
+        "tab": "Balandra",
+        "beats": [
+          {
+            "label": "9:00 am a 12:40 pm · Hacia la isla",
+            "title": "De Marina Palmira a Espíritu Santo",
+            "text": "Subes a bordo a las 9:00 y navegas hacia el norte. Tu Expedition Leader te cuenta qué mirar por el camino. Llegas a Espíritu Santo entre las 11:40 y el mediodía, tras unas 2 horas 40 minutos a 3 horas de navegación, y pasas unos 40 minutos en una de dos playas: La Dispensa o Punta Lupona, según el mar.",
+            "night": "",
+            "from": "palmira",
+            "to": "beach",
+            "image": "/assets/img/boats/monohull-38-02.webp",
+            "imageAlt": "Cojines para recostarse en la proa de un velero monocasco",
+            "imageNote": ""
+          },
+          {
+            "label": "12:40 a 2:40 pm · Opción 1",
+            "title": "Playa Balandra",
+            "text": "Volvemos navegando por la costa y fondeamos en Balandra: unos 40 minutos de agua clara y poco profunda, y tiempo para fotos.",
+            "night": "",
+            "from": "beach",
+            "to": "balandra",
+            "image": "/assets/proposals/day-trip-catamaran/balandra-aerial.webp",
+            "imageAlt": "Vista aérea de Balandra: arena blanca, agua turquesa y colinas rojizas",
+            "imageNote": ""
+          },
+          {
+            "label": "2:40 a 5:00 pm · Regreso",
+            "title": "De vuelta a Marina Palmira",
+            "text": "La navegación de vuelta, con la luz de la tarde. Llegamos al muelle hacia las 5:00 pm.",
+            "night": "",
+            "from": "balandra",
+            "to": "palmira",
+            "image": "/assets/proposals/hotel-partners/sunset-sailing-a-bordo.webp",
+            "imageAlt": "Invitados en la cubierta de un velero al atardecer dorado",
+            "imageNote": ""
+          }
+        ]
+      },
+      {
+        "tab": "Lobos marinos",
+        "beats": [
+          {
+            "label": "9:00 am a 12:40 pm · Hacia la isla",
+            "title": "De Marina Palmira a Espíritu Santo",
+            "text": "Subes a bordo a las 9:00 y navegas hacia el norte. Tu Expedition Leader te cuenta qué mirar por el camino. Llegas a Espíritu Santo entre las 11:40 y el mediodía, tras unas 2 horas 40 minutos a 3 horas de navegación, y pasas unos 40 minutos en una de dos playas: La Dispensa o Punta Lupona, según el mar.",
+            "night": "",
+            "from": "palmira",
+            "to": "beach",
+            "image": "/assets/img/boats/monohull-38-02.webp",
+            "imageAlt": "Cojines para recostarse en la proa de un velero monocasco",
+            "imageNote": ""
+          },
+          {
+            "label": "12:40 a 2:40 pm · Opción 2",
+            "title": "Nada con lobos marinos",
+            "text": "Nada y haz snorkel con los lobos marinos, con un guía certificado en el agua contigo. Esta actividad cuesta $1,000 MXN por persona, y el grupo lo decide en conjunto.",
+            "night": "",
+            "from": "beach",
+            "to": "lions",
+            "image": "/assets/img/la-paz/hero-sea-lion-beach.webp",
+            "imageAlt": "Un lobo marino descansando en una playa de arena",
+            "imageNote": ""
+          },
+          {
+            "label": "2:40 a 5:00 pm · Regreso",
+            "title": "De vuelta a Marina Palmira",
+            "text": "La navegación de vuelta, con la luz de la tarde. Llegamos al muelle hacia las 5:00 pm.",
+            "night": "",
+            "from": "lions",
+            "to": "palmira",
+            "image": "/assets/proposals/hotel-partners/sunset-sailing-a-bordo.webp",
+            "imageAlt": "Invitados en la cubierta de un velero al atardecer dorado",
+            "imageNote": ""
+          }
+        ]
+      }
+    ],
+    "mapNote": "Ruta aproximada. Los horarios dependen del mar, el clima y cómo transcurra el día. Datos del mapa © colaboradores de OpenStreetMap.",
+    "footnote": "Los horarios son aproximados y pueden cambiar según el mar, el clima y cómo vayan las actividades. Nadar con lobos marinos es un extra, de $1,000 MXN por persona, y requiere un guía certificado. Tu capitán confirma la playa y la tarde ese mismo día."
+  },
+  "boats": {
+    "title": "Tu barco",
+    "intro": "Un monocasco de vela para tu grupo, todo el día. El barco exacto se confirma al reservar: este modelo u otro de categoría igual o superior.",
+    "options": [
+      {
+        "name": "Monocasco de vela",
+        "intro": "Un monocasco de vela clásico, con cubierta con detalles de madera, una bañera con sombra y cojines en la proa para recostarse.",
+        "gallery": [
+          {
+            "image": "/assets/img/boats/monohull-38-06.webp",
+            "alt": "El velero Downeast 38 amarrado en una marina, casco blanco con detalles de madera",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/monohull-38-05.webp",
+            "alt": "La bañera con el timón, cojines azules y un toldo sobre la cubierta",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/monohull-38-02.webp",
+            "alt": "Cojines para recostarse en la proa",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/monohull-38-08.webp",
+            "alt": "Una rueda de timón de madera y cojines en la bañera",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/monohull-38-04.webp",
+            "alt": "Una barbacoa en la barandilla de popa, con la marina al fondo",
+            "caption": ""
+          },
+          {
+            "image": "/assets/img/boats/monohull-38-07.webp",
+            "alt": "El velero visto desde el muelle, con un toldo sobre la cubierta",
+            "caption": ""
+          }
+        ],
+        "specs": "Downeast 38 · 38 pies (11,6 m)",
+        "features": [
+          "Bañera con sombra y cojines, y un timón en el que puedes turnarte",
+          "Cojines en la proa para recostarse",
+          "Barbacoa en la barandilla de popa",
+          "Auxiliar para desembarcos en playa"
+        ],
+        "tier": "Tu barco",
+        "cardSize": "Monocasco de vela · 38 pies",
+        "guestsHeadline": "",
+        "priceHeadline": "",
+        "fromPerPerson": "",
+        "dates": "",
+        "suits": "",
+        "foodDrinks": ""
+      }
+    ]
+  },
+  "aboard": {
+    "title": "Incluido y no incluido",
+    "text": "Un barco, una tripulación, todo para el día.",
+    "onTitle": "Incluido",
+    "onBoard": [
+      "8 horas, hasta 8 invitados",
+      "Un barco privado y capitán",
+      "Tu Expedition Leader",
+      "Almuerzo a bordo",
+      "Agua y refrescos",
+      "Snorkel, kayak y paddleboard",
+      "Trajes de neopreno",
+      "Una iniciación al snorkel o a la pesca submarina",
+      "La pulsera del Parque Nacional"
+    ],
+    "offTitle": "No incluido",
+    "notOnBoard": [
+      "Nado con lobos marinos: $1,000 MXN por persona, con un guía certificado",
+      "Alcohol, disponible bajo petición",
+      "Propinas para la tripulación (se recomienda un 15%)"
+    ]
+  },
+  "dive": {
+    "title": "Añade a tu día",
+    "text": "Un extra que piden la mayoría de los grupos.",
+    "activities": [],
+    "feature": {
+      "title": "Nado con lobos marinos",
+      "text": "Nada y haz snorkel con los lobos marinos, con un guía certificado en el agua contigo. $1,000 MXN por persona. Sustituye a Balandra por la tarde, y el grupo lo decide en conjunto.",
+      "image": "/assets/img/la-paz/hero-sea-lion-beach.webp",
+      "imageAlt": "Un lobo marino descansando en una playa de arena",
+      "items": []
+    }
+  },
+  "faq": {
+    "eyebrow": "Conviene saber",
+    "title": "Preguntas y respuestas",
+    "items": [
+      {
+        "question": "¿A qué hora salimos y volvemos?",
+        "answer": "Salimos de Marina Palmira a las 9:00 am y estamos de vuelta hacia las 5:00 pm. Los horarios son aproximados y dependen del mar y el clima."
+      },
+      {
+        "question": "¿A qué playa vamos?",
+        "answer": "A una de dos: La Dispensa o Punta Lupona, según el mar ese día. Tu capitán lo decide cuando estéis allí."
+      },
+      {
+        "question": "¿Balandra o lobos marinos?",
+        "answer": "La tarde es una cosa o la otra. Nadar con lobos marinos es un extra, de $1,000 MXN por persona, con un guía certificado. Díselo a tu Expedition Leader antes de subir a bordo."
+      },
+      {
+        "question": "¿Y si cambia el tiempo?",
+        "answer": "Movemos tu día o te lo reembolsamos por completo."
+      }
+    ]
+  },
+  "closing": {
+    "title": "Ven a recordar lo que significa ser humano.",
+    "image": "/assets/proposals/hotel-partners/balandra.webp",
+    "serifLine": true,
+    "showLogo": true,
+    "buttonLabel": "Escríbenos por WhatsApp",
+    "message": "¡Hola! Tenemos una pregunta sobre nuestra excursión de un día en el monocasco de vela."
+  },
+  "glance": {
+    "items": [
+      {
+        "label": "Día",
+        "value": "Martes 22 de diciembre"
+      },
+      {
+        "label": "Lugar",
+        "value": "Marina Palmira, La Paz"
+      },
+      {
+        "label": "Salida",
+        "value": "9:00 am"
+      },
+      {
+        "label": "Regreso",
+        "value": "Hacia las 5:00 pm"
+      },
+      {
+        "label": "Destino",
+        "value": "Isla Espíritu Santo"
+      },
+      {
+        "label": "Barco",
+        "value": "Monocasco de vela · Downeast 38"
+      }
+    ]
+  }
+}
