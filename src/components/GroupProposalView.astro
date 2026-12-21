@@ -45,7 +45,7 @@ interface Props {
 }
 
 const { proposal, locale } = Astro.props;
-const { choose, compare, breaks, partner, whales, video, hero, notice, brief, about, chart, scenes, days, itinerary, route, dive, boats, book, food, aboard, crew, practical, faq, closing, legal, footer, weather, trips, kite, season, family, regionMap, smallGroup, economy, expedition } = proposal;
+const { choose, compare, priceGrid, breaks, partner, whales, video, hero, notice, brief, about, chart, scenes, days, itinerary, route, dive, boats, book, food, aboard, crew, practical, faq, closing, legal, footer, weather, trips, kite, season, family, regionMap, smallGroup, economy, expedition } = proposal;
 
 const [settings, sailResult, crewResult, crewSection] = await Promise.all([loadSiteSettings(), loadSailWithUsOrEnglish(locale as any), loadCrew(locale as any), loadCrewSection(locale as any)]);
 // A proposal booked through a partner shows no WhatsApp button at all: every button that needs the number is hidden.
@@ -650,6 +650,7 @@ const icons: Record<string, string> = {
                     {o.cardSize && <p class="mt-1 text-[.9rem] text-ink/64" data-tina-field={tinaField(o, "cardSize")}>{o.cardSize}</p>}
                     {o.guestsHeadline && <p class="mt-6 text-[clamp(1.6rem,4vw,2rem)] leading-tight font-semibold tracking-[-.01em]" data-tina-field={tinaField(o, "guestsHeadline")}>{o.guestsHeadline}</p>}
                     {o.priceHeadline && <p class="mt-4 text-[1.15rem] font-semibold" data-tina-field={tinaField(o, "priceHeadline")}>{o.priceHeadline}</p>}
+                    {o.priceSub && <p class="mt-1 text-[.9rem] text-ink/70" data-tina-field={tinaField(o, "priceSub")}>{o.priceSub}</p>}
                     {o.fromPerPerson && <p class="mt-1 text-[.9rem] text-ink/70" data-tina-field={tinaField(o, "fromPerPerson")}>{o.fromPerPerson}</p>}
                     {o.extraGuests && <p class="mt-1 text-[.9rem] text-ink/70" data-tina-field={tinaField(o, "extraGuests")}>{o.extraGuests}</p>}
                     {o.dates && <p class={`${small} mt-5 text-ink/64`} data-tina-field={tinaField(o, "dates")}>{compare?.datesLabel ? `${compare.datesLabel}: ` : ""}{o.dates}</p>}
@@ -707,6 +708,46 @@ const icons: Record<string, string> = {
               <Button href={`https://wa.me/${number}${compare.message ? `?text=${encodeURIComponent(compare.message)}` : ""}`} variant="primary" data-tina-field={tinaField(compare, "buttonLabel")}>{compare.buttonLabel}</Button>
             </div>
           )}
+        </div>
+      </section>
+    )
+  }
+
+  {
+    key === "priceGrid" && priceGrid && (
+      <section id="pricing" class={`scroll-mt-20 ${light}`}>
+        <div class={box}>
+          <h2 class={h2} data-tina-field={tinaField(priceGrid, "title")}>{priceGrid.title}</h2>
+          {priceGrid.intro && <p class={`mt-8 max-w-[60ch] ${body} text-ink/80`} data-tina-field={tinaField(priceGrid, "intro")}>{priceGrid.intro}</p>}
+          <div class="mt-10 overflow-x-auto rounded-lg border border-ink/14 bg-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ink" tabindex="0" role="group" aria-label={priceGrid.title}>
+            <table class="w-full border-collapse text-left text-[.8rem] md:min-w-[34rem] md:text-[.95rem]">
+              <thead>
+                <tr class="border-b border-ink/14 align-bottom">
+                  <th scope="col" class={`${small} px-2 py-4 font-normal text-ink/64 md:px-6`} data-tina-field={tinaField(priceGrid, "guestsLabel")}>{priceGrid.guestsLabel}</th>
+                  {((priceGrid.boats ?? []) as any[]).filter(Boolean).map((b) => (
+                    <th scope="col" class="px-2 py-4 font-normal md:px-6" data-tina-field={tinaField(b)}>
+                      <span class="block font-semibold">{b.tier}</span>
+                      <span class="mt-1 block text-[.72rem] leading-snug text-ink/64 md:text-[.85rem]">{b.name}</span>
+                    </th>
+                  ))}
+                </tr>
+              </thead>
+              <tbody>
+                {((priceGrid.rows ?? []) as any[]).filter(Boolean).map((r) => (
+                  <tr class="border-b border-ink/14 last:border-b-0" data-tina-field={tinaField(r)}>
+                    <th scope="row" class="px-2 py-4 font-semibold md:px-6 md:py-5">{r.guests}</th>
+                    {list(r.prices).map((v) => <td class:list={["px-2 py-4 md:px-6 md:py-5", /\d/.test(v) ? "font-semibold" : "text-ink/50"]}>{v}</td>)}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          {list(priceGrid.notes).length > 0 && (
+            <ul class={`mt-8 max-w-[60ch] space-y-2 ${body} text-ink/76`} data-tina-field={tinaField(priceGrid, "notes")}>
+              {list(priceGrid.notes).map((n) => <li>{n}</li>)}
+            </ul>
+          )}
+          {priceGrid.note && <div class={`mt-10 max-w-[60ch] space-y-4 ${body} text-ink/76`} data-tina-field={tinaField(priceGrid, "note")}>{paragraphs(priceGrid.note).map((p) => <p>{p}</p>)}</div>}
         </div>
       </section>
     )

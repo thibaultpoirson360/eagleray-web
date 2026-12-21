@@ -36,7 +36,7 @@ Warm, direct, calm. No exclamation marks unless the English has one. Keep headin
 | Passionate Sea People | Gente del mar apasionada | Des gens de la mer passionnés | Menu label. Headlines use "apasionados del mar" / "passionnés de la mer" |
 | Sea of Cortez | Mar de Cortés | mer de Cortez | Spanish capitalises "Mar"; French "mer de Cortez" (hero text) |
 | Expedition | Expedición | Expédition | |
-| Expedition Leader | Líder de expedición | Chef d'expédition | The memory also has "Líder de Expedición" and "Leader d'expédition" for the label alone. **guess:** prefer the lowercase forms in running text |
+| Expedition Leader | Expedition Leader (no se traduce) | Chef d'expédition | Spanish: brand role name, kept in English everywhere in Spanish text (decided by Thibault). French: **guess**, the memory also has "Leader d'expédition" for the label alone |
 | Your expedition | Tu expedición | Votre expédition | |
 | Customize your expedition | Personaliza tu expedición | Personnalisez votre expédition | |
 | Cabin(s) (on a boat) | Camarote(s) | Cabine(s) | Spanish: **never "cabaña(s)"**. Confirmed by Angela |
