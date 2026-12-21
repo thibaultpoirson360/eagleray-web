@@ -47,7 +47,7 @@
   "intro": "Subes a bordo en la Marina de La Paz por la mañana. Tu líder de expedición lee el viento y el agua y da forma al día según tu grupo: un primer baño en una bahía tranquila, el almuerzo en el fondeo, un rato al timón o una larga tarde sin hacer casi nada.",
   "introPhoto": {
     "image": "/assets/proposals/monohull-day/sunset-wine.webp",
-    "imageAlt": "Invitados relajándose en la cubierta de un velero al atardecer dorado",
+    "imageAlt": "Un velero con todas las velas desplegadas en alta mar al atardecer, con el sol justo sobre el horizonte detrás",
     "imageNote": ""
   },
   "introPhoto2": {
@@ -126,7 +126,7 @@
       "strip": [
         {
           "image": "/assets/proposals/monohull-day/sunset-wine.webp",
-          "imageAlt": "Invitados relajándose en la cubierta de un velero al atardecer dorado"
+          "imageAlt": "Un velero con todas las velas desplegadas en alta mar al atardecer, con el sol justo sobre el horizonte detrás"
         },
         {
           "image": "/assets/proposals/hotel-partners/sunset-atardecer-01.webp",
@@ -738,6 +738,14 @@
     ],
     "mapNote": "Ruta aproximada. Los horarios dependen del mar, el clima y cómo transcurra el día. Datos del mapa © colaboradores de OpenStreetMap.",
     "footnote": "Los horarios son aproximados y pueden cambiar según el mar, el clima y cómo vayan las actividades. Nadar con lobos marinos es un extra, de $1,000 MXN por persona, y requiere un guía certificado. Tu capitán confirma la playa y la tarde ese mismo día."
+  },
+  "seaLionFeature": {
+    "title": "Nado con lobos marinos",
+    "text": "Nada y haz snorkel con los lobos marinos, con un guía certificado en el agua contigo. $1,000 MXN por persona. Sustituye a Balandra por la tarde, y el grupo lo decide en conjunto.",
+    "image": "/assets/proposals/monohull-day/sea-lion.webp",
+    "imageAlt": "Un lobo marino se zambulle de cabeza en el agua azul profundo, dejando una estela de burbujas",
+    "buttonLabel": "Quiero añadirlo",
+    "buttonMessage": "¡Hola! Me gustaría añadir el nado con lobos marinos a nuestro día de excursión."
   },
   "routeAfterDay": 2,
   "leaderMoreLabel": "Saber más",

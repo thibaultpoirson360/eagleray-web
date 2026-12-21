@@ -47,7 +47,7 @@
   "intro": "Vous embarquez à la Marina de La Paz le matin. Votre chef d'expédition lit le vent et l'eau et façonne la journée autour de votre groupe : une première baignade dans une baie tranquille, le déjeuner au mouillage, un tour à la barre, ou un long après-midi à ne presque rien faire.",
   "introPhoto": {
     "image": "/assets/proposals/monohull-day/sunset-wine.webp",
-    "imageAlt": "Des invités se détendent sur le pont d'un voilier au coucher du soleil doré",
+    "imageAlt": "Un voilier toutes voiles dehors en pleine mer au coucher du soleil, avec le soleil juste au-dessus de l'horizon derrière lui",
     "imageNote": ""
   },
   "introPhoto2": {
@@ -126,7 +126,7 @@
       "strip": [
         {
           "image": "/assets/proposals/monohull-day/sunset-wine.webp",
-          "imageAlt": "Des invités se détendent sur le pont d'un voilier au coucher du soleil doré"
+          "imageAlt": "Un voilier toutes voiles dehors en pleine mer au coucher du soleil, avec le soleil juste au-dessus de l'horizon derrière lui"
         },
         {
           "image": "/assets/proposals/hotel-partners/sunset-atardecer-01.webp",
@@ -738,6 +738,14 @@
     ],
     "mapNote": "Itinéraire approximatif. Les horaires dépendent de la mer, de la météo et du déroulement de la journée. Données cartographiques © contributeurs OpenStreetMap.",
     "footnote": "Les horaires sont approximatifs et peuvent changer selon la mer, la météo et le déroulement des activités. La nage avec les otaries est un supplément de 1 000 MXN par personne et nécessite un guide certifié. Votre capitaine confirme la plage et l'après-midi le jour même."
+  },
+  "seaLionFeature": {
+    "title": "Nage avec les otaries",
+    "text": "Nagez et faites du snorkeling avec les otaries, accompagné d'un guide certifié dans l'eau. 1 000 MXN par personne. Cette option remplace Balandra l'après-midi, et le groupe en décide ensemble.",
+    "image": "/assets/proposals/monohull-day/sea-lion.webp",
+    "imageAlt": "Un lion de mer plonge la tête la première dans l'eau d'un bleu profond, laissant une traînée de bulles",
+    "buttonLabel": "Je veux l'ajouter",
+    "buttonMessage": "Bonjour ! Je souhaite ajouter la nage avec les otaries à notre journée d'excursion."
   },
   "routeAfterDay": 2,
   "leaderMoreLabel": "En savoir plus",
