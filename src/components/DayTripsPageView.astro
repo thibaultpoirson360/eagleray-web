@@ -235,9 +235,9 @@ const label = "font-mono text-[.64rem] tracking-[.18em] uppercase md:text-[.68re
               </div>
             </div>
             {(page.seaLionFeature.gallery ?? []).filter((g) => g?.image).length > 0 && (
-              <ul class="mt-2 grid grid-cols-2 gap-2 sm:grid-cols-3" data-tina-field={tinaField(page.seaLionFeature, "gallery")}>
+              <ul class="mt-2 flex gap-2" data-tina-field={tinaField(page.seaLionFeature, "gallery")}>
                 {(page.seaLionFeature.gallery ?? []).flatMap((g) => (g?.image ? [g] : [])).map((g) => (
-                  <li class="aspect-[4/3] overflow-hidden rounded-sm bg-ink/10"><img src={g.image} alt={g.imageAlt ?? ""} loading="lazy" decoding="async" class="size-full object-cover" /></li>
+                  <li class="aspect-[4/3] min-w-0 flex-1 overflow-hidden rounded-sm bg-ink/10"><img src={g.image} alt={g.imageAlt ?? ""} loading="lazy" decoding="async" class="size-full object-cover" /></li>
                 ))}
               </ul>
             )}
