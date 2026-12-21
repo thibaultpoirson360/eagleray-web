@@ -598,6 +598,7 @@ const icons: Record<string, string> = {
                     </div>
                   )}
                   {diveFeature.toggleLabel && <p class="mt-8 font-mono text-[.66rem] tracking-[.18em] text-ink/64 uppercase" data-tina-field={tinaField(diveFeature, "toggleLabel")}>{diveFeature.toggleLabel}</p>}
+                  {((diveFeature.items ?? []) as any[]).filter((i) => i?.name).length > 0 && (
                   <div class:list={[diveFeature.toggleLabel ? "mt-4" : "mt-8", "border-t border-ink/14"]} data-tina-field={tinaField(diveFeature, "items")}>
                     {((diveFeature.items ?? []) as any[]).filter((i) => i?.name).map((i) => (
                       <details class="group/pk border-b border-ink/14 py-5" data-tina-field={tinaField(i)}>
@@ -610,8 +611,16 @@ const icons: Record<string, string> = {
                       </details>
                     ))}
                   </div>
+                  )}
                 </div>
               </div>
+            )}
+            {diveFeature && ((diveFeature.gallery ?? []) as any[]).filter((g) => g?.image).length > 0 && (
+              <ul class="-mt-8 mb-10 flex gap-2" data-tina-field={tinaField(diveFeature, "gallery")}>
+                {((diveFeature.gallery ?? []) as any[]).filter((g) => g?.image).map((g) => (
+                  <li class="aspect-[4/3] min-w-0 flex-1 overflow-hidden rounded-sm bg-ink/10"><img src={g.image} alt={g.imageAlt ?? ""} loading="lazy" decoding="async" class="size-full object-cover" /></li>
+                ))}
+              </ul>
             )}
             {diveGroups.map(({ g, items }) => (
               <details class="group/dg relative mb-10 overflow-hidden rounded-lg border border-ink/14 bg-white" data-tina-field={tinaField(g)}>

@@ -760,7 +760,17 @@
     "image": "/assets/proposals/monohull-day/sea-lion.webp",
     "imageAlt": "Un lion de mer plonge la tête la première dans l'eau d'un bleu profond, laissant une traînée de bulles",
     "buttonLabel": "Je veux l'ajouter",
-    "buttonMessage": "Bonjour ! Je souhaite ajouter la nage avec les otaries à notre journée d'excursion."
+    "buttonMessage": "Bonjour ! Je souhaite ajouter la nage avec les otaries à notre journée d'excursion.",
+    "gallery": [
+      {
+        "image": "/assets/proposals/monohull-day/sea-lion-lounger.webp",
+        "imageAlt": "Une otarie endormie sur un transat bleu"
+      },
+      {
+        "image": "/assets/proposals/monohull-day/sea-lion-beach.webp",
+        "imageAlt": "Une otarie qui se repose sur une plage de sable"
+      }
+    ]
   },
   "routeAfterDay": 2,
   "leaderMoreLabel": "En savoir plus",

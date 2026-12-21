@@ -760,7 +760,17 @@
     "image": "/assets/proposals/monohull-day/sea-lion.webp",
     "imageAlt": "A sea lion diving head first through deep blue water, with a trail of bubbles",
     "buttonLabel": "I want to add it",
-    "buttonMessage": "Hi! I'd like to add swimming with sea lions to our day trip."
+    "buttonMessage": "Hi! I'd like to add swimming with sea lions to our day trip.",
+    "gallery": [
+      {
+        "image": "/assets/proposals/monohull-day/sea-lion-lounger.webp",
+        "imageAlt": "A sea lion asleep on a blue sun lounger"
+      },
+      {
+        "image": "/assets/proposals/monohull-day/sea-lion-beach.webp",
+        "imageAlt": "A sea lion resting on a sandy beach"
+      }
+    ]
   },
   "routeAfterDay": 2,
   "leaderMoreLabel": "Know more",

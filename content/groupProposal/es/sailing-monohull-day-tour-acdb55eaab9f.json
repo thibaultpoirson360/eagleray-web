@@ -105,7 +105,7 @@
           {
             "label": "12:40 a 2:40 pm · Opción 2",
             "title": "Nada con lobos marinos",
-            "text": "Nada y haz snorkel con los lobos marinos, con un guía certificado en el agua contigo. Esta actividad cuesta $1,500 MXN por persona, y el grupo lo decide en conjunto.",
+            "text": "Nada y haz snorkel con los lobos marinos, con un guía certificado en el agua contigo. Esta actividad cuesta $75 USD por persona, y el grupo lo decide en conjunto.",
             "night": "",
             "from": "beach",
             "to": "lions",
@@ -128,7 +128,7 @@
       }
     ],
     "mapNote": "Ruta aproximada. Los horarios dependen del mar, el clima y cómo transcurra el día. Datos del mapa © colaboradores de OpenStreetMap.",
-    "footnote": "Los horarios son aproximados y pueden cambiar según el mar, el clima y cómo vayan las actividades. Nadar con lobos marinos es un extra, de $1,500 MXN por persona, y requiere un guía certificado. Tu capitán confirma la playa y la tarde ese mismo día."
+    "footnote": "Los horarios son aproximados y pueden cambiar según el mar, el clima y cómo vayan las actividades. Nadar con lobos marinos es un extra, de $75 USD por persona, y requiere un guía certificado. Tu capitán confirma la playa y la tarde ese mismo día."
   },
   "boats": {
     "title": "Tu barco",
@@ -204,7 +204,7 @@
     ],
     "offTitle": "No incluido",
     "notOnBoard": [
-      "Nado con lobos marinos: $1,500 MXN por persona, con un guía certificado",
+      "Nado con lobos marinos: $75 USD por persona, con un guía certificado",
       "Alcohol, disponible bajo petición",
       "Propinas para la tripulación (se recomienda un 15%)"
     ]
@@ -215,12 +215,22 @@
     "activities": [],
     "feature": {
       "title": "Nado con lobos marinos",
-      "text": "Nada y haz snorkel con los lobos marinos, con un guía certificado en el agua contigo. $1,500 MXN por persona. Sustituye a Balandra por la tarde, y el grupo lo decide en conjunto.",
+      "text": "Nada y haz snorkel con los lobos marinos, con un guía certificado en el agua contigo. $75 USD por persona. Sustituye a Balandra por la tarde, y el grupo lo decide en conjunto.",
       "image": "/assets/proposals/monohull-day/sea-lion.webp",
       "imageAlt": "Un lobo marino se zambulle de cabeza en el agua azul profundo, dejando una estela de burbujas",
       "items": [],
       "buttonLabel": "Quiero añadirlo",
-      "buttonMessage": "¡Hola! Me gustaría añadir el nado con lobos marinos a nuestra expedición del 22 de diciembre."
+      "buttonMessage": "¡Hola! Me gustaría añadir el nado con lobos marinos a nuestra expedición del 22 de diciembre.",
+      "gallery": [
+        {
+          "image": "/assets/proposals/monohull-day/sea-lion-lounger.webp",
+          "imageAlt": "Un lobo marino dormido en una tumbona azul"
+        },
+        {
+          "image": "/assets/proposals/monohull-day/sea-lion-beach.webp",
+          "imageAlt": "Un lobo marino descansando en una playa de arena"
+        }
+      ]
     }
   },
   "faq": {
@@ -237,7 +247,7 @@
       },
       {
         "question": "¿Balandra o lobos marinos?",
-        "answer": "La tarde es una cosa o la otra. Nadar con lobos marinos es un extra, de $1,500 MXN por persona, con un guía certificado. Díselo a tu Expedition Leader antes de subir a bordo."
+        "answer": "La tarde es una cosa o la otra. Nadar con lobos marinos es un extra, de $75 USD por persona, con un guía certificado. Díselo a tu Expedition Leader antes de subir a bordo."
       },
       {
         "question": "¿Y si cambia el tiempo?",

@@ -578,7 +578,26 @@
       "Buceo con tanque",
       "Buceo libre",
       "Selección de vinos"
-    ]
+    ],
+    "feature": {
+      "title": "Nado con lobos marinos",
+      "text": "Nada y haz snorkel con los lobos marinos, con un guía certificado en el agua contigo. $75 USD por persona. Se puede añadir a tu día, y el grupo lo decide en conjunto.",
+      "image": "/assets/proposals/monohull-day/sea-lion.webp",
+      "imageAlt": "Un lobo marino se zambulle de cabeza en el agua azul profundo, dejando una estela de burbujas",
+      "items": [],
+      "gallery": [
+        {
+          "image": "/assets/proposals/monohull-day/sea-lion-lounger.webp",
+          "imageAlt": "Un lobo marino dormido en una tumbona azul"
+        },
+        {
+          "image": "/assets/proposals/monohull-day/sea-lion-beach.webp",
+          "imageAlt": "Un lobo marino descansando en una playa de arena"
+        }
+      ],
+      "buttonLabel": "Quiero añadirlo",
+      "buttonMessage": "¡Hola! Me gustaría añadir el nado con lobos marinos a nuestro day tour en catamarán."
+    }
   },
   "faq": {
     "eyebrow": "Conviene saber",
