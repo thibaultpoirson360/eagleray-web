@@ -11,7 +11,7 @@
   ],
   "hero": {
     "image": "/assets/proposals/monohull-day/cover-swim.webp",
-    "imageAlt": "Vue aérienne de Balandra : sable blanc, eau turquoise et collines rouges",
+    "imageAlt": "Un invité plonge depuis la poupe d'un bateau dans une eau claire, pendant que deux personnes pagaient en kayak à proximité",
     "note": "Votre journée privée",
     "title": "Votre journée Eagle Ray en mer",
     "subtitle": "Marina Palmira · de 9 h 00 à 17 h 00 environ · Isla Espíritu Santo · un monocoque à voile privé, avec votre propre Expedition Leader."
@@ -61,7 +61,7 @@
             "from": "palmira",
             "to": "beach",
             "image": "/assets/proposals/monohull-day/marina.webp",
-            "imageAlt": "Des coussins pour s'allonger à la proue d'un voilier monocoque",
+            "imageAlt": "Voiliers et yachts à moteur amarrés dans une marina calme, sous un ciel bleu et de grands nuages blancs",
             "imageNote": ""
           },
           {
@@ -83,7 +83,7 @@
             "from": "balandra",
             "to": "palmira",
             "image": "/assets/proposals/monohull-day/skipper.webp",
-            "imageAlt": "Des invités sur le pont d'un voilier au coucher du soleil doré",
+            "imageAlt": "Un membre de l'équipage en chemise blanche et casquette, vu d'en bas, devant une grande voile blanche gonflée",
             "imageNote": ""
           }
         ]
@@ -99,7 +99,7 @@
             "from": "palmira",
             "to": "beach",
             "image": "/assets/proposals/monohull-day/marina.webp",
-            "imageAlt": "Des coussins pour s'allonger à la proue d'un voilier monocoque",
+            "imageAlt": "Voiliers et yachts à moteur amarrés dans une marina calme, sous un ciel bleu et de grands nuages blancs",
             "imageNote": ""
           },
           {
@@ -110,7 +110,7 @@
             "from": "beach",
             "to": "lions",
             "image": "/assets/proposals/monohull-day/sea-lion.webp",
-            "imageAlt": "Une otarie qui se repose sur une plage de sable",
+            "imageAlt": "Un lion de mer plonge la tête la première dans l'eau d'un bleu profond, laissant une traînée de bulles",
             "imageNote": ""
           },
           {
@@ -121,7 +121,7 @@
             "from": "lions",
             "to": "palmira",
             "image": "/assets/proposals/monohull-day/skipper.webp",
-            "imageAlt": "Des invités sur le pont d'un voilier au coucher du soleil doré",
+            "imageAlt": "Un membre de l'équipage en chemise blanche et casquette, vu d'en bas, devant une grande voile blanche gonflée",
             "imageNote": ""
           }
         ]
@@ -217,7 +217,7 @@
       "title": "Nage avec les otaries",
       "text": "Nagez et faites du snorkeling avec les otaries, accompagné d'un guide certifié dans l'eau. 1 000 MXN par personne. Cette option remplace Balandra l'après-midi, et le groupe en décide ensemble.",
       "image": "/assets/proposals/monohull-day/sea-lion.webp",
-      "imageAlt": "Une otarie qui se repose les yeux fermés sur un transat bleu",
+      "imageAlt": "Un lion de mer plonge la tête la première dans l'eau d'un bleu profond, laissant une traînée de bulles",
       "items": [],
       "buttonLabel": "Je veux l'ajouter",
       "buttonMessage": "Bonjour ! Je souhaite ajouter la nage avec les otaries à notre expédition du 22 décembre."
