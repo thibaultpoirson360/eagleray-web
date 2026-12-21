@@ -99,7 +99,48 @@
         "image": "/assets/proposals/hotel-partners/paddle.webp",
         "imageAlt": "Dos personas en tabla de paddle sobre agua en calma con la luz de la tarde",
         "imageNote": ""
-      }
+      },
+      "momentsTitle": "Cómo transcurre la tarde",
+      "moments": [
+        {
+          "time": "",
+          "title": "Subida a bordo en La Paz",
+          "text": "Tu Expedition Leader te da la bienvenida a bordo."
+        },
+        {
+          "time": "",
+          "title": "Salida hacia la hora dorada",
+          "text": "La bahía se vuelve cobre mientras cae el viento."
+        },
+        {
+          "time": "",
+          "title": "Vino y tapas en el ancla",
+          "text": "Fondeamos en un rincón tranquilo para ver caer el sol."
+        },
+        {
+          "time": "",
+          "title": "De vuelta en la marina",
+          "text": "Ya de noche, con las luces de la ciudad al frente."
+        }
+      ],
+      "strip": [
+        {
+          "image": "/assets/proposals/hotel-partners/sunset-sailing-a-bordo.webp",
+          "imageAlt": "Invitados relajándose en la cubierta de un velero al atardecer dorado"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/sunset-atardecer-01.webp",
+          "imageAlt": "Una persona sobre un paddleboard en silueta al atardecer"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/sunset-copa-atardecer-01.webp",
+          "imageAlt": "Una copa de vino levantada hacia el atardecer"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/paddle.webp",
+          "imageAlt": "Paddleboard en aguas tranquilas"
+        }
+      ]
     },
     {
       "name": "Un día en Espíritu Santo",
@@ -145,7 +186,52 @@
         "image": "/assets/proposals/hotel-partners/balandra.webp",
         "imageAlt": "Un promontorio rocoso y una playa clara junto a agua verde y transparente",
         "imageNote": ""
-      }
+      },
+      "momentsTitle": "Cómo transcurre el día",
+      "moments": [
+        {
+          "time": "9:00 am",
+          "title": "Salida de Marina Palmira",
+          "text": "Navegamos hacia el norte, rumbo a las islas."
+        },
+        {
+          "time": "Media mañana",
+          "title": "Llegada a Espíritu Santo",
+          "text": "Una primera playa, La Dispensa o Punta Lupona, según el mar."
+        },
+        {
+          "time": "Por la tarde",
+          "title": "Balandra, o nado con lobos marinos",
+          "text": "Dos formas de pasar la tarde: mira la ruta más abajo."
+        },
+        {
+          "time": "Hacia las 5:00 pm",
+          "title": "De vuelta en la marina",
+          "text": ""
+        }
+      ],
+      "strip": [
+        {
+          "image": "/assets/img/la-paz/balandra.webp",
+          "imageAlt": "La bahía de Balandra, con arena blanca y agua turquesa"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/snorkel.webp",
+          "imageAlt": "Dos personas haciendo snorkel lado a lado en agua cristalina"
+        },
+        {
+          "image": "/assets/proposals/day-trip-catamaran/beach-canopy-tent-aerial.webp",
+          "imageAlt": "Una vela de sombra blanca en una playa junto al agua turquesa, vista desde arriba"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/dia-nadadores-01.webp",
+          "imageAlt": "Nadadores en aguas azules abiertas bajo un sol brillante"
+        },
+        {
+          "image": "/assets/img/boats/monohull-38-02.webp",
+          "imageAlt": "Cojines para recostarse en la proa de un velero monocasco"
+        }
+      ]
     }
   ],
   "tripsNote": "El viento marca la ruta. Tu capitán elige dónde fondear.",
@@ -173,7 +259,8 @@
         "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/DSC05342_t2lzsh.jpg",
         "imageAlt": "Lou, capitán y líder de expedición de Eagle Ray Expeditions",
         "imageNote": ""
-      }
+      },
+      "member": "lou"
     },
     {
       "name": "Monik Saab",
@@ -182,7 +269,8 @@
         "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Eagle_Ray_Expedition_Leader_-_Monik_Saab_bsxscr.jpg",
         "imageAlt": "Monik, líder de expedición de Eagle Ray Expeditions",
         "imageNote": ""
-      }
+      },
+      "member": "monique"
     },
     {
       "name": "Juan Carlos",
@@ -191,7 +279,8 @@
         "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Eagle_Ray_Expeditions_-_Juan_Expedition_Leader_fo16em.jpg",
         "imageAlt": "Juan Carlos, líder de expedición",
         "imageNote": ""
-      }
+      },
+      "member": "juan-carlos"
     },
     {
       "name": "Alexis",
@@ -199,6 +288,37 @@
       "photo": {
         "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Alexis_Ramos_Eagle_Ray_Expedition_Leader_uud5kf.jpg",
         "imageAlt": "Alexis, líder de expedición de Eagle Ray Expeditions",
+        "imageNote": ""
+      },
+      "member": "alexis"
+    },
+    {
+      "name": "Thibault",
+      "member": "thibault",
+      "line": "Fundador y Expedition Host",
+      "photo": {
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Thibault_Poirson_Eagle_Ray_Founder_fdext5.jpg",
+        "imageAlt": "Thibault Poirson De Cardon, fundador de Eagle Ray Expeditions",
+        "imageNote": ""
+      }
+    },
+    {
+      "name": "Andrea",
+      "member": "andrea-gutierrez",
+      "line": "Líder de Expedición",
+      "photo": {
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Andrea_Gutierrez_omh70q.png",
+        "imageAlt": "Andrea, Expedition Leader de Eagle Ray Expeditions",
+        "imageNote": ""
+      }
+    },
+    {
+      "name": "Adly",
+      "member": "adly",
+      "line": "Líder de Expedición",
+      "photo": {
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ERE_-_Crew_-_Expedition_Leader_-_Mohamed_Elsdly_Adly_Profile_dosvz1.jpg",
+        "imageAlt": "Adly, Expedition Leader de Eagle Ray Expeditions",
         "imageNote": ""
       }
     }
@@ -504,5 +624,124 @@
   "whatsappLabel": "Solicitar por WhatsApp",
   "whatsappMessage": "¡Hola! Me gustaría reservar una excursión de un día con Eagle Ray.\nNúmero de invitados:\nFecha:\nPreferencias de bebida:\nRestricciones dietéticas o requisitos: ",
   "contactLabel": "Contacto",
-  "contactHref": "/en/contact/"
+  "contactHref": "/en/contact/",
+  "route": {
+    "title": "Un día en Espíritu Santo, hora a hora",
+    "intro": "El día sale de Marina Palmira a las 9:00 am y regresa hacia las 5:00 pm. La mañana es igual para todos. La tarde tiene dos opciones: Balandra, o nadar con lobos marinos.",
+    "places": [
+      {
+        "key": "palmira",
+        "name": "Marina Palmira",
+        "sub": "Salida y llegada",
+        "lat": 24.1585,
+        "lon": -110.3245
+      },
+      {
+        "key": "beach",
+        "name": "La Dispensa o Punta Lupona",
+        "sub": "Tiempo de playa, unos 40 minutos",
+        "lat": 24.4475,
+        "lon": -110.3395
+      },
+      {
+        "key": "balandra",
+        "name": "Playa Balandra",
+        "sub": "Aguas claras y poco profundas, unos 40 minutos",
+        "lat": 24.3158,
+        "lon": -110.3236
+      },
+      {
+        "key": "lions",
+        "name": "Colonia de lobos marinos",
+        "sub": "Nado y snorkel con un guía certificado",
+        "lat": 24.5988,
+        "lon": -110.402
+      }
+    ],
+    "trips": [
+      {
+        "tab": "Balandra",
+        "beats": [
+          {
+            "label": "9:00 am a 12:40 pm · Hacia la isla",
+            "title": "De Marina Palmira a Espíritu Santo",
+            "text": "Subes a bordo a las 9:00 y navegas hacia el norte. Tu Expedition Leader te cuenta qué mirar por el camino. Llegas a Espíritu Santo entre las 11:40 y el mediodía, tras unas 2 horas 40 minutos a 3 horas de navegación, y pasas unos 40 minutos en una de dos playas: La Dispensa o Punta Lupona, según el mar.",
+            "night": "",
+            "from": "palmira",
+            "to": "beach",
+            "image": "/assets/img/boats/monohull-38-02.webp",
+            "imageAlt": "Cojines para recostarse en la proa de un velero monocasco",
+            "imageNote": ""
+          },
+          {
+            "label": "12:40 a 2:40 pm · Opción 1",
+            "title": "Playa Balandra",
+            "text": "Volvemos navegando por la costa y fondeamos en Balandra: unos 40 minutos de agua clara y poco profunda, y tiempo para fotos.",
+            "night": "",
+            "from": "beach",
+            "to": "balandra",
+            "image": "/assets/proposals/day-trip-catamaran/balandra-aerial.webp",
+            "imageAlt": "Vista aérea de Balandra: arena blanca, agua turquesa y colinas rojizas",
+            "imageNote": ""
+          },
+          {
+            "label": "2:40 a 5:00 pm · Regreso",
+            "title": "De vuelta a Marina Palmira",
+            "text": "La navegación de vuelta, con la luz de la tarde. Llegamos al muelle hacia las 5:00 pm.",
+            "night": "",
+            "from": "balandra",
+            "to": "palmira",
+            "image": "/assets/proposals/hotel-partners/sunset-sailing-a-bordo.webp",
+            "imageAlt": "Invitados en la cubierta de un velero al atardecer dorado",
+            "imageNote": ""
+          }
+        ]
+      },
+      {
+        "tab": "Lobos marinos",
+        "beats": [
+          {
+            "label": "9:00 am a 12:40 pm · Hacia la isla",
+            "title": "De Marina Palmira a Espíritu Santo",
+            "text": "Subes a bordo a las 9:00 y navegas hacia el norte. Tu Expedition Leader te cuenta qué mirar por el camino. Llegas a Espíritu Santo entre las 11:40 y el mediodía, tras unas 2 horas 40 minutos a 3 horas de navegación, y pasas unos 40 minutos en una de dos playas: La Dispensa o Punta Lupona, según el mar.",
+            "night": "",
+            "from": "palmira",
+            "to": "beach",
+            "image": "/assets/img/boats/monohull-38-02.webp",
+            "imageAlt": "Cojines para recostarse en la proa de un velero monocasco",
+            "imageNote": ""
+          },
+          {
+            "label": "12:40 a 2:40 pm · Opción 2",
+            "title": "Nada con lobos marinos",
+            "text": "Nada y haz snorkel con los lobos marinos, con un guía certificado en el agua contigo. Esta actividad cuesta $1,000 MXN por persona, y el grupo lo decide en conjunto.",
+            "night": "",
+            "from": "beach",
+            "to": "lions",
+            "image": "/assets/img/la-paz/hero-sea-lion-beach.webp",
+            "imageAlt": "Un lobo marino descansando en una playa de arena",
+            "imageNote": ""
+          },
+          {
+            "label": "2:40 a 5:00 pm · Regreso",
+            "title": "De vuelta a Marina Palmira",
+            "text": "La navegación de vuelta, con la luz de la tarde. Llegamos al muelle hacia las 5:00 pm.",
+            "night": "",
+            "from": "lions",
+            "to": "palmira",
+            "image": "/assets/proposals/hotel-partners/sunset-sailing-a-bordo.webp",
+            "imageAlt": "Invitados en la cubierta de un velero al atardecer dorado",
+            "imageNote": ""
+          }
+        ]
+      }
+    ],
+    "mapNote": "Ruta aproximada. Los horarios dependen del mar, el clima y cómo transcurra el día. Datos del mapa © colaboradores de OpenStreetMap.",
+    "footnote": "Los horarios son aproximados y pueden cambiar según el mar, el clima y cómo vayan las actividades. Nadar con lobos marinos es un extra, de $1,000 MXN por persona, y requiere un guía certificado. Tu capitán confirma la playa y la tarde ese mismo día."
+  },
+  "routeAfterDay": 2,
+  "leaderMoreLabel": "Saber más",
+  "leaderYearsLabel": "años de experiencia",
+  "leaderLanguagesLabel": "Idiomas",
+  "leaderCertificatesLabel": "Certificaciones"
 }

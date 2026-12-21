@@ -99,7 +99,48 @@
         "image": "/assets/proposals/hotel-partners/paddle.webp",
         "imageAlt": "Deux personnes sur des paddles, sur une eau calme à la lumière du soir",
         "imageNote": ""
-      }
+      },
+      "momentsTitle": "Le déroulement de la soirée",
+      "moments": [
+        {
+          "time": "",
+          "title": "Embarquement à La Paz",
+          "text": "Votre Expedition Leader vous accueille à bord."
+        },
+        {
+          "time": "",
+          "title": "Cap sur l'heure dorée",
+          "text": "La baie prend des reflets cuivrés quand le vent tombe."
+        },
+        {
+          "time": "",
+          "title": "Vin et tapas au mouillage",
+          "text": "Nous mouillons dans un coin tranquille pour regarder le soleil se coucher."
+        },
+        {
+          "time": "",
+          "title": "Retour à la marina",
+          "text": "Une fois la nuit tombée, avec les lumières de la ville devant vous."
+        }
+      ],
+      "strip": [
+        {
+          "image": "/assets/proposals/hotel-partners/sunset-sailing-a-bordo.webp",
+          "imageAlt": "Des invités se détendent sur le pont d'un voilier au coucher du soleil doré"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/sunset-atardecer-01.webp",
+          "imageAlt": "Une silhouette sur un paddleboard au coucher du soleil"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/sunset-copa-atardecer-01.webp",
+          "imageAlt": "Un verre de vin levé face au coucher du soleil"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/paddle.webp",
+          "imageAlt": "Paddleboard sur une eau calme"
+        }
+      ]
     },
     {
       "name": "Une journée à Espíritu Santo",
@@ -145,7 +186,52 @@
         "image": "/assets/proposals/hotel-partners/balandra.webp",
         "imageAlt": "Un promontoire rocheux et une plage claire au bord d'une eau verte et transparente",
         "imageNote": ""
-      }
+      },
+      "momentsTitle": "Le déroulement de la journée",
+      "moments": [
+        {
+          "time": "9 h 00",
+          "title": "Départ de Marina Palmira",
+          "text": "Cap au nord, vers les îles."
+        },
+        {
+          "time": "Fin de matinée",
+          "title": "Arrivée à Espíritu Santo",
+          "text": "Une première plage, La Dispensa ou Punta Lupona, selon la mer."
+        },
+        {
+          "time": "L'après-midi",
+          "title": "Balandra, ou nage avec les otaries",
+          "text": "Deux façons de passer l'après-midi : voir l'itinéraire plus bas."
+        },
+        {
+          "time": "Vers 17 h 00",
+          "title": "Retour à la marina",
+          "text": ""
+        }
+      ],
+      "strip": [
+        {
+          "image": "/assets/img/la-paz/balandra.webp",
+          "imageAlt": "La baie de Balandra, avec son sable blanc et son eau turquoise"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/snorkel.webp",
+          "imageAlt": "Deux personnes faisant du snorkeling côte à côte dans une eau claire"
+        },
+        {
+          "image": "/assets/proposals/day-trip-catamaran/beach-canopy-tent-aerial.webp",
+          "imageAlt": "Une voile d'ombrage blanche sur une plage au bord d'une eau turquoise, vue du ciel"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/dia-nadadores-01.webp",
+          "imageAlt": "Des nageurs en pleine eau bleue sous un soleil éclatant"
+        },
+        {
+          "image": "/assets/img/boats/monohull-38-02.webp",
+          "imageAlt": "Des coussins pour s'allonger à la proue d'un voilier monocoque"
+        }
+      ]
     }
   ],
   "tripsNote": "Le vent fixe la route. Votre capitaine choisit où mouiller.",
@@ -173,7 +259,8 @@
         "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/DSC05342_t2lzsh.jpg",
         "imageAlt": "Lou, capitaine et leader d'expédition chez Eagle Ray Expeditions",
         "imageNote": ""
-      }
+      },
+      "member": "lou"
     },
     {
       "name": "Monik Saab",
@@ -182,7 +269,8 @@
         "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Eagle_Ray_Expedition_Leader_-_Monik_Saab_bsxscr.jpg",
         "imageAlt": "Monik, leader d'expédition chez Eagle Ray Expeditions",
         "imageNote": ""
-      }
+      },
+      "member": "monique"
     },
     {
       "name": "Juan Carlos",
@@ -191,7 +279,8 @@
         "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Eagle_Ray_Expeditions_-_Juan_Expedition_Leader_fo16em.jpg",
         "imageAlt": "Juan Carlos, leader d'expédition",
         "imageNote": ""
-      }
+      },
+      "member": "juan-carlos"
     },
     {
       "name": "Alexis",
@@ -199,6 +288,37 @@
       "photo": {
         "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Alexis_Ramos_Eagle_Ray_Expedition_Leader_uud5kf.jpg",
         "imageAlt": "Alexis, leader d'expédition chez Eagle Ray Expeditions",
+        "imageNote": ""
+      },
+      "member": "alexis"
+    },
+    {
+      "name": "Thibault",
+      "member": "thibault",
+      "line": "Fondateur et Expedition Host",
+      "photo": {
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Thibault_Poirson_Eagle_Ray_Founder_fdext5.jpg",
+        "imageAlt": "Thibault Poirson De Cardon, fondateur d'Eagle Ray Expeditions",
+        "imageNote": ""
+      }
+    },
+    {
+      "name": "Andrea",
+      "member": "andrea-gutierrez",
+      "line": "Leader d'expédition",
+      "photo": {
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Andrea_Gutierrez_omh70q.png",
+        "imageAlt": "Andrea, Expedition Leader chez Eagle Ray Expeditions",
+        "imageNote": ""
+      }
+    },
+    {
+      "name": "Adly",
+      "member": "adly",
+      "line": "Leader d'expédition",
+      "photo": {
+        "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ERE_-_Crew_-_Expedition_Leader_-_Mohamed_Elsdly_Adly_Profile_dosvz1.jpg",
+        "imageAlt": "Adly, Expedition Leader chez Eagle Ray Expeditions",
         "imageNote": ""
       }
     }
@@ -504,5 +624,124 @@
   "whatsappLabel": "Demander sur WhatsApp",
   "whatsappMessage": "Bonjour ! Je souhaite réserver une excursion d'une journée avec Eagle Ray.\nNombre d'invités :\nDate :\nPréférences de boissons :\nRestrictions alimentaires ou besoins particuliers : ",
   "contactLabel": "Contact",
-  "contactHref": "/en/contact/"
+  "contactHref": "/en/contact/",
+  "route": {
+    "title": "Une journée à Espíritu Santo, heure par heure",
+    "intro": "La journée part de Marina Palmira à 9 h 00 et revient vers 17 h 00. Le matin est le même pour tous. L'après-midi propose deux options : Balandra, ou la nage avec les otaries.",
+    "places": [
+      {
+        "key": "palmira",
+        "name": "Marina Palmira",
+        "sub": "Départ et arrivée",
+        "lat": 24.1585,
+        "lon": -110.3245
+      },
+      {
+        "key": "beach",
+        "name": "La Dispensa ou Punta Lupona",
+        "sub": "Temps de plage, environ 40 minutes",
+        "lat": 24.4475,
+        "lon": -110.3395
+      },
+      {
+        "key": "balandra",
+        "name": "Playa Balandra",
+        "sub": "Eau claire et peu profonde, environ 40 minutes",
+        "lat": 24.3158,
+        "lon": -110.3236
+      },
+      {
+        "key": "lions",
+        "name": "Colonie d'otaries",
+        "sub": "Nage et snorkeling avec un guide certifié",
+        "lat": 24.5988,
+        "lon": -110.402
+      }
+    ],
+    "trips": [
+      {
+        "tab": "Balandra",
+        "beats": [
+          {
+            "label": "De 9 h 00 à 12 h 40 · Vers l'île",
+            "title": "De Marina Palmira à Espíritu Santo",
+            "text": "Vous embarquez à 9 h 00 et faites route vers le nord. Votre Expedition Leader vous dit ce qu'il faut observer en chemin. Vous arrivez à Espíritu Santo entre 11 h 40 et midi, après environ 2 h 40 à 3 h de navigation, et passez environ 40 minutes sur l'une de deux plages : La Dispensa ou Punta Lupona, selon la mer.",
+            "night": "",
+            "from": "palmira",
+            "to": "beach",
+            "image": "/assets/img/boats/monohull-38-02.webp",
+            "imageAlt": "Des coussins pour s'allonger à la proue d'un voilier monocoque",
+            "imageNote": ""
+          },
+          {
+            "label": "De 12 h 40 à 14 h 40 · Option 1",
+            "title": "Playa Balandra",
+            "text": "Nous longeons la côte au retour et mouillons à Balandra : environ 40 minutes dans une eau claire et peu profonde, avec le temps de prendre des photos.",
+            "night": "",
+            "from": "beach",
+            "to": "balandra",
+            "image": "/assets/proposals/day-trip-catamaran/balandra-aerial.webp",
+            "imageAlt": "Vue aérienne de Balandra : sable blanc, eau turquoise et collines rouges",
+            "imageNote": ""
+          },
+          {
+            "label": "De 14 h 40 à 17 h 00 · Retour",
+            "title": "Retour à Marina Palmira",
+            "text": "Le retour à la voile, dans la lumière de l'après-midi. Nous arrivons au quai vers 17 h 00.",
+            "night": "",
+            "from": "balandra",
+            "to": "palmira",
+            "image": "/assets/proposals/hotel-partners/sunset-sailing-a-bordo.webp",
+            "imageAlt": "Des invités sur le pont d'un voilier au coucher du soleil doré",
+            "imageNote": ""
+          }
+        ]
+      },
+      {
+        "tab": "Otaries",
+        "beats": [
+          {
+            "label": "De 9 h 00 à 12 h 40 · Vers l'île",
+            "title": "De Marina Palmira à Espíritu Santo",
+            "text": "Vous embarquez à 9 h 00 et faites route vers le nord. Votre Expedition Leader vous dit ce qu'il faut observer en chemin. Vous arrivez à Espíritu Santo entre 11 h 40 et midi, après environ 2 h 40 à 3 h de navigation, et passez environ 40 minutes sur l'une de deux plages : La Dispensa ou Punta Lupona, selon la mer.",
+            "night": "",
+            "from": "palmira",
+            "to": "beach",
+            "image": "/assets/img/boats/monohull-38-02.webp",
+            "imageAlt": "Des coussins pour s'allonger à la proue d'un voilier monocoque",
+            "imageNote": ""
+          },
+          {
+            "label": "De 12 h 40 à 14 h 40 · Option 2",
+            "title": "Nagez avec les otaries",
+            "text": "Nagez et faites du snorkeling avec les otaries, accompagné d'un guide certifié dans l'eau. Cette activité coûte 1 000 MXN par personne, et le groupe en décide ensemble.",
+            "night": "",
+            "from": "beach",
+            "to": "lions",
+            "image": "/assets/img/la-paz/hero-sea-lion-beach.webp",
+            "imageAlt": "Une otarie qui se repose sur une plage de sable",
+            "imageNote": ""
+          },
+          {
+            "label": "De 14 h 40 à 17 h 00 · Retour",
+            "title": "Retour à Marina Palmira",
+            "text": "Le retour à la voile, dans la lumière de l'après-midi. Nous arrivons au quai vers 17 h 00.",
+            "night": "",
+            "from": "lions",
+            "to": "palmira",
+            "image": "/assets/proposals/hotel-partners/sunset-sailing-a-bordo.webp",
+            "imageAlt": "Des invités sur le pont d'un voilier au coucher du soleil doré",
+            "imageNote": ""
+          }
+        ]
+      }
+    ],
+    "mapNote": "Itinéraire approximatif. Les horaires dépendent de la mer, de la météo et du déroulement de la journée. Données cartographiques © contributeurs OpenStreetMap.",
+    "footnote": "Les horaires sont approximatifs et peuvent changer selon la mer, la météo et le déroulement des activités. La nage avec les otaries est un supplément de 1 000 MXN par personne et nécessite un guide certifié. Votre capitaine confirme la plage et l'après-midi le jour même."
+  },
+  "routeAfterDay": 2,
+  "leaderMoreLabel": "En savoir plus",
+  "leaderYearsLabel": "ans d'expérience",
+  "leaderLanguagesLabel": "Langues",
+  "leaderCertificatesLabel": "Certifications"
 }
