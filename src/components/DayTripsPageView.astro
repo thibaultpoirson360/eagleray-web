@@ -219,6 +219,24 @@ const label = "font-mono text-[.64rem] tracking-[.18em] uppercase md:text-[.68re
           {ci === dayChunks.length - 1 && page.tripsNote && <p class={`${body} mt-32 text-ink/55 lg:ml-[calc(100%/12*5)]`} data-reveal data-tina-field={tinaField(page, "tripsNote")}>{page.tripsNote}</p>}
         </div>
       </section>
+      {hasRoute && ci === 0 && page.seaLionFeature?.title && (
+        <section class="bg-surface pb-20 md:pb-28" aria-labelledby="sea-lion-feature">
+          <div class={wrap}>
+            <div class="grid overflow-hidden rounded-lg border border-ink/14 bg-white md:grid-cols-[minmax(0,1fr)_minmax(0,2fr)]" data-reveal data-tina-field={tinaField(page, "seaLionFeature")}>
+              {page.seaLionFeature.image ? <img src={page.seaLionFeature.image} alt={page.seaLionFeature.imageAlt ?? ""} loading="lazy" decoding="async" class="aspect-[16/9] size-full object-cover md:aspect-auto" data-tina-field={tinaField(page.seaLionFeature, "image")} /> : <div class="aspect-[16/9] bg-ink md:aspect-auto"></div>}
+              <div class="p-8 md:p-12">
+                <h3 id="sea-lion-feature" class="text-[1.4rem] leading-tight font-semibold" data-tina-field={tinaField(page.seaLionFeature, "title")}>{page.seaLionFeature.title}</h3>
+                {page.seaLionFeature.text && <p class="mt-4 max-w-[52ch] text-[.95rem] leading-[1.7] text-ink/78" data-tina-field={tinaField(page.seaLionFeature, "text")}>{page.seaLionFeature.text}</p>}
+                {page.seaLionFeature.buttonLabel && waBase && (
+                  <div class="mt-8">
+                    <Button href={`${waBase}${page.seaLionFeature.buttonMessage ? `?text=${encodeURIComponent(page.seaLionFeature.buttonMessage)}` : ""}`} variant="primary" size="sm" target="_blank" data-tina-field={tinaField(page.seaLionFeature, "buttonLabel")}>{page.seaLionFeature.buttonLabel}</Button>
+                  </div>
+                )}
+              </div>
+            </div>
+          </div>
+        </section>
+      )}
       {hasRoute && ci === 0 && <LandingCinematicRoute block={page.route} field={tinaField(page, "route")} flush />}
       </>
     ))
