@@ -1,0 +1,80 @@
+---
+/**
+ * The Beverage Experience section of a day-tour proposal (GroupProposalView.astro):
+ * navy background, a title with intro and a photo on the left, what is on board
+ * on the right, then up to three bottle upgrades in equal columns split by thin
+ * lines (one under the other on a phone). An upgrade's photo is optional: without
+ * it the column is text only, with the price pinned to the bottom so the prices
+ * line up. Every text and photo is edited in the editor (field "beverage").
+ */
+import { tinaField } from "@tinacms/astro/tina-field";
+
+interface Props {
+  data: any;
+  box: string;
+  h2: string;
+  body: string;
+  small: string;
+}
+
+const { data, box, h2, body, small } = Astro.props;
+const paragraphs = (text?: string | null) => (text ?? "").split(/\n{2,}/).map((p) => p.trim()).filter(Boolean);
+const onboard = ((data.onboard ?? []) as (string | null)[]).filter((x): x is string => !!x);
+const upgrades = ((data.upgrades ?? []) as any[]).filter((u) => u?.name);
+const cols = upgrades.length >= 3 ? "md:grid-cols-3" : upgrades.length === 2 ? "md:grid-cols-2" : "md:grid-cols-1";
+---
+
+<section class="bg-ink text-surface" id={data.anchor || undefined}>
+  <div class={box}>
+    <div class="grid items-start gap-16 md:grid-cols-2 md:gap-24">
+      <div>
+        {data.plan && <p class:list={[small, "text-surface/64"]} data-tina-field={tinaField(data, "plan")}>{data.plan}</p>}
+        <h2 class:list={[data.plan && "mt-7", h2, "text-surface"]} data-tina-field={tinaField(data, "title")}>{data.title}</h2>
+        {data.intro && <div class={`mt-10 max-w-[48ch] space-y-5 ${body} text-surface/84`} data-tina-field={tinaField(data, "intro")}>{paragraphs(data.intro).map((p) => <p>{p}</p>)}</div>}
+        {data.photo && <img src={data.photo} alt={data.photoAlt ?? ""} loading="lazy" decoding="async" class="mt-14 aspect-[3/2] w-full rounded-sm object-cover object-[35%_50%]" data-tina-field={tinaField(data, "photo")} />}
+      </div>
+      {(data.onboardTitle || onboard.length > 0) && (
+        <div>
+          {data.onboardTitle && <h3 class:list={[small, "text-surface/64"]} data-tina-field={tinaField(data, "onboardTitle")}>{data.onboardTitle}</h3>}
+          {onboard.length > 0 && (
+            <ul class:list={["border-t border-surface/20", data.onboardTitle && "mt-7"]} data-tina-field={tinaField(data, "onboard")}>
+              {onboard.map((item) => {
+                const cut = item.indexOf(": ");
+                const label = cut > 0 ? item.slice(0, cut) : "";
+                const detail = cut > 0 ? item.slice(cut + 2) : item;
+                return (
+                  <li class="grid gap-2 border-b border-surface/15 py-6 sm:grid-cols-[9rem_1fr] sm:gap-8">
+                    {label && <span class:list={[small, "pt-1 text-surface/64"]}>{label}</span>}
+                    <span class:list={["text-[.95rem] leading-[1.7] text-surface/90", !label && "sm:col-span-2"]}>{detail}</span>
+                  </li>
+                );
+              })}
+            </ul>
+          )}
+        </div>
+      )}
+    </div>
+
+    {(data.upgradesTitle || data.upgradesText || upgrades.length > 0) && (
+      <div class="mt-24 border-t border-surface/20 pt-16 md:mt-32 md:pt-20">
+        <div class="max-w-[52ch]">
+          {data.upgradesTitle && <h3 class:list={[small, "text-surface/64"]} data-tina-field={tinaField(data, "upgradesTitle")}>{data.upgradesTitle}</h3>}
+          {data.upgradesText && <p class:list={[body, "text-surface/84", data.upgradesTitle && "mt-7"]} data-tina-field={tinaField(data, "upgradesText")}>{data.upgradesText}</p>}
+        </div>
+        {upgrades.length > 0 && (
+          <ul class:list={["mt-16 grid divide-y divide-surface/20 md:divide-x md:divide-y-0", cols]} data-tina-field={tinaField(data, "upgrades")}>
+            {upgrades.map((u) => (
+              <li class="flex flex-col py-12 first:pt-0 last:pb-0 md:px-10 md:py-0 md:first:pl-0 md:last:pr-0" data-tina-field={tinaField(u)}>
+                {u.image && <img src={u.image} alt={u.imageAlt ?? ""} loading="lazy" decoding="async" class="mb-10 aspect-[3/4] w-full rounded-sm object-cover" data-tina-field={tinaField(u, "image")} />}
+                <h4 class="text-[clamp(1.4rem,3.4vw,1.9rem)] leading-[1.2] font-medium tracking-[-.01em] text-surface" data-tina-field={tinaField(u, "name")}>{u.name}</h4>
+                {u.description && <p class="mt-5 max-w-[34ch] text-[.95rem] leading-[1.75] text-surface/84" data-tina-field={tinaField(u, "description")}>{u.description}</p>}
+                {u.price && <p class:list={[small, "mt-auto pt-10 text-surface/64"]} data-tina-field={tinaField(u, "price")}>{u.price}</p>}
+              </li>
+            ))}
+          </ul>
+        )}
+      </div>
+    )}
+    {data.note && <p class="mt-20 max-w-[60ch] text-[.8rem] leading-relaxed text-surface/64" data-tina-field={tinaField(data, "note")}>{data.note}</p>}
+  </div>
+</section>

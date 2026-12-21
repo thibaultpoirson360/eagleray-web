@@ -25,6 +25,7 @@ import PhotoDownloadButton from "./PhotoDownloadButton.astro";
 import { downloadSlug } from "../lib/photo-download";
 import ProposalBoatGallery from "./ProposalBoatGallery.astro";
 import ProposalActivityCards from "./ProposalActivityCards.astro";
+import ProposalBeverage from "./ProposalBeverage.astro";
 import ProposalInfoSection from "./ProposalInfoSection.astro";
 import ProposalRegionMap from "./ProposalRegionMap.astro";
 import ProposalDay from "./ProposalDay.tsx";
@@ -46,7 +47,7 @@ interface Props {
 }
 
 const { proposal, locale } = Astro.props;
-const { choose, compare, priceGrid, breaks, partner, whales, video, hero, notice, brief, about, chart, scenes, days, itinerary, route, cinematicRoute, glance, dive, boats, book, food, aboard, crew, practical, faq, closing, legal, footer, weather, trips, kite, season, family, regionMap, smallGroup, economy, expedition } = proposal;
+const { choose, compare, priceGrid, breaks, partner, whales, video, hero, notice, brief, about, chart, scenes, days, itinerary, route, cinematicRoute, glance, dive, boats, book, food, aboard, crew, practical, faq, closing, legal, footer, weather, trips, kite, beverage, season, family, regionMap, smallGroup, economy, expedition } = proposal;
 
 const [settings, sailResult, crewResult, crewSection] = await Promise.all([loadSiteSettings(), loadSailWithUsOrEnglish(locale as any), loadCrew(locale as any), loadCrewSection(locale as any)]);
 // A proposal booked through a partner shows no WhatsApp button at all: every button that needs the number is hidden.
@@ -379,6 +380,7 @@ const icons: Record<string, string> = {
     })()
   }
   {key === "kite" && kite && <ProposalInfoSection data={kite} box={box} h2={h2} body={body} small={small} tone="bg-ink text-white" />}
+  {key === "beverage" && beverage && <ProposalBeverage data={beverage} box={box} h2={h2} body={body} small={small} />}
   {key === "regionMap" && regionMap && <ProposalRegionMap data={regionMap} box={box} h2={h2} body={body} small={small} tone={light} />}
   {key === "family" && family && <ProposalInfoSection data={family} box={box} h2={h2} body={body} small={small} tone={light} />}
   {key === "season" && season && <ProposalInfoSection data={season} box={box} h2={h2} body={body} small={small} tone={light} />}

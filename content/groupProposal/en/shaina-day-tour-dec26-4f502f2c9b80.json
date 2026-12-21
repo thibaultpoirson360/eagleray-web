@@ -5,7 +5,7 @@
     "choose",
     "boats",
     "family",
-    "kite",
+    "beverage",
     "food",
     "season",
     "leader",
@@ -146,7 +146,7 @@
         "fromPerPerson": "US$450 per person for 10 guests",
         "dates": "Sun Dec 27 · Mon Dec 28 · Tue Dec 29",
         "suits": "The classic Espíritu Santo day: wind, quiet, turquoise anchorages.",
-        "foodDrinks": "Breakfast and lunch by the chef. Soft drinks and water; beer, wine and cocktails on request."
+        "foodDrinks": "Breakfast and lunch by the chef. Soft drinks, juices, water, Mexican beers and house wines. Cocktails on request."
       },
       {
         "tier": "Plan B · PowerCat",
@@ -535,17 +535,41 @@
       }
     ]
   },
-  "kite": {
-    "eyebrow": "Plan A · Sail, on request",
-    "title": "Wine on board",
-    "text": "Wine on request, priced by the bottle. Eagle Ray keeps a selection of international wines, chosen by the sommelier of NIV, our founder's wine bar in Mexico City. Tell us what you'd like when you book, and the bottles will be chilled and waiting on board.",
-    "items": [
-      "Rosé: Côtes de Provence, Maison Castel, France. A dry Provence rosé for the afternoon at anchor.",
-      "White: Albariño, Rías Baixas, Spain. A crisp white from Galicia's Atlantic coast, made for seafood.",
-      "Red: Merlot, Baron de Luz, France. A soft French red for the end of the day.",
-      "Sparkling: Prosecco Rosé, Italy. Italian sparkling rosé for the sail back."
+  "beverage": {
+    "plan": "Plan A · Sail",
+    "title": "Beverage Experience",
+    "anchor": "beverage-experience",
+    "intro": "Cold drinks served cold, coffee served hot, and a glass of wine when the anchor is down. The crew takes care of it, so nobody in your group has to.",
+    "photo": "/assets/proposals/hotel-partners/sunset-copa-atardecer-01.webp",
+    "photoAlt": "A glass of white wine on the rail of a boat at sunset, with the sea behind",
+    "onboardTitle": "On board, all day",
+    "onboard": [
+      "Water: Still and mineral",
+      "Soft drinks: Sodas and juices",
+      "Hot: Coffee and tea",
+      "Beer: Mexican beers",
+      "Wine: White, rosé and red"
     ],
-    "note": "Wine is charged separately, by the bottle. Ask us for the full list. On Plan B the open bar already includes wine."
+    "upgradesTitle": "Choose your bottles",
+    "upgradesText": "Three ways to go further. Reserve before you sail and the bottles will be waiting on board.",
+    "upgrades": [
+      {
+        "name": "Signature Wine Selection",
+        "description": "Three bottles in place of the house wines: Byott rosé from Côtes de Provence, Monte Xanic Sauvignon Blanc from Baja California, and Decoy Merlot from California.",
+        "price": "US$125 for the group"
+      },
+      {
+        "name": "Champagne Moment",
+        "description": "One bottle of Moët & Chandon, kept cold until you say when.",
+        "price": "US$215 for the group"
+      },
+      {
+        "name": "Complete Wine Experience",
+        "description": "The three Signature wines and the bottle of Moët & Chandon.",
+        "price": "US$325 for the group"
+      }
+    ],
+    "note": "Please reserve at least 48 hours before departure. If a wine is unavailable, we will agree on an equivalent with you first. On Plan B, the open bar already includes wine."
   },
   "aboard": {
     "title": "Included and not included",
@@ -556,7 +580,9 @@
         "items": [
           "Private sailing catamaran with captain and chef",
           "Eagle Ray Expedition Leader (English, Spanish or French)",
-          "Breakfast, lunch, water, soft drinks and snacks",
+          "Breakfast, lunch and snacks",
+          "Water, soft drinks, juices, coffee and tea",
+          "Mexican beers and house wines",
           "Snorkel gear, kayak and paddleboard",
           "Tender for beach landings",
           "National Park wristband"
@@ -608,7 +634,7 @@
     ],
     "offTitle": "Not included",
     "notOnBoard": [
-      "Sail: alcohol, available on request (wine by the bottle)",
+      "Sail: cocktails and spirits, available on request",
       "Transfer from Todos Santos (about an hour to La Paz), available on request",
       "Hotel pickup in La Paz (available on request)",
       "Crew gratuities (10 to 15% suggested)"
@@ -616,11 +642,20 @@
   },
   "dive": {
     "title": "Add to your day",
-    "text": "Alexis is a PADI instructor. Anyone in the group can try scuba for the first time with him (Discover Scuba), and certified divers can take a guided dive. An introduction to freediving or spearfishing, and wine by the bottle, are available too. All on request, prices on request, subject to availability. Tell us each diver's level and what you'd like to add when you book.",
+    "text": "Alexis is a PADI instructor. Anyone in the group can try scuba for the first time with him (Discover Scuba), and certified divers can take a guided dive. An introduction to freediving or spearfishing is available too. All on request, prices on request, subject to availability. Tell us each diver's level and what you'd like to add when you book.",
     "activities": [
       "Scuba diving",
-      "Freediving",
-      "Wine selection"
+      "Freediving"
+    ],
+    "cards": [
+      {
+        "name": "Beverage Experience",
+        "text": "Three ways to go further than the drinks on board: Signature Wine Selection, US$125; Champagne Moment, US$215; Complete Wine Experience, US$325. Prices are for the group.",
+        "image": "/assets/proposals/day-trip-catamaran/lunch-table-wine-deck.webp",
+        "imageAlt": "A glass of red wine on a table on deck, with the sea behind",
+        "linkHref": "#beverage-experience",
+        "linkLabel": "See the Beverage Experience"
+      }
     ]
   },
   "faq": {
