@@ -149,9 +149,10 @@
         "tier": "Medium",
         "cardSize": "46 ft · 4 cabins",
         "guestsHeadline": "Up to 12 guests",
-        "priceHeadline": "From US$4,500 · 8 guests included",
+        "priceHeadline": "From US$4,500",
         "fromPerPerson": "From US$425 per person (12 guests)",
-        "suits": "Families and small groups."
+        "suits": "Families and small groups.",
+        "priceSub": "8 guests included"
       },
       {
         "name": "Fountaine Pajot Saona 47",
@@ -255,16 +256,17 @@
         "tier": "Large",
         "cardSize": "47 ft · 5 cabins",
         "guestsHeadline": "Up to 14 guests",
-        "priceHeadline": "From US$6,100 · 8 guests included",
+        "priceHeadline": "From US$6,100",
         "fromPerPerson": "From US$500 per person (14 guests)",
-        "suits": "Groups of 10 to 14 who want room."
+        "suits": "Groups of 10 to 14 who want room.",
+        "priceSub": "8 guests included"
       },
       {
         "name": "Lagoon 52",
         "tier": "Extra Large",
         "cardSize": "52 ft · 6 cabins",
         "guestsHeadline": "Up to 16 guests",
-        "priceHeadline": "From US$6,900 · 8 guests included",
+        "priceHeadline": "From US$6,900",
         "fromPerPerson": "From US$506 per person (16 guests)",
         "suits": "Large groups and celebrations.",
         "intro": "A 52-foot catamaran with six cabins, the most room on the water we offer. The flybridge is where everyone gathers to watch the next island get closer.",
@@ -350,7 +352,8 @@
               "Snorkeling gear and fishing rods"
             ]
           }
-        ]
+        ],
+        "priceSub": "8 guests included"
       }
     ]
   },

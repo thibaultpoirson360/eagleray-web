@@ -650,6 +650,7 @@ const icons: Record<string, string> = {
                     {o.cardSize && <p class="mt-1 text-[.9rem] text-ink/64" data-tina-field={tinaField(o, "cardSize")}>{o.cardSize}</p>}
                     {o.guestsHeadline && <p class="mt-6 text-[clamp(1.6rem,4vw,2rem)] leading-tight font-semibold tracking-[-.01em]" data-tina-field={tinaField(o, "guestsHeadline")}>{o.guestsHeadline}</p>}
                     {o.priceHeadline && <p class="mt-4 text-[1.15rem] font-semibold" data-tina-field={tinaField(o, "priceHeadline")}>{o.priceHeadline}</p>}
+                    {o.priceSub && <p class="mt-1 text-[.9rem] text-ink/70" data-tina-field={tinaField(o, "priceSub")}>{o.priceSub}</p>}
                     {o.fromPerPerson && <p class="mt-1 text-[.9rem] text-ink/70" data-tina-field={tinaField(o, "fromPerPerson")}>{o.fromPerPerson}</p>}
                     {o.extraGuests && <p class="mt-1 text-[.9rem] text-ink/70" data-tina-field={tinaField(o, "extraGuests")}>{o.extraGuests}</p>}
                     {o.dates && <p class={`${small} mt-5 text-ink/64`} data-tina-field={tinaField(o, "dates")}>{compare?.datesLabel ? `${compare.datesLabel}: ` : ""}{o.dates}</p>}

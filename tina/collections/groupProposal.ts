@@ -780,6 +780,7 @@ const groupProposal: Collection = {
             { type: "string", name: "cardSize", label: "Size line (for the cards)", description: "e.g. '46 ft · 4 cabins'." },
             { type: "string", name: "guestsHeadline", label: "Guests, in large type", description: "e.g. 'Up to 12 guests'." },
             { type: "string", name: "priceHeadline", label: "Price for the boat", description: "e.g. 'US$4,500'." },
+            { type: "string", name: "priceSub", label: "Line under the price on the card, smaller (optional)", description: "e.g. '8 guests included'. Shown on the choose-your-boat card only." },
             { type: "string", name: "fromPerPerson", label: "From, per person", description: "e.g. 'From US$375 per person'." },
             { type: "string", name: "suits", label: "Who it suits (one line)" },
             { type: "string", name: "dates", label: "Available dates (optional)", description: "e.g. 'Dec 27 · 28 · 29'. Shown on the card and in the table." },
