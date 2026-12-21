@@ -580,14 +580,6 @@
       "Wine selection"
     ]
   },
-  "compare": {
-    "title": "Price",
-    "boatLabel": "Boat",
-    "guestsLabel": "Guests for the day",
-    "priceLabel": "Price for the boat, about 8 hours",
-    "perPersonLabel": "From, per person (full boat)",
-    "note": "Final price for your private boat, crew and food included. 100% at booking by bank transfer; the boat is confirmed on receipt.\n\nIn high season, availability changes fast: once you choose your date and boat, we confirm availability the same day."
-  },
   "faq": {
     "eyebrow": "Good to know",
     "title": "Questions and answers",
