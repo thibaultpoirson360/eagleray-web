@@ -11,7 +11,7 @@
   ],
   "hero": {
     "image": "/assets/proposals/monohull-day/cover-swim.webp",
-    "imageAlt": "Vista aérea de Balandra: arena blanca, agua turquesa y colinas rojizas",
+    "imageAlt": "Un huésped se lanza desde la popa de un barco al agua cristalina mientras dos personas reman en un kayak cercano",
     "note": "Tu día privado",
     "title": "Tu día Eagle Ray en el mar",
     "subtitle": "Marina Palmira · de 9:00 am a las 5:00 pm aprox. · Isla Espíritu Santo · un monocasco de vela privado, con tu propio Expedition Leader."
@@ -61,7 +61,7 @@
             "from": "palmira",
             "to": "beach",
             "image": "/assets/proposals/monohull-day/marina.webp",
-            "imageAlt": "Cojines para recostarse en la proa de un velero monocasco",
+            "imageAlt": "Veleros y yates a motor amarrados en una marina tranquila, bajo un cielo azul con grandes nubes blancas",
             "imageNote": ""
           },
           {
@@ -83,7 +83,7 @@
             "from": "balandra",
             "to": "palmira",
             "image": "/assets/proposals/monohull-day/skipper.webp",
-            "imageAlt": "Invitados en la cubierta de un velero al atardecer dorado",
+            "imageAlt": "Un miembro de la tripulación con camisa blanca y gorra, visto desde abajo, con una vela blanca llena detrás",
             "imageNote": ""
           }
         ]
@@ -99,7 +99,7 @@
             "from": "palmira",
             "to": "beach",
             "image": "/assets/proposals/monohull-day/marina.webp",
-            "imageAlt": "Cojines para recostarse en la proa de un velero monocasco",
+            "imageAlt": "Veleros y yates a motor amarrados en una marina tranquila, bajo un cielo azul con grandes nubes blancas",
             "imageNote": ""
           },
           {
@@ -110,7 +110,7 @@
             "from": "beach",
             "to": "lions",
             "image": "/assets/proposals/monohull-day/sea-lion.webp",
-            "imageAlt": "Un lobo marino descansando en una playa de arena",
+            "imageAlt": "Un lobo marino se zambulle de cabeza en el agua azul profundo, dejando una estela de burbujas",
             "imageNote": ""
           },
           {
@@ -121,7 +121,7 @@
             "from": "lions",
             "to": "palmira",
             "image": "/assets/proposals/monohull-day/skipper.webp",
-            "imageAlt": "Invitados en la cubierta de un velero al atardecer dorado",
+            "imageAlt": "Un miembro de la tripulación con camisa blanca y gorra, visto desde abajo, con una vela blanca llena detrás",
             "imageNote": ""
           }
         ]
@@ -217,7 +217,7 @@
       "title": "Nado con lobos marinos",
       "text": "Nada y haz snorkel con los lobos marinos, con un guía certificado en el agua contigo. $1,000 MXN por persona. Sustituye a Balandra por la tarde, y el grupo lo decide en conjunto.",
       "image": "/assets/proposals/monohull-day/sea-lion.webp",
-      "imageAlt": "Un lobo marino descansando con los ojos cerrados en una tumbona azul",
+      "imageAlt": "Un lobo marino se zambulle de cabeza en el agua azul profundo, dejando una estela de burbujas",
       "items": [],
       "buttonLabel": "Quiero añadirlo",
       "buttonMessage": "¡Hola! Me gustaría añadir el nado con lobos marinos a nuestra expedición del 22 de diciembre."
