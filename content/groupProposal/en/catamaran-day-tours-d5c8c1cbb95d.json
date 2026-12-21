@@ -11,7 +11,7 @@
     "food",
     "aboard",
     "dive",
-    "compare",
+    "priceGrid",
     "faq",
     "closing"
   ],
@@ -149,9 +149,10 @@
         "tier": "Medium",
         "cardSize": "46 ft · 4 cabins",
         "guestsHeadline": "Up to 12 guests",
-        "priceHeadline": "US$4,500",
-        "fromPerPerson": "From US$375 per person",
-        "suits": "Families and small groups."
+        "priceHeadline": "From US$4,500",
+        "fromPerPerson": "From US$425 per person (12 guests)",
+        "suits": "Families and small groups.",
+        "priceSub": "8 guests included"
       },
       {
         "name": "Fountaine Pajot Saona 47",
@@ -255,17 +256,18 @@
         "tier": "Large",
         "cardSize": "47 ft · 5 cabins",
         "guestsHeadline": "Up to 14 guests",
-        "priceHeadline": "US$7,000",
-        "fromPerPerson": "From US$500 per person",
-        "suits": "Groups of 10 to 14 who want room."
+        "priceHeadline": "From US$6,100",
+        "fromPerPerson": "From US$500 per person (14 guests)",
+        "suits": "Groups of 10 to 14 who want room.",
+        "priceSub": "8 guests included"
       },
       {
         "name": "Lagoon 52",
         "tier": "Extra Large",
         "cardSize": "52 ft · 6 cabins",
         "guestsHeadline": "Up to 16 guests",
-        "priceHeadline": "US$8,500",
-        "fromPerPerson": "From US$531 per person",
+        "priceHeadline": "From US$6,900",
+        "fromPerPerson": "From US$506 per person (16 guests)",
         "suits": "Large groups and celebrations.",
         "intro": "A 52-foot catamaran with six cabins, the most room on the water we offer. The flybridge is where everyone gathers to watch the next island get closer.",
         "gallery": [
@@ -350,7 +352,8 @@
               "Snorkeling gear and fishing rods"
             ]
           }
-        ]
+        ],
+        "priceSub": "8 guests included"
       }
     ]
   },
@@ -577,14 +580,6 @@
       "Wine selection"
     ]
   },
-  "compare": {
-    "title": "Price",
-    "boatLabel": "Boat",
-    "guestsLabel": "Guests for the day",
-    "priceLabel": "Price for the boat, about 8 hours",
-    "perPersonLabel": "From, per person (full boat)",
-    "note": "Final price for the whole boat. 100% at booking by bank transfer; the boat is confirmed on receipt.\n\nIn high season, availability changes fast: once you choose your date and boat, we confirm availability the same day."
-  },
   "faq": {
     "eyebrow": "Good to know",
     "title": "Questions and answers",
@@ -622,5 +617,71 @@
     "showLogo": true,
     "buttonLabel": "Ask on WhatsApp",
     "message": "Hi, we'd like a catamaran day tour with Eagle Ray. Date: … Number of guests: … Boat: Medium / Large / Extra Large."
+  },
+  "priceGrid": {
+    "title": "Price",
+    "intro": "Private catamaran, 8 guests included. Each additional guest: US$150.",
+    "guestsLabel": "Guests",
+    "boats": [
+      {
+        "tier": "Medium",
+        "name": "Lagoon 450F"
+      },
+      {
+        "tier": "Large",
+        "name": "Fountaine Pajot Saona 47"
+      },
+      {
+        "tier": "Extra Large",
+        "name": "Lagoon 52"
+      }
+    ],
+    "rows": [
+      {
+        "guests": "8 guests",
+        "prices": [
+          "US$4,500",
+          "US$6,100",
+          "US$6,900"
+        ]
+      },
+      {
+        "guests": "10 guests",
+        "prices": [
+          "US$4,800",
+          "US$6,400",
+          "US$7,200"
+        ]
+      },
+      {
+        "guests": "12 guests",
+        "prices": [
+          "US$5,100",
+          "US$6,700",
+          "US$7,500"
+        ]
+      },
+      {
+        "guests": "14 guests",
+        "prices": [
+          "—",
+          "US$7,000",
+          "US$7,800"
+        ]
+      },
+      {
+        "guests": "16 guests",
+        "prices": [
+          "—",
+          "—",
+          "US$8,100"
+        ]
+      }
+    ],
+    "notes": [
+      "Odd numbers follow the same rule (e.g. Medium, 9 guests: US$4,650).",
+      "More than 16 guests: two boats, on request."
+    ],
+    "note": "Final price for your private boat, crew and food included. 100% at booking by bank transfer; the boat is confirmed on receipt.\n\nIn high season, availability changes fast: once you choose your date and boat, we confirm availability the same day."
   }
 }
