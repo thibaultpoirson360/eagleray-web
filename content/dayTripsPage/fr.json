@@ -509,16 +509,16 @@
       ]
     },
     {
-      "label": "Swimming with sea lions, with a certified guide.",
+      "label": "Nage avec les otaries, avec un guide certifié.",
       "photo": {
         "image": "/assets/proposals/monohull-day/sea-lion.webp",
-        "imageAlt": "A sea lion diving head first through deep blue water, with a trail of bubbles",
+        "imageAlt": "Un lion de mer plonge la tête la première dans l'eau d'un bleu profond, laissant une traînée de bulles",
         "imageNote": ""
       },
       "variants": [
         {
-          "name": "Swimming with sea lions",
-          "condition": "Replaces Balandra in the afternoon; the group decides together. A certified guide is in the water with you.",
+          "name": "Nage avec les otaries",
+          "condition": "Remplace Balandra l'après-midi ; le groupe en décide ensemble. Un guide certifié est dans l'eau avec vous.",
           "priceText": "$1,000 MXN / person"
         }
       ]
