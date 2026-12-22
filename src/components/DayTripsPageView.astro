@@ -3,10 +3,10 @@
  * The Day Trips page, made as a printed travel magazine: big photos, little
  * text, no figure in sight. Every price lives in a closed "Rates" drop-down
  * (ui/Rates.astro). Ten sections in this order: hero, intro, the days, your
- * Expedition Leader, choose your boat, on board / not on board, add to your
+ * Expedition Leader, choose your boat, food and drinks, add to your
  * day, stay the night (the one navy section), good to know, and a closing
- * photo with the quote calculator folded away. On phones a WhatsApp button
- * stays fixed at the bottom. Every text comes from
+ * photo with the quote calculator folded away. On phones a bar with the
+ * quote total and a WhatsApp button stays fixed at the bottom. Every text comes from
  * content/dayTripsPage/<locale>.json (English until that language is translated).
  */
 import { tinaField } from "@tinacms/astro/tina-field";
@@ -17,6 +17,7 @@ import WindPhoto from "./WindPhoto.astro";
 import SliderDots from "./SliderDots.tsx";
 import LandingCinematicRoute from "./landing/LandingCinematicRoute.astro";
 import DayTripsQuote from "./DayTripsQuote";
+import DayTripsStickyBar from "./DayTripsStickyBar";
 import { loadCrew } from "../lib/content";
 import type { Locale } from "../i18n/config";
 import type { DayTripsPageQuery, SiteSettingsQuery } from "../../tina/__generated__/types";
@@ -33,7 +34,6 @@ const localize = (href?: string | null) => (href?.startsWith("/en/") ? `/${local
 const money = (n?: number | null) => `$${(n ?? 0).toLocaleString("en-US")} USD`;
 
 const trips = (page.trips ?? []).flatMap((t, i) => (t ? [{ t, i }] : []));
-const onboard = (page.onboardItems ?? []).flatMap((s, i) => (s ? [{ s, i }] : []));
 const notOnboard = (page.notOnboardItems ?? []).flatMap((s, i) => (s ? [{ s, i }] : []));
 const boats = (page.boats ?? []).flatMap((b, i) => (b ? [{ b, i }] : []));
 const adds = (page.addItems ?? []).flatMap((a, i) => (a?.label ? [{ a, i }] : []));
@@ -62,30 +62,33 @@ const boatLabel = (id?: string | null) => {
   const b = boats.find(({ b }) => b.id === id)?.b;
   return b ? [b.name, b.tier || b.size].filter(Boolean).join(" · ") : "";
 };
-const maxGuests = page.maxGuests ?? 8;
-const waHref = siteSettings.contact?.whatsapp
-  ? `https://wa.me/${siteSettings.contact.whatsapp}${page.whatsappMessage ? `?text=${encodeURIComponent(page.whatsappMessage)}` : ""}`
-  : undefined;
+const maxGuests = page.maxGuests ?? 16;
+// The lowest boat price of an experience, for "From $X per private boat".
+const fromText = (t: { prices?: ({ price?: number | null } | null)[] | null }) => {
+  const lowest = Math.min(...(t.prices ?? []).flatMap((p) => (p?.price ? [p.price] : [])));
+  return Number.isFinite(lowest) && page.tripsFromLabel ? page.tripsFromLabel.replace("{price}", money(lowest)) : "";
+};
 const contactHref = localize(page.contactHref);
 const waBase = siteSettings.contact?.whatsapp ? `https://wa.me/${siteSettings.contact.whatsapp}` : undefined;
 
 const quoteTrips = trips.map(({ t }) => ({
   name: t.name ?? "",
-  image: t.photo?.image ?? undefined,
-  prices: (t.prices ?? []).flatMap((p) => (p?.boat && p.price ? [{ boat: p.boat, guestsFrom: p.guestsFrom ?? 1, guestsTo: p.guestsTo ?? maxGuests, price: p.price, extraGuest: p.extraGuest ?? undefined, maxGuests: p.maxGuests ?? undefined }] : [])),
+  fullDay: !!t.isFullDay,
+  prices: (t.prices ?? []).flatMap((p) => (p?.boat && p.price ? [{ boat: p.boat, guestsFrom: p.guestsFrom ?? 1, guestsTo: p.guestsTo ?? 8, price: p.price, extraGuest: p.extraGuest ?? undefined, maxGuests: p.maxGuests ?? undefined }] : [])),
 }));
-const quoteBoats = boats.flatMap(({ b }) => (b.id ? [{ id: b.id, name: b.name ?? "", size: b.tier || b.size || undefined, image: b.photo?.image ?? undefined }] : []));
-// One choice per option of every extra, with the photo of the extra it belongs to.
+const quoteBoats = boats.flatMap(({ b }) => (b.id ? [{ id: b.id, name: b.name ?? "", size: b.tier || b.size || undefined }] : []));
+// The wine: the house wines first (at $0), then the three upgrades, one choice at a time.
 const drinks = page.drinks?.title ? page.drinks : null;
 const upgrades = (drinks?.upgrades ?? []).flatMap((u, i) => (u?.name ? [{ u, i }] : []));
 const foodPhotos = (drinks?.photos ?? []).flatMap((ph) => (ph?.image ? [ph] : []));
 const bottles = (drinks?.bottles ?? []).flatMap((b, i) => (b?.name ? [{ b, i }] : []));
-const quoteExtras = [
-  ...upgrades.map(({ u }) => ({ label: u.name ?? "", price: u.price ?? undefined, perGroup: true, image: u.image || undefined })),
-  ...adds.flatMap(({ a }) =>
-  (a.variants ?? []).flatMap((v) => (v?.name ? [{ label: v.name, price: v.price ?? undefined, priceText: v.priceText ?? undefined, image: a.photo?.image || undefined }] : [])),
-  ),
+const quoteWines = [
+  ...(drinks?.includedQuoteLabel ? [{ label: drinks.includedQuoteLabel, price: 0 }] : []),
+  ...upgrades.map(({ u }) => ({ label: u.name ?? "", price: u.price ?? 0 })),
 ];
+const quoteExtras = adds.flatMap(({ a }) =>
+  (a.variants ?? []).flatMap((v) => (v?.name ? [{ label: v.name, price: v.price ?? undefined, priceText: v.priceText ?? undefined, fullDayOnly: !!a.fullDayOnly }] : [])),
+);
 const showQuote = !!page.quoteTitle && quoteTrips.some((t) => t.prices.length > 0) && quoteBoats.length > 0;
 
 // One column line for the whole page, as on the other inner pages.
@@ -114,26 +117,42 @@ const label = "font-mono text-[.64rem] tracking-[.18em] uppercase md:text-[.68re
 
   {
     page.intro && (
-      <section class={`${sectionY} bg-surface`}>
-        <div class={`${wrap} grid items-start gap-16 lg:grid-cols-12 lg:gap-x-10`}>
-          <p class={`${body} text-ink/80 lg:col-span-4`} data-reveal data-tina-field={tinaField(page, "intro")}>{page.intro}</p>
-          {[{ photo: page.introPhoto, key: "introPhoto" }, { photo: page.introPhoto2, key: "introPhoto2" }].map((tile, n) => {
-            const trip = trips[n]?.t;
-            return trip?.name ? (
-              <a href={`#day-${n}`} class="group relative block aspect-[4/5] w-full rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ink lg:col-span-4">
-                <WindPhoto hideEmpty photo={tile.photo} field={tinaField(page, tile.key as "introPhoto")} class="h-full w-full rounded-sm" />
-                <span class="absolute inset-0 bg-gradient-to-t from-ink/80 via-ink/15 to-transparent transition-colors duration-500 group-hover:bg-ink/45 group-focus-visible:bg-ink/45 motion-reduce:transition-none" aria-hidden="true"></span>
-                <span class="absolute inset-x-0 bottom-0 flex items-end justify-between gap-4 p-6">
-                  <span class="font-display text-[1.5rem] font-light leading-tight text-white">{trip.name}</span>
-                  {page.introMoreLabel && (
-                    <span class="shrink-0 font-mono text-[.64rem] uppercase tracking-[.14em] text-white opacity-0 transition-opacity duration-500 group-hover:opacity-100 group-focus-visible:opacity-100 motion-reduce:transition-none [@media(hover:none)]:opacity-100" data-tina-field={tinaField(page, "introMoreLabel")}>{page.introMoreLabel}</span>
-                  )}
-                </span>
-              </a>
-            ) : (
-              <WindPhoto hideEmpty photo={tile.photo} field={tinaField(page, tile.key as "introPhoto")} class="aspect-[4/5] w-full rounded-sm lg:col-span-4" />
-            );
-          })}
+      <section class="bg-surface py-16 md:py-28">
+        <div class={wrap}>
+          {page.tripsTitle && <h2 class="sr-only" data-tina-field={tinaField(page, "tripsTitle")}>{page.tripsTitle}</h2>}
+          <p class={`${body} max-w-[40em] text-ink/80`} data-reveal data-tina-field={tinaField(page, "intro")}>{page.intro}</p>
+          <ul class="mt-12 grid gap-14 md:grid-cols-2 md:gap-8 lg:gap-12" data-tina-field={tinaField(page, "trips")}>
+            {trips.map(({ t, i }, n) => {
+              const tile = n === 0 ? { photo: page.introPhoto, key: "introPhoto" } : { photo: page.introPhoto2, key: "introPhoto2" };
+              const points = (t.cardPoints ?? []).flatMap((x) => (x ? [x] : []));
+              return (
+                <li class="flex min-w-0 flex-col" data-tina-field={tinaField(page, "trips", i)}>
+                  <WindPhoto hideEmpty photo={tile.photo} field={tinaField(page, tile.key as "introPhoto")} class="aspect-[4/3] w-full rounded-sm" />
+                  <div class="mt-6 flex flex-1 flex-col">
+                    <p class={`${label} text-ink/60`}>{[t.duration, t.departure].filter(Boolean).join(" · ")}</p>
+                    <h3 class="mt-3 font-display text-[1.5rem] leading-[1.2] font-light tracking-[-.015em] md:text-[1.8rem]">{t.name}</h3>
+                    {fromText(t) && (
+                      <p class="mt-3 flex flex-wrap items-center gap-x-4 text-[.95rem] text-ink/80">
+                        <span>{fromText(t)}</span>
+                        {page.tripsBoatsLink && <a href="#boats" class="inline-flex min-h-11 items-center underline underline-offset-4 outline-offset-4 hover:text-ink/70 focus-visible:outline-2 focus-visible:outline-ink" data-tina-field={tinaField(page, "tripsBoatsLink")}>{page.tripsBoatsLink}</a>}
+                      </p>
+                    )}
+                    {points.length > 0 && (
+                      <ul class="mt-4 grid gap-1.5 text-[.9rem] leading-[1.6] text-ink/75" data-tina-field={tinaField(t, "cardPoints")}>
+                        {points.map((x) => <li class="flex gap-2"><span class="text-ink/30" aria-hidden="true">·</span>{x}</li>)}
+                      </ul>
+                    )}
+                    <div class="mt-7 flex flex-wrap items-center gap-x-6 gap-y-2">
+                      {showQuote && page.tripChooseLabel && (
+                        <span class="contents" data-plan-trip={String(n)}><Button href="#plan" variant="primary" data-tina-field={tinaField(page, "tripChooseLabel")}>{page.tripChooseLabel}</Button></span>
+                      )}
+                      {page.tripSeeLabel && <a href={`#day-${n}`} class="inline-flex min-h-11 items-center text-[.85rem] underline underline-offset-4 outline-offset-4 hover:text-ink/70 focus-visible:outline-2 focus-visible:outline-ink" data-tina-field={tinaField(page, "tripSeeLabel")}>{page.tripSeeLabel} →</a>}
+                    </div>
+                  </div>
+                </li>
+              );
+            })}
+          </ul>
         </div>
       </section>
     )
@@ -144,7 +163,6 @@ const label = "font-mono text-[.64rem] tracking-[.18em] uppercase md:text-[.68re
       <>
       <section id={ci === 0 ? "days" : undefined} class:list={["bg-surface", ci === 0 && "scroll-mt-24", ci === dayChunks.length - 1 && !hasRoute ? "pb-28 md:pb-44" : "pb-20 md:pb-28"]}>
         <div class={wrap}>
-          {ci === 0 && page.tripsTitle && <h2 class="sr-only" data-tina-field={tinaField(page, "tripsTitle")}>{page.tripsTitle}</h2>}
           {ci === 0 && page.tripsHint && <p class={`${body} mb-24 text-ink/60 md:mb-32 lg:ml-[calc(100%/12*5)]`} data-reveal data-tina-field={tinaField(page, "tripsHint")}>{page.tripsHint}</p>}
           <div class="grid gap-40 md:gap-56">
             {chunk.map(({ t, i, n }) => {
@@ -185,24 +203,20 @@ const label = "font-mono text-[.64rem] tracking-[.18em] uppercase md:text-[.68re
                           </Rates>
                         </div>
                       )}
-                      {page.ratesLabel && (t.prices ?? []).length > 0 && (
-                        <div class={`${(t.included ?? []).length > 0 && page.includedLabel ? "mt-6" : "mt-12"} max-w-sm`}>
-                          <Rates label={page.ratesLabel} field={tinaField(page, "ratesLabel")}>
-                            <dl class="divide-y divide-ink/10">
-                              {(t.prices ?? []).flatMap((p) =>
-                                p?.boat ? [<div class="flex items-baseline justify-between gap-6 py-3 text-[.88rem]"><dt>{boatLabel(p.boat)}</dt><dd class="tabular-nums">{money(p.price)}</dd></div>] : [],
-                              )}
-                            </dl>
-                            {page.tripsRatesNote && <p class="mt-3 text-[.76rem] leading-[1.6] text-ink/55" data-tina-field={tinaField(page, "tripsRatesNote")}>{page.tripsRatesNote}</p>}
-                            <div class="mt-6 flex flex-wrap gap-3">
-                              {showQuote && page.calcLinkLabel && (
-                                <span class="contents" data-plan-trip={String(n)}><Button href="#plan" variant="ghost" size="sm" data-tina-field={tinaField(page, "calcLinkLabel")}>{page.calcLinkLabel}</Button></span>
-                              )}
-                              {waBase && page.bookLabel && (
-                                <Button href={`${waBase}?text=${encodeURIComponent((page.bookMessage ?? "").replace("{day}", t.name ?? ""))}`} variant="primary" size="sm" target="_blank" data-tina-field={tinaField(page, "bookLabel")}>{page.bookLabel}</Button>
-                              )}
-                            </div>
-                          </Rates>
+                      {fromText(t) && (
+                        <div class="mt-10 max-w-sm">
+                          <p class="flex flex-wrap items-center gap-x-4 text-[.95rem] text-ink/80">
+                            <span>{fromText(t)}</span>
+                            {page.tripsBoatsLink && <a href="#boats" class="inline-flex min-h-11 items-center underline underline-offset-4 outline-offset-4 hover:text-ink/70 focus-visible:outline-2 focus-visible:outline-ink" data-tina-field={tinaField(page, "tripsBoatsLink")}>{page.tripsBoatsLink}</a>}
+                          </p>
+                          <div class="mt-4 flex flex-wrap gap-3">
+                            {showQuote && page.calcLinkLabel && (
+                              <span class="contents" data-plan-trip={String(n)}><Button href="#plan" variant="ghost" size="sm" class="max-md:min-h-11" data-tina-field={tinaField(page, "calcLinkLabel")}>{page.calcLinkLabel}</Button></span>
+                            )}
+                            {waBase && page.bookLabel && (
+                              <Button href={`${waBase}?text=${encodeURIComponent((page.bookMessage ?? "").replace("{day}", t.name ?? ""))}`} variant="primary" size="sm" class="max-md:min-h-11" target="_blank" data-tina-field={tinaField(page, "bookLabel")}>{page.bookLabel}</Button>
+                            )}
+                          </div>
                         </div>
                       )}
                     </div>
@@ -233,31 +247,6 @@ const label = "font-mono text-[.64rem] tracking-[.18em] uppercase md:text-[.68re
           {ci === dayChunks.length - 1 && page.tripsNote && <p class={`${body} mt-32 text-ink/55 lg:ml-[calc(100%/12*5)]`} data-reveal data-tina-field={tinaField(page, "tripsNote")}>{page.tripsNote}</p>}
         </div>
       </section>
-      {hasRoute && ci === 0 && page.seaLionFeature?.title && (
-        <section class="bg-surface pb-20 md:pb-28" aria-labelledby="sea-lion-feature">
-          <div class={wrap}>
-            <div class="grid overflow-hidden rounded-lg border border-ink/14 bg-white md:grid-cols-[minmax(0,1fr)_minmax(0,2fr)]" data-reveal data-tina-field={tinaField(page, "seaLionFeature")}>
-              {page.seaLionFeature.image ? <img src={page.seaLionFeature.image} alt={page.seaLionFeature.imageAlt ?? ""} loading="lazy" decoding="async" class="aspect-[16/9] size-full object-cover md:aspect-auto" data-tina-field={tinaField(page.seaLionFeature, "image")} /> : <div class="aspect-[16/9] bg-ink md:aspect-auto"></div>}
-              <div class="p-8 md:p-12">
-                <h3 id="sea-lion-feature" class="text-[1.4rem] leading-tight font-semibold" data-tina-field={tinaField(page.seaLionFeature, "title")}>{page.seaLionFeature.title}</h3>
-                {page.seaLionFeature.text && <p class="mt-4 max-w-[52ch] text-[.95rem] leading-[1.7] text-ink/78" data-tina-field={tinaField(page.seaLionFeature, "text")}>{page.seaLionFeature.text}</p>}
-                {page.seaLionFeature.buttonLabel && waBase && (
-                  <div class="mt-8">
-                    <Button href={`${waBase}${page.seaLionFeature.buttonMessage ? `?text=${encodeURIComponent(page.seaLionFeature.buttonMessage)}` : ""}`} variant="primary" size="sm" target="_blank" data-tina-field={tinaField(page.seaLionFeature, "buttonLabel")}>{page.seaLionFeature.buttonLabel}</Button>
-                  </div>
-                )}
-              </div>
-            </div>
-            {(page.seaLionFeature.gallery ?? []).filter((g) => g?.image).length > 0 && (
-              <ul class="mt-2 flex gap-2" data-tina-field={tinaField(page.seaLionFeature, "gallery")}>
-                {(page.seaLionFeature.gallery ?? []).flatMap((g) => (g?.image ? [g] : [])).map((g) => (
-                  <li class="aspect-[4/3] min-w-0 flex-1 overflow-hidden rounded-sm bg-ink/10"><img src={g.image} alt={g.imageAlt ?? ""} loading="lazy" decoding="async" class="size-full object-cover" /></li>
-                ))}
-              </ul>
-            )}
-          </div>
-        </section>
-      )}
       {hasRoute && ci === 0 && <LandingCinematicRoute block={page.route} field={tinaField(page, "route")} flush />}
       </>
     ))
@@ -303,7 +292,8 @@ const label = "font-mono text-[.64rem] tracking-[.18em] uppercase md:text-[.68re
 
           <div class="mt-12">
             {boats.map(({ b, i }) => {
-              const slides = [b.photo, ...(b.gallery ?? [])].flatMap((ph) => (ph?.image ? [{ image: ph.image, alt: ph.imageAlt ?? "" }] : []));
+              // The cover photo is the tile above, so the carousel shows the rest (the cover alone when there is nothing else).
+              const slides = ((b.gallery ?? []).some((g) => g?.image) ? (b.gallery ?? []) : [b.photo]).flatMap((ph) => (ph?.image ? [{ image: ph.image, alt: ph.imageAlt ?? "" }] : []));
               const features = (b.features ?? []).flatMap((f) => (f ? [f] : [])).slice(0, 4);
               const menu = (b.menuItems ?? []).flatMap((f) => (f ? [f] : []));
               const priced = trips.flatMap(({ t }) => {
@@ -357,7 +347,7 @@ const label = "font-mono text-[.64rem] tracking-[.18em] uppercase md:text-[.68re
                                 {priced.map((r) => <div class="flex items-baseline justify-between gap-6 py-3 text-[.88rem]"><dt>{r.name}</dt><dd class="tabular-nums">{money(r.price)}</dd></div>)}
                               </dl>
                               {priced.some((r) => r.extra) && page.boatsRatesNote && <p class="mt-3 text-[.76rem] leading-[1.6] text-ink/55" data-tina-field={tinaField(page, "boatsRatesNote")}>{page.boatsRatesNote}</p>}
-                              {showQuote && page.calcLinkLabel && <div class="mt-5"><Button href="#plan" variant="ghost" size="sm" data-tina-field={tinaField(page, "calcLinkLabel")}>{page.calcLinkLabel}</Button></div>}
+                              {showQuote && page.calcLinkLabel && <div class="mt-5"><Button href="#plan" variant="ghost" size="sm" class="max-md:min-h-11" data-tina-field={tinaField(page, "calcLinkLabel")}>{page.calcLinkLabel}</Button></div>}
                             </Rates>
                           </div>
                         )}
@@ -402,7 +392,8 @@ const label = "font-mono text-[.64rem] tracking-[.18em] uppercase md:text-[.68re
 
           <div class="mt-20 grid gap-16 lg:grid-cols-12 lg:gap-x-12">
             <div class="lg:col-span-5">
-              {drinks.includedTitle && <p class={`${label} text-ink/55`} data-tina-field={tinaField(drinks, "includedTitle")}>{drinks.includedTitle}</p>}
+              {drinks.includedTitle && <p class={`${label} text-ink/60`} data-tina-field={tinaField(drinks, "includedTitle")}>{drinks.includedTitle}</p>}
+              {drinks.note && <p class="mt-5 max-w-[40ch] text-[.9rem] leading-[1.7] text-ink/75" data-tina-field={tinaField(drinks, "note")}>{drinks.note}</p>}
               <ul class="mt-6 flex items-start gap-5" data-tina-field={tinaField(drinks, "bottles")}>
                 {bottles.map(({ b }) => (
                   <li class="flex min-w-0 flex-1 flex-col items-center text-center">
@@ -440,9 +431,8 @@ const label = "font-mono text-[.64rem] tracking-[.18em] uppercase md:text-[.68re
                       </Rates>
                     </div>
                   )}
-                  {showQuote && drinks.quoteLabel && <Button href="#plan" variant="ghost" size="sm" data-tina-field={tinaField(drinks, "quoteLabel")}>{drinks.quoteLabel}</Button>}
+                  {showQuote && drinks.quoteLabel && <Button href="#plan" variant="ghost" size="sm" class="max-md:min-h-11" data-tina-field={tinaField(drinks, "quoteLabel")}>{drinks.quoteLabel}</Button>}
                 </div>
-                {drinks.note && <p class="mt-5 max-w-[48ch] text-[.76rem] leading-[1.7] text-ink/50" data-tina-field={tinaField(drinks, "note")}>{drinks.note}</p>}
               </div>
             )}
           </div>
@@ -509,18 +499,12 @@ const label = "font-mono text-[.64rem] tracking-[.18em] uppercase md:text-[.68re
 
 
   {
-    (onboard.length > 0 || notOnboard.length > 0) && (
-      <section class={`${sectionY} bg-surface`}>
-        <div class={`${wrap} grid gap-24 lg:grid-cols-12 lg:gap-x-10`}>
-          <div class="lg:col-span-4 lg:col-start-1" data-reveal>
-            {page.onboardTitle && <h2 class={label} data-tina-field={tinaField(page, "onboardTitle")}>{page.onboardTitle}</h2>}
-            <ul class="mt-10 grid gap-4 text-[.95rem] leading-[1.6] text-ink/85" data-tina-field={tinaField(page, "onboardItems")}>
-              {onboard.map(({ s }) => <li class="first-letter:uppercase">{s}</li>)}
-            </ul>
-          </div>
-          <div class="lg:col-span-3 lg:col-start-7" data-reveal>
-            {page.notOnboardTitle && <h2 class={`${label} text-ink/55`} data-tina-field={tinaField(page, "notOnboardTitle")}>{page.notOnboardTitle}</h2>}
-            <ul class="mt-10 grid gap-4 text-[.95rem] leading-[1.6] text-ink/55" data-tina-field={tinaField(page, "notOnboardItems")}>
+    notOnboard.length > 0 && (
+      <section class="bg-surface pb-24 md:pb-36">
+        <div class={`${wrap} grid lg:grid-cols-12 lg:gap-x-10`}>
+          <div class="lg:col-span-5 lg:col-start-1" data-reveal>
+            {page.notOnboardTitle && <h2 class={`${label} text-ink/60`} data-tina-field={tinaField(page, "notOnboardTitle")}>{page.notOnboardTitle}</h2>}
+            <ul class="mt-8 grid gap-4 text-[.95rem] leading-[1.6] text-ink/70" data-tina-field={tinaField(page, "notOnboardItems")}>
               {notOnboard.map(({ s }) => <li class="first-letter:uppercase">{s}</li>)}
             </ul>
           </div>
@@ -543,6 +527,11 @@ const label = "font-mono text-[.64rem] tracking-[.18em] uppercase md:text-[.68re
               const variants = (a.variants ?? []).flatMap((v) => (v?.name ? [v] : []));
               return (
                 <li class="min-w-0" data-tina-field={tinaField(page, "addItems", i)}>
+                  {slides.length === 0 && (
+                    <div class="flex aspect-[3/2] w-full items-end rounded-sm bg-ink p-6 text-surface" data-tina-field={tinaField(page, "addItems", i)}>
+                      <span class="font-display text-[1.5rem] leading-[1.2] font-light">{variants[0]?.name ?? ""}</span>
+                    </div>
+                  )}
                   {slides.length > 0 && (
                     <>
                       <div
@@ -563,7 +552,7 @@ const label = "font-mono text-[.64rem] tracking-[.18em] uppercase md:text-[.68re
                   )}
                   <h3 class="mt-6 max-w-[26em] text-[1.1rem] leading-[1.45] font-medium">{a.label}</h3>
                   {a.href && page.addMoreLabel && (
-                    <a href={localize(a.href)} class="mt-3 inline-block text-[.82rem] underline underline-offset-4 outline-offset-4 hover:text-ink/70 focus-visible:outline-2 focus-visible:outline-ink" data-tina-field={tinaField(page, "addMoreLabel")}>{page.addMoreLabel} →</a>
+                    <a href={localize(a.href)} class="mt-1 inline-flex min-h-11 items-center text-[.82rem] underline underline-offset-4 outline-offset-4 hover:text-ink/70 focus-visible:outline-2 focus-visible:outline-ink" data-tina-field={tinaField(page, "addMoreLabel")}>{page.addMoreLabel} →</a>
                   )}
                   {page.addRatesLabel && variants.length > 0 && (
                     <div class="mt-6 max-w-md">
@@ -635,10 +624,11 @@ const label = "font-mono text-[.64rem] tracking-[.18em] uppercase md:text-[.68re
                 </summary>
                 <div class="mt-6 rounded bg-surface p-6 text-ink md:p-12">
                   <DayTripsQuote
-                    client:visible
+                    client:idle
                     trips={quoteTrips}
                     boats={quoteBoats}
                     extras={quoteExtras}
+                    wines={quoteWines}
                     maxGuests={maxGuests}
                     whatsapp={siteSettings.contact?.whatsapp ?? undefined}
                     message={page.quoteMessage ?? ""}
@@ -648,15 +638,18 @@ const label = "font-mono text-[.64rem] tracking-[.18em] uppercase md:text-[.68re
                       guests: page.quoteGuestsLabel ?? "",
                       date: page.quoteDateLabel ?? "",
                       extras: page.quoteExtrasLabel ?? "",
+                      wine: page.quoteWineLabel ?? "",
                       perBoat: page.quotePerBoat ?? "",
                       perPerson: page.quotePerPerson ?? "",
                       perGroup: page.quotePerGroup ?? "",
                       moreGuests: page.quoteMoreGuests ?? "",
+                      maxGuests: page.quoteMaxGuests ?? "",
+                      additionalGuests: page.quoteAdditionalGuests ?? "",
+                      boatLine: page.quoteBoatLine ?? "{boat}",
+                      fullDayOnly: page.quoteFullDayOnly ?? "",
                       note: page.quoteNote ?? "",
                       extrasNote: page.quoteExtrasNote ?? "",
-                      extrasTotal: page.quoteExtrasTotalLabel ?? "",
                       total: page.quoteTotalLabel ?? "",
-                      tbc: page.quoteTbc ?? "",
                       button: page.quoteButton ?? "",
                     }}
                     fields={{
@@ -665,14 +658,13 @@ const label = "font-mono text-[.64rem] tracking-[.18em] uppercase md:text-[.68re
                       guests: tinaField(page, "quoteGuestsLabel"),
                       date: tinaField(page, "quoteDateLabel"),
                       extras: tinaField(page, "quoteExtrasLabel"),
+                      wine: tinaField(page, "quoteWineLabel"),
                       perBoat: tinaField(page, "quotePerBoat"),
                       perPerson: tinaField(page, "quotePerPerson"),
                       moreGuests: tinaField(page, "quoteMoreGuests"),
                       note: tinaField(page, "quoteNote"),
                       extrasNote: tinaField(page, "quoteExtrasNote"),
-                      extrasTotal: tinaField(page, "quoteExtrasTotalLabel"),
                       total: tinaField(page, "quoteTotalLabel"),
-                      tbc: tinaField(page, "quoteTbc"),
                       button: tinaField(page, "quoteButton"),
                     }}
                   />
@@ -682,7 +674,7 @@ const label = "font-mono text-[.64rem] tracking-[.18em] uppercase md:text-[.68re
           }
           {contactHref && page.contactLabel && (
             <div class="mt-14 text-center">
-              <Button href={contactHref} variant="ghost" context="hero" size="sm" data-tina-field={tinaField(page, "contactLabel")}>
+              <Button href={contactHref} variant="ghost" context="hero" size="sm" class="max-md:min-h-11" data-tina-field={tinaField(page, "contactLabel")}>
                 {page.contactLabel}
               </Button>
             </div>
@@ -720,7 +712,7 @@ const label = "font-mono text-[.64rem] tracking-[.18em] uppercase md:text-[.68re
             )}
             {page.nightButton && page.nightHref && (
               <div class="mt-12">
-                <Button href={localize(page.nightHref)} variant="ghost" context="hero" size="sm" data-tina-field={tinaField(page, "nightButton")}>
+                <Button href={localize(page.nightHref)} variant="ghost" context="hero" size="sm" class="max-md:min-h-11" data-tina-field={tinaField(page, "nightButton")}>
                   {page.nightButton}
                 </Button>
               </div>
@@ -753,10 +745,8 @@ const label = "font-mono text-[.64rem] tracking-[.18em] uppercase md:text-[.68re
   }
 
   {
-    waHref && page.whatsappLabel && (
-      <div class="fixed inset-x-0 bottom-0 z-40 bg-linear-to-t from-surface via-surface/90 to-transparent px-5 pt-6 pb-4 md:hidden">
-        <Button href={waHref} variant="primary" wide target="_blank">{page.whatsappLabel}</Button>
-      </div>
+    showQuote && page.whatsappLabel && (
+      <DayTripsStickyBar client:idle label={page.stickyLabel ?? page.quoteTotalLabel ?? ""} button={page.whatsappLabel} fields={{ label: tinaField(page, "stickyLabel"), button: tinaField(page, "whatsappLabel") }} />
     )
   }
 </div>

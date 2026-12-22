@@ -37,6 +37,8 @@ interface Props {
   transparentNav?: boolean;
   /** A private proposal that is booked through a partner: no floating WhatsApp button, so visitors cannot message us directly from the page. */
   hideWhatsApp?: boolean;
+  /** Hide the floating WhatsApp button on phones only (a page with its own bar at the bottom). */
+  hideWhatsAppMobile?: boolean;
   /** A page that shows only the logo and one button at the top, instead of the full site menu (a private proposal's simple top bar). */
   topBar?: { label: string; href: string };
   /** Leave out the site-wide promo banner (a private page that makes its own offer). */
@@ -64,6 +66,7 @@ const {
   path = '',
   transparentNav = true,
   hideWhatsApp = false,
+  hideWhatsAppMobile = false,
   topBar,
   hidePromo = false,
   noindex = false,
@@ -188,7 +191,7 @@ const promoActive = !hidePromo && !!promo.text && !(hideFromMs <= Date.now());
       <Footer footer={footerResult.data.footer} siteSettings={siteSettingsResult.data.siteSettings} locale={locale} />
     </TinaIsland>
     )}
-    {!hideWhatsApp && <WhatsAppButton navigation={navigationResult.data.navigation} siteSettings={siteSettingsResult.data.siteSettings} />}
+    {!hideWhatsApp && <WhatsAppButton navigation={navigationResult.data.navigation} siteSettings={siteSettingsResult.data.siteSettings} hiddenOnMobile={hideWhatsAppMobile} />}
     <!-- Cookie banner: hidden until chrome.ts finds no saved choice. Nothing optional (GA, Meta Pixel, Mogu/Tally) loads before consent: src/lib/consent.ts. -->
     <TinaIsland name="cookieConsent" wrapper={{ tag: 'div' }} params={{ locale }}>
       <CookieBanner consent={cookieConsentResult.data.cookieConsent} />

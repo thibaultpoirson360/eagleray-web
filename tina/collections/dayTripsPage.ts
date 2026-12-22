@@ -106,6 +106,9 @@ const dayTripsPage: Collection = {
         { type: "string", name: "name", label: "Name" },
         { type: "string", name: "duration", label: "Small label", description: 'How long and where, e.g. "3 hours · La Paz Bay". Shown in capitals.' },
         { type: "string", name: "text", label: "Text", ui: textarea },
+        { type: "string", name: "departure", label: "Departure (on the card)", description: 'e.g. "Departs at 9:00 am". Only write a time that is confirmed.' },
+        { type: "string", name: "cardPoints", label: "Card: three short points", description: "The three things shown on the experience card, one per line.", list: true },
+        { type: "boolean", name: "isFullDay", label: "This is the full day on the islands", description: "Switch on for the full day. Activities marked as full-day only can be added to this experience and not to the others." },
         { type: "string", name: "included", label: "What's included (one per line)", list: true },
         {
           type: "object",
@@ -304,6 +307,7 @@ const dayTripsPage: Collection = {
           ],
         },
         { type: "string", name: "includedTitle", label: "Included: small heading" },
+        { type: "string", name: "includedQuoteLabel", label: "Included: name of the pack in the quote", description: 'e.g. "House wine pack, included".' },
         {
           type: "object",
           name: "bottles",
@@ -350,6 +354,7 @@ const dayTripsPage: Collection = {
       ui: { itemProps: (item: Record<string, any>) => ({ label: item?.label || "Link" }) },
       fields: [
         { type: "string", name: "label", label: "Text" },
+        { type: "boolean", name: "fullDayOnly", label: "Only with the full day", description: "Switch on if this activity can only be added to the full day, not to the sunset." },
         { type: "string", name: "href", label: "Link to this activity's page (optional)", description: 'e.g. "/en/activities/water/". When filled, a link appears on the card.', ui: doNotTranslate },
         {
           type: "object",
@@ -397,6 +402,16 @@ const dayTripsPage: Collection = {
     { type: "string", name: "quoteTotalLabel", label: "Quote: label for the estimated total" },
     { type: "string", name: "quotePerGroup", label: "Quote: text after a price per group", description: 'e.g. "per group". Used by the wine packs.' },
     { type: "string", name: "quoteMoreGuests", label: "Quote: line under the guests", description: 'e.g. "More than 16 guests? Ask us: we use two boats."', ui: textarea },
+    { type: "string", name: "quoteMaxGuests", label: "Quote: line when a boat cannot take that many guests", description: 'Use {boat} and {n}. e.g. "{boat} takes up to {n} guests."' },
+    { type: "string", name: "quoteAdditionalGuests", label: "Quote: line for the extra guests", description: 'Use {n} and {price}. e.g. "Additional guests, {n} x {price}".' },
+    { type: "string", name: "quoteFullDayOnly", label: "Quote: reason shown on an activity the sunset cannot have", description: 'e.g. "Only with a day in Espíritu Santo."' },
+    { type: "string", name: "quoteWineLabel", label: "Quote: label for the wine" },
+    { type: "string", name: "quoteBoatLine", label: "Quote: label above the boat price", description: 'Use {guests}. e.g. "Boat, up to {guests} guests".' },
+    { type: "string", name: "tripsFromLabel", label: "Experience card: price line", description: 'Use {price}. e.g. "From {price} per private boat".' },
+    { type: "string", name: "tripsBoatsLink", label: "Experience card: link to the boats", description: 'e.g. "See the boats".' },
+    { type: "string", name: "tripChooseLabel", label: "Experience card: choose button", description: 'e.g. "Choose this day". Opens the quote with the experience chosen.' },
+    { type: "string", name: "tripSeeLabel", label: "Experience card: link to the full description", description: 'e.g. "See how it goes".' },
+    { type: "string", name: "stickyLabel", label: "Phone bar: small label above the total", description: 'e.g. "Estimated total".' },
     { type: "string", name: "quoteTbc", label: "Quote: tag next to a price that is not final", description: 'e.g. "TBC".' },
     { type: "string", name: "quoteButton", label: "Quote: WhatsApp button text" },
     {

@@ -283,7 +283,7 @@ export default function CinematicRoute({ trips, land, viewBox, mapNote, heading 
                     role="tab"
                     aria-selected={n === tripIndex}
                     onClick={() => chooseTrip(n)}
-                    class={`min-w-0 flex-1 truncate rounded-full px-1 py-1.5 text-[.72rem] max-md:text-[.56rem] ${n === tripIndex ? "bg-white text-ink" : "text-white/85 hover:bg-white/10"}`}
+                    class={`min-h-11 min-w-0 flex-1 truncate rounded-full px-1 py-1.5 text-[.72rem] max-md:text-[.56rem] ${n === tripIndex ? "bg-white text-ink" : "text-white/85 hover:bg-white/10"}`}
                   >
                     {t.tab}
                   </button>
