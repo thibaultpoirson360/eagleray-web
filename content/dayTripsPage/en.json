@@ -995,7 +995,9 @@
         "imageAlt": "A bottle of Baron de Luze Bordeaux red wine"
       },
       {
-        "name": "Prosecco Rosé"
+        "name": "Prosecco Rosé",
+        "image": "/assets/proposals/shaina-sail-vs-powercat/bottles/prosecco-rose-lamarca.webp",
+        "imageAlt": "A bottle of La Marca Prosecco Rosé, with a pale blue label"
       }
     ],
     "bottlesNote": "We choose each bottle with care. If a label is out of stock on the day, we bring an equivalent of the same style and quality.",
