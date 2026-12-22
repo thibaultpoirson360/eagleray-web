@@ -531,6 +531,7 @@
     "title": "What's in the cooler",
     "anchor": "beverage-experience",
     "intro": "Four bottles for your group of ten: rosé, albariño, merlot and prosecco rosé. Mexican beer, soft drinks and water all day.",
+    "bottlesNote": "We choose each bottle with care. Just in case a label is out of stock on the day, we bring an equivalent of the same style and quality.",
     "upgradesTitle": "Want something different? Choose before you sail.",
     "upgrades": [
       {
@@ -555,7 +556,7 @@
         "imageAlt": "Four bottles side by side: By Ott rosé, Monte Xanic Sauvignon Blanc, Decoy Merlot and Moët & Chandon"
       }
     ],
-    "note": "We plan one bottle for every three guests. Tell us at least 48 hours before you sail. If a label is unavailable, we confirm a similar one with you first.",
+    "note": "We plan one bottle for every three guests. Tell us at least 48 hours before you sail.",
     "bottles": [
       {
         "name": "Rosé",

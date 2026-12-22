@@ -371,6 +371,7 @@ const groupProposal: Collection = {
             { type: "string", name: "imageAlt", label: "Photo description (alt text)" },
           ],
         },
+        { type: "string", name: "bottlesNote", label: "Small print under the bottles", description: "Small grey line below the row of bottles.", ui: textarea },
         { type: "string", name: "upgradesTitle", label: "Upgrades: subtitle", description: "e.g. Choose your bottles" },
         { type: "string", name: "upgradesText", label: "Upgrades: text", ui: textarea },
         {

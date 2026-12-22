@@ -226,6 +226,7 @@ const tile = "aspect-[3/4] w-full rounded-sm border border-ink/10 bg-surface obj
                           ))}
                         </ul>
                       )}
+                      {beverage.bottlesNote && <p class="mt-8 text-center text-[.75rem] leading-relaxed text-ink/55" data-tina-field={tinaField(beverage, "bottlesNote")}>{beverage.bottlesNote}</p>}
                       {beverage.upgradesTitle && <h4 class={`mt-20 border-t border-ink/14 pt-12 ${subTitle}`} data-tina-field={tinaField(beverage, "upgradesTitle")}>{beverage.upgradesTitle}</h4>}
                       {upgrades.length > 0 && (
                         <ul class="mt-8 grid gap-6 md:grid-cols-3" data-tina-field={tinaField(beverage, "upgrades")}>
