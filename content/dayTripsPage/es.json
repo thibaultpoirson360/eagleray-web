@@ -995,7 +995,9 @@
         "imageAlt": "Una botella de vino tinto Baron de Luze de Burdeos"
       },
       {
-        "name": "Prosecco Rosé"
+        "name": "Prosecco Rosé",
+        "image": "/assets/proposals/shaina-sail-vs-powercat/bottles/prosecco-rose-lamarca.webp",
+        "imageAlt": "Una botella de La Marca Prosecco Rosé, con etiqueta azul claro"
       }
     ],
     "bottlesNote": "Elegimos cada botella con cuidado. Si una etiqueta se agota ese día, llevamos una equivalente del mismo estilo y calidad.",
