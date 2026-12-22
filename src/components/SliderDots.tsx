@@ -68,10 +68,14 @@ export default function SliderDots({
 
     slider.addEventListener("scroll", onScroll);
     window.addEventListener("resize", updateActive);
+    // A row that starts hidden (a boat panel that is not chosen yet) is measured again when it shows.
+    const observer = typeof ResizeObserver !== "undefined" ? new ResizeObserver(updateActive) : null;
+    observer?.observe(slider);
     updateActive();
     return () => {
       slider.removeEventListener("scroll", onScroll);
       window.removeEventListener("resize", updateActive);
+      observer?.disconnect();
     };
   }, [sliderSelector, cardSelector]);
 

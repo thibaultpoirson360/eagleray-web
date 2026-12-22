@@ -18,6 +18,9 @@ interface Price {
   guestsFrom: number;
   guestsTo: number;
   price: number;
+  /** USD for each guest above `guestsTo`, up to `maxGuests`. */
+  extraGuest?: number;
+  maxGuests?: number;
 }
 interface Trip {
   name: string;
@@ -39,6 +42,8 @@ interface Extra {
   priceText?: string;
   /** A small photo on the choice. */
   image?: string;
+  /** The price is for the whole group, not per person (the wine packs). */
+  perGroup?: boolean;
 }
 interface Props {
   trips: Trip[];
@@ -47,10 +52,20 @@ interface Props {
   maxGuests: number;
   whatsapp?: string;
   message: string;
-  labels: { experience: string; boat: string; guests: string; date: string; extras: string; perBoat: string; perPerson: string; note: string; extrasNote: string; extrasTotal: string; total: string; tbc: string; button: string };
+  labels: { experience: string; boat: string; guests: string; date: string; extras: string; perBoat: string; perPerson: string; perGroup: string; moreGuests: string; note: string; extrasNote: string; extrasTotal: string; total: string; tbc: string; button: string };
   /** Tina click-to-edit markers, one per label (strings from tinaField()). */
-  fields?: Partial<Record<"experience" | "boat" | "guests" | "date" | "extras" | "perBoat" | "perPerson" | "note" | "extrasNote" | "extrasTotal" | "total" | "tbc" | "button", string>>;
+  fields?: Partial<Record<"experience" | "boat" | "guests" | "date" | "extras" | "perBoat" | "perPerson" | "moreGuests" | "note" | "extrasNote" | "extrasTotal" | "total" | "tbc" | "button", string>>;
 }
+
+/** The most guests a boat takes on this experience, and its price for a number of guests. */
+const capOf = (trip: Trip | undefined, boatId: string) => Math.max(0, ...(trip?.prices.filter((p) => p.boat === boatId).map((p) => p.maxGuests ?? p.guestsTo) ?? []));
+const priceFor = (trip: Trip | undefined, boatId: string, guests: number): number | undefined => {
+  const rows = trip?.prices.filter((p) => p.boat === boatId) ?? [];
+  const exact = rows.find((p) => guests >= p.guestsFrom && guests <= p.guestsTo);
+  if (exact) return exact.price;
+  const more = rows.find((p) => p.extraGuest && guests > p.guestsTo && guests <= (p.maxGuests ?? p.guestsTo));
+  return more ? more.price + (guests - more.guestsTo) * (more.extraGuest ?? 0) : undefined;
+};
 
 const money = (n: number) => `$${n.toLocaleString("en-US")} USD`;
 
@@ -88,21 +103,30 @@ export default function DayTripsQuote({ trips, boats, extras, maxGuests, whatsap
   const trip = trips[tripIx];
   const offers = (id: string) => !!trip?.prices.some((p) => p.boat === id);
   const boat = boats.find((b) => b.id === boatId);
-  const row = trip?.prices.find((p) => p.boat === boatId && guests >= p.guestsFrom && guests <= p.guestsTo);
+  const cap = Math.min(maxGuests, capOf(trip, boatId)) || maxGuests;
+  const rowPrice = priceFor(trip, boatId, guests);
 
   const chooseTrip = (i: number) => {
     setTripIx(i);
+    setGuests((g) => Math.min(g, Math.min(maxGuests, capOf(trips[i], boatId)) || maxGuests));
     // Keep the boat if this experience offers it, otherwise move to the first one it does.
     const next = trips[i];
     if (!next.prices.some((p) => p.boat === boatId)) {
       const first = boats.find((b) => next.prices.some((p) => p.boat === b.id));
-      if (first) setBoatId(first.id);
+      if (first) {
+        setBoatId(first.id);
+        setGuests((g) => Math.min(g, Math.min(maxGuests, capOf(next, first.id)) || maxGuests));
+      }
     }
+  };
+  const chooseBoat = (id: string) => {
+    setBoatId(id);
+    setGuests((g) => Math.min(g, Math.min(maxGuests, capOf(trip, id)) || maxGuests));
   };
   const toggle = (i: number) => setPicked((cur) => (cur.includes(i) ? cur.filter((x) => x !== i) : [...cur, i]));
 
-  const extrasTotal = picked.reduce((sum, i) => sum + (extras[i]?.price ?? 0) * guests, 0);
-  const estimate = row ? money(row.price + extrasTotal) : "-";
+  const extrasTotal = picked.reduce((sum, i) => sum + (extras[i]?.price ?? 0) * (extras[i]?.perGroup ? 1 : guests), 0);
+  const estimate = rowPrice != null ? money(rowPrice + extrasTotal) : "-";
   const text = (message
     .replace("{experience}", trip?.name ?? "")
     .replace("{boat}", boat ? `${boat.name}${boat.size ? ` (${boat.size})` : ""}` : "")
@@ -136,7 +160,7 @@ export default function DayTripsQuote({ trips, boats, extras, maxGuests, whatsap
             {boats.map((b) => {
               const ok = offers(b.id);
               return (
-                <button type="button" class={photoChip(b.id === boatId, !ok)} aria-pressed={b.id === boatId} disabled={!ok} onClick={() => setBoatId(b.id)}>
+                <button type="button" class={photoChip(b.id === boatId, !ok)} aria-pressed={b.id === boatId} disabled={!ok} onClick={() => chooseBoat(b.id)}>
                   {b.image && <img src={b.image} alt="" loading="lazy" decoding="async" class={`h-20 w-full object-cover ${ok ? "" : "opacity-35 grayscale"}`} />}
                   <span class={photoLabel(b.id === boatId, !ok)}>
                     {b.name}
@@ -151,12 +175,13 @@ export default function DayTripsQuote({ trips, boats, extras, maxGuests, whatsap
         <fieldset>
           <legend class={legend} data-tina-field={fields.guests}>{labels.guests}</legend>
           <div class="flex flex-wrap gap-2">
-            {Array.from({ length: maxGuests }, (_, k) => k + 1).map((n) => (
+            {Array.from({ length: cap }, (_, k) => k + 1).map((n) => (
               <button type="button" class={`${chip(n === guests)} w-11 text-center`} aria-pressed={n === guests} onClick={() => setGuests(n)}>
                 {n}
               </button>
             ))}
           </div>
+          {labels.moreGuests && <p class="mt-3 text-[.8rem] leading-[1.6] text-ink/55" data-tina-field={fields.moreGuests}>{labels.moreGuests}</p>}
         </fieldset>
 
         <fieldset>
@@ -183,7 +208,7 @@ export default function DayTripsQuote({ trips, boats, extras, maxGuests, whatsap
                   <span class={photoLabel(picked.includes(i))}>
                     {e.label}
                     <span class="mt-1.5 block font-mono text-[.64rem] tracking-[.1em] uppercase opacity-60">
-                      {e.price || e.priceText ? `${e.priceText ?? money(e.price ?? 0)}${e.price ? ` ${labels.perPerson}` : ""}` : labels.tbc}
+                      {e.price || e.priceText ? `${e.priceText ?? money(e.price ?? 0)}${e.price ? ` ${e.perGroup ? labels.perGroup : labels.perPerson}` : ""}` : labels.tbc}
                     </span>
                   </span>
                 </button>
@@ -195,15 +220,15 @@ export default function DayTripsQuote({ trips, boats, extras, maxGuests, whatsap
 
       <div class="self-start border-t border-ink/15 pt-8 @3xl:col-span-5 @3xl:border-t-0 @3xl:border-l @3xl:pt-0 @3xl:pl-10">
         <p class="text-[.9rem] leading-[1.6] text-ink/70" aria-live="polite">
-          {trip?.name} · {boat?.name} · {guests}
+          {trip?.name} · {boat?.name}{boat?.size ? ` ${boat.size}` : ""} · {guests}
         </p>
         <p class="mt-4 flex flex-wrap items-baseline gap-x-3 text-[2rem] leading-[1.1] font-light tracking-[-.01em]" aria-live="polite">
-          {row ? money(row.price) : "—"}
+          {rowPrice != null ? money(rowPrice) : "—"}
           <span class="text-[.85rem] font-normal tracking-normal text-ink/60" data-tina-field={fields.perBoat}>{labels.perBoat}</span>
         </p>
-        {row && (
+        {rowPrice != null && (
           <p class="mt-2 text-[.8rem] text-ink/55" aria-live="polite">
-            {money(Math.round(row.price / guests))} <span data-tina-field={fields.perPerson}>{labels.perPerson}</span>
+            {money(Math.round(rowPrice / guests))} <span data-tina-field={fields.perPerson}>{labels.perPerson}</span>
           </p>
         )}
         {extrasTotal > 0 && (
@@ -212,15 +237,15 @@ export default function DayTripsQuote({ trips, boats, extras, maxGuests, whatsap
               <span data-tina-field={fields.extrasTotal}>{labels.extrasTotal}</span>
               <span>+ {money(extrasTotal)}</span>
             </p>
-            {row && (
+            {rowPrice != null && (
               <p class="mt-3 flex items-baseline justify-between gap-4 text-[1.1rem]">
                 <span data-tina-field={fields.total}>{labels.total}</span>
-                <span class="font-medium">{money(row.price + extrasTotal)}</span>
+                <span class="font-medium">{money(rowPrice + extrasTotal)}</span>
               </p>
             )}
-            {row && (
+            {rowPrice != null && (
               <p class="mt-1 text-right text-[.8rem] text-ink/55">
-                {money(Math.round((row.price + extrasTotal) / guests))} {labels.perPerson}
+                {money(Math.round((rowPrice + extrasTotal) / guests))} {labels.perPerson}
               </p>
             )}
           </div>
