@@ -162,6 +162,8 @@ const groupProposal: Collection = {
       list: true,
       description: "Add the sections in the order you want them to appear, under the opening photo. Sections you do not add follow in the usual order. 'Price and how to pay' and 'Weather' only show when you add them here. A section with no content does not show.",
       options: [
+        { value: "boatSwitch", label: "Choose your boat: two cards, a switch bar and one set of blocks per boat (replaces the boat, lunch, drinks, included and price sections)" },
+        { value: "payment", label: "How to pay (the price note and booking terms, once, for both boats)" },
         { value: "brief", label: "Built around the group (summary)" },
         { value: "boats", label: "The boat" },
         { value: "food", label: "Food on board" },
@@ -357,6 +359,18 @@ const groupProposal: Collection = {
         { type: "string", name: "photoAlt", label: "Photo description (alt text)" },
         { type: "string", name: "onboardTitle", label: "What is on board: subtitle", description: "e.g. On board, all day" },
         { type: "string", name: "onboard", label: "What is on board: list", list: true, description: "One line per item, written 'Label: details', e.g. 'Water: Still and mineral'." },
+        {
+          type: "object",
+          name: "bottles",
+          label: "Bottles in the cooler (row of cut-out photos)",
+          list: true,
+          ui: { itemProps: (item: Record<string, string>) => ({ label: item?.name }) },
+          fields: [
+            { type: "string", name: "name", label: "Wine name", required: true },
+            { type: "image", name: "image", label: "Bottle photo", description: "A bottle cut out on a sand background, the same height as the others. Without a photo the slot stays as a quiet empty box." },
+            { type: "string", name: "imageAlt", label: "Photo description (alt text)" },
+          ],
+        },
         { type: "string", name: "upgradesTitle", label: "Upgrades: subtitle", description: "e.g. Choose your bottles" },
         { type: "string", name: "upgradesText", label: "Upgrades: text", ui: textarea },
         {
@@ -374,6 +388,46 @@ const groupProposal: Collection = {
           ],
         },
         { type: "string", name: "note", label: "Small note at the end", ui: textarea },
+      ],
+    },
+    {
+      type: "object",
+      name: "boatSwitch",
+      label: "Choose your boat: two cards, a switch bar and one set of blocks per boat (optional)",
+      description: "Two big photo cards, a slim sticky bar to switch, and below them one set of collapsible blocks per boat (the boat, available dates, lunch, drinks, included and not included, price). The first boat is open by default; #sail and #powercat in the link open one directly. The blocks read from the sections of the same proposal: the boat from 'The boat' (option 1 = first boat, option 2 = second), the Sail lunch from 'Information section 3', the PowerCat menu from 'Food on board', the Sail drinks from 'Beverage Experience', the PowerCat bar from 'The wind in season (information section 2)', what is included from 'What is aboard' (groups), the price from the boat options and 'Price table'. Add 'Choose your boat: two cards' to the order of the sections; the sections it reads from then no longer show on their own.",
+      fields: [
+        { type: "string", name: "barLabel", label: "Name of the switch bar (read by screen readers)" },
+        {
+          type: "object",
+          name: "boats",
+          label: "The two boats (cards and switch)",
+          list: true,
+          ui: { itemProps: (item: Record<string, string>) => ({ label: item?.name }) },
+          fields: [
+            { type: "string", name: "slug", label: "Link name", description: "Lowercase, no spaces: sail or powercat. A link ending in #sail opens this boat.", ui: doNotTranslate },
+            { type: "string", name: "tab", label: "Name on the switch bar", description: "e.g. Sail" },
+            { type: "string", name: "name", label: "Boat name on the card", required: true, ui: doNotTranslate },
+            { type: "string", name: "size", label: "Size line on the card", description: "e.g. 46 ft, under sail" },
+            { type: "string", name: "price", label: "Price on the card" },
+            { type: "image", name: "image", label: "Photo of the boat (full card)" },
+            { type: "string", name: "imageAlt", label: "Photo description (alt text)" },
+            { type: "string", name: "buttonLabel", label: "Button text", description: "e.g. See this day" },
+          ],
+        },
+        {
+          type: "object",
+          name: "blocks",
+          label: "Titles of the collapsible blocks",
+          fields: [
+            { type: "string", name: "boat", label: "The boat" },
+            { type: "string", name: "dates", label: "Available dates" },
+            { type: "string", name: "lunch", label: "Lunch" },
+            { type: "string", name: "drinks", label: "Drinks" },
+            { type: "string", name: "included", label: "Included and not included" },
+            { type: "string", name: "price", label: "Price" },
+          ],
+        },
+        { type: "string", name: "notIncludedTitle", label: "Heading above what is not included" },
       ],
     },
     {
@@ -1007,6 +1061,7 @@ const groupProposal: Collection = {
           ui: { itemProps: (item: Record<string, string>) => ({ label: item?.title }) },
           fields: [
             { type: "string", name: "title", label: "Group title" },
+            { type: "string", name: "boat", label: "Shown for", description: "Only used with 'Choose your boat: two cards'. Leave empty to show it for both boats.", options: [{ value: "sail", label: "Sail only" }, { value: "powercat", label: "PowerCat only" }], ui: doNotTranslate },
             { type: "string", name: "items", label: "Items", list: true },
           ],
         },

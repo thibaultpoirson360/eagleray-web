@@ -26,6 +26,7 @@ import { downloadSlug } from "../lib/photo-download";
 import ProposalBoatGallery from "./ProposalBoatGallery.astro";
 import ProposalActivityCards from "./ProposalActivityCards.astro";
 import ProposalBeverage from "./ProposalBeverage.astro";
+import ProposalBoatSwitch from "./ProposalBoatSwitch.astro";
 import ProposalInfoSection from "./ProposalInfoSection.astro";
 import ProposalRegionMap from "./ProposalRegionMap.astro";
 import ProposalDay from "./ProposalDay.tsx";
@@ -47,7 +48,7 @@ interface Props {
 }
 
 const { proposal, locale } = Astro.props;
-const { choose, compare, priceGrid, breaks, partner, whales, video, hero, notice, brief, about, chart, scenes, days, itinerary, route, cinematicRoute, glance, dive, boats, book, food, aboard, crew, practical, faq, closing, legal, footer, weather, trips, kite, beverage, season, family, regionMap, smallGroup, economy, expedition } = proposal;
+const { choose, compare, priceGrid, breaks, partner, whales, video, hero, notice, brief, about, chart, scenes, days, itinerary, route, cinematicRoute, glance, dive, boats, book, food, aboard, crew, practical, faq, closing, legal, footer, weather, trips, kite, beverage, boatSwitch, season, family, regionMap, smallGroup, economy, expedition } = proposal;
 
 const [settings, sailResult, crewResult, crewSection] = await Promise.all([loadSiteSettings(), loadSailWithUsOrEnglish(locale as any), loadCrew(locale as any), loadCrewSection(locale as any)]);
 // A proposal booked through a partner shows no WhatsApp button at all: every button that needs the number is hidden.
@@ -194,7 +195,9 @@ const airy = !!proposal.airy;
 // and the notice bar always comes right under the opening photo. "pricing" and "weather" exist only when listed.
 const defaultOrder = ["notice", "brief", "about", "chart", "scenes", "days", "whales", "itinerary", "route", "dive", "boats", "food", "aboard", "crew", "practical", "faq", "video", "closing", "legal", "footer"];
 const chosen = ((proposal.order ?? []) as (string | null)[]).map((k) => String(k ?? "").trim()).filter((k) => k && k !== "notice");
-const order = ["notice", ...chosen, ...defaultOrder.filter((k) => k !== "notice" && !chosen.includes(k))];
+// With "boatSwitch" listed, the boat, lunch, drinks, included and price sections live inside it, per boat, and never show on their own.
+const insideSwitch = ["choose", "boats", "family", "beverage", "food", "season", "aboard", "compare"];
+const order = ["notice", ...chosen, ...defaultOrder.filter((k) => k !== "notice" && !chosen.includes(k))].filter((k) => !(chosen.includes("boatSwitch") && insideSwitch.includes(k)));
 // "leader" in the order: the Expedition Leader has a section of her own, and the crew section keeps only the other people.
 const leaderOwn = order.includes("leader");
 // With "pricing" listed, the price, payment notes and booking terms leave the boat panel and become a section of their own.
@@ -380,6 +383,26 @@ const icons: Record<string, string> = {
     })()
   }
   {key === "kite" && kite && <ProposalInfoSection data={kite} box={box} h2={h2} body={body} small={small} tone="bg-ink text-white" />}
+  {key === "boatSwitch" && boatSwitch && <ProposalBoatSwitch proposal={proposal} box={box} h2={h2} body={body} small={small} />}
+  {
+    key === "payment" && compare && (compare.note || compare.booking) && (
+      <section id="payment" class={`scroll-mt-20 ${light}`}>
+        <div class={box}>
+          <div class="grid gap-12 md:grid-cols-2 md:gap-24">
+            {compare.note && <div class={`max-w-[52ch] space-y-4 ${body} text-ink/76`} data-tina-field={tinaField(compare, "note")}>{paragraphs(compare.note).map((p) => <p>{p}</p>)}</div>}
+            <div>
+              {compare.booking && <div class={`max-w-[56ch] space-y-4 border-l-2 border-ink/30 pl-6 ${body} text-ink/80`} data-tina-field={tinaField(compare, "booking")}>{paragraphs(compare.booking).map((p) => <p>{p}</p>)}</div>}
+              {compare.booking && compare.buttonLabel && number && (
+                <div class="mt-8">
+                  <Button href={`https://wa.me/${number}${compare.message ? `?text=${encodeURIComponent(compare.message)}` : ""}`} variant="primary" data-tina-field={tinaField(compare, "buttonLabel")}>{compare.buttonLabel}</Button>
+                </div>
+              )}
+            </div>
+          </div>
+        </div>
+      </section>
+    )
+  }
   {key === "beverage" && beverage && <ProposalBeverage data={beverage} box={box} h2={h2} body={body} small={small} />}
   {key === "regionMap" && regionMap && <ProposalRegionMap data={regionMap} box={box} h2={h2} body={body} small={small} tone={light} />}
   {key === "family" && family && <ProposalInfoSection data={family} box={box} h2={h2} body={body} small={small} tone={light} />}

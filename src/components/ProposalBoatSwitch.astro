@@ -1,0 +1,339 @@
+---
+/**
+ * "Choose your boat" for a day-tour proposal (GroupProposalView.astro): two big
+ * photo cards, a slim sticky bar to switch between the boats, and under it one
+ * panel per boat made of collapsible blocks (the boat, available dates, lunch,
+ * drinks, included and not included, price). Only the chosen boat's panel is
+ * visible, and the page never shows one boat's content under the other.
+ * Switching happens in src/scripts/boat-switch.ts, with no reload; #sail and
+ * #powercat in the link open one directly.
+ *
+ * The panels read from the proposal's other sections (see the field help in
+ * tina/collections/groupProposal.ts): the first boat is the Sail (lunch from
+ * `family`, drinks from `beverage`), the second the PowerCat (menu from `food`,
+ * bar from `season`).
+ */
+import { tinaField } from "@tinacms/astro/tina-field";
+import Button from "./ui/Button.astro";
+import ImageSlider from "./ImageSlider.tsx";
+import ProposalPhotos from "./ProposalPhotos.astro";
+
+interface Props {
+  proposal: any;
+  box: string;
+  h2: string;
+  body: string;
+  small: string;
+}
+
+const { proposal, box, h2, body, small } = Astro.props;
+const { boatSwitch: bs, choose, boats, compare, aboard, family, food, beverage, season } = proposal;
+const cards = ((bs?.boats ?? []) as any[]).filter((b) => b?.slug && b?.name);
+const options = ((boats?.options ?? []) as any[]).filter(Boolean);
+const titles = bs?.blocks ?? {};
+const list = (x?: (string | null)[] | null) => (x ?? []).filter((i): i is string => !!i);
+const paragraphs = (text?: string | null) => (text ?? "").split(/\n{2,}/).map((p) => p.trim()).filter(Boolean);
+const split = (item: string) => {
+  const cut = item.indexOf(": ");
+  return cut > 0 ? { label: item.slice(0, cut), detail: item.slice(cut + 2) } : { label: "", detail: item };
+};
+const dateList = (dates?: string | null) => (dates ?? "").split("·").map((d) => d.trim()).filter(Boolean);
+
+// What is included: groups for this boat or for both; "not included" lines that start with "Sail:" belong to the Sail only.
+const included = (slug: string) => ((aboard?.groups ?? []) as any[]).filter((g) => g?.title && (!g.boat || g.boat === slug));
+const notIncluded = (slug: string) =>
+  list(aboard?.notOnBoard).flatMap((line) => {
+    const m = line.match(/^(Sail|PowerCat):\s*(.*)$/);
+    if (!m) return [line];
+    return m[1].toLowerCase() === slug ? [m[2].charAt(0).toUpperCase() + m[2].slice(1)] : [];
+  });
+
+const blockBase = "group/block border-t border-ink/14 last:border-b";
+const summary = "flex cursor-pointer list-none items-center justify-between gap-6 py-7 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ink [&::-webkit-details-marker]:hidden";
+const sectionTitle = "text-[clamp(1.2rem,3.4vw,1.55rem)] leading-tight font-semibold tracking-[-.01em]";
+const subTitle = "text-[1.15rem] leading-snug font-semibold";
+const tile = "aspect-[3/4] w-full rounded-sm border border-ink/10 bg-surface object-contain";
+---
+
+{
+  cards.length > 1 && (
+    <section id="choose" class="scroll-mt-20 border-t border-ink/10 bg-white">
+      <div data-boat-switch data-boat-active={cards[0].slug} class:list={[box, "!pb-0"]}>
+        {choose?.title && <h2 class={h2} data-tina-field={tinaField(choose, "title")}>{choose.title}</h2>}
+        {choose?.intro && <div class={`mt-8 max-w-[56ch] space-y-5 ${body} text-ink/80`} data-tina-field={tinaField(choose, "intro")}>{paragraphs(choose.intro).map((p) => <p>{p}</p>)}</div>}
+
+        <ul class="mt-14 grid gap-6 md:grid-cols-2 lg:gap-8">
+          {cards.map((c, i) => (
+            <li
+              data-boat-card={c.slug}
+              data-selected={i === 0 ? "true" : "false"}
+              class="group/card relative isolate flex min-h-[26rem] cursor-pointer flex-col justify-end overflow-hidden rounded-lg text-white outline-offset-[6px] outline-ink transition duration-500 ease-soft data-[selected=true]:outline-[3px] data-[selected=false]:opacity-80 data-[selected=false]:saturate-50 motion-reduce:transition-none md:min-h-[34rem]"
+              data-tina-field={tinaField(c)}
+            >
+              {c.image ? <img src={c.image} alt={c.imageAlt ?? ""} loading={i === 0 ? "eager" : "lazy"} decoding="async" class="absolute inset-0 z-[-1] size-full object-cover transition-transform duration-700 group-hover/card:scale-[1.02] motion-reduce:transition-none" data-tina-field={tinaField(c, "image")} /> : <div class="absolute inset-0 z-[-1] bg-ink/60" data-tina-field={tinaField(c, "image")}></div>}
+              <div class="absolute inset-0 z-[-1] bg-linear-to-b from-ink/0 via-ink/25 to-ink/85"></div>
+              <div class="p-7 md:p-9">
+                <h3 class="text-[clamp(1.7rem,4.4vw,2.4rem)] leading-[1.05] font-semibold tracking-[-.02em] text-white" data-tina-field={tinaField(c, "name")}>{c.name}</h3>
+                {c.size && <p class="mt-3 text-[1rem] text-white/88" data-tina-field={tinaField(c, "size")}>{c.size}</p>}
+                {c.price && <p class="mt-6 text-[1.35rem] font-semibold" data-tina-field={tinaField(c, "price")}>{c.price}</p>}
+                {c.buttonLabel && (
+                  <div class="pt-7">
+                    <Button href={`#${c.slug}`} variant="primary" context="hero" size="sm" data-tina-field={tinaField(c, "buttonLabel")}>{c.buttonLabel}</Button>
+                  </div>
+                )}
+              </div>
+            </li>
+          ))}
+        </ul>
+
+        {/* The sticky switch bar: stays under the header while the boat's blocks scroll by. */}
+        <div class="sticky top-[var(--spacing-nav-solid)] z-30 -mx-5 mt-10 border-y border-ink/14 bg-white/94 px-5 backdrop-blur lg:mx-0 lg:px-0" role="group" aria-label={bs.barLabel ?? undefined} data-tina-field={tinaField(bs, "barLabel")}>
+          <div class="mx-auto flex max-w-sm justify-center gap-1 py-2.5" data-boat-bar>
+            {cards.map((c, i) => (
+              <a href={`#${c.slug}`} data-boat-pick={c.slug} aria-controls={`boat-panel-${c.slug}`} aria-current={i === 0 ? "true" : undefined} class="flex-1 rounded px-5 py-2 text-center text-[.9rem] font-semibold text-ink/70 transition-colors duration-300 hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink aria-[current=true]:bg-ink aria-[current=true]:text-white motion-reduce:transition-none">{c.tab ?? c.name}</a>
+            ))}
+          </div>
+        </div>
+
+        {cards.map((c, i) => {
+          const o = options[i] ?? {};
+          const gallery = ((o.gallery ?? []) as any[]).filter((g) => g?.image);
+          const features = list(o.features);
+          const dates = dateList(o.dates);
+          const isSail = i === 0;
+          const groups = included(c.slug);
+          const not = notIncluded(c.slug);
+          const meals = ((food?.meals ?? []) as any[]).filter(Boolean);
+          const bottles = ((beverage?.bottles ?? []) as any[]).filter((b) => b?.name);
+          const upgrades = ((beverage?.upgrades ?? []) as any[]).filter((u) => u?.name);
+          const barItems = list(season?.items);
+          return (
+            <div id={`boat-panel-${c.slug}`} data-boat-panel={c.slug} hidden={i !== 0} class="pt-4 pb-[calc(var(--spacing-section)*2.4)] transition-opacity duration-300 motion-reduce:transition-none">
+              {/* 1. The boat */}
+              <details class={blockBase} open>
+                <summary class={summary}>
+                  <h3 class={sectionTitle} data-tina-field={tinaField(titles, "boat")}>{titles.boat}</h3>
+                  <span class="text-xl leading-none text-ink/50 transition duration-500 ease-soft group-open/block:rotate-45" aria-hidden="true">+</span>
+                </summary>
+                <div class="pb-14">
+                  {o.intro && <div class={`max-w-[56ch] space-y-5 ${body} text-ink/80`} data-tina-field={tinaField(o, "intro")}>{paragraphs(o.intro).map((p) => <p>{p}</p>)}</div>}
+                  {gallery.length > 0 && (
+                    <div class="mt-10 aspect-[3/2] w-full overflow-hidden rounded-lg bg-ink" data-tina-field={tinaField(o, "gallery")}>
+                      <ImageSlider client:visible photos={gallery.map((g) => ({ src: g.image, alt: g.alt ?? "" }))} previousLabel="Previous photo" nextLabel="Next photo" dotLabel="Photo" className="h-full w-full" fit="cover" focus="center" />
+                    </div>
+                  )}
+                  {o.specs && <p class={`${small} mt-10 text-ink/64`} data-tina-field={tinaField(o, "specs")}>{o.specs}</p>}
+                  {features.length > 0 && (
+                    <ul class="mt-8 grid gap-x-10 gap-y-2.5 text-[.9rem] text-ink/78 sm:grid-cols-2" data-tina-field={tinaField(o, "features")}>
+                      {features.map((f) => <li class="flex gap-2"><span class="text-ink/35" aria-hidden="true">·</span>{f}</li>)}
+                    </ul>
+                  )}
+                  {o.plan && (
+                    <figure class="mt-12 border-t border-ink/14 pt-8" data-tina-field={tinaField(o, "plan")}>
+                      {o.planTitle && <h4 class={subTitle} data-tina-field={tinaField(o, "planTitle")}>{o.planTitle}</h4>}
+                      <img src={o.plan} alt={o.planAlt ?? ""} loading="lazy" decoding="async" class="mt-6 max-h-[30rem] w-auto max-w-full rounded bg-white p-4" />
+                      {o.planCaption && <figcaption class={`${small} mt-4 text-ink/64`} data-tina-field={tinaField(o, "planCaption")}>{o.planCaption}</figcaption>}
+                    </figure>
+                  )}
+                </div>
+              </details>
+
+              {/* 2. Available dates */}
+              {dates.length > 0 && (
+                <details class={blockBase}>
+                  <summary class={summary}>
+                    <h3 class={sectionTitle} data-tina-field={tinaField(titles, "dates")}>{titles.dates}</h3>
+                    <span class="text-xl leading-none text-ink/50 transition duration-500 ease-soft group-open/block:rotate-45" aria-hidden="true">+</span>
+                  </summary>
+                  <div class="pb-14">
+                    <ul class="grid max-w-3xl border-t border-ink/14 sm:grid-cols-3" data-tina-field={tinaField(o, "dates")}>
+                      {dates.map((d) => <li class="border-b border-ink/14 py-5 text-[1.05rem] font-semibold sm:border-r sm:px-6 sm:first:pl-0 sm:last:border-r-0">{d}</li>)}
+                    </ul>
+                    {o.suits && <p class={`mt-8 max-w-[52ch] ${body} text-ink/80`} data-tina-field={tinaField(o, "suits")}>{o.suits}</p>}
+                  </div>
+                </details>
+              )}
+
+              {/* 3. Lunch */}
+              <details class={blockBase}>
+                <summary class={summary}>
+                  <h3 class={sectionTitle} data-tina-field={tinaField(titles, "lunch")}>{titles.lunch}</h3>
+                  <span class="text-xl leading-none text-ink/50 transition duration-500 ease-soft group-open/block:rotate-45" aria-hidden="true">+</span>
+                </summary>
+                <div class="pb-14">
+                  {isSail && family && (
+                    <>
+                      {family.title && <h4 class={subTitle} data-tina-field={tinaField(family, "title")}>{family.title}</h4>}
+                      {family.text && <p class={`mt-4 max-w-[56ch] ${body} text-ink/80`} data-tina-field={tinaField(family, "text")}>{family.text}</p>}
+                      <ul class="mt-10 grid gap-4 sm:grid-cols-3" data-tina-field={tinaField(family, "tiles")}>
+                        {((family.tiles ?? []) as any[]).filter((t) => t?.image).map((t) => (
+                          <li data-tina-field={tinaField(t)}>
+                            <img src={t.image} alt={t.alt ?? ""} loading="lazy" decoding="async" class="aspect-[4/5] w-full rounded-lg object-cover" />
+                            {t.caption && <p class="mt-3 text-[.85rem] leading-snug text-ink/72">{t.caption}</p>}
+                          </li>
+                        ))}
+                      </ul>
+                    </>
+                  )}
+                  {!isSail && food && (
+                    <>
+                      {food.title && <h4 class={subTitle} data-tina-field={tinaField(food, "title")}>{food.title}</h4>}
+                      {food.text && <p class={`mt-4 max-w-[56ch] ${body} text-ink/80`} data-tina-field={tinaField(food, "text")}>{food.text}</p>}
+                      {food.note && <p class="mt-4 max-w-[56ch] text-[.85rem] leading-[1.7] text-ink/64" data-tina-field={tinaField(food, "note")}>{food.note}</p>}
+                      <div class="mt-10 border-t border-ink/14">
+                        {meals.map((m) => (
+                          <div class="grid gap-6 border-b border-ink/14 py-10 md:grid-cols-[13rem_1fr] md:gap-14" data-tina-field={tinaField(m)}>
+                            <div>
+                              {m.time && <p class={`${small} text-ink/64`} data-tina-field={tinaField(m, "time")}>{m.time}</p>}
+                              <h4 class="mt-3 text-[1.3rem] leading-tight font-semibold" data-tina-field={tinaField(m, "name")}>{m.name}</h4>
+                              {m.text && <p class="mt-4 max-w-[30ch] text-[.9rem] leading-[1.75] text-ink/76" data-tina-field={tinaField(m, "text")}>{m.text}</p>}
+                            </div>
+                            <div class:list={[m.feature?.image && "md:grid md:grid-cols-[minmax(0,15rem)_minmax(0,1fr)] md:items-start md:gap-6"]}>
+                              {m.feature?.image && (
+                                <figure class="m-0 mb-3 md:mb-0" data-tina-field={tinaField(m, "feature")}>
+                                  <img src={m.feature.image} alt={m.feature.alt ?? ""} loading="lazy" decoding="async" class="aspect-[4/5] w-full rounded-lg object-cover" />
+                                  {m.feature.caption && <figcaption class="mt-3 text-[.8rem] leading-snug text-ink/64">{m.feature.caption}</figcaption>}
+                                </figure>
+                              )}
+                              <ProposalPhotos photos={m.photos} />
+                            </div>
+                          </div>
+                        ))}
+                      </div>
+                    </>
+                  )}
+                </div>
+              </details>
+
+              {/* 4. Drinks */}
+              <details class={blockBase}>
+                <summary class={summary}>
+                  <h3 class={sectionTitle} data-tina-field={tinaField(titles, "drinks")}>{titles.drinks}</h3>
+                  <span class="text-xl leading-none text-ink/50 transition duration-500 ease-soft group-open/block:rotate-45" aria-hidden="true">+</span>
+                </summary>
+                <div class="pb-14">
+                  {isSail && beverage && (
+                    <>
+                      {beverage.title && <h4 class="text-[clamp(1.5rem,4.2vw,2.1rem)] leading-[1.15] font-semibold tracking-[-.01em]" data-tina-field={tinaField(beverage, "title")}>{beverage.title}</h4>}
+                      {beverage.intro && <p class={`mt-5 max-w-[56ch] ${body} text-ink/80`} data-tina-field={tinaField(beverage, "intro")}>{beverage.intro}</p>}
+                      {bottles.length > 0 && (
+                        <ul class="mt-12 grid grid-cols-2 gap-x-4 gap-y-10 md:grid-cols-4 md:gap-x-6" data-tina-field={tinaField(beverage, "bottles")}>
+                          {bottles.map((b) => (
+                            <li data-tina-field={tinaField(b)}>
+                              {b.image ? <img src={b.image} alt={b.imageAlt ?? b.name} loading="lazy" decoding="async" class="aspect-[3/5] w-full rounded-sm bg-surface object-contain" data-tina-field={tinaField(b, "image")} /> : <div class="aspect-[3/5] w-full rounded-sm border border-ink/10 bg-surface" data-tina-field={tinaField(b, "image")}></div>}
+                              <p class="mt-4 text-center text-[.95rem] font-semibold" data-tina-field={tinaField(b, "name")}>{b.name}</p>
+                            </li>
+                          ))}
+                        </ul>
+                      )}
+                      {beverage.upgradesTitle && <h4 class={`mt-20 border-t border-ink/14 pt-12 ${subTitle}`} data-tina-field={tinaField(beverage, "upgradesTitle")}>{beverage.upgradesTitle}</h4>}
+                      {upgrades.length > 0 && (
+                        <ul class="mt-8 grid gap-6 md:grid-cols-3" data-tina-field={tinaField(beverage, "upgrades")}>
+                          {upgrades.map((u) => (
+                            <li class="flex flex-col overflow-hidden rounded-lg border border-ink/14 bg-white" data-tina-field={tinaField(u)}>
+                              {u.image ? <img src={u.image} alt={u.imageAlt ?? u.name} loading="lazy" decoding="async" class="aspect-[3/4] w-full bg-surface object-contain" data-tina-field={tinaField(u, "image")} /> : <div class="aspect-[3/4] w-full border-b border-ink/10 bg-surface" data-tina-field={tinaField(u, "image")}></div>}
+                              <div class="flex flex-1 flex-col p-6">
+                                <h5 class="text-[1.2rem] leading-snug font-semibold" data-tina-field={tinaField(u, "name")}>{u.name}</h5>
+                                {u.description && <p class="mt-3 text-[.92rem] leading-[1.7] text-ink/76" data-tina-field={tinaField(u, "description")}>{u.description}</p>}
+                                {u.price && <p class={`${small} mt-auto pt-6 text-ink/64`} data-tina-field={tinaField(u, "price")}>{u.price}</p>}
+                              </div>
+                            </li>
+                          ))}
+                        </ul>
+                      )}
+                      {beverage.note && <p class="mt-10 max-w-[60ch] text-[.8rem] leading-relaxed text-ink/64" data-tina-field={tinaField(beverage, "note")}>{beverage.note}</p>}
+                    </>
+                  )}
+                  {!isSail && season && (
+                    <div class="grid items-start gap-12 md:grid-cols-[minmax(0,1.2fr)_minmax(0,1fr)] md:gap-20">
+                      <div>
+                        {season.title && <h4 class="text-[clamp(1.5rem,4.2vw,2.1rem)] leading-[1.15] font-semibold tracking-[-.01em]" data-tina-field={tinaField(season, "title")}>{season.title}</h4>}
+                        {season.text && <p class={`mt-5 max-w-[52ch] ${body} text-ink/80`} data-tina-field={tinaField(season, "text")}>{season.text}</p>}
+                        {barItems.length > 0 && (
+                          <ul class="mt-10 border-t border-ink/14" data-tina-field={tinaField(season, "items")}>
+                            {barItems.map((item) => {
+                              const { label, detail } = split(item);
+                              return (
+                                <li class="grid gap-2 border-b border-ink/14 py-5 sm:grid-cols-[7rem_1fr] sm:gap-6">
+                                  {label && <span class={`${small} pt-1 text-ink/64`}>{label}</span>}
+                                  <span class:list={["text-[.95rem] leading-[1.7] text-ink/86", !label && "sm:col-span-2"]}>{detail}</span>
+                                </li>
+                              );
+                            })}
+                          </ul>
+                        )}
+                        {season.note && <p class="mt-8 max-w-[56ch] text-[.8rem] leading-relaxed text-ink/64" data-tina-field={tinaField(season, "note")}>{season.note}</p>}
+                      </div>
+                      {season.sideImage && (
+                        <figure data-tina-field={tinaField(season.sideImage)}>
+                          {season.sideImage.image ? <img src={season.sideImage.image} alt={season.sideImage.alt ?? ""} loading="lazy" decoding="async" class="aspect-[4/5] w-full rounded-lg object-cover" /> : <div class="aspect-[4/5] w-full rounded-lg border border-ink/10 bg-surface"></div>}
+                          {season.sideImage.caption && <figcaption class="mt-3 text-[.8rem] leading-snug text-ink/64">{season.sideImage.caption}</figcaption>}
+                        </figure>
+                      )}
+                    </div>
+                  )}
+                </div>
+              </details>
+
+              {/* 5. Included and not included */}
+              <details class={blockBase}>
+                <summary class={summary}>
+                  <h3 class={sectionTitle} data-tina-field={tinaField(titles, "included")}>{titles.included}</h3>
+                  <span class="text-xl leading-none text-ink/50 transition duration-500 ease-soft group-open/block:rotate-45" aria-hidden="true">+</span>
+                </summary>
+                <div class="pb-14">
+                  <div class="grid gap-x-12 gap-y-10 sm:grid-cols-2">
+                    {groups.map((g) => (
+                      <div data-tina-field={tinaField(g)}>
+                        <h4 class={`${small} border-t border-ink/20 pt-5 pb-5 text-ink/64`} data-tina-field={tinaField(g, "title")}>{g.title}</h4>
+                        <ul class="space-y-2 text-[.9rem] leading-[1.6] text-ink/80" data-tina-field={tinaField(g, "items")}>
+                          {list(g.items).map((f) => <li class="flex gap-2"><span class="text-ink/35" aria-hidden="true">·</span>{f}</li>)}
+                        </ul>
+                      </div>
+                    ))}
+                  </div>
+                  {not.length > 0 && (
+                    <div class="mt-12 max-w-[60ch]">
+                      {aboard?.offTitle && <h4 class={`${small} border-t border-ink/20 pt-5 pb-5 text-ink/64`} data-tina-field={tinaField(aboard, "offTitle")}>{aboard.offTitle}</h4>}
+                      <ul class="space-y-2 text-[.9rem] leading-[1.6] text-ink/70" data-tina-field={tinaField(aboard, "notOnBoard")}>
+                        {not.map((f) => <li class="flex gap-2"><span class="text-ink/35" aria-hidden="true">·</span>{f}</li>)}
+                      </ul>
+                    </div>
+                  )}
+                </div>
+              </details>
+
+              {/* 6. Price */}
+              <details class={blockBase} id={`price-${c.slug}`}>
+                <summary class={summary}>
+                  <h3 class={sectionTitle} data-tina-field={tinaField(titles, "price")}>{titles.price}</h3>
+                  <span class="text-xl leading-none text-ink/50 transition duration-500 ease-soft group-open/block:rotate-45" aria-hidden="true">+</span>
+                </summary>
+                <div class="pb-14">
+                  <dl class="max-w-3xl border-t border-ink/14" data-tina-field={tinaField(o)}>
+                    {[
+                      [compare?.priceLabel, o.priceHeadline, true, "priceHeadline"],
+                      [compare?.perPersonLabel, [o.fromPerPerson, o.extraGuests].filter(Boolean).join(" · "), false, "fromPerPerson"],
+                      [compare?.guestsLabel, o.guestsHeadline, false, "guestsHeadline"],
+                      [compare?.datesLabel, o.dates, false, "dates"],
+                      [compare?.foodLabel, o.foodDrinks, false, "foodDrinks"],
+                    ].filter((r) => r[0] && r[1]).map(([label, value, big, field]) => (
+                      <div class="grid gap-2 border-b border-ink/14 py-6 sm:grid-cols-[13rem_1fr] sm:gap-8">
+                        <dt class={`${small} pt-1 text-ink/64`}>{label}</dt>
+                        <dd class:list={[big ? "text-[clamp(1.6rem,4vw,2.1rem)] leading-tight font-semibold tracking-[-.01em]" : "text-[.98rem] leading-[1.7] text-ink/86"]} data-tina-field={tinaField(o, field as string)}>{value}</dd>
+                      </div>
+                    ))}
+                  </dl>
+                </div>
+              </details>
+            </div>
+          );
+        })}
+      </div>
+    </section>
+  )
+}
+
+<script>
+  import "../scripts/boat-switch.ts";
+</script>

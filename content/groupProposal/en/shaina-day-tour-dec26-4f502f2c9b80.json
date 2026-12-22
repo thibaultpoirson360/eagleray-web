@@ -1,20 +1,14 @@
 {
-  "title": "Sea of Cortez day tour, Plan A sailing catamaran or Plan B PowerCat, December 27–29, 2026 (private)",
+  "title": "Sea of Cortez day tour, sailing catamaran or PowerCat, December 27–29, 2026 (private)",
   "order": [
+    "boatSwitch",
     "video",
-    "choose",
-    "boats",
-    "family",
-    "beverage",
-    "food",
-    "season",
     "leader",
     "crew",
     "chart",
     "itinerary",
-    "aboard",
-    "compare",
     "dive",
+    "payment",
     "faq",
     "closing"
   ],
@@ -139,7 +133,6 @@
           "Tender with outboard for beach landings",
           "Up to 12 guests for the day"
         ],
-        "tier": "Plan A · Sail",
         "cardSize": "Sailing catamaran · 46 ft",
         "guestsHeadline": "Up to 12 guests",
         "priceHeadline": "US$4,500",
@@ -149,7 +142,6 @@
         "foodDrinks": "Breakfast and lunch by the chef. Soft drinks, juices, water, Mexican beers and house wines. Cocktails on request."
       },
       {
-        "tier": "Plan B · PowerCat",
         "name": "Leopard PowerCat 51",
         "cardSize": "Motor catamaran · 51 ft",
         "guestsHeadline": "10 guests included, up to 30",
@@ -308,7 +300,7 @@
         ]
       },
       {
-        "label": "Plan B · PowerCat",
+        "label": "PowerCat",
         "title": "Los Islotes",
         "moments": [
           {
@@ -536,47 +528,49 @@
     ]
   },
   "beverage": {
-    "plan": "Plan A · Sail",
-    "title": "Beverage Experience",
+    "title": "What's in the cooler",
     "anchor": "beverage-experience",
-    "intro": "Cold drinks served cold, coffee served hot, and a glass of wine when the anchor is down. The crew takes care of it, so nobody in your group has to.",
-    "photo": "/assets/proposals/hotel-partners/sunset-copa-atardecer-01.webp",
-    "photoAlt": "A glass of white wine on the rail of a boat at sunset, with the sea behind",
-    "onboardTitle": "On board, all day",
-    "onboard": [
-      "Water: Still and mineral",
-      "Soft drinks: Sodas and juices",
-      "Hot: Coffee and tea",
-      "Beer: Mexican beers",
-      "Wine: White, rosé and red"
-    ],
-    "upgradesTitle": "Choose your bottles",
-    "upgradesText": "Three ways to go further. Reserve before you sail and the bottles will be waiting on board.",
+    "intro": "Four bottles for your group of ten: rosé, albariño, merlot and prosecco rosé. Mexican beer, soft drinks and water all day.",
+    "upgradesTitle": "Want something different? Choose before you sail.",
     "upgrades": [
       {
         "name": "Signature Wine Selection",
-        "description": "Three bottles in place of the house wines: Byott rosé from Côtes de Provence, Monte Xanic Sauvignon Blanc from Baja California, and Decoy Merlot from California.",
-        "price": "US$125 for the group"
+        "description": "Byott Côtes de Provence rosé, Monte Xanic Sauvignon Blanc and Decoy Merlot, in place of the rosé, albariño and merlot. The prosecco stays.",
+        "price": "US$125 per group"
       },
       {
         "name": "Champagne Moment",
-        "description": "One bottle of Moët & Chandon, kept cold until you say when.",
-        "price": "US$215 for the group"
+        "description": "One bottle of Moët & Chandon, cold and ready when you are.",
+        "price": "US$215 per group"
       },
       {
         "name": "Complete Wine Experience",
-        "description": "The three Signature wines and the bottle of Moët & Chandon.",
-        "price": "US$325 for the group"
+        "description": "The Signature wines and the Moët & Chandon.",
+        "price": "US$325 per group"
       }
     ],
-    "note": "Please reserve at least 48 hours before departure. If a wine is unavailable, we will agree on an equivalent with you first. On Plan B, the open bar already includes wine."
+    "note": "Tell us at least 48 hours before you sail. If a label is unavailable, we confirm a similar one with you first.",
+    "bottles": [
+      {
+        "name": "Rosé"
+      },
+      {
+        "name": "Albariño"
+      },
+      {
+        "name": "Merlot"
+      },
+      {
+        "name": "Prosecco Rosé"
+      }
+    ]
   },
   "aboard": {
     "title": "Included and not included",
     "text": "One boat, one crew, everything for the day.",
     "groups": [
       {
-        "title": "Included · Plan A · Sail",
+        "title": "Included",
         "items": [
           "Private sailing catamaran with captain and chef",
           "Eagle Ray Expedition Leader (English, Spanish or French)",
@@ -586,10 +580,11 @@
           "Snorkel gear, kayak and paddleboard",
           "Tender for beach landings",
           "National Park wristband"
-        ]
+        ],
+        "boat": "sail"
       },
       {
-        "title": "Included · Plan B · PowerCat",
+        "title": "Included",
         "items": [
           "Private motor catamaran with captain, chef and host",
           "Eagle Ray Expedition Leader (English, Spanish or French)",
@@ -599,37 +594,41 @@
           "Snorkel gear, kayaks and paddleboards",
           "Tender for beach landings",
           "National Park wristband"
-        ]
+        ],
+        "boat": "powercat"
       },
       {
-        "title": "In the water · Sail",
+        "title": "In the water",
         "items": [
           "Snorkeling gear",
           "Double kayak",
           "Paddleboard",
           "Inflatable swim platform",
           "Outdoor shower"
-        ]
+        ],
+        "boat": "sail"
       },
       {
-        "title": "On the beach · Sail",
+        "title": "On the beach",
         "items": [
           "Beach canopy tent",
           "Beach chairs",
           "Beach tables",
           "Beach towels",
           "Portable speaker"
-        ]
+        ],
+        "boat": "sail"
       },
       {
-        "title": "On board · Sail",
+        "title": "On board",
         "items": [
           "Board games",
           "Hammock",
           "Bluetooth sound system",
           "Ice maker",
           "Starlink wifi"
-        ]
+        ],
+        "boat": "sail"
       }
     ],
     "offTitle": "Not included",
@@ -646,16 +645,6 @@
     "activities": [
       "Scuba diving",
       "Freediving"
-    ],
-    "cards": [
-      {
-        "name": "Beverage Experience",
-        "text": "Three ways to go further than the drinks on board: Signature Wine Selection, US$125; Champagne Moment, US$215; Complete Wine Experience, US$325. Prices are for the group.",
-        "image": "/assets/proposals/day-trip-catamaran/lunch-table-wine-deck.webp",
-        "imageAlt": "A glass of red wine on a table on deck, with the sea behind",
-        "linkHref": "#beverage-experience",
-        "linkLabel": "See the Beverage Experience"
-      }
     ]
   },
   "faq": {
@@ -694,13 +683,11 @@
     "serifLine": true,
     "showLogo": true,
     "buttonLabel": "Book on WhatsApp",
-    "message": "Hi, Shaina recommended Eagle Ray. We'd like to book the Sea of Cortez day tour for 10 guests. Option: Plan A (Sail) / Plan B (PowerCat). Preferred date: Dec 27 / 28 / 29."
+    "message": "Hi, Shaina recommended Eagle Ray. We'd like to book the Sea of Cortez day tour for 10 guests. Option: Sail / PowerCat. Preferred date: Dec 27 / 28 / 29."
   },
   "choose": {
-    "title": "Choose your day",
+    "title": "Choose your boat",
     "intro": "The same private day at sea, two ways to spend it.",
-    "photosLabel": "See the boat",
-    "planLabel": "See the deck plan",
     "note": "Not sure which one? Tell us how many you are and we'll suggest the right boat."
   },
   "compare": {
@@ -714,10 +701,9 @@
     "note": "Final price for the whole boat. The transfer from Todos Santos is available on request. Crew gratuities of 10 to 15% are suggested.",
     "booking": "This is the busiest week of the year on the Sea of Cortez, and boats are held only once they are paid. To secure your boat and your date, the full amount is settled at booking, by bank transfer to the US account of Eagle Ray Inc. Your day is confirmed the moment the transfer arrives; we send the account details with your booking confirmation.",
     "buttonLabel": "Book on WhatsApp",
-    "message": "Hi, Shaina recommended Eagle Ray. We'd like to book the Sea of Cortez day tour for 10 guests. Option: Plan A (Sail) / Plan B (PowerCat). Preferred date: Dec 27 / 28 / 29."
+    "message": "Hi, Shaina recommended Eagle Ray. We'd like to book the Sea of Cortez day tour for 10 guests. Option: Sail / PowerCat. Preferred date: Dec 27 / 28 / 29."
   },
   "family": {
-    "eyebrow": "Plan A · Sail",
     "title": "Lunch on the Sail",
     "text": "A full lunch cooked on board by the chef, and snacks through the day. Tell us about diets and allergies when you book.",
     "tiles": [
@@ -742,8 +728,7 @@
     ]
   },
   "season": {
-    "eyebrow": "Plan B · PowerCat",
-    "title": "The bar on the PowerCat",
+    "title": "The bar is open",
     "text": "The open bar is included for the whole day: beer, wine, cocktails and spirits, plus soft drinks, juices and water.",
     "items": [
       "Beer: Michelob Ultra, Corona Extra",
@@ -761,6 +746,39 @@
       "image": "/assets/proposals/shaina-sail-vs-powercat/bar-drinks-on-deck.webp",
       "alt": "Two long drinks with citrus slices and fruit, next to a platter of sliced fruit",
       "caption": "Long drinks with citrus and fruit."
+    }
+  },
+  "boatSwitch": {
+    "barLabel": "Choose your boat",
+    "boats": [
+      {
+        "slug": "sail",
+        "tab": "Sail",
+        "name": "Lagoon 450F",
+        "size": "46 ft, under sail",
+        "price": "US$4,500",
+        "image": "/assets/proposals/day-trip-catamaran/catamaran-anchor-3q.webp",
+        "imageAlt": "The Lagoon 450F sailing catamaran at anchor in clear water",
+        "buttonLabel": "See this day"
+      },
+      {
+        "slug": "powercat",
+        "tab": "PowerCat",
+        "name": "Leopard PowerCat 51",
+        "size": "51 ft, under power",
+        "price": "US$7,200",
+        "image": "/assets/proposals/shaina-sail-vs-powercat/powercat-sunset-anchor.webp",
+        "imageAlt": "A white motor catamaran with a flybridge at anchor on dark blue water at sunset",
+        "buttonLabel": "See this day"
+      }
+    ],
+    "blocks": {
+      "boat": "The boat",
+      "dates": "Available dates",
+      "lunch": "Lunch",
+      "drinks": "Drinks",
+      "included": "Included and not included",
+      "price": "Price"
     }
   }
 }
