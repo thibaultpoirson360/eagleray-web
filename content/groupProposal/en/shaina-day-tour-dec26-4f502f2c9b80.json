@@ -541,7 +541,9 @@
       {
         "name": "Champagne Moment",
         "description": "One bottle of Moët & Chandon, cold and ready when you are.",
-        "price": "US$215 per group"
+        "price": "US$215 per group",
+        "image": "/assets/proposals/shaina-sail-vs-powercat/bottles/champagne-moet-brut-imperial.webp",
+        "imageAlt": "A bottle of Moët & Chandon Brut Impérial"
       },
       {
         "name": "Complete Wine Experience",
@@ -549,16 +551,20 @@
         "price": "US$325 per group"
       }
     ],
-    "note": "Tell us at least 48 hours before you sail. If a label is unavailable, we confirm a similar one with you first.",
+    "note": "We plan one bottle for every three guests. Tell us at least 48 hours before you sail. If a label is unavailable, we confirm a similar one with you first.",
     "bottles": [
       {
         "name": "Rosé"
       },
       {
-        "name": "Albariño"
+        "name": "Albariño · Rías Baixas",
+        "image": "/assets/proposals/shaina-sail-vs-powercat/bottles/albarino-rias-baixas.webp",
+        "imageAlt": "A bottle of Albariño from Rías Baixas, in blue glass with a gold capsule"
       },
       {
-        "name": "Merlot"
+        "name": "Merlot · Baron de Luze",
+        "image": "/assets/proposals/shaina-sail-vs-powercat/bottles/merlot-baron-de-luze.webp",
+        "imageAlt": "A bottle of Baron de Luze Bordeaux red wine"
       },
       {
         "name": "Prosecco Rosé"

@@ -221,7 +221,7 @@ const tile = "aspect-[3/4] w-full rounded-sm border border-ink/10 bg-surface obj
                           {bottles.map((b) => (
                             <li data-tina-field={tinaField(b)}>
                               {b.image ? <img src={b.image} alt={b.imageAlt ?? b.name} loading="lazy" decoding="async" class="aspect-[3/5] w-full rounded-sm bg-surface object-contain" data-tina-field={tinaField(b, "image")} /> : <div class="aspect-[3/5] w-full rounded-sm border border-ink/10 bg-surface" data-tina-field={tinaField(b, "image")}></div>}
-                              <p class="mt-4 text-center text-[.95rem] font-semibold" data-tina-field={tinaField(b, "name")}>{b.name}</p>
+                              <p class="mt-4 text-center text-[.8rem] leading-snug text-ink/72" data-tina-field={tinaField(b, "name")}>{b.name}</p>
                             </li>
                           ))}
                         </ul>
