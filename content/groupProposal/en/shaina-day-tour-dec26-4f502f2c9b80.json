@@ -536,7 +536,9 @@
       {
         "name": "Signature Wine Selection",
         "description": "Byott Côtes de Provence rosé, Monte Xanic Sauvignon Blanc and Decoy Merlot, in place of the rosé, albariño and merlot. The prosecco stays.",
-        "price": "US$125 per group"
+        "price": "US$125 per group",
+        "image": "/assets/proposals/shaina-sail-vs-powercat/bottles/signature-trio.webp",
+        "imageAlt": "Three bottles side by side: By Ott rosé, Monte Xanic Sauvignon Blanc and Decoy Merlot"
       },
       {
         "name": "Champagne Moment",
@@ -548,13 +550,17 @@
       {
         "name": "Complete Wine Experience",
         "description": "The Signature wines and the Moët & Chandon.",
-        "price": "US$325 per group"
+        "price": "US$325 per group",
+        "image": "/assets/proposals/shaina-sail-vs-powercat/bottles/complete-four.webp",
+        "imageAlt": "Four bottles side by side: By Ott rosé, Monte Xanic Sauvignon Blanc, Decoy Merlot and Moët & Chandon"
       }
     ],
     "note": "We plan one bottle for every three guests. Tell us at least 48 hours before you sail. If a label is unavailable, we confirm a similar one with you first.",
     "bottles": [
       {
-        "name": "Rosé"
+        "name": "Rosé",
+        "image": "/assets/proposals/shaina-sail-vs-powercat/bottles/rose-maison-castel.webp",
+        "imageAlt": "A bottle of Maison Castel Côtes de Provence rosé"
       },
       {
         "name": "Albariño · Rías Baixas",
