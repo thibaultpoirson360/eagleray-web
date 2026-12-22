@@ -12,5 +12,6 @@
   ],
   "image": "/assets/img/crew-antoine.webp",
   "imageAlt": "Antoine, Gold Chef",
-  "order": 5
+  "order": 5,
+  "hidden": true
 }

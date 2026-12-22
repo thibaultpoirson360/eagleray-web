@@ -11,5 +11,6 @@
   ],
   "image": "/assets/img/crew-ana.webp",
   "imageAlt": "Ana, Chef",
-  "order": 6
+  "order": 6,
+  "hidden": true
 }
