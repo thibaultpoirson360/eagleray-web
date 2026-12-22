@@ -90,18 +90,16 @@ export default function SliderDots({
   if (!scrollable) return null;
 
   return (
-    <div class="boats-dots mt-[1.6rem] flex items-center justify-center gap-[.6rem]">
+    <div class="boats-dots mt-1 flex flex-wrap items-center justify-center">
       {Array.from({ length: count }, (_, i) => (
-        <button
-          key={i}
-          type="button"
-          class={
-            "boats-dot size-1.5 rounded-full transition-[background-color,transform] duration-300 ease-out " +
-            (i === active ? "scale-[1.2] bg-ink" : "bg-ink/26 hover:bg-ink/52")
-          }
-          aria-label={`${labelPrefix} ${i + 1}`}
-          onClick={() => goTo(i)}
-        />
+        <button key={i} type="button" class="boats-dot group flex size-11 items-center justify-center" aria-label={`${labelPrefix} ${i + 1}`} aria-current={i === active ? "true" : undefined} onClick={() => goTo(i)}>
+          <span
+            class={
+              "size-1.5 rounded-full transition-[background-color,transform] duration-300 ease-out " +
+              (i === active ? "scale-[1.2] bg-ink" : "bg-ink/26 group-hover:bg-ink/52")
+            }
+          />
+        </button>
       ))}
     </div>
   );

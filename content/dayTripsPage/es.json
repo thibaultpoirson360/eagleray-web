@@ -1,7 +1,7 @@
 {
   "hideFromSearch": true,
   "title": "Un día en el mar.",
-  "subtitle": "Un barco, tu grupo, y de vuelta en La Paz para la cena.",
+  "subtitle": "Two ways to spend a private boat day from Marina de La Paz or Marina Palmira (confirmed on reservation): Sunset & Wine, or a day in Espíritu Santo.",
   "heroLabel": "Mar de Cortés · La Paz",
   "heroImage": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/Activities/Eagle_Ray_Expeditions_A_day_at_Sea_in_La_Paz_vw6zvx.jpg",
   "heroImageAlt": "Vista aérea de una bahía turquesa con dos veleros fondeados",
@@ -13,7 +13,7 @@
   "steps": [
     {
       "title": "Elige",
-      "text": "Elige tu día, tu barco y tu fecha, aquí o por WhatsApp."
+      "text": "Pick your experience, your boat, any activities and wine, and your date, here or on WhatsApp."
     },
     {
       "title": "Confirma",
@@ -32,11 +32,11 @@
       "icon": "group"
     },
     {
-      "label": "Capitán, chef y líder de expedición",
+      "label": "Captain and Expedition Leader",
       "icon": "crew"
     },
     {
-      "label": "Comida, snorkel, kayak y paddle",
+      "label": "Snorkel, kayak and paddle on the full day",
       "icon": "lunch"
     },
     {
@@ -44,15 +44,15 @@
       "icon": "clock"
     }
   ],
-  "intro": "Subes a bordo en la Marina de La Paz por la mañana. Tu líder de expedición lee el viento y el agua y da forma al día según tu grupo: un primer baño en una bahía tranquila, el almuerzo en el fondeo, un rato al timón o una larga tarde sin hacer casi nada.",
+  "intro": "Your Expedition Leader reads the wind and the water and shapes the outing around your group. There is no unbreakable agenda. Choose 3 hours at sunset or 8 hours in Espíritu Santo.",
   "introPhoto": {
     "image": "/assets/proposals/monohull-day/sunset-wine.webp",
     "imageAlt": "Un velero con todas las velas desplegadas en alta mar al atardecer, con el sol justo sobre el horizonte detrás",
     "imageNote": ""
   },
   "introPhoto2": {
-    "image": "/assets/proposals/hotel-partners/snorkel.webp",
-    "imageAlt": "Dos personas haciendo snorkel lado a lado en agua cristalina",
+    "image": "/assets/proposals/hotel-partners/bahia-turquesa-aerea.webp",
+    "imageAlt": "Aerial view of a turquoise bay on the Espíritu Santo coast, with three sailboats at anchor",
     "imageNote": ""
   },
   "introMoreLabel": "+ info",
@@ -67,8 +67,9 @@
         "3 horas en el agua, de 1 a 16 invitados según el barco",
         "Un barco privado y capitán",
         "Tu Expedition Leader",
-        "Vino y tapas en el ancla",
-        "Agua y refrescos"
+        "House wines included, one bottle for every three guests",
+        "Tapas at anchor",
+        "Water and soft drinks"
       ],
       "prices": [
         {
@@ -122,8 +123,8 @@
       "moments": [
         {
           "time": "",
-          "title": "Subida a bordo en La Paz",
-          "text": "Tu Expedition Leader te da la bienvenida a bordo."
+          "title": "Board at the marina",
+          "text": "Marina de La Paz or Marina Palmira, confirmed on reservation. Your Expedition Leader welcomes you on board."
         },
         {
           "time": "",
@@ -137,28 +138,39 @@
         },
         {
           "time": "",
-          "title": "De vuelta en la marina",
+          "title": "Back at the marina",
           "text": "Ya de noche, con las luces de la ciudad al frente."
         }
       ],
       "strip": [
         {
-          "image": "/assets/proposals/monohull-day/sunset-wine.webp",
-          "imageAlt": "Un velero con todas las velas desplegadas en alta mar al atardecer, con el sol justo sobre el horizonte detrás"
-        },
-        {
-          "image": "/assets/proposals/hotel-partners/sunset-atardecer-01.webp",
-          "imageAlt": "Una persona sobre un paddleboard en silueta al atardecer"
-        },
-        {
           "image": "/assets/proposals/hotel-partners/sunset-copa-atardecer-01.webp",
-          "imageAlt": "Una copa de vino levantada hacia el atardecer"
+          "imageAlt": "A glass of wine held up to the sunset"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/sunset-sailing-a-bordo.webp",
+          "imageAlt": "Guests sitting on the deck of a sailboat, watching an orange sunset over the water"
         },
         {
           "image": "/assets/proposals/hotel-partners/paddle.webp",
-          "imageAlt": "Paddleboard en aguas tranquilas"
+          "imageAlt": "Paddleboarding in calm water"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/sunset-a-bordo-01.webp",
+          "imageAlt": "Three friends sitting together on a boat in the evening light, smiling, with a harbour and hills behind them"
+        },
+        {
+          "image": "/assets/proposals/day-trip-catamaran/catamaran-bow-sunset.webp",
+          "imageAlt": "The bow of a catamaran at sunset, with the sun low over calm water"
         }
-      ]
+      ],
+      "departure": "Departs in the late afternoon",
+      "cardPoints": [
+        "Wine and tapas at anchor",
+        "A private boat and captain",
+        "Your Expedition Leader"
+      ],
+      "isFullDay": false
     },
     {
       "name": "Un día en Espíritu Santo",
@@ -168,12 +180,13 @@
         "8 horas, de 1 a 16 invitados según el barco",
         "Un barco privado y capitán",
         "Tu Expedition Leader",
-        "Almuerzo a bordo",
-        "Agua y refrescos",
-        "Snorkel, kayak y paddleboard",
-        "Trajes de neopreno",
-        "Una iniciación al snorkel o a la pesca submarina",
-        "La pulsera del Parque Nacional"
+        "Breakfast-brunch and lunch on board",
+        "House wines included, one bottle for every three guests",
+        "Water and soft drinks",
+        "Snorkel, kayak and paddleboard",
+        "Wetsuits",
+        "A snorkel or spearfishing discovery",
+        "The National Park wristband"
       ],
       "prices": [
         {
@@ -227,8 +240,8 @@
       "moments": [
         {
           "time": "9:00 am",
-          "title": "Salida de Marina Palmira",
-          "text": "Navegamos hacia el norte, rumbo a las islas."
+          "title": "Leave the marina",
+          "text": "Marina de La Paz or Marina Palmira, confirmed on reservation. Sail north towards the islands."
         },
         {
           "time": "Media mañana",
@@ -237,8 +250,8 @@
         },
         {
           "time": "Por la tarde",
-          "title": "Balandra, o nado con lobos marinos",
-          "text": "Dos formas de pasar la tarde: mira la ruta más abajo."
+          "title": "Balandra",
+          "text": "About 40 minutes in clear, shallow water. The route below shows the afternoon options."
         },
         {
           "time": "Hacia las 5:00 pm",
@@ -252,29 +265,31 @@
           "imageAlt": "La bahía de Balandra, con arena blanca y agua turquesa"
         },
         {
-          "image": "/assets/proposals/hotel-partners/snorkel.webp",
-          "imageAlt": "Dos personas haciendo snorkel lado a lado en agua cristalina"
-        },
-        {
           "image": "/assets/proposals/day-trip-catamaran/beach-canopy-tent-aerial.webp",
-          "imageAlt": "Una vela de sombra blanca en una playa junto al agua turquesa, vista desde arriba"
+          "imageAlt": "A white shade sail on a beach beside turquoise water, seen from above"
         },
         {
-          "image": "/assets/proposals/hotel-partners/dia-nadadores-01.webp",
-          "imageAlt": "Nadadores en aguas azules abiertas bajo un sol brillante"
+          "image": "/assets/proposals/day-trip-catamaran/balandra-shallows-guest.webp",
+          "imageAlt": "A woman in a sun hat wading in clear turquoise water beside red rocks"
         },
         {
-          "image": "/assets/img/boats/monohull-38-02.webp",
-          "imageAlt": "Cojines para recostarse en la proa de un velero monocasco"
+          "image": "/assets/proposals/hotel-partners/dia-comida-ceviche.webp",
+          "imageAlt": "A bowl of ceviche with red onion and herbs"
         }
-      ]
+      ],
+      "departure": "Departs at 9:00 am",
+      "cardPoints": [
+        "Breakfast-brunch and lunch on board",
+        "Snorkel, kayak and paddleboard",
+        "The National Park wristband"
+      ],
+      "isFullDay": true
     }
   ],
   "tripsNote": "El viento marca la ruta. Tu capitán elige dónde fondear.",
   "calcLinkLabel": "Cotiza tu día",
   "bookLabel": "Reservar por WhatsApp",
-  "bookMessage": "¡Hola! Me gustaría reservar: {day}.\n\nNúmero de invitados:\nFecha:\nPreferencia de bebidas o requisitos:",
-  "tripsRatesNote": "Por barco privado, hasta 8 invitados, en USD. Cada invitado adicional en un catamarán: $150, hasta 12, 14 o 16 invitados según el barco. Misma tarifa todo el año.",
+  "bookMessage": "Hi, I'd like to book: {day}.\n\nNumber of guests:\nDate:\nBeverage preference or requirements:",
   "interludeA": {
     "image": "/assets/proposals/hotel-partners/espiritu-santo-aerea-playa.webp",
     "imageAlt": "Vista aérea de una playa de arena blanca y agua turquesa en la isla Espíritu Santo",
@@ -284,7 +299,7 @@
   "leaderText": "Cada día en el mar navega con uno de nuestros Sea People: buzos, apneístas, capitanes y kiters que viven en La Paz. Elegimos quién te acompaña según lo que quiera hacer tu grupo.",
   "leaderPhoto": {
     "image": "/assets/proposals/monohull-day/crew-bow.webp",
-    "imageAlt": "Miembros de la tripulación con camisetas azul marino de Eagle Ray, sentados juntos y riendo en la proa de un catamarán",
+    "imageAlt": "Members of the crew in navy Eagle Ray Expeditions shirts sitting together and laughing on the bow of a catamaran",
     "imageNote": ""
   },
   "leaderPortraits": [
@@ -359,22 +374,11 @@
       }
     }
   ],
-  "onboardTitle": "A bordo",
-  "onboardItems": [
-    "un barco privado con capitán",
-    "tu líder de expedición en inglés, español o francés",
-    "desayuno, almuerzo y snacks, con tapas al atardecer",
-    "agua, refrescos y vinos de la casa",
-    "snorkel, kayak y tabla de paddle",
-    "trajes de neopreno",
-    "una iniciación al snorkel o a la pesca submarina",
-    "el brazalete del Parque Nacional"
-  ],
   "notOnboardTitle": "No incluido a bordo",
   "notOnboardItems": [
     "traslado desde el hotel",
-    "buceo con tanque y buceo libre (ver más abajo)",
-    "otras bebidas y licores, bajo petición (ver Comida y bebida)",
+    "scuba and freediving (see Add to your day)",
+    "beer and spirits, on request",
     "propina para la tripulación (se sugiere del 10 al 15%)"
   ],
   "boatsTitle": "Elige tu barco",
@@ -385,7 +389,7 @@
       "name": "Velero clásico",
       "model": "Downeast 38",
       "size": "38 pies",
-      "text": "Para parejas y grupos pequeños. Almuerzo servido a bordo.",
+      "text": "For couples and small groups.",
       "photo": {
         "image": "/assets/proposals/hotel-partners/velero-clasico-02.webp",
         "imageAlt": "Un velero clásico con detalles de madera, amarrado en una marina soleada con palmeras al fondo",
@@ -427,13 +431,6 @@
         "Bañera con cojines y toldo",
         "Barbacoa en la barandilla de popa",
         "Snorkel, kayak y tabla de paddle"
-      ],
-      "menuTitle": "En el menú",
-      "menuText": "Tu capitán y tu Expedition Leader sirven a bordo un menú sencillo y fresco.",
-      "menuItems": [
-        "Desayuno, almuerzo y snacks durante el día",
-        "Agua y refrescos",
-        "Vinos de la casa, con packs de mejora"
       ]
     },
     {
@@ -441,7 +438,7 @@
       "name": "Yate de vela",
       "model": "Beneteau Sense 55",
       "size": "55 pies",
-      "text": "Más espacio para moverse, con un chef a bordo.",
+      "text": "More room to move.",
       "photo": {
         "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/karl-muscat-8S9DC-GerN0-unsplash_sxxbhf.jpg",
         "imageAlt": "Un yate de vela fondeado frente a una costa rocosa clara, bajo un cielo azul",
@@ -476,21 +473,13 @@
       "family": "Veleros",
       "tier": "",
       "guestsHeadline": "Hasta 8 personas",
-      "suits": "Más espacio para moverse, con chef a bordo.",
+      "suits": "More room to move.",
       "specs": "Beneteau Sense 55 · 55 pies · hasta 8 invitados",
       "features": [
         "Zona de estar en la bañera, con sombra",
         "Salón con mesa y cocina de madera",
         "Camarotes dobles",
         "Snorkel, kayak y tabla de paddle"
-      ],
-      "menuTitle": "En el menú",
-      "menuText": "Un chef a bordo cocina el desayuno y el almuerzo, y sirve snacks durante el día.",
-      "menuItems": [
-        "Desayuno y almuerzo cocinados a bordo por el chef",
-        "Snacks durante el día",
-        "Agua y refrescos",
-        "Vinos de la casa, con packs de mejora"
       ]
     },
     {
@@ -548,15 +537,7 @@
         "imageAlt": "Plano de cubierta del catamarán: cuatro camarotes y cuatro baños en los dos cascos, con el salón y la bañera entre ellos",
         "imageNote": ""
       },
-      "planTitle": "Ver el plano de cubierta",
-      "menuTitle": "En el menú",
-      "menuText": "Un chef cocina a bordo y sirve la mesa.",
-      "menuItems": [
-        "Desayuno y almuerzo cocinados a bordo por el chef",
-        "Snacks durante el día",
-        "Agua y refrescos",
-        "Vinos de la casa, con packs de mejora"
-      ]
+      "planTitle": "Ver el plano de cubierta"
     },
     {
       "id": "catamaran-l",
@@ -608,14 +589,6 @@
         "2 tablas de paddle surf",
         "Equipo de snorkel",
         "Cañas de pescar"
-      ],
-      "menuTitle": "En el menú",
-      "menuText": "Un chef cocina a bordo y sirve la mesa.",
-      "menuItems": [
-        "Desayuno y almuerzo cocinados a bordo por el chef",
-        "Snacks durante el día",
-        "Agua y refrescos",
-        "Vinos de la casa, con packs de mejora"
       ]
     },
     {
@@ -665,14 +638,6 @@
         "Parrilla exterior y ducha exterior",
         "Kayak doble y 2 tablas de paddle",
         "Equipo de snorkel y cañas de pescar"
-      ],
-      "menuTitle": "En el menú",
-      "menuText": "Un chef cocina a bordo y sirve la mesa.",
-      "menuItems": [
-        "Desayuno y almuerzo cocinados a bordo por el chef",
-        "Snacks durante el día",
-        "Agua y refrescos",
-        "Vinos de la casa, con packs de mejora"
       ]
     }
   ],
@@ -716,7 +681,7 @@
         },
         {
           "image": "/assets/proposals/hotel-partners/alexis-pirate-buceo.webp",
-          "imageAlt": "Alexis, responsable de expediciones de Eagle Ray, lista para bucear"
+          "imageAlt": "Alexis, Head of Expeditions at Eagle Ray Expeditions, ready to dive"
         }
       ]
     },
@@ -753,27 +718,24 @@
     {
       "label": "Nado con lobos marinos, con un guía certificado.",
       "photo": {
-        "image": "/assets/proposals/monohull-day/sea-lion.webp",
-        "imageAlt": "Un lobo marino se zambulle de cabeza en el agua azul profundo, dejando una estela de burbujas",
+        "image": "/assets/proposals/monohull-day/sea-lion-lounger.webp",
+        "imageAlt": "A sea lion asleep on a blue sun lounger",
         "imageNote": ""
       },
       "variants": [
         {
           "name": "Nado con lobos marinos",
-          "condition": "Sustituye a Balandra por la tarde; el grupo lo decide en conjunto. Un guía certificado va en el agua contigo.",
+          "condition": "Only with a day in Espíritu Santo. It replaces Balandra in the afternoon, and the group decides together. A certified guide is in the water with you.",
           "price": 75
         }
       ],
       "gallery": [
         {
-          "image": "/assets/proposals/monohull-day/sea-lion-lounger.webp",
-          "imageAlt": "Un lobo marino dormido en una tumbona azul"
-        },
-        {
           "image": "/assets/proposals/monohull-day/sea-lion-beach.webp",
-          "imageAlt": "Un lobo marino descansando en una playa de arena"
+          "imageAlt": "A sea lion resting on a sandy beach"
         }
-      ]
+      ],
+      "fullDayOnly": true
     },
     {
       "label": "Kitesurf, para quienes ya navegan por su cuenta, en La Ventana.",
@@ -785,15 +747,16 @@
       "variants": [
         {
           "name": "Kitesurf, equipo completo",
-          "condition": "Solo para riders avanzados. Sin clases para principiantes; coaching a tu medida. Temporada de diciembre a febrero.",
+          "condition": "High and expert level required to kite from the boat. No beginner lessons; coaching tailored to you. Season December to February. Only with a day in Espíritu Santo.",
           "price": 200,
           "priceText": "$200 USD / day"
         }
       ],
-      "href": "/es/activities/wind/"
+      "href": "/es/activities/wind/",
+      "fullDayOnly": true
     },
     {
-      "label": "Cerveza y otras bebidas, bajo petición.",
+      "label": "Beer and spirits, on request.",
       "photo": {
         "image": "/assets/proposals/hotel-partners/velero-clasico-06.webp",
         "imageAlt": "Botellas de vino y una cubeta de hielo en la barra de un velero",
@@ -801,21 +764,14 @@
       },
       "variants": [
         {
-          "name": "Cerveza",
-          "condition": "Precio por confirmar.",
-          "priceText": "On request"
-        }
-      ],
-      "gallery": [
-        {
-          "image": "/assets/proposals/day-trip-catamaran/lunch-table-wine-deck.webp",
-          "imageAlt": "Una mesa en cubierta con un plato de pescado en rebanadas, una copa de vino tinto y el mar de fondo"
+          "name": "Beer and spirits",
+          "priceText": "On request, quoted before you book"
         }
       ]
     }
   ],
   "addRatesLabel": "Tarifas por persona",
-  "addRatesNote": "Por persona, en USD, se suma al precio del barco. Misma tarifa todo el año.",
+  "addRatesNote": "Per person, USD, added to the boat price.",
   "addNote": "Reserva el buceo, el buceo libre y el kitesurf con al menos dos semanas de antelación, para asignarte al líder de expedición adecuado.",
   "quoteTitle": "Planea tu día",
   "quoteExperienceLabel": "Experiencia",
@@ -831,7 +787,7 @@
   "quoteTotalLabel": "Total estimado",
   "quoteTbc": "Por confirmar",
   "quoteButton": "Pedir este día por WhatsApp",
-  "quoteMessage": "¡Hola! Me gustaría solicitar una excursión de un día. Día: {experience}. Barco: {boat}. Invitados: {guests}. Fecha: {date}. Extras: {extras}.",
+  "quoteMessage": "Hi, I'd like to request a day trip. Day: {experience}. Boat: {boat}. Guests: {guests}. Date: {date}. Wine: {wine}. Extras: {extras}.",
   "nightPhoto": {
     "image": "/assets/proposals/hotel-partners/velero-55-05.webp",
     "imageAlt": "Una copa de vino blanco sobre una parrilla con comida asándose, a bordo de noche",
@@ -843,15 +799,15 @@
   "nightHref": "/en/sail-with-us/",
   "nightRates": [
     {
-      "label": "Yate de vela de 55 pies · 4 invitados",
+      "label": "Sailing yacht, Beneteau Sense 55 · 4 guests",
       "price": 5150
     },
     {
-      "label": "Catamarán de 45 pies · 7 invitados",
+      "label": "Catamaran Medium, Lagoon 450F · 7 guests",
       "price": 8600
     }
   ],
-  "nightRatesNote": "Una noche en la isla. Por barco privado, en USD. Misma tarifa todo el año.",
+  "nightRatesNote": "One night on the island. Per private boat, USD. Overnight capacity depends on the cabins, so it is lower than on a day trip. Same rate all year.",
   "faqTitle": "Conviene saber",
   "faq": [
     {
@@ -872,7 +828,7 @@
     },
     {
       "question": "Dónde nos encontramos",
-      "answer": "Marina de La Paz. Después de reservar te enviamos el punto exacto y el contacto de tu líder de expedición."
+      "answer": "Marina de La Paz or Marina Palmira, both in La Paz. We confirm which one when you book, with the exact point and your Expedition Leader's contact."
     },
     {
       "question": "Qué llevar",
@@ -891,17 +847,17 @@
   "ctaTitle": "Elige tu día",
   "ctaText": "Dinos la fecha, cuántos son y qué día tienes en mente.",
   "whatsappLabel": "Solicitar por WhatsApp",
-  "whatsappMessage": "¡Hola! Me gustaría reservar una excursión de un día con Eagle Ray.\nNúmero de invitados:\nFecha:\nPreferencias de bebida:\nRestricciones dietéticas o requisitos: ",
+  "whatsappMessage": "Hi, I'd like to book a day trip with Eagle Ray Expeditions.\nNumber of guests:\nDate:\nBeverage preferences:\nDietary restriction or requirements: ",
   "contactLabel": "Contacto",
   "contactHref": "/en/contact/",
   "route": {
     "title": "Un día en Espíritu Santo, hora a hora",
-    "intro": "El día sale de Marina Palmira a las 9:00 am y regresa hacia las 5:00 pm. La mañana es igual para todos. La tarde tiene dos opciones: Balandra, o nadar con lobos marinos.",
+    "intro": "The day leaves Marina de La Paz or Marina Palmira (confirmed on reservation) at 9:00 am and is back at about 5:00 pm. The morning is the same for everyone. The afternoon has two options: Balandra, or swimming with sea lions.",
     "places": [
       {
         "key": "palmira",
-        "name": "Marina Palmira",
-        "sub": "Salida y llegada",
+        "name": "Marina de La Paz or Marina Palmira",
+        "sub": "Start and finish, confirmed on reservation",
         "lat": 24.1585,
         "lon": -110.3245
       },
@@ -933,7 +889,7 @@
         "beats": [
           {
             "label": "9:00 am a 12:40 pm · Hacia la isla",
-            "title": "De Marina Palmira a Espíritu Santo",
+            "title": "The marina to Espíritu Santo",
             "text": "Subes a bordo a las 9:00 y navegas hacia el norte. Tu Expedition Leader te cuenta qué mirar por el camino. Llegas a Espíritu Santo entre las 11:40 y el mediodía, tras unas 2 horas 40 minutos a 3 horas de navegación, y pasas unos 40 minutos en una de dos playas: La Dispensa o Punta Lupona, según el mar.",
             "night": "",
             "from": "palmira",
@@ -955,7 +911,7 @@
           },
           {
             "label": "2:40 a 5:00 pm · Regreso",
-            "title": "De vuelta a Marina Palmira",
+            "title": "Back to the marina",
             "text": "La navegación de vuelta, con la luz de la tarde. Llegamos al muelle hacia las 5:00 pm.",
             "night": "",
             "from": "balandra",
@@ -971,7 +927,7 @@
         "beats": [
           {
             "label": "9:00 am a 12:40 pm · Hacia la isla",
-            "title": "De Marina Palmira a Espíritu Santo",
+            "title": "The marina to Espíritu Santo",
             "text": "Subes a bordo a las 9:00 y navegas hacia el norte. Tu Expedition Leader te cuenta qué mirar por el camino. Llegas a Espíritu Santo entre las 11:40 y el mediodía, tras unas 2 horas 40 minutos a 3 horas de navegación, y pasas unos 40 minutos en una de dos playas: La Dispensa o Punta Lupona, según el mar.",
             "night": "",
             "from": "palmira",
@@ -983,7 +939,7 @@
           {
             "label": "12:40 a 2:40 pm · Opción 2",
             "title": "Nada con lobos marinos",
-            "text": "Nada y haz snorkel con los lobos marinos, con un guía certificado en el agua contigo. Esta actividad cuesta $75 USD por persona, y el grupo lo decide en conjunto.",
+            "text": "Swim and snorkel with the sea lions, with a certified guide in the water with you. The group decides together.",
             "night": "",
             "from": "beach",
             "to": "lions",
@@ -993,7 +949,7 @@
           },
           {
             "label": "2:40 a 5:00 pm · Regreso",
-            "title": "De vuelta a Marina Palmira",
+            "title": "Back to the marina",
             "text": "La navegación de vuelta, con la luz de la tarde. Llegamos al muelle hacia las 5:00 pm.",
             "night": "",
             "from": "lions",
@@ -1006,25 +962,7 @@
       }
     ],
     "mapNote": "Ruta aproximada. Los horarios dependen del mar, el clima y cómo transcurra el día. Datos del mapa © colaboradores de OpenStreetMap.",
-    "footnote": "Los horarios son aproximados y pueden cambiar según el mar, el clima y cómo vayan las actividades. Nadar con lobos marinos es un extra, de $75 USD por persona, y requiere un guía certificado. Tu capitán confirma la playa y la tarde ese mismo día."
-  },
-  "seaLionFeature": {
-    "title": "Nado con lobos marinos",
-    "text": "Nada y haz snorkel con los lobos marinos, con un guía certificado en el agua contigo. $75 USD por persona. Sustituye a Balandra por la tarde, y el grupo lo decide en conjunto.",
-    "image": "/assets/proposals/monohull-day/sea-lion.webp",
-    "imageAlt": "Un lobo marino se zambulle de cabeza en el agua azul profundo, dejando una estela de burbujas",
-    "buttonLabel": "Quiero añadirlo",
-    "buttonMessage": "¡Hola! Me gustaría añadir el nado con lobos marinos a nuestro día de excursión.",
-    "gallery": [
-      {
-        "image": "/assets/proposals/monohull-day/sea-lion-lounger.webp",
-        "imageAlt": "Un lobo marino dormido en una tumbona azul"
-      },
-      {
-        "image": "/assets/proposals/monohull-day/sea-lion-beach.webp",
-        "imageAlt": "Un lobo marino descansando en una playa de arena"
-      }
-    ]
+    "footnote": "Times are approximate and can change with the sea, the weather and how the activities go. Swimming with sea lions is an extra and needs a certified guide. Your captain confirms the beach and the afternoon on the day."
   },
   "routeAfterDay": 2,
   "leaderMoreLabel": "Saber más",
@@ -1038,7 +976,7 @@
   "quotePerGroup": "por grupo",
   "drinks": {
     "title": "Comida y bebida",
-    "intro": "Un chef cocina a bordo y sirve la mesa. Desayuno, almuerzo y snacks vienen incluidos cada día, y los vinos de la casa también. ¿Quieres algo más especial? Mejóralos.",
+    "intro": "A chef on every boat cooks and serves the table. A day in Espíritu Santo comes with breakfast-brunch and lunch. Sunset & Wine comes with tapas at anchor. House wines come with both. Want something more special? Upgrade them.",
     "includedTitle": "Incluido",
     "bottles": [
       {
@@ -1105,7 +1043,18 @@
         "image": "/assets/proposals/day-trip-catamaran/snack-bruschetta.webp",
         "imageAlt": "Una tabla de pan tostado con jitomate, queso suave y albahaca"
       }
-    ]
+    ],
+    "includedQuoteLabel": "House wine pack, included"
   },
-  "addMoreLabel": "Ver la actividad"
+  "addMoreLabel": "Ver la actividad",
+  "tripsFromLabel": "From {price} per private boat",
+  "tripsBoatsLink": "See the boats",
+  "tripChooseLabel": "Choose this day",
+  "tripSeeLabel": "See how it goes",
+  "stickyLabel": "Estimated total",
+  "quoteWineLabel": "Wine",
+  "quoteMaxGuests": "{boat} takes up to {n} guests.",
+  "quoteAdditionalGuests": "Additional guests, {n} x {price}",
+  "quoteFullDayOnly": "Only with a day in Espíritu Santo.",
+  "quoteBoatLine": "{boat}, up to {guests} guests"
 }
