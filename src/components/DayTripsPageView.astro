@@ -48,12 +48,19 @@ const routeAt = Math.min(Math.max(page.routeAfterDay ?? trips.length, 1), trips.
 const dayChunks = [trips.slice(0, routeAt).map((x, n) => ({ ...x, n })), trips.slice(routeAt).map((x, n) => ({ ...x, n: n + routeAt }))].filter((c) => c.length > 0);
 const strip = (t: { strip?: ({ image?: string | null; imageAlt?: string | null } | null)[] | null }) =>
   (t.strip ?? []).flatMap((ph) => (ph?.image ? [{ image: ph.image, alt: ph.imageAlt ?? "" }] : []));
+const families = boats.reduce<{ name: string; items: typeof boats }[]>((acc, x) => {
+  const name = x.b.family ?? "";
+  const g = acc.find((f) => f.name === name);
+  if (g) g.items.push(x);
+  else acc.push({ name, items: [x] });
+  return acc;
+}, []);
 const hasRoute = (page.route?.trips?.length ?? 0) > 0;
 const nightRates = (page.nightRates ?? []).flatMap((r) => (r?.label ? [r] : []));
 const faq = (page.faq ?? []).flatMap((q, i) => (q?.question ? [{ q, i }] : []));
 const boatLabel = (id?: string | null) => {
   const b = boats.find(({ b }) => b.id === id)?.b;
-  return b ? `${b.name ?? ""}${b.size ? ` ${b.size}` : ""}` : "";
+  return b ? [b.name, b.tier || b.size].filter(Boolean).join(" · ") : "";
 };
 const maxGuests = page.maxGuests ?? 8;
 const waHref = siteSettings.contact?.whatsapp
@@ -65,13 +72,20 @@ const waBase = siteSettings.contact?.whatsapp ? `https://wa.me/${siteSettings.co
 const quoteTrips = trips.map(({ t }) => ({
   name: t.name ?? "",
   image: t.photo?.image ?? undefined,
-  prices: (t.prices ?? []).flatMap((p) => (p?.boat && p.price ? [{ boat: p.boat, guestsFrom: p.guestsFrom ?? 1, guestsTo: p.guestsTo ?? maxGuests, price: p.price }] : [])),
+  prices: (t.prices ?? []).flatMap((p) => (p?.boat && p.price ? [{ boat: p.boat, guestsFrom: p.guestsFrom ?? 1, guestsTo: p.guestsTo ?? maxGuests, price: p.price, extraGuest: p.extraGuest ?? undefined, maxGuests: p.maxGuests ?? undefined }] : [])),
 }));
-const quoteBoats = boats.flatMap(({ b }) => (b.id ? [{ id: b.id, name: b.name ?? "", size: b.size ?? undefined, image: b.photo?.image ?? undefined }] : []));
+const quoteBoats = boats.flatMap(({ b }) => (b.id ? [{ id: b.id, name: b.name ?? "", size: b.tier || b.size || undefined, image: b.photo?.image ?? undefined }] : []));
 // One choice per option of every extra, with the photo of the extra it belongs to.
-const quoteExtras = adds.flatMap(({ a }) =>
+const drinks = page.drinks?.title ? page.drinks : null;
+const upgrades = (drinks?.upgrades ?? []).flatMap((u, i) => (u?.name ? [{ u, i }] : []));
+const foodPhotos = (drinks?.photos ?? []).flatMap((ph) => (ph?.image ? [ph] : []));
+const bottles = (drinks?.bottles ?? []).flatMap((b, i) => (b?.name ? [{ b, i }] : []));
+const quoteExtras = [
+  ...upgrades.map(({ u }) => ({ label: u.name ?? "", price: u.price ?? undefined, perGroup: true, image: u.image || undefined })),
+  ...adds.flatMap(({ a }) =>
   (a.variants ?? []).flatMap((v) => (v?.name ? [{ label: v.name, price: v.price ?? undefined, priceText: v.priceText ?? undefined, image: a.photo?.image || undefined }] : [])),
-);
+  ),
+];
 const showQuote = !!page.quoteTitle && quoteTrips.some((t) => t.prices.length > 0) && quoteBoats.length > 0;
 
 // One column line for the whole page, as on the other inner pages.
@@ -253,6 +267,191 @@ const label = "font-mono text-[.64rem] tracking-[.18em] uppercase md:text-[.68re
   <WindPhoto hideEmpty photo={page.interludeA} field={tinaField(page, "interludeA")} class="aspect-[4/3] w-full md:aspect-[21/9]" />
 
   {
+    page.boatsTitle && boats.length > 0 && (
+      <section id="boats" class="scroll-mt-24 bg-surface pb-24 md:pb-36" data-boat-chooser>
+        <div class={wrap}>
+          <div class="grid gap-6 lg:grid-cols-12 lg:gap-x-10" data-reveal>
+            <h2 class={`${title} lg:col-span-5`} data-tina-field={tinaField(page, "boatsTitle")}>{page.boatsTitle}</h2>
+            {page.boatsIntro && <p class="max-w-[34em] text-[.95rem] leading-[1.8] text-ink/65 lg:col-span-5 lg:col-start-7" data-tina-field={tinaField(page, "boatsIntro")}>{page.boatsIntro}</p>}
+          </div>
+
+          <div class="mt-14 flex flex-col gap-8 lg:flex-row lg:gap-12">
+            {families.map((fam) => (
+              <div class:list={["min-w-0", fam.items.length > 2 ? "lg:flex-[3]" : "lg:flex-[2]"]}>
+                {fam.name && <p class={`${label} text-ink/55`}>{fam.name}</p>}
+                <ul class="mt-4 grid grid-cols-6 gap-3" role="group" aria-label={fam.name || page.boatsTitle || ""}>
+                  {fam.items.map(({ b, i }) => (
+                    <li class:list={["col-span-3", fam.items.length > 2 && "sm:col-span-2"]} data-tina-field={tinaField(page, "boats", i)}>
+                      <a
+                        href={`#boat-${i}`}
+                        data-boat-pick={String(i)}
+                        class="group block rounded-sm outline-offset-4 focus-visible:outline-2 focus-visible:outline-ink"
+                      >
+                        <span class="block aspect-[4/3] overflow-hidden rounded-sm bg-ink/10 ring-1 ring-transparent ring-offset-4 ring-offset-surface transition duration-500 group-hover:ring-ink/25 motion-reduce:transition-none" data-boat-photo>
+                          {b.photo?.image && <img src={b.photo.image} alt={b.photo.imageAlt ?? ""} loading="lazy" decoding="async" class="size-full object-cover" />}
+                        </span>
+                        <span class="mt-4 block text-[.92rem] leading-[1.35] font-medium">{b.tier || b.name}</span>
+                        {(b.model || b.size) && <span class="block text-[.78rem] leading-[1.5] text-ink/55">{b.model ?? b.size}</span>}
+                        {b.guestsHeadline && <span class="mt-1 block font-mono text-[.62rem] tracking-[.14em] text-ink/55 uppercase">{b.guestsHeadline}</span>}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
+
+          <div class="mt-16">
+            {boats.map(({ b, i }) => {
+              const slides = [b.photo, ...(b.gallery ?? [])].flatMap((ph) => (ph?.image ? [{ image: ph.image, alt: ph.imageAlt ?? "" }] : []));
+              const features = (b.features ?? []).flatMap((f) => (f ? [f] : [])).slice(0, 4);
+              const menu = (b.menuItems ?? []).flatMap((f) => (f ? [f] : []));
+              const priced = trips.flatMap(({ t }) => {
+                const r = (t.prices ?? []).find((p) => p?.boat === b.id);
+                return r?.price ? [{ name: t.name ?? "", price: r.price, extra: r.extraGuest }] : [];
+              });
+              return (
+                <div id={`boat-${i}`} data-boat-panel={String(i)} class="scroll-mt-24 border-t border-ink/12 pt-12" data-tina-field={tinaField(page, "boats", i)}>
+                  <div class="grid gap-10 lg:grid-cols-12 lg:items-center lg:gap-x-14">
+                    {slides.length > 0 && (
+                      <div class="min-w-0 lg:col-span-7">
+                        <div
+                          data-boat-slider={String(i)}
+                          class="flex snap-x snap-mandatory gap-3 overflow-x-auto pb-2 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+                          tabindex="0"
+                          role="group"
+                          aria-label={[b.name, b.model].filter(Boolean).join(" · ")}
+                        >
+                          {slides.map((sl) => (
+                            <div class="boat-slide aspect-[3/2] w-[92%] shrink-0 snap-start overflow-hidden rounded-sm bg-ink/10">
+                              <img src={sl.image} alt={sl.alt} loading="lazy" decoding="async" class="h-full w-full object-cover" />
+                            </div>
+                          ))}
+                        </div>
+                        {slides.length > 1 && <SliderDots client:visible sliderSelector={`[data-boat-slider="${i}"]`} cardSelector=".boat-slide" count={slides.length} labelPrefix={page.boatsDotsLabel ?? "Go to photo"} />}
+                      </div>
+                    )}
+                    <div class="lg:col-span-5">
+                      <p class={`${label} text-ink/55`}>{[b.name, b.tier].filter(Boolean).join(" · ")}</p>
+                      <h3 class="mt-3 font-display text-[1.5rem] leading-[1.2] font-light tracking-[-.015em] md:text-[1.8rem]">{b.model || b.name}</h3>
+                      {b.specs && <p class="mt-4 font-mono text-[.62rem] leading-[1.8] tracking-[.14em] text-ink/55 uppercase">{b.specs}</p>}
+                      {b.text && <p class="mt-5 max-w-[34em] text-[.92rem] leading-[1.75] text-ink/70">{b.text}</p>}
+                      {features.length > 0 && (
+                        <ul class="mt-5 grid gap-1.5 text-[.85rem] leading-[1.6] text-ink/75" data-tina-field={tinaField(b, "features")}>
+                          {features.map((f) => <li class="flex gap-2"><span class="text-ink/30" aria-hidden="true">·</span>{f}</li>)}
+                        </ul>
+                      )}
+                      {(menu.length > 0 || b.menuText) && (
+                        <div class="mt-6 border-t border-ink/12 pt-5" data-tina-field={tinaField(b, "menuTitle")}>
+                          <p class={`${label} text-ink/55`}>{b.menuTitle}</p>
+                          {b.menuText && <p class="mt-2 max-w-[38em] text-[.88rem] leading-[1.7] text-ink/75">{b.menuText}</p>}
+                          {menu.length > 0 && <p class="mt-1 max-w-[38em] text-[.82rem] leading-[1.7] text-ink/55">{menu.join(" · ")}</p>}
+                        </div>
+                      )}
+                      <div class="mt-6 flex flex-wrap items-start gap-x-8 gap-y-4">
+                        {page.ratesLabel && priced.length > 0 && (
+                          <div class="w-full max-w-[16rem]">
+                            <Rates label={page.ratesLabel} field={tinaField(page, "ratesLabel")}>
+                              {page.boatsRatesPerDay && <p class="mb-3 text-[.76rem] leading-[1.6] text-ink/55" data-tina-field={tinaField(page, "boatsRatesPerDay")}>{page.boatsRatesPerDay}</p>}
+                              <dl class="divide-y divide-ink/10">
+                                {priced.map((r) => <div class="flex items-baseline justify-between gap-6 py-3 text-[.88rem]"><dt>{r.name}</dt><dd class="tabular-nums">{money(r.price)}</dd></div>)}
+                              </dl>
+                              {priced.some((r) => r.extra) && page.boatsRatesNote && <p class="mt-3 text-[.76rem] leading-[1.6] text-ink/55" data-tina-field={tinaField(page, "boatsRatesNote")}>{page.boatsRatesNote}</p>}
+                              {showQuote && page.calcLinkLabel && <div class="mt-5"><Button href="#plan" variant="ghost" size="sm" data-tina-field={tinaField(page, "calcLinkLabel")}>{page.calcLinkLabel}</Button></div>}
+                            </Rates>
+                          </div>
+                        )}
+                        {b.plan?.image && (
+                          <details class="group/plan w-full max-w-[16rem] border-y border-ink/14">
+                            <summary class="flex cursor-pointer list-none items-center justify-between gap-6 py-4 font-mono text-[.64rem] tracking-[.18em] uppercase focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ink [&::-webkit-details-marker]:hidden">
+                              <span data-tina-field={tinaField(b, "planTitle")}>{b.planTitle}</span>
+                              <span class="text-xl leading-none text-ink/50 transition duration-500 ease-soft group-open/plan:rotate-45 motion-reduce:transition-none" aria-hidden="true">+</span>
+                            </summary>
+                            <img src={b.plan.image} alt={b.plan.imageAlt ?? ""} loading="lazy" decoding="async" class="mb-5 w-full rounded-sm bg-white" data-tina-field={tinaField(b, "plan")} />
+                          </details>
+                        )}
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+          {page.boatsNote && <p class="mt-12 max-w-[40em] text-[.8rem] leading-[1.75] text-ink/50" data-reveal data-tina-field={tinaField(page, "boatsNote")}>{page.boatsNote}</p>}
+        </div>
+      </section>
+    )
+  }
+
+  {
+    drinks && (
+      <section id="drinks" class="scroll-mt-24 bg-surface pb-24 md:pb-36">
+        <div class={wrap}>
+          <div class="grid gap-6 lg:grid-cols-12 lg:gap-x-10" data-reveal data-tina-field={tinaField(page, "drinks")}>
+            <h2 class={`${title} lg:col-span-5`} data-tina-field={tinaField(drinks, "title")}>{drinks.title}</h2>
+            {drinks.intro && <p class="max-w-[34em] text-[.95rem] leading-[1.8] text-ink/65 lg:col-span-5 lg:col-start-7" data-tina-field={tinaField(drinks, "intro")}>{drinks.intro}</p>}
+          </div>
+
+          {foodPhotos.length > 0 && (
+            <ul class="mt-14 grid grid-cols-2 gap-3 md:grid-cols-4" data-tina-field={tinaField(drinks, "photos")}>
+              {foodPhotos.map((ph) => (
+                <li class="aspect-[4/3] overflow-hidden rounded-sm bg-ink/10"><img src={ph.image} alt={ph.imageAlt ?? ""} loading="lazy" decoding="async" class="size-full object-cover" /></li>
+              ))}
+            </ul>
+          )}
+
+          <div class="mt-20 grid gap-16 lg:grid-cols-12 lg:gap-x-12">
+            <div class="lg:col-span-5">
+              {drinks.includedTitle && <p class={`${label} text-ink/55`} data-tina-field={tinaField(drinks, "includedTitle")}>{drinks.includedTitle}</p>}
+              <ul class="mt-6 flex items-start gap-5" data-tina-field={tinaField(drinks, "bottles")}>
+                {bottles.map(({ b }) => (
+                  <li class="flex min-w-0 flex-1 flex-col items-center text-center">
+                    <span class="flex h-40 items-end">{b.image && <img src={b.image} alt={b.imageAlt ?? ""} loading="lazy" decoding="async" class="max-h-full w-auto max-w-full object-contain" />}</span>
+                    <span class="mt-3 text-[.76rem] leading-[1.4] text-ink/70">{b.name}</span>
+                  </li>
+                ))}
+              </ul>
+              {drinks.bottlesNote && <p class="mt-6 max-w-[36ch] text-[.76rem] leading-[1.7] text-ink/50" data-tina-field={tinaField(drinks, "bottlesNote")}>{drinks.bottlesNote}</p>}
+            </div>
+
+            {upgrades.length > 0 && (
+              <div class="lg:col-span-7 lg:border-l lg:border-ink/12 lg:pl-12">
+                {drinks.upgradesTitle && <p class={`${label} text-ink/55`} data-tina-field={tinaField(drinks, "upgradesTitle")}>{drinks.upgradesTitle}</p>}
+                <ul class="mt-6 divide-y divide-ink/10 border-y border-ink/10" data-tina-field={tinaField(drinks, "upgrades")}>
+                  {upgrades.map(({ u }) => (
+                    <li class="flex items-center gap-6 py-5">
+                      <span class="flex h-20 w-28 shrink-0 items-center justify-center">
+                        {u.image && <img src={u.image} alt={u.imageAlt ?? ""} loading="lazy" decoding="async" class="max-h-full w-auto max-w-full object-contain" />}
+                      </span>
+                      <span class="min-w-0">
+                        <span class="block text-[1rem] font-medium">{u.name}</span>
+                        {u.description && <span class="mt-1 block text-[.84rem] leading-[1.65] text-ink/65">{u.description}</span>}
+                      </span>
+                    </li>
+                  ))}
+                </ul>
+                <div class="mt-6 flex flex-wrap items-start gap-x-8 gap-y-4">
+                  {drinks.ratesLabel && (
+                    <div class="w-full max-w-[16rem]">
+                      <Rates label={drinks.ratesLabel} field={tinaField(drinks, "ratesLabel")}>
+                        <dl class="divide-y divide-ink/10">
+                          {upgrades.map(({ u }) => <div class="flex items-baseline justify-between gap-6 py-3 text-[.88rem]"><dt>{u.name}</dt><dd class="tabular-nums">{money(u.price)}{page.quotePerGroup ? ` ${page.quotePerGroup}` : ""}</dd></div>)}
+                        </dl>
+                      </Rates>
+                    </div>
+                  )}
+                  {showQuote && drinks.quoteLabel && <Button href="#plan" variant="ghost" size="sm" data-tina-field={tinaField(drinks, "quoteLabel")}>{drinks.quoteLabel}</Button>}
+                </div>
+                {drinks.note && <p class="mt-5 max-w-[48ch] text-[.76rem] leading-[1.7] text-ink/50" data-tina-field={tinaField(drinks, "note")}>{drinks.note}</p>}
+              </div>
+            )}
+          </div>
+        </div>
+      </section>
+    )
+  }
+
+  {
     page.leaderTitle && (
       <section class={`${sectionY} bg-surface`}>
         <div class={wrap}>
@@ -308,53 +507,6 @@ const label = "font-mono text-[.64rem] tracking-[.18em] uppercase md:text-[.68re
     )
   }
 
-  {
-    page.boatsTitle && boats.length > 0 && (
-      <section class="bg-surface pb-28 md:pb-44">
-        <div class={wrap}>
-          <h2 class={title} data-reveal data-tina-field={tinaField(page, "boatsTitle")}>{page.boatsTitle}</h2>
-          <ul class="mt-20 grid gap-32 md:gap-44">
-            {boats.map(({ b, i }) => {
-              const slides = [b.photo, ...(b.gallery ?? [])].flatMap((ph) => (ph?.image ? [{ image: ph.image, alt: ph.imageAlt ?? "" }] : []));
-              return (
-                <li data-tina-field={tinaField(page, "boats", i)}>
-                  {slides.length > 0 && (
-                    <div
-                      data-boat-slider={String(i)}
-                      class="flex snap-x snap-mandatory gap-4 overflow-x-auto pb-2 [scrollbar-width:none] md:gap-6 [&::-webkit-scrollbar]:hidden"
-                      tabindex="0"
-                      role="group"
-                      aria-label={[b.name, b.model].filter(Boolean).join(" · ")}
-                    >
-                      {slides.map((sl, k) => (
-                        <div class="boat-slide aspect-[4/3] w-[88%] shrink-0 snap-start overflow-hidden rounded-sm bg-ink/10 md:aspect-[16/10] md:w-[72%]">
-                          <img src={sl.image} alt={sl.alt} loading={k === 0 ? "eager" : "lazy"} decoding="async" class="h-full w-full object-cover" />
-                        </div>
-                      ))}
-                    </div>
-                  )}
-                  {slides.length > 1 && <SliderDots client:visible sliderSelector={`[data-boat-slider="${i}"]`} cardSelector=".boat-slide" count={slides.length} labelPrefix={page.boatsDotsLabel ?? "Go to photo"} />}
-                  <div class="mt-10 grid gap-6 lg:grid-cols-12 lg:gap-x-10">
-                    <div class="lg:col-span-5">
-                      {(b.model || b.size) && <p class={`${label} text-ink/60`}>{b.model ?? b.size}</p>}
-                      {b.name && <h3 class="mt-3 font-display text-[1.4rem] leading-[1.2] font-light tracking-[-.015em] md:text-[1.8rem]">{b.name}</h3>}
-                    </div>
-                    <div class="lg:col-span-5 lg:col-start-7">
-                      {b.text && <p class={`${body} text-ink/70`}>{b.text}</p>}
-                      {page.boatsPhotoNote && <p class="mt-4 text-[.76rem] leading-[1.6] text-ink/50" data-tina-field={tinaField(page, "boatsPhotoNote")}>{page.boatsPhotoNote}</p>}
-                    </div>
-                  </div>
-                </li>
-              );
-            })}
-          </ul>
-          {page.boatsNote && <p class="mt-28 max-w-[40em] text-[.85rem] leading-[1.75] text-ink/55" data-reveal data-tina-field={tinaField(page, "boatsNote")}>{page.boatsNote}</p>}
-        </div>
-      </section>
-    )
-  }
-
-  <WindPhoto hideEmpty photo={page.interludeB} field={tinaField(page, "interludeB")} class="aspect-[4/3] w-full md:aspect-[21/9]" />
 
   {
     (onboard.length > 0 || notOnboard.length > 0) && (
@@ -385,38 +537,56 @@ const label = "font-mono text-[.64rem] tracking-[.18em] uppercase md:text-[.68re
             <h2 class={`${title} lg:col-span-5`} data-tina-field={tinaField(page, "addTitle")}>{page.addTitle}</h2>
             {page.addNote && <p class="max-w-[30em] text-[.85rem] leading-[1.75] text-ink/55 lg:col-span-4 lg:col-start-7 lg:mt-2" data-tina-field={tinaField(page, "addNote")}>{page.addNote}</p>}
           </div>
-          <ul class="mt-24 grid grid-cols-2 gap-x-5 gap-y-16 md:grid-cols-4 lg:gap-x-10" data-reveal data-tina-field={tinaField(page, "addItems")}>
-            {adds.map(({ a, i }) => (
-              <li data-tina-field={tinaField(page, "addItems", i)}>
-                <WindPhoto hideEmpty photo={a.photo} class="aspect-[4/5] w-full rounded-sm" />
-                <p class="mt-5 max-w-[16em] text-[.88rem] leading-[1.65] text-ink/80">{a.label}</p>
-              </li>
-            ))}
-          </ul>
-          {page.addRatesLabel && (
-            <div class="mt-28 max-w-lg lg:ml-[calc(100%/12*5)]" data-reveal>
-              <Rates label={page.addRatesLabel} field={tinaField(page, "addRatesLabel")}>
-                <dl class="divide-y divide-ink/10">
-                  {adds.flatMap(({ a }) =>
-                    (a.variants ?? []).flatMap((v) =>
-                      v?.name
-                        ? [
+          <ul class="mt-20 grid gap-x-10 gap-y-20 md:grid-cols-2" data-reveal data-tina-field={tinaField(page, "addItems")}>
+            {adds.map(({ a, i }) => {
+              const slides = [a.photo, ...(a.gallery ?? [])].flatMap((ph) => (ph?.image ? [{ image: ph.image, alt: ph.imageAlt ?? "" }] : []));
+              const variants = (a.variants ?? []).flatMap((v) => (v?.name ? [v] : []));
+              return (
+                <li class="min-w-0" data-tina-field={tinaField(page, "addItems", i)}>
+                  {slides.length > 0 && (
+                    <>
+                      <div
+                        data-add-slider={String(i)}
+                        class="flex snap-x snap-mandatory gap-3 overflow-x-auto pb-2 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+                        tabindex="0"
+                        role="group"
+                        aria-label={a.label ?? ""}
+                      >
+                        {slides.map((sl) => (
+                          <div class="add-slide aspect-[3/2] w-full shrink-0 snap-start overflow-hidden rounded-sm bg-ink/10">
+                            <img src={sl.image} alt={sl.alt} loading="lazy" decoding="async" class="size-full object-cover" />
+                          </div>
+                        ))}
+                      </div>
+                      {slides.length > 1 && <SliderDots client:visible sliderSelector={`[data-add-slider="${i}"]`} cardSelector=".add-slide" count={slides.length} labelPrefix={page.boatsDotsLabel ?? "Go to photo"} />}
+                    </>
+                  )}
+                  <h3 class="mt-6 max-w-[26em] text-[1.1rem] leading-[1.45] font-medium">{a.label}</h3>
+                  {a.href && page.addMoreLabel && (
+                    <a href={localize(a.href)} class="mt-3 inline-block text-[.82rem] underline underline-offset-4 outline-offset-4 hover:text-ink/70 focus-visible:outline-2 focus-visible:outline-ink" data-tina-field={tinaField(page, "addMoreLabel")}>{page.addMoreLabel} →</a>
+                  )}
+                  {page.addRatesLabel && variants.length > 0 && (
+                    <div class="mt-6 max-w-md">
+                      <Rates label={page.addRatesLabel} field={tinaField(page, "addRatesLabel")}>
+                        <dl class="divide-y divide-ink/10">
+                          {variants.map((v) => (
                             <div class="py-3.5">
                               <div class="flex items-baseline justify-between gap-6 text-[.88rem]">
                                 <dt>{v.name}</dt>
                                 <dd class="tabular-nums">{v.priceText ?? (v.price ? money(v.price) : "")}</dd>
                               </div>
                               {v.condition && <p class="mt-1 max-w-[40ch] text-[.76rem] leading-[1.6] text-ink/55">{v.condition}</p>}
-                            </div>,
-                          ]
-                        : [],
-                    ),
+                            </div>
+                          ))}
+                        </dl>
+                        {page.addRatesNote && <p class="mt-3 text-[.76rem] leading-[1.6] text-ink/55" data-tina-field={tinaField(page, "addRatesNote")}>{page.addRatesNote}</p>}
+                      </Rates>
+                    </div>
                   )}
-                </dl>
-                {page.addRatesNote && <p class="mt-3 text-[.76rem] leading-[1.6] text-ink/55" data-tina-field={tinaField(page, "addRatesNote")}>{page.addRatesNote}</p>}
-              </Rates>
-            </div>
-          )}
+                </li>
+              );
+            })}
+          </ul>
         </div>
       </section>
     )
@@ -480,6 +650,8 @@ const label = "font-mono text-[.64rem] tracking-[.18em] uppercase md:text-[.68re
                       extras: page.quoteExtrasLabel ?? "",
                       perBoat: page.quotePerBoat ?? "",
                       perPerson: page.quotePerPerson ?? "",
+                      perGroup: page.quotePerGroup ?? "",
+                      moreGuests: page.quoteMoreGuests ?? "",
                       note: page.quoteNote ?? "",
                       extrasNote: page.quoteExtrasNote ?? "",
                       extrasTotal: page.quoteExtrasTotalLabel ?? "",
@@ -495,6 +667,7 @@ const label = "font-mono text-[.64rem] tracking-[.18em] uppercase md:text-[.68re
                       extras: tinaField(page, "quoteExtrasLabel"),
                       perBoat: tinaField(page, "quotePerBoat"),
                       perPerson: tinaField(page, "quotePerPerson"),
+                      moreGuests: tinaField(page, "quoteMoreGuests"),
                       note: tinaField(page, "quoteNote"),
                       extrasNote: tinaField(page, "quoteExtrasNote"),
                       extrasTotal: tinaField(page, "quoteExtrasTotalLabel"),
@@ -603,4 +776,30 @@ const label = "font-mono text-[.64rem] tracking-[.18em] uppercase md:text-[.68re
     if (a) openPlan(a.closest<HTMLElement>("[data-plan-trip]")?.dataset.planTrip);
   });
   if (location.hash === "#plan") openPlan();
+
+  // "Choose your boat": one boat panel at a time. Without JavaScript every panel stays open, one after the other.
+  const chooser = document.querySelector<HTMLElement>("[data-boat-chooser]");
+  if (chooser) {
+    const panels = Array.from(chooser.querySelectorAll<HTMLElement>("[data-boat-panel]"));
+    const picks = Array.from(chooser.querySelectorAll<HTMLAnchorElement>("[data-boat-pick]"));
+    const show = (id: string) => {
+      panels.forEach((p) => p.classList.toggle("hidden", p.dataset.boatPanel !== id));
+      picks.forEach((a) => {
+        const on = a.dataset.boatPick === id;
+        const photo = a.querySelector<HTMLElement>("[data-boat-photo]");
+        photo?.classList.toggle("ring-ink", on);
+        photo?.classList.toggle("ring-transparent", !on);
+        photo?.classList.toggle("ring-2", on);
+        a.setAttribute("aria-current", on ? "true" : "false");
+      });
+    };
+    show(picks[0]?.dataset.boatPick ?? "0");
+    picks.forEach((a) =>
+      a.addEventListener("click", (e) => {
+        e.preventDefault();
+        show(a.dataset.boatPick ?? "0");
+        document.getElementById(`boat-${a.dataset.boatPick}`)?.scrollIntoView({ behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
+      }),
+    );
+  }
 </script>

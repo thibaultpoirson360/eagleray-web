@@ -25,7 +25,7 @@
     }
   ],
   "ratesLabel": "Rates",
-  "maxGuests": 8,
+  "maxGuests": 16,
   "facts": [
     {
       "label": "Just your group aboard",
@@ -64,7 +64,7 @@
       "duration": "3 hours · La Paz Bay",
       "text": "Late afternoon in the bay. Wine and tapas at anchor while the light goes down behind the Sierra.",
       "included": [
-        "3 hours on the water, up to 8 guests",
+        "3 hours on the water, 1 to 16 guests, depending on the boat",
         "A private boat and captain",
         "Your Expedition Leader",
         "Wine and tapas at anchor",
@@ -87,7 +87,25 @@
           "boat": "catamaran",
           "guestsFrom": 1,
           "guestsTo": 8,
-          "price": 2350
+          "price": 2350,
+          "extraGuest": 150,
+          "maxGuests": 12
+        },
+        {
+          "boat": "catamaran-l",
+          "guestsFrom": 1,
+          "guestsTo": 8,
+          "price": 3400,
+          "extraGuest": 150,
+          "maxGuests": 14
+        },
+        {
+          "boat": "catamaran-xl",
+          "guestsFrom": 1,
+          "guestsTo": 8,
+          "price": 3850,
+          "extraGuest": 150,
+          "maxGuests": 16
         }
       ],
       "photo": {
@@ -147,7 +165,7 @@
       "duration": "8 hours · Espíritu Santo",
       "text": "Balandra and the southern bays of the island. Snorkel, kayak and paddle, lunch on board, and the helm if you want it.",
       "included": [
-        "8 hours, up to 8 guests",
+        "8 hours, 1 to 16 guests, depending on the boat",
         "A private boat and captain",
         "Your Expedition Leader",
         "Lunch on board",
@@ -174,7 +192,25 @@
           "boat": "catamaran",
           "guestsFrom": 1,
           "guestsTo": 8,
-          "price": 4200
+          "price": 4500,
+          "extraGuest": 150,
+          "maxGuests": 12
+        },
+        {
+          "boat": "catamaran-l",
+          "guestsFrom": 1,
+          "guestsTo": 8,
+          "price": 6100,
+          "extraGuest": 150,
+          "maxGuests": 14
+        },
+        {
+          "boat": "catamaran-xl",
+          "guestsFrom": 1,
+          "guestsTo": 8,
+          "price": 6900,
+          "extraGuest": 150,
+          "maxGuests": 16
         }
       ],
       "photo": {
@@ -238,17 +274,17 @@
   "calcLinkLabel": "Quote your day",
   "bookLabel": "Book on WhatsApp",
   "bookMessage": "Hi! I'd like to book: {day}.\n\nNumber of guests:\nDate:\nBeverage preference or requirements:",
-  "tripsRatesNote": "Per private boat, up to 8 guests, USD. Same rate all year.",
+  "tripsRatesNote": "Per private boat, up to 8 guests, USD. Each additional guest on a catamaran: $150, up to 12, 14 or 16 guests depending on the boat. Same rate all year.",
   "interludeA": {
     "image": "/assets/proposals/hotel-partners/espiritu-santo-aerea-playa.webp",
     "imageAlt": "Aerial view of a white sand beach and turquoise water on Espíritu Santo island",
     "imageNote": ""
   },
-  "leaderTitle": "Someone on board who knows these waters.",
+  "leaderTitle": "Passionate Sea People will take care of you on your expedition.",
   "leaderText": "Every day at sea sails with one of our Sea People: divers, freedivers, captains and kiters who live in La Paz. We choose who joins you based on what your group wants to do.",
   "leaderPhoto": {
-    "image": "https://res.cloudinary.com/bsvjo1mn/image/upload/f_auto,q_auto/eagleray-web/ERE_-_People_-_Expediton_Leader_-_Monik_Saab_-_Scuba_dxiktq.avif",
-    "imageAlt": "A diver underwater over a rocky reef, making a hand signal to the camera",
+    "image": "/assets/proposals/monohull-day/crew-bow.webp",
+    "imageAlt": "Members of the crew in navy Eagle Ray shirts sitting together and laughing on the bow of a catamaran",
     "imageNote": ""
   },
   "leaderPortraits": [
@@ -327,8 +363,8 @@
   "onboardItems": [
     "a private boat and captain",
     "your Expedition Leader in English, Spanish or French",
-    "lunch or tapas",
-    "water and soft drinks",
+    "breakfast, lunch and snacks, with tapas at sunset",
+    "water, soft drinks and house wines",
     "snorkel, kayak and paddleboard",
     "wetsuits",
     "a snorkel or spearfishing discovery",
@@ -338,8 +374,8 @@
   "notOnboardItems": [
     "hotel pickup",
     "scuba and freediving (see below)",
-    "alcohol, on request (see below)",
-    "crew tip (15% suggested)"
+    "other drinks and spirits, on request (see Drinks)",
+    "crew tip (10 to 15% suggested)"
   ],
   "boatsTitle": "Choose your boat",
   "boatsDotsLabel": "Go to photo",
@@ -380,6 +416,24 @@
           "image": "/assets/img/boats/monohull-38-07.webp",
           "imageAlt": "The sailboat seen from the dock, with a shade sail over the deck"
         }
+      ],
+      "family": "Sailboats",
+      "tier": "",
+      "guestsHeadline": "Up to 8 guests",
+      "suits": "Couples and small groups.",
+      "specs": "Downeast 38 · 38 ft · up to 8 guests",
+      "features": [
+        "Classic sailboat with wooden trim",
+        "Cockpit with cushions and a shade",
+        "Barbecue on the stern rail",
+        "Snorkel, kayak and paddleboard"
+      ],
+      "menuTitle": "On the menu",
+      "menuText": "Your captain and Expedition Leader serve a simple, fresh menu on board.",
+      "menuItems": [
+        "Breakfast, lunch and snacks through the day",
+        "Water and soft drinks",
+        "House wines, with upgrade packs"
       ]
     },
     {
@@ -418,14 +472,33 @@
           "image": "/assets/img/boats/beneteau-sense-55-01.webp",
           "imageAlt": "A double cabin with a blue bedspread and wood panelling"
         }
+      ],
+      "family": "Sailboats",
+      "tier": "",
+      "guestsHeadline": "Up to 8 guests",
+      "suits": "More room to move, with a chef on board.",
+      "specs": "Beneteau Sense 55 · 55 ft · up to 8 guests",
+      "features": [
+        "Shaded cockpit lounge",
+        "Saloon with a table and a wooden galley",
+        "Double cabins",
+        "Snorkel, kayak and paddleboard"
+      ],
+      "menuTitle": "On the menu",
+      "menuText": "A chef on board cooks breakfast and lunch, and serves snacks through the day.",
+      "menuItems": [
+        "Breakfast and lunch cooked on board by the chef",
+        "Snacks through the day",
+        "Water and soft drinks",
+        "House wines, with upgrade packs"
       ]
     },
     {
       "id": "catamaran",
       "name": "Catamaran",
-      "model": "Lagoon 450",
-      "size": "45 ft",
-      "text": "The most deck space, with a chef on board.",
+      "model": "Lagoon 450F",
+      "size": "46 ft",
+      "text": "Four cabins, a flybridge and a deck made for long lunches.",
       "photo": {
         "image": "/assets/img/boats/lagoon-450-2018-03.webp",
         "imageAlt": "The catamaran at anchor in clear turquoise water, seen from above",
@@ -456,11 +529,155 @@
           "image": "/assets/img/boats/lagoon-450-2018-05.webp",
           "imageAlt": "The catamaran at anchor at dusk under a dark mountain ridge"
         }
+      ],
+      "family": "Catamarans",
+      "tier": "Medium",
+      "guestsHeadline": "Up to 12 guests",
+      "suits": "Families and small groups.",
+      "specs": "Lagoon 450F · 46 ft · 4 cabins · 4 bathrooms · up to 12 guests",
+      "features": [
+        "Flybridge catamaran, built 2016, refit 2022, has already sailed around the world",
+        "4 cabins with queen beds, each with its own air conditioning",
+        "4 private bathrooms with shower",
+        "Flybridge, watermaker, ice maker, outdoor shower",
+        "Bluetooth sound system and Starlink wifi",
+        "Tender with outboard for beach landings"
+      ],
+      "plan": {
+        "image": "/assets/proposals/day-trip-catamaran/catamaran-deck-plan.webp",
+        "imageAlt": "Deck plan of the catamaran: four cabins and four bathrooms in the two hulls, the saloon and the cockpit between them",
+        "imageNote": ""
+      },
+      "planTitle": "See the deck plan",
+      "menuTitle": "On the menu",
+      "menuText": "A chef cooks on board and serves the table.",
+      "menuItems": [
+        "Breakfast and lunch cooked on board by the chef",
+        "Snacks through the day",
+        "Water and soft drinks",
+        "House wines, with upgrade packs"
+      ]
+    },
+    {
+      "id": "catamaran-l",
+      "family": "Catamarans",
+      "tier": "Large",
+      "name": "Catamaran",
+      "model": "Fountaine Pajot Saona 47",
+      "size": "47 ft",
+      "guestsHeadline": "Up to 14 guests",
+      "suits": "Groups of 10 to 14 who want room.",
+      "text": "A 47-foot catamaran with five cabins, refitted in 2026. The flybridge has its own lounge, so half the group can read in the shade up there while the other half is out on a paddleboard.",
+      "photo": {
+        "image": "/assets/img/boats/fountaine-pajot-saona-47-02.webp",
+        "imageAlt": "The Saona 47 catamaran under sail, seen from behind",
+        "imageNote": ""
+      },
+      "gallery": [
+        {
+          "image": "/assets/img/boats/fountaine-pajot-saona-47-14.webp",
+          "imageAlt": "Cockpit with a long dining table and cushioned benches, open to the stern"
+        },
+        {
+          "image": "/assets/img/boats/fountaine-pajot-saona-47-06.webp",
+          "imageAlt": "Cockpit dining table set with a patterned cloth and flowers, with cushioned benches"
+        },
+        {
+          "image": "/assets/img/boats/fountaine-pajot-saona-47-08.webp",
+          "imageAlt": "Cockpit lounge with a dining table and a wide cushioned bench"
+        },
+        {
+          "image": "/assets/img/boats/fountaine-pajot-saona-47-15.webp",
+          "imageAlt": "Shaded lounge on deck with a wide sun lounger and a view of turquoise water"
+        },
+        {
+          "image": "/assets/img/boats/fountaine-pajot-saona-47-13.webp",
+          "imageAlt": "A cushioned sun lounge on the bow, with a beach in the background"
+        }
+      ],
+      "specs": "Fountaine Pajot Saona 47 · 47 ft · 5 cabins · 5 bathrooms · refitted in 2026 · up to 14 guests",
+      "features": [
+        "Air conditioning in the cabins and in the saloon",
+        "Starlink wifi on board",
+        "Generator",
+        "Watermaker (fresh water made on board)",
+        "Flybridge lounge",
+        "Outdoor grill",
+        "Outdoor shower",
+        "Double kayak",
+        "2 paddleboards",
+        "Snorkeling gear",
+        "Fishing rods"
+      ],
+      "menuTitle": "On the menu",
+      "menuText": "A chef cooks on board and serves the table.",
+      "menuItems": [
+        "Breakfast and lunch cooked on board by the chef",
+        "Snacks through the day",
+        "Water and soft drinks",
+        "House wines, with upgrade packs"
+      ]
+    },
+    {
+      "id": "catamaran-xl",
+      "family": "Catamarans",
+      "tier": "Extra Large",
+      "name": "Catamaran",
+      "model": "Lagoon 52",
+      "size": "52 ft",
+      "guestsHeadline": "Up to 16 guests",
+      "suits": "Large groups and celebrations.",
+      "text": "A 52-foot catamaran with six cabins, the most room on the water we offer. The flybridge is where everyone gathers to watch the next island get closer.",
+      "photo": {
+        "image": "/assets/proposals/catamaran-day-tours/xl-marina-stern.webp",
+        "imageAlt": "Stern of the Lagoon 52 catamaran moored at a marina, with the tender on the platform and a red kayak on the side deck",
+        "imageNote": ""
+      },
+      "gallery": [
+        {
+          "image": "/assets/proposals/catamaran-day-tours/xl-flybridge-lounge.webp",
+          "imageAlt": "Flybridge with a wide cushioned lounge and a view of the bay"
+        },
+        {
+          "image": "/assets/proposals/catamaran-day-tours/xl-flybridge-sunpad.webp",
+          "imageAlt": "Flybridge sunpad with cushions, beside the helm"
+        },
+        {
+          "image": "/assets/proposals/catamaran-day-tours/xl-cockpit-dining.webp",
+          "imageAlt": "Cockpit with a dining table set for a meal, cushioned benches and a view of the water"
+        },
+        {
+          "image": "/assets/proposals/catamaran-day-tours/xl-bow-netting.webp",
+          "imageAlt": "Bow of the catamaran with trampoline netting and a sunbathing deck"
+        },
+        {
+          "image": "/assets/proposals/catamaran-day-tours/xl-bow-lounge.webp",
+          "imageAlt": "Foredeck lounge and bow netting, looking back towards the flybridge"
+        }
+      ],
+      "specs": "Lagoon 52 · 52 ft · 6 cabins · 6 bathrooms · up to 16 guests",
+      "features": [
+        "Air conditioning in every cabin and in the saloon",
+        "Starlink wifi on board",
+        "Generator",
+        "Watermaker (fresh water made on board)",
+        "Flybridge",
+        "Outdoor grill and outside shower",
+        "Double kayak and 2 paddleboards",
+        "Snorkeling gear and fishing rods"
+      ],
+      "menuTitle": "On the menu",
+      "menuText": "A chef cooks on board and serves the table.",
+      "menuItems": [
+        "Breakfast and lunch cooked on board by the chef",
+        "Snacks through the day",
+        "Water and soft drinks",
+        "House wines, with upgrade packs"
       ]
     }
   ],
   "boatsPhotoNote": "This model or one of equal or higher category, confirmed when you book.",
-  "boatsNote": "Up to 8 guests on every boat.",
+  "boatsNote": "From 1 to 16 guests, depending on the boat. More than 16: two boats, on request.",
   "interludeB": {
     "image": "/assets/proposals/hotel-partners/catamaran-04.webp",
     "imageAlt": "The helm of a catamaran, with the dry hills of an island across the water",
@@ -486,6 +703,21 @@
           "condition": "Minimum Open Water. Equipment included.",
           "price": 310
         }
+      ],
+      "href": "/en/activities/water/",
+      "gallery": [
+        {
+          "image": "/assets/proposals/day-trip-catamaran/scuba-entry-steps.webp",
+          "imageAlt": "A fin on a boat's swim platform, with divers in the water behind"
+        },
+        {
+          "image": "/assets/proposals/day-trip-catamaran/scuba-group-panga.webp",
+          "imageAlt": "A group of smiling divers in wetsuits on a boat, with rock formations behind them"
+        },
+        {
+          "image": "/assets/proposals/hotel-partners/alexis-pirate-buceo.webp",
+          "imageAlt": "Alexis, Eagle Ray's Head of Expeditions, ready to dive"
+        }
       ]
     },
     {
@@ -506,6 +738,16 @@
           "condition": "Certification or proven experience.",
           "price": 240
         }
+      ],
+      "gallery": [
+        {
+          "image": "/assets/proposals/day-trip-catamaran/snorkel-guest.webp",
+          "imageAlt": "A woman in a mask and snorkel at the surface of turquoise water, her face lifted to the sun"
+        },
+        {
+          "image": "/assets/proposals/day-trip-catamaran/spearfishing-diver.webp",
+          "imageAlt": "A spearfisher in fins and shorts at the surface, holding a speargun, in clear turquoise water"
+        }
       ]
     },
     {
@@ -520,6 +762,16 @@
           "name": "Swimming with sea lions",
           "condition": "Replaces Balandra in the afternoon; the group decides together. A certified guide is in the water with you.",
           "price": 75
+        }
+      ],
+      "gallery": [
+        {
+          "image": "/assets/proposals/monohull-day/sea-lion-lounger.webp",
+          "imageAlt": "A sea lion asleep on a blue sun lounger"
+        },
+        {
+          "image": "/assets/proposals/monohull-day/sea-lion-beach.webp",
+          "imageAlt": "A sea lion resting on a sandy beach"
         }
       ]
     },
@@ -537,10 +789,11 @@
           "price": 200,
           "priceText": "$200 USD / day"
         }
-      ]
+      ],
+      "href": "/en/activities/wind/"
     },
     {
-      "label": "Wine, beer and other drinks, on request.",
+      "label": "Beer and other drinks, on request.",
       "photo": {
         "image": "/assets/proposals/hotel-partners/velero-clasico-06.webp",
         "imageAlt": "Bottles of wine and an ice bucket on the bar of a sailboat",
@@ -548,14 +801,15 @@
       },
       "variants": [
         {
-          "name": "Wine selection",
-          "condition": "Price to be confirmed.",
-          "priceText": "On request"
-        },
-        {
           "name": "Beer",
           "condition": "Price to be confirmed.",
           "priceText": "On request"
+        }
+      ],
+      "gallery": [
+        {
+          "image": "/assets/proposals/day-trip-catamaran/lunch-table-wine-deck.webp",
+          "imageAlt": "A table on deck with a plate of sliced fish, a glass of red wine and the sea behind"
         }
       ]
     }
@@ -776,5 +1030,82 @@
   "leaderMoreLabel": "Know more",
   "leaderYearsLabel": "years of experience",
   "leaderLanguagesLabel": "Languages",
-  "leaderCertificatesLabel": "Certificates"
+  "leaderCertificatesLabel": "Certificates",
+  "boatsIntro": "Both days, on any boat. Pick the one that fits your group.",
+  "boatsFeaturesTitle": "On this boat",
+  "boatsRatesNote": "Price for up to 8 guests. Each additional guest: $150 USD, up to the most the boat takes.",
+  "quoteMoreGuests": "More than 16 guests? Ask us: we use two boats.",
+  "quotePerGroup": "per group",
+  "drinks": {
+    "title": "Food and drinks",
+    "intro": "A chef cooks on board and serves the table. Breakfast, lunch and snacks come with every day, and so do the house wines. Want something more special? Upgrade them.",
+    "includedTitle": "Included",
+    "bottles": [
+      {
+        "name": "Rosé",
+        "image": "/assets/proposals/shaina-sail-vs-powercat/bottles/rose-maison-castel.webp",
+        "imageAlt": "A bottle of Maison Castel Côtes de Provence rosé"
+      },
+      {
+        "name": "Albariño · Rías Baixas",
+        "image": "/assets/proposals/shaina-sail-vs-powercat/bottles/albarino-rias-baixas.webp",
+        "imageAlt": "A bottle of Albariño from Rías Baixas, in blue glass with a gold capsule"
+      },
+      {
+        "name": "Merlot · Baron de Luze",
+        "image": "/assets/proposals/shaina-sail-vs-powercat/bottles/merlot-baron-de-luze.webp",
+        "imageAlt": "A bottle of Baron de Luze Bordeaux red wine"
+      },
+      {
+        "name": "Prosecco Rosé"
+      }
+    ],
+    "bottlesNote": "We choose each bottle with care. If a label is out of stock on the day, we bring an equivalent of the same style and quality.",
+    "upgradesTitle": "Make it special",
+    "upgrades": [
+      {
+        "name": "Signature Wine Selection",
+        "description": "Byott Côtes de Provence rosé, Monte Xanic Sauvignon Blanc and Decoy Merlot, in place of the rosé, albariño and merlot. The prosecco stays.",
+        "price": 125,
+        "image": "/assets/proposals/shaina-sail-vs-powercat/bottles/signature-trio.webp",
+        "imageAlt": "Three bottles side by side: By Ott rosé, Monte Xanic Sauvignon Blanc and Decoy Merlot"
+      },
+      {
+        "name": "Champagne Moment",
+        "description": "One bottle of Moët & Chandon, cold and ready when you are.",
+        "price": 215,
+        "image": "/assets/proposals/shaina-sail-vs-powercat/bottles/champagne-moet-brut-imperial.webp",
+        "imageAlt": "A bottle of Moët & Chandon Brut Impérial"
+      },
+      {
+        "name": "Complete Wine Experience",
+        "description": "The Signature wines and the Moët & Chandon.",
+        "price": 325,
+        "image": "/assets/proposals/shaina-sail-vs-powercat/bottles/complete-four.webp",
+        "imageAlt": "Four bottles side by side: By Ott rosé, Monte Xanic Sauvignon Blanc, Decoy Merlot and Moët & Chandon"
+      }
+    ],
+    "ratesLabel": "Pack prices",
+    "note": "We plan one bottle for every three guests. Tell us at least 48 hours before you sail.",
+    "quoteLabel": "Add a pack to your quote",
+    "photos": [
+      {
+        "image": "/assets/proposals/day-trip-catamaran/lunch-table-wine-deck.webp",
+        "imageAlt": "A table on deck with a plate of sliced fish, a glass of red wine and the sea behind"
+      },
+      {
+        "image": "/assets/proposals/day-trip-catamaran/grill-shrimp.webp",
+        "imageAlt": "Prawns on skewers cooking on a grill"
+      },
+      {
+        "image": "/assets/proposals/day-trip-catamaran/lunch-fish-tacos.webp",
+        "imageAlt": "A plate of three fish tacos with avocado and lime"
+      },
+      {
+        "image": "/assets/proposals/day-trip-catamaran/snack-bruschetta.webp",
+        "imageAlt": "A board of toasted bread with tomato, soft cheese and basil"
+      }
+    ]
+  },
+  "addMoreLabel": "See the activity"
 }
