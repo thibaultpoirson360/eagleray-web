@@ -264,18 +264,18 @@ const label = "font-mono text-[.64rem] tracking-[.18em] uppercase md:text-[.68re
   }
 
 
-  <WindPhoto hideEmpty photo={page.interludeA} field={tinaField(page, "interludeA")} class="aspect-[4/3] w-full md:aspect-[21/9]" />
+  <WindPhoto hideEmpty photo={page.interludeA} field={tinaField(page, "interludeA")} class="aspect-[16/9] w-full md:aspect-[32/9]" />
 
   {
     page.boatsTitle && boats.length > 0 && (
-      <section id="boats" class="scroll-mt-24 bg-surface pb-24 md:pb-36" data-boat-chooser>
+      <section id="boats" class="scroll-mt-24 bg-surface pt-16 pb-24 md:pt-28 md:pb-36" data-boat-chooser>
         <div class={wrap}>
           <div class="grid gap-6 lg:grid-cols-12 lg:gap-x-10" data-reveal>
             <h2 class={`${title} lg:col-span-5`} data-tina-field={tinaField(page, "boatsTitle")}>{page.boatsTitle}</h2>
             {page.boatsIntro && <p class="max-w-[34em] text-[.95rem] leading-[1.8] text-ink/65 lg:col-span-5 lg:col-start-7" data-tina-field={tinaField(page, "boatsIntro")}>{page.boatsIntro}</p>}
           </div>
 
-          <div class="mt-14 flex flex-col gap-8 lg:flex-row lg:gap-12">
+          <div class="mt-12 flex flex-col gap-10 lg:flex-row lg:gap-8">
             {families.map((fam) => (
               <div class:list={["min-w-0", fam.items.length > 2 ? "lg:flex-[3]" : "lg:flex-[2]"]}>
                 {fam.name && <p class={`${label} text-ink/55`}>{fam.name}</p>}
@@ -301,7 +301,7 @@ const label = "font-mono text-[.64rem] tracking-[.18em] uppercase md:text-[.68re
             ))}
           </div>
 
-          <div class="mt-16">
+          <div class="mt-12">
             {boats.map(({ b, i }) => {
               const slides = [b.photo, ...(b.gallery ?? [])].flatMap((ph) => (ph?.image ? [{ image: ph.image, alt: ph.imageAlt ?? "" }] : []));
               const features = (b.features ?? []).flatMap((f) => (f ? [f] : [])).slice(0, 4);
@@ -323,7 +323,7 @@ const label = "font-mono text-[.64rem] tracking-[.18em] uppercase md:text-[.68re
                           aria-label={[b.name, b.model].filter(Boolean).join(" · ")}
                         >
                           {slides.map((sl) => (
-                            <div class="boat-slide aspect-[3/2] w-[92%] shrink-0 snap-start overflow-hidden rounded-sm bg-ink/10">
+                            <div class="boat-slide aspect-[3/2] w-full shrink-0 snap-start overflow-hidden rounded-sm bg-ink/10">
                               <img src={sl.image} alt={sl.alt} loading="lazy" decoding="async" class="h-full w-full object-cover" />
                             </div>
                           ))}
