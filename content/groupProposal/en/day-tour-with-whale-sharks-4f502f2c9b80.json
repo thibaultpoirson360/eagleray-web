@@ -803,7 +803,7 @@
   "whaleShark": {
     "eyebrow": "Optional add-on",
     "title": "Add a whale shark excursion",
-    "intro": "Spend your day on the boat and add a whale shark excursion in a certified panga. The panga picks you up from the catamaran, and lunch and everything else stay waiting on board.\n\nChoose seats in a shared panga, or take a private panga just for your group. Either way the excursion is all inclusive: there is nothing extra to pay.",
+    "intro": "Spend your day on the boat and add a whale shark excursion in a certified panga. The panga picks you up from the catamaran, and lunch and everything else stay waiting on board.\n\nChoose seats in a shared panga, or take a private panga just for your group. Either way the excursion is all inclusive, plus tax (16%).",
     "dates": "Saturday 2 January · Sunday 3 January",
     "datesLabel": "Available days, you choose one",
     "options": [
@@ -811,14 +811,14 @@
         "slug": "shared",
         "name": "Shared panga",
         "tagline": "An open group, with other guests",
-        "priceHeadline": "US$250 per person",
+        "priceHeadline": "US$250 per person + tax (16%)",
         "priceNote": "Open group of up to 14 guests",
         "imageAlt": "A whale shark swimming just under the surface, with small fish beside it",
         "points": [
           "Open group of up to 14 guests",
           "Two turns: 13:00 and 15:00",
           "Certified guides",
-          "All inclusive, nothing extra to pay"
+          "All inclusive, + tax (16%)"
         ],
         "image": "/assets/proposals/shaina-whale-sharks/whale-shark-surface.webp"
       },
@@ -826,15 +826,15 @@
         "slug": "private",
         "name": "Private panga",
         "tagline": "Only your group",
-        "priceHeadline": "US$2,000 per panga",
+        "priceHeadline": "US$2,000 per panga + tax (16%)",
         "priceNote": "Per turn, for up to 14 guests",
         "imageAlt": "Two whale sharks feeding at the surface, seen from below",
         "points": [
           "Your own panga, for up to 14 guests",
           "Two turns: 13:00 and 15:00. Take one, or both",
-          "Both turns: the family goes in two groups, for another US$2,000",
+          "Both turns: the family goes in two groups, for another US$2,000 + tax (16%)",
           "We arrange the best pick-up spots for your group",
-          "Certified guides, all inclusive"
+          "Certified guides, all inclusive, + tax (16%)"
         ],
         "image": "/assets/proposals/shaina-whale-sharks/whale-sharks-two.webp"
       }
@@ -869,11 +869,11 @@
       ],
       "excursionLabel": "Whale shark excursion",
       "noneLabel": "No excursion",
-      "sharedLabel": "Shared panga, per guest",
+      "sharedLabel": "Shared panga, per guest + tax (16%)",
       "sharedPrice": 250,
       "sharedMax": 14,
       "guestsLabel": "Guests on the panga",
-      "privateLabel": "Private panga, per turn",
+      "privateLabel": "Private panga, per turn + tax (16%)",
       "privatePrice": 2000,
       "turnsLabel": "Turns",
       "guests": 9,
@@ -881,7 +881,7 @@
       "excursionLine": "Whale sharks",
       "totalLabel": "Total",
       "perGuestLabel": "per guest, for 9 guests",
-      "note": "Prices in US dollars. The boat price is for the whole boat. Crew gratuities are suggested separately."
+      "note": "Prices in US dollars. The boat price is for the whole boat. The whale shark excursion is + tax (16%), not included in the total. Crew gratuities are suggested separately."
     },
     "finePrint": "Whale sharks and Espíritu Santo cannot be combined in the same day, for logistical reasons. With the whale shark excursion, the panga picks you up from the catamaran near Puerto Cortés, so the day on the boat goes as far as Balandra and not to Espíritu Santo.\n\nThe activity is regulated by the government, so we have to respect the times it gives us. With a private panga, we arrange the best pick-up spots for your group, to give you the best experience possible.\n\nWhale sharks are wild animals, so a sighting can never be guaranteed. Our certified partners know these waters and where to find them, but we cannot promise a 100% chance of seeing them."
   }
