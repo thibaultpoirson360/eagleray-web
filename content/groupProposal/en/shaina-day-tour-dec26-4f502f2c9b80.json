@@ -1,5 +1,5 @@
 {
-  "title": "Sea of Cortez day tour with whale sharks, sailing catamaran or PowerCat, January 2 or 3, 2027 (private)",
+  "title": "Sea of Cortez day tour, sailing catamaran or PowerCat, December 27–29, 2026 (private)",
   "order": [
     "boatSwitch",
     "whaleShark",
@@ -17,8 +17,8 @@
     "image": "/assets/proposals/shaina-whale-sharks/catamaran-food-hero.webp",
     "imageAlt": "A table on the deck of a catamaran with ceviche, noodles, sliced tuna and two bottles of white wine, the sea behind",
     "note": "Recommended by Shaina",
-    "title": "Your Eagle Ray day at sea, with whale sharks",
-    "subtitle": "Saturday 2 or Sunday 3 January · about 8 hours · two ways to spend it: under sail, or on a PowerCat with the chef's full menu and an open bar. Add a whale shark excursion in a certified panga.",
+    "title": "Your Eagle Ray day at sea after Christmas",
+    "subtitle": "Sunday 27, Monday 28 or Tuesday 29 December · about 8 hours · two ways to spend it: under sail, or on a PowerCat with the chef's full menu and an open bar. Add a whale shark excursion on 2 or 3 January.",
     "button": {
       "label": "See the price",
       "href": "#pricing"
@@ -139,8 +139,8 @@
         "cardSize": "Sailing catamaran · 46 ft",
         "guestsHeadline": "Up to 12 guests",
         "priceHeadline": "US$4,500",
-        "fromPerPerson": "US$500 per person for 9 guests",
-        "dates": "Sat Jan 2 · Sun Jan 3",
+        "fromPerPerson": "US$450 per person for 10 guests",
+        "dates": "Sun Dec 27 · Mon Dec 28 · Tue Dec 29",
         "suits": "The classic Espíritu Santo day: wind, quiet, turquoise anchorages.",
         "foodDrinks": "Breakfast and lunch by the chef. Soft drinks, juices, water, Mexican beers and house wines. Cocktails on request."
       },
@@ -149,9 +149,9 @@
         "cardSize": "Motor catamaran · 51 ft",
         "guestsHeadline": "10 guests included, up to 30",
         "priceHeadline": "US$7,200",
-        "fromPerPerson": "US$800 per person for 9 guests",
+        "fromPerPerson": "US$720 per person for 10 guests",
         "extraGuests": "+US$310 per additional guest, from the 11th",
-        "dates": "Sat Jan 2 · Sun Jan 3",
+        "dates": "Mon Dec 28 · Tue Dec 29",
         "suits": "More ground in a day, a long table and an open bar: for groups who want to celebrate.",
         "foodDrinks": "The chef's full menu in courses, from breakfast to dessert. Open bar included, plus soft drinks, juices and water.",
         "intro": "A 51 ft motor catamaran with a flybridge. It covers more ground in a day, so the route reaches Los Islotes, weather allowing. The chef's full menu and an open bar are part of the price.",
@@ -222,7 +222,7 @@
   "itinerary": {
     "eyebrow": "Your day",
     "title": "A day to follow, not a timetable",
-    "intro": "The date is confirmed at booking: Saturday 2 or Sunday 3 January, on either boat. The captain picks the anchorages with the wind and with what your group wants.\n\nWith the whale shark excursion, the day stays around Balandra: the panga picks you up near Puerto Cortés at the time of your turn, and Espíritu Santo and Los Islotes are left out.",
+    "intro": "The date is confirmed at booking: Sunday 27, Monday 28 or Tuesday 29 December on the Sail, Monday 28 or Tuesday 29 on the PowerCat. The captain picks the anchorages with the wind and with what your group wants.",
     "days": [
       {
         "label": "About 9:00",
@@ -669,7 +669,7 @@
     "items": [
       {
         "question": "How do we pay?",
-        "answer": "In full at booking, by bank transfer to Eagle Ray Inc.'s US account. It's the holiday season, the busiest time of the year, so boats are held only once paid; your day is confirmed as soon as the transfer arrives."
+        "answer": "In full at booking, by bank transfer to Eagle Ray Inc.'s US account. It's the busiest week of the year, so boats are held only once paid; your day is confirmed as soon as the transfer arrives."
       },
       {
         "question": "What's the difference between the two boats?",
@@ -681,7 +681,7 @@
       },
       {
         "question": "Can we see whale sharks and Espíritu Santo in the same day?",
-        "answer": "No, for logistical reasons. With the whale shark excursion the panga picks you up near Puerto Cortés, so the day on the boat goes as far as Balandra. The excursion runs in two turns, 13:00 and 15:00."
+        "answer": "No, for logistical reasons. With the whale shark excursion the panga picks you up near Puerto Cortés, so the day on the boat goes as far as Balandra. The excursion runs on 2 and 3 January, in two turns (13:00 and 15:00)."
       },
       {
         "question": "What if the weather turns?",
@@ -703,7 +703,7 @@
     "serifLine": true,
     "showLogo": true,
     "buttonLabel": "Book on WhatsApp",
-    "message": "Hi, Shaina recommended Eagle Ray. We'd like to book the Sea of Cortez day tour for 9 guests. Option: Sail / PowerCat. Preferred date: Jan 2 / Jan 3. Whale shark excursion: none / shared panga / private panga, 1 or 2 turns."
+    "message": "Hi, Shaina recommended Eagle Ray. We'd like to book the Sea of Cortez day tour for 10 guests. Option: Sail / PowerCat. Preferred date: Dec 27 / 28 / 29. Whale shark excursion (2 or 3 January): none / shared panga / private panga, 1 or 2 turns."
   },
   "choose": {
     "title": "Choose your boat",
@@ -717,11 +717,11 @@
     "guestsLabel": "Guests",
     "foodLabel": "Food and drinks",
     "priceLabel": "Price for the boat, about 8 hours",
-    "perPersonLabel": "Per person, for 9 guests",
+    "perPersonLabel": "Per person, for 10 guests",
     "note": "Final price for the whole boat. The transfer from Todos Santos is available on request. Crew gratuities of 10 to 15% are suggested.",
-    "booking": "This is the holiday season, the busiest time of the year on the Sea of Cortez, and boats are held only once they are paid. To secure your boat and your date, the full amount is settled at booking, by bank transfer to the US account of Eagle Ray Inc. Your day is confirmed the moment the transfer arrives; we send the account details with your booking confirmation.",
+    "booking": "This is the busiest week of the year on the Sea of Cortez, and boats are held only once they are paid. To secure your boat and your date, the full amount is settled at booking, by bank transfer to the US account of Eagle Ray Inc. Your day is confirmed the moment the transfer arrives; we send the account details with your booking confirmation.",
     "buttonLabel": "Book on WhatsApp",
-    "message": "Hi, Shaina recommended Eagle Ray. We'd like to book the Sea of Cortez day tour for 9 guests. Option: Sail / PowerCat. Preferred date: Jan 2 / Jan 3. Whale shark excursion: none / shared panga / private panga, 1 or 2 turns."
+    "message": "Hi, Shaina recommended Eagle Ray. We'd like to book the Sea of Cortez day tour for 10 guests. Option: Sail / PowerCat. Preferred date: Dec 27 / 28 / 29."
   },
   "family": {
     "title": "Lunch on the Sail",
