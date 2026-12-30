@@ -856,7 +856,7 @@
     "calculator": {
       "title": "Plan your price",
       "intro": "Choose your boat and how you would like to see the whale sharks. The total updates as you choose.",
-      "boatLabel": "Boat, the whole day",
+      "boatLabel": "Eagle Ray Expedition, the whole day",
       "boats": [
         {
           "name": "Sail · Lagoon 450F",
@@ -877,7 +877,7 @@
       "privatePrice": 2000,
       "turnsLabel": "Turns",
       "guests": 9,
-      "boatLine": "Boat",
+      "boatLine": "Eagle Ray Expedition",
       "excursionLine": "Whale sharks",
       "totalLabel": "Total",
       "perGuestLabel": "per guest, for 9 guests",
