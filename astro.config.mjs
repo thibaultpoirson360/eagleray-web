@@ -59,6 +59,10 @@ export default defineConfig({
   adapter: vercel(),
 
   site: 'https://eaglerayexpeditions.com',
+  // Renamed proposals: the old link keeps working.
+  redirects: {
+    '/en/proposals/shaina-day-tour-dec26-4f502f2c9b80': '/en/proposals/day-tour-with-whale-sharks-4f502f2c9b80/',
+  },
 
   i18n: {
     defaultLocale: 'en',
