@@ -49,6 +49,10 @@ interface Extra {
   priceText?: string;
   /** Only with the full day. */
   fullDayOnly?: boolean;
+  /** The price is for the whole group (e.g. a private panga), added once. */
+  perGroup?: boolean;
+  /** Shown after the price, e.g. "+ tax (16%)". */
+  priceNote?: string;
 }
 interface Wine {
   label: string;
@@ -139,7 +143,7 @@ export default function DayTripsQuote({ trips, boats, extras, wines, maxGuests, 
 
   const wine = wines[wineIx];
   const pickedExtras = picked.flatMap((i) => (extras[i] ? [extras[i]] : []));
-  const extraLines = pickedExtras.map((e) => ({ e, amount: e.price != null ? e.price * guests : undefined }));
+  const extraLines = pickedExtras.map((e) => ({ e, amount: e.price != null ? (e.perGroup ? e.price : e.price * guests) : undefined }));
   const extrasTotal = extraLines.reduce((sum, l) => sum + (l.amount ?? 0), 0);
   const boatTotal = q ? q.base + q.extraN * q.extraEach : undefined;
   const total = boatTotal != null ? boatTotal + (wine?.price ?? 0) + extrasTotal : undefined;
@@ -252,7 +256,7 @@ export default function DayTripsQuote({ trips, boats, extras, wines, maxGuests, 
                   <button type="button" class={chip(on, blocked)} aria-pressed={on} disabled={blocked} onClick={() => toggle(i)}>
                     {e.label}
                     <span class="mt-1 block font-mono text-[.64rem] tracking-[.1em] uppercase opacity-70">
-                      {e.price != null ? `${money(e.price)} ${labels.perPerson}` : e.priceText ?? ""}
+                      {e.price != null ? `${money(e.price)} ${e.perGroup ? labels.perGroup : labels.perPerson}${e.priceNote ? ` ${e.priceNote}` : ""}` : e.priceText ?? ""}
                     </span>
                     {blocked && labels.fullDayOnly && <span class="mt-1 block text-[.78rem] leading-[1.4] normal-case tracking-normal">{labels.fullDayOnly}</span>}
                   </button>
@@ -286,7 +290,7 @@ export default function DayTripsQuote({ trips, boats, extras, wines, maxGuests, 
           )}
           {extraLines.map(({ e, amount }) => (
             <div class={line}>
-              <dt>{e.label}{amount != null && guests > 1 ? `, ${guests} x ${money(e.price ?? 0)}` : ""}</dt>
+              <dt>{e.label}{amount != null && guests > 1 && !e.perGroup ? `, ${guests} x ${money(e.price ?? 0)}` : ""}{e.priceNote ? ` ${e.priceNote}` : ""}</dt>
               <dd class="text-right tabular-nums">{amount != null ? money(amount) : e.priceText ?? ""}</dd>
             </div>
           ))}
