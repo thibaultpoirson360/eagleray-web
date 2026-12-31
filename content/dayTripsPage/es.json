@@ -738,6 +738,43 @@
       "fullDayOnly": true
     },
     {
+      "label": "Nado con tiburón ballena, en una panga certificada.",
+      "note": "Temporada oficial del tiburón ballena: del 1 de octubre al 30 de abril, aunque la apertura real suele retrasarse hasta mediados de noviembre.\n\nTienes que estar listo una hora antes de la salida: cuando llaman los controladores del parque, la panga tiene que salir de inmediato. Solo con el día completo: con los tiburones ballena, el día en el barco llega hasta Balandra y no a Espíritu Santo. La actividad está regulada por el gobierno, que fija los horarios. Los tiburones ballena son animales salvajes, así que nunca se puede garantizar el avistamiento; nuestros socios certificados conocen estas aguas y saben dónde encontrarlos.",
+      "fullDayOnly": true,
+      "photo": {
+        "image": "/assets/proposals/shaina-whale-sharks/whale-shark-surface.webp",
+        "imageAlt": "Un tiburón ballena nadando justo bajo la superficie, con peces pequeños a su lado",
+        "imageNote": ""
+      },
+      "gallery": [
+        {
+          "image": "/assets/proposals/shaina-whale-sharks/whale-sharks-two.webp",
+          "imageAlt": "Dos tiburones ballena alimentándose en la superficie, vistos desde abajo"
+        },
+        {
+          "image": "/assets/proposals/shaina-whale-sharks/whale-shark-hero.webp",
+          "imageAlt": "Un tiburón ballena nadando justo bajo la superficie, en agua azul y cristalina"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Tiburón ballena, panga compartida",
+          "condition": "Grupo abierto de hasta 14 personas, con guías certificados. Todo incluido, + IVA (16%).",
+          "price": 250,
+          "priceText": "US$250 + tax (16%)",
+          "priceNote": "+ IVA (16%)"
+        },
+        {
+          "name": "Tiburón ballena, panga privada",
+          "condition": "Solo tu grupo, hasta 14 personas, con guías certificados. Todo incluido, + IVA (16%). El precio es por la panga completa.",
+          "price": 2000,
+          "priceText": "US$2,000 per panga + tax (16%)",
+          "perGroup": true,
+          "priceNote": "+ IVA (16%)"
+        }
+      ]
+    },
+    {
       "label": "Kitesurf, para quienes ya navegan por su cuenta, en La Ventana.",
       "photo": {
         "image": "/assets/proposals/kite/hero-kite.webp",

@@ -738,6 +738,43 @@
       "fullDayOnly": true
     },
     {
+      "label": "Nage avec les requins-baleines, dans une panga certifiée.",
+      "note": "Saison officielle du requin-baleine : du 1er octobre au 30 avril, même si l'ouverture réelle est souvent plus tardive, vers la mi-novembre.\n\nSoyez prêts une heure avant le départ : quand les contrôleurs du parc appellent, la panga doit partir tout de suite. Uniquement avec la journée complète : avec les requins-baleines, la journée en bateau va jusqu'à Balandra et non jusqu'à Espíritu Santo. L'activité est réglementée par le gouvernement, qui fixe les horaires. Les requins-baleines sont des animaux sauvages : une observation ne peut jamais être garantie ; nos partenaires certifiés connaissent ces eaux et savent où les trouver.",
+      "fullDayOnly": true,
+      "photo": {
+        "image": "/assets/proposals/shaina-whale-sharks/whale-shark-surface.webp",
+        "imageAlt": "Un requin-baleine qui nage juste sous la surface, avec de petits poissons à ses côtés",
+        "imageNote": ""
+      },
+      "gallery": [
+        {
+          "image": "/assets/proposals/shaina-whale-sharks/whale-sharks-two.webp",
+          "imageAlt": "Deux requins-baleines qui se nourrissent en surface, vus d'en dessous"
+        },
+        {
+          "image": "/assets/proposals/shaina-whale-sharks/whale-shark-hero.webp",
+          "imageAlt": "Un requin-baleine qui nage juste sous la surface, dans une eau bleue et limpide"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Requins-baleines, panga partagée",
+          "condition": "Groupe ouvert jusqu'à 14 personnes, avec des guides certifiés. Tout compris, + taxe (16 %).",
+          "price": 250,
+          "priceText": "US$250 + tax (16%)",
+          "priceNote": "+ taxe (16 %)"
+        },
+        {
+          "name": "Requins-baleines, panga privée",
+          "condition": "Uniquement votre groupe, jusqu'à 14 personnes, avec des guides certifiés. Tout compris, + taxe (16 %). Le prix s'entend pour la panga entière.",
+          "price": 2000,
+          "priceText": "US$2,000 per panga + tax (16%)",
+          "perGroup": true,
+          "priceNote": "+ taxe (16 %)"
+        }
+      ]
+    },
+    {
       "label": "Kitesurf, pour ceux qui naviguent déjà en autonomie, à La Ventana.",
       "photo": {
         "image": "/assets/proposals/kite/hero-kite.webp",
