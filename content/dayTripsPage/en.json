@@ -738,6 +738,43 @@
       "fullDayOnly": true
     },
     {
+      "label": "Swimming with whale sharks, in a certified panga.",
+      "note": "Official whale shark season: 1 October to 30 April, although the real opening is often later, around mid-November.\n\nBe ready one hour before the departure: when the park controllers call, the panga has to leave right away. Only with the full day: with the whale sharks, the day on the boat goes as far as Balandra and not to Espíritu Santo. The activity is regulated by the government, and the times are set by them. Whale sharks are wild animals, so a sighting can never be guaranteed; our certified partners know these waters and where to find them.",
+      "fullDayOnly": true,
+      "photo": {
+        "image": "/assets/proposals/shaina-whale-sharks/whale-shark-surface.webp",
+        "imageAlt": "A whale shark swimming just under the surface, with small fish beside it",
+        "imageNote": ""
+      },
+      "gallery": [
+        {
+          "image": "/assets/proposals/shaina-whale-sharks/whale-sharks-two.webp",
+          "imageAlt": "Two whale sharks feeding at the surface, seen from below"
+        },
+        {
+          "image": "/assets/proposals/shaina-whale-sharks/whale-shark-hero.webp",
+          "imageAlt": "A whale shark swimming just under the surface in clear blue water"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Whale sharks, shared panga",
+          "condition": "An open group of up to 14 guests, with certified guides. All inclusive, + tax (16%).",
+          "price": 250,
+          "priceText": "US$250 + tax (16%)",
+          "priceNote": "+ tax (16%)"
+        },
+        {
+          "name": "Whale sharks, private panga",
+          "condition": "Only your group, up to 14 guests, with certified guides. All inclusive, + tax (16%). The price is for the whole panga.",
+          "price": 2000,
+          "priceText": "US$2,000 per panga + tax (16%)",
+          "perGroup": true,
+          "priceNote": "+ tax (16%)"
+        }
+      ]
+    },
+    {
       "label": "Kite, for riders who already ride on their own, in La Ventana.",
       "photo": {
         "image": "/assets/proposals/kite/hero-kite.webp",

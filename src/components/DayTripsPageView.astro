@@ -87,7 +87,7 @@ const quoteWines = [
   ...upgrades.map(({ u }) => ({ label: u.name ?? "", price: u.price ?? 0 })),
 ];
 const quoteExtras = adds.flatMap(({ a }) =>
-  (a.variants ?? []).flatMap((v) => (v?.name ? [{ label: v.name, price: v.price ?? undefined, priceText: v.priceText ?? undefined, fullDayOnly: !!a.fullDayOnly }] : [])),
+  (a.variants ?? []).flatMap((v) => (v?.name ? [{ label: v.name, price: v.price ?? undefined, priceText: v.priceText ?? undefined, fullDayOnly: !!a.fullDayOnly, perGroup: !!v.perGroup, priceNote: v.priceNote ?? undefined }] : [])),
 );
 const showQuote = !!page.quoteTitle && quoteTrips.some((t) => t.prices.length > 0) && quoteBoats.length > 0;
 
@@ -551,6 +551,7 @@ const label = "font-mono text-[.64rem] tracking-[.18em] uppercase md:text-[.68re
                     </>
                   )}
                   <h3 class="mt-6 max-w-[26em] text-[1.1rem] leading-[1.45] font-medium">{a.label}</h3>
+                  {a.note && <div class="mt-3 max-w-[40em] space-y-2 text-[.8rem] leading-[1.65] text-ink/60" data-tina-field={tinaField(page, "addItems", i)}>{a.note.split(/\n{2,}/).map((t) => t.trim()).filter(Boolean).map((t) => <p>{t}</p>)}</div>}
                   {a.href && page.addMoreLabel && (
                     <a href={localize(a.href)} class="mt-1 inline-flex min-h-11 items-center text-[.82rem] underline underline-offset-4 outline-offset-4 hover:text-ink/70 focus-visible:outline-2 focus-visible:outline-ink" data-tina-field={tinaField(page, "addMoreLabel")}>{page.addMoreLabel} →</a>
                   )}
